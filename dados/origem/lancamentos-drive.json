@@ -3720,7 +3720,7 @@
    "fase": "obra",
    "entrega": "Dez/2027",
    "diferenciais": [
-    "Finais 1, 2 e 5 com 3 dormitórios e 3 suítes; final 4 com 2 dormitórios e 1 suíte",
+    "Finais 1, 2 e 5 com 3 dormitórios e 3 suítes; finais 3 e 4 com 2 dormitórios e 1 suíte",
     "1 ou 2 vagas por unidade (coletiva, garagem 1/2, subsolo ou térreo)"
    ],
    "notas": [
@@ -3728,7 +3728,8 @@
     "Rateio de lazer: 10 parcelas de R$ 800,00 (nas duas modalidades).",
     "Duas tabelas do mesmo prédio, ambas atualizadas em 06/10/2026: Caixa/bancário (entrada em ato + 10 parcelas fixas, saldo financiado) e Direto (entrada + 100 parcelas + 4 anuais + conclusão de obra). Os valores totais são iguais nas duas.",
     "Material completo e fotos: https://drive.google.com/drive/folders/1aQsN__JM4svu2DPSQvsTZjsUPGyvjvDI",
-    "Tabelas Caixa e Direto atualizadas em 30/10/2026; o apartamento 111 saiu das duas."
+    "Tabelas Caixa e Direto atualizadas em 30/10/2026; o apartamento 111 saiu das duas.",
+    "Tabela Direto de 06/11/2026 (Sales Construtora): entram os aptos 52 (decorado), 122, 103 e 113 (final 3, 2 dorms com 1 suíte, 78,15 m²), 144 e 115; saem 121, 114, 125 e 155, tirados também da modalidade Caixa; 61 passou a R$ 1.188.000 e 141 a R$ 1.266.460. Os valores da modalidade Caixa continuam os da tabela de 30/10/2026: confirme antes de oferecer."
    ],
    "lanc": {
     "gravacao": "a_gravar",
@@ -3743,9 +3744,9 @@
      "arquivo": "Napoli - Aptos 2 e 3 dorm (Guilhermina)"
     },
     {
-     "fonte": "Napoli Direto (tabela de 30/10/2026)",
+     "fonte": "Napoli Direto (tabela de 06/11/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "atualizadoEm": "30/10/2026",
+     "atualizadoEm": "06/11/2026",
      "arquivo": "Napoli (Direto) - Aptos 2 e 3 dorm (Guilhermina)"
     }
    ],
@@ -3773,35 +3774,6 @@
      },
      "status": "disponivel",
      "obs": "Modalidade bancária (Caixa): entrada em ato (50%) + 10 parcelas fixas, sem correção; saldo de R$ 945000 financiado, fixo, via correspondente bancária da construtora. Vaga(s): 2 (G2). Final 1, frente rua lado Kennedy.",
-     "fonte": "Napoli Caixa/Bancário (tabela de 30/10/2026)",
-     "contato": "Gustavo (13) 99682-6115",
-     "tabela": "30/10/2026",
-     "vistaMar": false,
-     "entregaUnidade": "Dez/2027"
-    },
-    {
-     "unidade": "121",
-     "andar": 12,
-     "final": 1,
-     "tipologia": "3 dorms (3 suítes)",
-     "dorm": 3,
-     "suites": 3,
-     "area": 121.77,
-     "vagas": "2",
-     "valor": 1197000,
-     "entrada": 252000,
-     "chaves": 0,
-     "financ": 945000,
-     "fluxo": {
-      "entrada": 252000,
-      "chaves": 0,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 0,
-      "parcVal": 0
-     },
-     "status": "disponivel",
-     "obs": "Modalidade bancária (Caixa): entrada em ato (50%) + 10 parcelas fixas, sem correção; saldo de R$ 945000 financiado, fixo, via correspondente bancária da construtora. Vaga(s): 2 (SS). Final 1, frente rua lado Kennedy.",
      "fonte": "Napoli Caixa/Bancário (tabela de 30/10/2026)",
      "contato": "Gustavo (13) 99682-6115",
      "tabela": "30/10/2026",
@@ -4012,35 +3984,6 @@
      "entregaUnidade": "Dez/2027"
     },
     {
-     "unidade": "114",
-     "andar": 11,
-     "final": 4,
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 90.7,
-     "vagas": "2",
-     "valor": 898019.1,
-     "entrada": 235619.1,
-     "chaves": 0,
-     "financ": 662400,
-     "fluxo": {
-      "entrada": 235619.1,
-      "chaves": 0,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 0,
-      "parcVal": 0
-     },
-     "status": "disponivel",
-     "obs": "Modalidade bancária (Caixa): entrada em ato (50%) + 10 parcelas fixas, sem correção; saldo de R$ 662400 financiado, fixo, via correspondente bancária da construtora. Vaga(s): 2 (COLETIVA). Final 4, fundos lado praia.",
-     "fonte": "Napoli Caixa/Bancário (tabela de 30/10/2026)",
-     "contato": "Gustavo (13) 99682-6115",
-     "tabela": "30/10/2026",
-     "vistaMar": false,
-     "entregaUnidade": "Dez/2027"
-    },
-    {
      "unidade": "45",
      "andar": 4,
      "final": 5,
@@ -4128,35 +4071,6 @@
      "entregaUnidade": "Dez/2027"
     },
     {
-     "unidade": "125",
-     "andar": 12,
-     "final": 5,
-     "tipologia": "3 dorms (3 suítes)",
-     "dorm": 3,
-     "suites": 3,
-     "area": 120.9,
-     "vagas": "2",
-     "valor": 1184859.2,
-     "entrada": 284859.2,
-     "chaves": 0,
-     "financ": 900000,
-     "fluxo": {
-      "entrada": 284859.2,
-      "chaves": 0,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 0,
-      "parcVal": 0
-     },
-     "status": "disponivel",
-     "obs": "Modalidade bancária (Caixa): entrada em ato (50%) + 10 parcelas fixas, sem correção; saldo de R$ 900000 financiado, fixo, via correspondente bancária da construtora. Vaga(s): 2 (G1). Final 5, fundos lado Kennedy.",
-     "fonte": "Napoli Caixa/Bancário (tabela de 30/10/2026)",
-     "contato": "Gustavo (13) 99682-6115",
-     "tabela": "30/10/2026",
-     "vistaMar": false,
-     "entregaUnidade": "Dez/2027"
-    },
-    {
      "unidade": "145",
      "andar": 14,
      "final": 5,
@@ -4186,35 +4100,6 @@
      "entregaUnidade": "Dez/2027"
     },
     {
-     "unidade": "155",
-     "andar": 15,
-     "final": 5,
-     "tipologia": "3 dorms (3 suítes)",
-     "dorm": 3,
-     "suites": 3,
-     "area": 120.9,
-     "vagas": "2",
-     "valor": 1245311.2,
-     "entrada": 345311.2,
-     "chaves": 0,
-     "financ": 900000,
-     "fluxo": {
-      "entrada": 345311.2,
-      "chaves": 0,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 0,
-      "parcVal": 0
-     },
-     "status": "disponivel",
-     "obs": "Modalidade bancária (Caixa): entrada em ato (50%) + 10 parcelas fixas, sem correção; saldo de R$ 900000 financiado, fixo, via correspondente bancária da construtora. Vaga(s): 2 (SS e G1). Final 5, fundos lado Kennedy.",
-     "fonte": "Napoli Caixa/Bancário (tabela de 30/10/2026)",
-     "contato": "Gustavo (13) 99682-6115",
-     "tabela": "30/10/2026",
-     "vistaMar": false,
-     "entregaUnidade": "Dez/2027"
-    },
-    {
      "unidade": 61,
      "andar": 6,
      "final": 1,
@@ -4223,50 +4108,22 @@
      "suites": 3,
      "area": 121.77,
      "vagas": "2",
-     "valor": 1166000,
-     "entrada": 233200,
-     "chaves": 233200,
+     "valor": 1188000,
+     "entrada": 237600,
+     "chaves": 237600,
      "fluxo": {
-      "entrada": 233200,
-      "chaves": 233200,
+      "entrada": 237600,
+      "chaves": 237600,
       "anualQtd": 4,
-      "anualVal": 29150,
+      "anualVal": 29700,
       "parcQtd": 100,
-      "parcVal": 5830
+      "parcVal": 5940
      },
      "status": "disponivel",
      "obs": "Financiamento direto: entrada + 100 parcelas + 4 anuais + conclusão de obra. Saldo corrigido mensalmente pelo INCC na obra e, após a conclusão, pela poupança + 0,5% ao mês. Vaga(s): 2 (G2). Final 1, frente rua lado Kennedy.",
-     "fonte": "Napoli Direto (tabela de 30/10/2026)",
+     "fonte": "Napoli Direto (tabela de 06/11/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "30/10/2026",
-     "vistaMar": false,
-     "entregaUnidade": "Dez/2027"
-    },
-    {
-     "unidade": 121,
-     "andar": 12,
-     "final": 1,
-     "tipologia": "3 dorms (3 suítes)",
-     "dorm": 3,
-     "suites": 3,
-     "area": 121.77,
-     "vagas": "2",
-     "valor": 1197000,
-     "entrada": 239400,
-     "chaves": 239400,
-     "fluxo": {
-      "entrada": 239400,
-      "chaves": 239400,
-      "anualQtd": 4,
-      "anualVal": 29925,
-      "parcQtd": 100,
-      "parcVal": 5985
-     },
-     "status": "disponivel",
-     "obs": "Financiamento direto: entrada + 100 parcelas + 4 anuais + conclusão de obra. Saldo corrigido mensalmente pelo INCC na obra e, após a conclusão, pela poupança + 0,5% ao mês. Vaga(s): 2 (SS). Final 1, frente rua lado Kennedy.",
-     "fonte": "Napoli Direto (tabela de 30/10/2026)",
-     "contato": "Gustavo (13) 99682-6115",
-     "tabela": "30/10/2026",
+     "tabela": "06/11/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -4279,22 +4136,22 @@
      "suites": 3,
      "area": 121.77,
      "vagas": "2",
-     "valor": 1202000,
-     "entrada": 240400,
-     "chaves": 240400,
+     "valor": 1266460,
+     "entrada": 253392,
+     "chaves": 253392,
      "fluxo": {
-      "entrada": 240400,
-      "chaves": 240400,
+      "entrada": 253392,
+      "chaves": 253392,
       "anualQtd": 4,
-      "anualVal": 30050,
+      "anualVal": 31661.5,
       "parcQtd": 100,
-      "parcVal": 6010
+      "parcVal": 6330.3
      },
      "status": "disponivel",
      "obs": "Financiamento direto: entrada + 100 parcelas + 4 anuais + conclusão de obra. Saldo corrigido mensalmente pelo INCC na obra e, após a conclusão, pela poupança + 0,5% ao mês. Vaga(s): 2 (TÉRREO). Final 1, frente rua lado Kennedy.",
-     "fonte": "Napoli Direto (tabela de 30/10/2026)",
+     "fonte": "Napoli Direto (tabela de 06/11/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "30/10/2026",
+     "tabela": "06/11/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -4320,9 +4177,121 @@
      },
      "status": "disponivel",
      "obs": "Financiamento direto: entrada + 100 parcelas + 4 anuais + conclusão de obra. Saldo corrigido mensalmente pelo INCC na obra e, após a conclusão, pela poupança + 0,5% ao mês. Vaga(s): 2 (COLETIVA). Final 2, frente rua lado praia.",
-     "fonte": "Napoli Direto (tabela de 30/10/2026)",
+     "fonte": "Napoli Direto (tabela de 06/11/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "30/10/2026",
+     "tabela": "06/11/2026",
+     "vistaMar": false,
+     "entregaUnidade": "Dez/2027"
+    },
+    {
+     "unidade": 52,
+     "andar": 5,
+     "final": 2,
+     "tipologia": "3 dorms (3 suítes)",
+     "dorm": 3,
+     "suites": 3,
+     "area": 120.36,
+     "vagas": "2",
+     "valor": 1620000,
+     "entrada": 324000,
+     "chaves": 324000,
+     "fluxo": {
+      "entrada": 324000,
+      "chaves": 324000,
+      "anualQtd": 4,
+      "anualVal": 40500,
+      "parcQtd": 100,
+      "parcVal": 8100
+     },
+     "status": "disponivel",
+     "obs": "Financiamento direto: entrada + 100 parcelas + 4 anuais + conclusão de obra. Saldo corrigido mensalmente pelo INCC na obra e, após a conclusão, pela poupança + 0,5% ao mês. Vaga(s): 2 (G2). Final 2, frente rua lado praia. Apartamento decorado.",
+     "fonte": "Napoli Direto (tabela de 06/11/2026)",
+     "contato": "Gustavo (13) 99682-6115",
+     "tabela": "06/11/2026",
+     "vistaMar": false,
+     "entregaUnidade": "Dez/2027"
+    },
+    {
+     "unidade": 122,
+     "andar": 12,
+     "final": 2,
+     "tipologia": "3 dorms (3 suítes)",
+     "dorm": 3,
+     "suites": 3,
+     "area": 120.36,
+     "vagas": "2",
+     "valor": 1263874.5,
+     "entrada": 252774.9,
+     "chaves": 252774.9,
+     "fluxo": {
+      "entrada": 252774.9,
+      "chaves": 252774.9,
+      "anualQtd": 4,
+      "anualVal": 31596.86,
+      "parcQtd": 100,
+      "parcVal": 6319.37
+     },
+     "status": "disponivel",
+     "obs": "Financiamento direto: entrada + 100 parcelas + 4 anuais + conclusão de obra. Saldo corrigido mensalmente pelo INCC na obra e, após a conclusão, pela poupança + 0,5% ao mês. Vaga(s): 2 (TÉRREO). Final 2, frente rua lado praia.",
+     "fonte": "Napoli Direto (tabela de 06/11/2026)",
+     "contato": "Gustavo (13) 99682-6115",
+     "tabela": "06/11/2026",
+     "vistaMar": false,
+     "entregaUnidade": "Dez/2027"
+    },
+    {
+     "unidade": 103,
+     "andar": 10,
+     "final": 3,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 78.15,
+     "vagas": "1",
+     "valor": 765879.8,
+     "entrada": 153175.96,
+     "chaves": 153175.96,
+     "fluxo": {
+      "entrada": 153175.96,
+      "chaves": 153175.96,
+      "anualQtd": 4,
+      "anualVal": 19147,
+      "parcQtd": 100,
+      "parcVal": 3829.4
+     },
+     "status": "disponivel",
+     "obs": "Financiamento direto: entrada + 100 parcelas + 4 anuais + conclusão de obra. Saldo corrigido mensalmente pelo INCC na obra e, após a conclusão, pela poupança + 0,5% ao mês. Vaga(s): 1 (COLETIVA). Final 3, lateral lado praia.",
+     "fonte": "Napoli Direto (tabela de 06/11/2026)",
+     "contato": "Gustavo (13) 99682-6115",
+     "tabela": "06/11/2026",
+     "vistaMar": false,
+     "entregaUnidade": "Dez/2027"
+    },
+    {
+     "unidade": 113,
+     "andar": 11,
+     "final": 3,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 78.15,
+     "vagas": "1",
+     "valor": 783602,
+     "entrada": 156720.4,
+     "chaves": 156720.4,
+     "fluxo": {
+      "entrada": 156720.4,
+      "chaves": 156720.4,
+      "anualQtd": 4,
+      "anualVal": 19590.05,
+      "parcQtd": 100,
+      "parcVal": 3918.01
+     },
+     "status": "disponivel",
+     "obs": "Financiamento direto: entrada + 100 parcelas + 4 anuais + conclusão de obra. Saldo corrigido mensalmente pelo INCC na obra e, após a conclusão, pela poupança + 0,5% ao mês. Vaga(s): 1 (COLETIVA). Final 3, lateral lado praia.",
+     "fonte": "Napoli Direto (tabela de 06/11/2026)",
+     "contato": "Gustavo (13) 99682-6115",
+     "tabela": "06/11/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -4348,9 +4317,9 @@
      },
      "status": "disponivel",
      "obs": "Financiamento direto: entrada + 100 parcelas + 4 anuais + conclusão de obra. Saldo corrigido mensalmente pelo INCC na obra e, após a conclusão, pela poupança + 0,5% ao mês. Vaga(s): 1 (COLETIVA). Final 4, fundos lado praia.",
-     "fonte": "Napoli Direto (tabela de 30/10/2026)",
+     "fonte": "Napoli Direto (tabela de 06/11/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "30/10/2026",
+     "tabela": "06/11/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -4376,9 +4345,9 @@
      },
      "status": "disponivel",
      "obs": "Financiamento direto: entrada + 100 parcelas + 4 anuais + conclusão de obra. Saldo corrigido mensalmente pelo INCC na obra e, após a conclusão, pela poupança + 0,5% ao mês. Vaga(s): 1 (COLETIVA). Final 4, fundos lado praia.",
-     "fonte": "Napoli Direto (tabela de 30/10/2026)",
+     "fonte": "Napoli Direto (tabela de 06/11/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "30/10/2026",
+     "tabela": "06/11/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -4404,9 +4373,9 @@
      },
      "status": "disponivel",
      "obs": "Financiamento direto: entrada + 100 parcelas + 4 anuais + conclusão de obra. Saldo corrigido mensalmente pelo INCC na obra e, após a conclusão, pela poupança + 0,5% ao mês. Vaga(s): 1 (COLETIVA). Final 4, fundos lado praia.",
-     "fonte": "Napoli Direto (tabela de 30/10/2026)",
+     "fonte": "Napoli Direto (tabela de 06/11/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "30/10/2026",
+     "tabela": "06/11/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -4432,9 +4401,9 @@
      },
      "status": "disponivel",
      "obs": "Financiamento direto: entrada + 100 parcelas + 4 anuais + conclusão de obra. Saldo corrigido mensalmente pelo INCC na obra e, após a conclusão, pela poupança + 0,5% ao mês. Vaga(s): 1 (COLETIVA). Final 4, fundos lado praia.",
-     "fonte": "Napoli Direto (tabela de 30/10/2026)",
+     "fonte": "Napoli Direto (tabela de 06/11/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "30/10/2026",
+     "tabela": "06/11/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -4460,37 +4429,37 @@
      },
      "status": "disponivel",
      "obs": "Financiamento direto: entrada + 100 parcelas + 4 anuais + conclusão de obra. Saldo corrigido mensalmente pelo INCC na obra e, após a conclusão, pela poupança + 0,5% ao mês. Vaga(s): 1 (COLETIVA). Final 4, fundos lado praia.",
-     "fonte": "Napoli Direto (tabela de 30/10/2026)",
+     "fonte": "Napoli Direto (tabela de 06/11/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "30/10/2026",
+     "tabela": "06/11/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
     {
-     "unidade": 114,
-     "andar": 11,
+     "unidade": 144,
+     "andar": 14,
      "final": 4,
      "tipologia": "2 dorms (1 suíte)",
      "dorm": 2,
      "suites": 1,
      "area": 90.7,
      "vagas": "2",
-     "valor": 898019.1,
-     "entrada": 179603.82,
-     "chaves": 179603.82,
+     "valor": 916160.9,
+     "entrada": 183232.18,
+     "chaves": 183232.18,
      "fluxo": {
-      "entrada": 179603.82,
-      "chaves": 179603.82,
+      "entrada": 183232.18,
+      "chaves": 183232.18,
       "anualQtd": 4,
-      "anualVal": 22450.48,
+      "anualVal": 22904.02,
       "parcQtd": 100,
-      "parcVal": 4490.1
+      "parcVal": 4580.8
      },
      "status": "disponivel",
-     "obs": "Financiamento direto: entrada + 100 parcelas + 4 anuais + conclusão de obra. Saldo corrigido mensalmente pelo INCC na obra e, após a conclusão, pela poupança + 0,5% ao mês. Vaga(s): 2 (COLETIVA). Final 4, fundos lado praia.",
-     "fonte": "Napoli Direto (tabela de 30/10/2026)",
+     "obs": "Financiamento direto: entrada + 100 parcelas + 4 anuais + conclusão de obra. Saldo corrigido mensalmente pelo INCC na obra e, após a conclusão, pela poupança + 0,5% ao mês. Vaga(s): 2 (TÉRREO e G3). Final 4, fundos lado praia.",
+     "fonte": "Napoli Direto (tabela de 06/11/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "30/10/2026",
+     "tabela": "06/11/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -4516,9 +4485,9 @@
      },
      "status": "disponivel",
      "obs": "Financiamento direto: entrada + 100 parcelas + 4 anuais + conclusão de obra. Saldo corrigido mensalmente pelo INCC na obra e, após a conclusão, pela poupança + 0,5% ao mês. Vaga(s): 2 (COLETIVA). Final 5, fundos lado Kennedy.",
-     "fonte": "Napoli Direto (tabela de 30/10/2026)",
+     "fonte": "Napoli Direto (tabela de 06/11/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "30/10/2026",
+     "tabela": "06/11/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -4544,9 +4513,9 @@
      },
      "status": "disponivel",
      "obs": "Financiamento direto: entrada + 100 parcelas + 4 anuais + conclusão de obra. Saldo corrigido mensalmente pelo INCC na obra e, após a conclusão, pela poupança + 0,5% ao mês. Vaga(s): 2 (COLETIVA). Final 5, fundos lado Kennedy.",
-     "fonte": "Napoli Direto (tabela de 30/10/2026)",
+     "fonte": "Napoli Direto (tabela de 06/11/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "30/10/2026",
+     "tabela": "06/11/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -4572,37 +4541,37 @@
      },
      "status": "disponivel",
      "obs": "Financiamento direto: entrada + 100 parcelas + 4 anuais + conclusão de obra. Saldo corrigido mensalmente pelo INCC na obra e, após a conclusão, pela poupança + 0,5% ao mês. Vaga(s): 2 (COLETIVA). Final 5, fundos lado Kennedy.",
-     "fonte": "Napoli Direto (tabela de 30/10/2026)",
+     "fonte": "Napoli Direto (tabela de 06/11/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "30/10/2026",
+     "tabela": "06/11/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
     {
-     "unidade": 125,
-     "andar": 12,
+     "unidade": 115,
+     "andar": 11,
      "final": 5,
      "tipologia": "3 dorms (3 suítes)",
      "dorm": 3,
      "suites": 3,
      "area": 120.9,
      "vagas": "2",
-     "valor": 1184859.2,
-     "entrada": 236971.84,
-     "chaves": 236971.84,
+     "valor": 1172768.8,
+     "entrada": 234553.76,
+     "chaves": 234553.76,
      "fluxo": {
-      "entrada": 236971.84,
-      "chaves": 236971.84,
+      "entrada": 234553.76,
+      "chaves": 234553.76,
       "anualQtd": 4,
-      "anualVal": 29621.48,
+      "anualVal": 29319.22,
       "parcQtd": 100,
-      "parcVal": 5924.3
+      "parcVal": 5863.84
      },
      "status": "disponivel",
-     "obs": "Financiamento direto: entrada + 100 parcelas + 4 anuais + conclusão de obra. Saldo corrigido mensalmente pelo INCC na obra e, após a conclusão, pela poupança + 0,5% ao mês. Vaga(s): 2 (G1). Final 5, fundos lado Kennedy.",
-     "fonte": "Napoli Direto (tabela de 30/10/2026)",
+     "obs": "Financiamento direto: entrada + 100 parcelas + 4 anuais + conclusão de obra. Saldo corrigido mensalmente pelo INCC na obra e, após a conclusão, pela poupança + 0,5% ao mês. Vaga(s): 2 (COLETIVA). Final 5, fundos lado Kennedy.",
+     "fonte": "Napoli Direto (tabela de 06/11/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "30/10/2026",
+     "tabela": "06/11/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -4628,37 +4597,9 @@
      },
      "status": "disponivel",
      "obs": "Financiamento direto: entrada + 100 parcelas + 4 anuais + conclusão de obra. Saldo corrigido mensalmente pelo INCC na obra e, após a conclusão, pela poupança + 0,5% ao mês. Vaga(s): 2 (SS e G2). Final 5, fundos lado Kennedy.",
-     "fonte": "Napoli Direto (tabela de 30/10/2026)",
+     "fonte": "Napoli Direto (tabela de 06/11/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "30/10/2026",
-     "vistaMar": false,
-     "entregaUnidade": "Dez/2027"
-    },
-    {
-     "unidade": 155,
-     "andar": 15,
-     "final": 5,
-     "tipologia": "3 dorms (3 suítes)",
-     "dorm": 3,
-     "suites": 3,
-     "area": 120.9,
-     "vagas": "2",
-     "valor": 1245311.2,
-     "entrada": 249062.24,
-     "chaves": 249062.24,
-     "fluxo": {
-      "entrada": 249062.24,
-      "chaves": 249062.24,
-      "anualQtd": 4,
-      "anualVal": 31132.78,
-      "parcQtd": 100,
-      "parcVal": 6226.56
-     },
-     "status": "disponivel",
-     "obs": "Financiamento direto: entrada + 100 parcelas + 4 anuais + conclusão de obra. Saldo corrigido mensalmente pelo INCC na obra e, após a conclusão, pela poupança + 0,5% ao mês. Vaga(s): 2 (SS e G1). Final 5, fundos lado Kennedy.",
-     "fonte": "Napoli Direto (tabela de 30/10/2026)",
-     "contato": "Gustavo (13) 99682-6115",
-     "tabela": "30/10/2026",
+     "tabela": "06/11/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     }
@@ -8884,7 +8825,8 @@
     "Construtora MEC Empreendimentos · incorporação nº 174.063 · (13) 3471-1761 · www.mecempreendimentos.com.br",
     "Parcelas corrigidas pelo INCC durante a obra; após as chaves, pela poupança cumulativa, limitada ao mínimo de 0,8%.",
     "Condomínio rateado pelo número total de apartamentos. Mobília das áreas comuns comprada pela construtora e rateada entre as unidades.",
-    "Disponibilidade marcada por cor na tabela do PDF (não aparece no texto): confira antes de oferecer."
+    "Disponibilidade marcada por cor na tabela do PDF (não aparece no texto): confira antes de oferecer.",
+    "Duas tabelas: a da MEC Empreendimentos (180 meses + 12 anuais) e a da Plascom Incorporadora, de 11/11/2026, com outras unidades (22, 23, 24, 26, 93, 94, 204, 17, 27 e 97) e status escrito na própria tabela. Na da Plascom, 203, 96 e 207 estão vendidos e não entram."
    ],
    "lanc": {
     "gravacao": "a_gravar",
@@ -8896,6 +8838,12 @@
      "fonte": "MEC Empreendimentos (tabela 04, atualizada em 13/11/2026)",
      "contato": "(13) 3471-1761",
      "atualizadoEm": "13/11/2026",
+     "arquivo": "Plácido Carvalho - Aptos 2 e 3 dorm (Aviação) (1).pdf"
+    },
+    {
+     "fonte": "Plascom Incorporadora (tabela de 11/11/2026, válida até 30/11/2026)",
+     "contato": "Plantão Plascom (13) 3596-8587 · gestor imobiliário (13) 99784-9019",
+     "atualizadoEm": "11/11/2026",
      "arquivo": "Plácido Carvalho - Aptos 2 e 3 dorm (Aviação).pdf"
     }
    ],
@@ -10999,6 +10947,256 @@
      "fonte": "MEC Empreendimentos (tabela 04, atualizada em 13/11/2026)",
      "tabela": "13/11/2026",
      "vistaMar": false
+    },
+    {
+     "unidade": "22",
+     "andar": 2,
+     "tipologia": "3 dorms (2 suítes)",
+     "dorm": 3,
+     "suites": 2,
+     "area": 118.76,
+     "vagas": "2",
+     "valor": 1059339.2,
+     "entrada": 187503.04,
+     "chaves": 215045.86,
+     "fluxo": {
+      "entrada": 187503.04,
+      "chaves": 215045.86,
+      "anualQtd": 9,
+      "anualVal": 16478.61,
+      "parcQtd": 110,
+      "parcVal": 4622.57
+     },
+     "status": "disponivel",
+     "obs": "Tabela da Plascom: entrada no ato + 110 mensais + 9 anuais + parcela única em outubro/2027 (no campo chaves). Correção pelo INCC até a entrega e, depois, 1%. Churrasqueira na varanda. Final 2.",
+     "fonte": "Plascom Incorporadora (tabela de 11/11/2026, válida até 30/11/2026)",
+     "tabela": "11/11/2026",
+     "vistaMar": false
+    },
+    {
+     "unidade": "23",
+     "andar": 2,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 78.24,
+     "vagas": "2",
+     "valor": 680688,
+     "entrada": 106097.57,
+     "chaves": 138179.66,
+     "fluxo": {
+      "entrada": 106097.57,
+      "chaves": 138179.66,
+      "anualQtd": 9,
+      "anualVal": 10588.48,
+      "parcQtd": 110,
+      "parcVal": 3038.34
+     },
+     "status": "reservado",
+     "obs": "Tabela da Plascom: entrada no ato + 110 mensais + 9 anuais + parcela única em outubro/2027 (no campo chaves). Correção pelo INCC até a entrega e, depois, 1%. Churrasqueira na varanda. Final 3. Na tabela, entrada e parcelas somam R$ 673.790,95, abaixo do total de R$ 680.688,00.",
+     "fonte": "Plascom Incorporadora (tabela de 11/11/2026, válida até 30/11/2026)",
+     "tabela": "11/11/2026",
+     "vistaMar": false
+    },
+    {
+     "unidade": "93",
+     "andar": 9,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 78.24,
+     "vagas": "2",
+     "valor": 691297.97,
+     "entrada": 114755.46,
+     "chaves": 140333.49,
+     "fluxo": {
+      "entrada": 114755.46,
+      "chaves": 140333.49,
+      "anualQtd": 9,
+      "anualVal": 10753.52,
+      "parcQtd": 110,
+      "parcVal": 3085.7
+     },
+     "status": "disponivel",
+     "obs": "Tabela da Plascom: entrada no ato + 110 mensais + 9 anuais + parcela única em outubro/2027 (no campo chaves). Correção pelo INCC até a entrega e, depois, 1%. Churrasqueira na varanda. Final 3.",
+     "fonte": "Plascom Incorporadora (tabela de 11/11/2026, válida até 30/11/2026)",
+     "tabela": "11/11/2026",
+     "vistaMar": false
+    },
+    {
+     "unidade": "24",
+     "andar": 2,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 78.53,
+     "vagas": "2",
+     "valor": 689493.4,
+     "entrada": 114455.9,
+     "chaves": 139967.16,
+     "fluxo": {
+      "entrada": 114455.9,
+      "chaves": 139967.16,
+      "anualQtd": 9,
+      "anualVal": 10725.45,
+      "parcQtd": 110,
+      "parcVal": 3077.65
+     },
+     "status": "reservado",
+     "obs": "Tabela da Plascom: entrada no ato + 110 mensais + 9 anuais + parcela única em outubro/2027 (no campo chaves). Correção pelo INCC até a entrega e, depois, 1%. Churrasqueira na varanda. Final 4.",
+     "fonte": "Plascom Incorporadora (tabela de 11/11/2026, válida até 30/11/2026)",
+     "tabela": "11/11/2026",
+     "vistaMar": false
+    },
+    {
+     "unidade": "94",
+     "andar": 9,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 78.53,
+     "vagas": "2",
+     "valor": 700201.5,
+     "entrada": 116233.45,
+     "chaves": 142140.9,
+     "fluxo": {
+      "entrada": 116233.45,
+      "chaves": 142140.9,
+      "anualQtd": 9,
+      "anualVal": 10892.02,
+      "parcQtd": 110,
+      "parcVal": 3125.44
+     },
+     "status": "disponivel",
+     "obs": "Tabela da Plascom: entrada no ato + 110 mensais + 9 anuais + parcela única em outubro/2027 (no campo chaves). Correção pelo INCC até a entrega e, depois, 1%. Churrasqueira na varanda. Final 4.",
+     "fonte": "Plascom Incorporadora (tabela de 11/11/2026, válida até 30/11/2026)",
+     "tabela": "11/11/2026",
+     "vistaMar": false
+    },
+    {
+     "unidade": "204",
+     "andar": 20,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 78.53,
+     "vagas": "2",
+     "valor": 710908.28,
+     "entrada": 118010.77,
+     "chaves": 144314.38,
+     "fluxo": {
+      "entrada": 118010.77,
+      "chaves": 144314.38,
+      "anualQtd": 9,
+      "anualVal": 11058.57,
+      "parcQtd": 110,
+      "parcVal": 3173.24
+     },
+     "status": "disponivel",
+     "obs": "Tabela da Plascom: entrada no ato + 110 mensais + 9 anuais + parcela única em outubro/2027 (no campo chaves). Correção pelo INCC até a entrega e, depois, 1%. Churrasqueira na varanda. Final 4.",
+     "fonte": "Plascom Incorporadora (tabela de 11/11/2026, válida até 30/11/2026)",
+     "tabela": "11/11/2026",
+     "vistaMar": false
+    },
+    {
+     "unidade": "26",
+     "andar": 2,
+     "tipologia": "2 dorms (2 suítes)",
+     "dorm": 2,
+     "suites": 2,
+     "area": 83.36,
+     "vagas": "2",
+     "valor": 718563.2,
+     "entrada": 120934.19,
+     "chaves": 145868.33,
+     "fluxo": {
+      "entrada": 120934.19,
+      "chaves": 145868.33,
+      "anualQtd": 9,
+      "anualVal": 11177.65,
+      "parcQtd": 110,
+      "parcVal": 3192.38
+     },
+     "status": "reservado",
+     "obs": "Tabela da Plascom: entrada no ato + 110 mensais + 9 anuais + parcela única em outubro/2027 (no campo chaves). Correção pelo INCC até a entrega e, depois, 1%. Churrasqueira na varanda. Final 6.",
+     "fonte": "Plascom Incorporadora (tabela de 11/11/2026, válida até 30/11/2026)",
+     "tabela": "11/11/2026",
+     "vistaMar": false
+    },
+    {
+     "unidade": "17",
+     "andar": 1,
+     "tipologia": "3 dorms (1 suíte)",
+     "dorm": 3,
+     "suites": 1,
+     "area": 95.54,
+     "vagas": "2",
+     "valor": 826134.38,
+     "entrada": 141268.98,
+     "chaves": 167705.28,
+     "fluxo": {
+      "entrada": 141268.98,
+      "chaves": 167705.28,
+      "anualQtd": 9,
+      "anualVal": 12850.98,
+      "parcQtd": 110,
+      "parcVal": 3650.01
+     },
+     "status": "disponivel",
+     "obs": "Tabela da Plascom: entrada no ato + 110 mensais + 9 anuais + parcela única em outubro/2027 (no campo chaves). Correção pelo INCC até a entrega e, depois, 1%. Churrasqueira na varanda. Final 7.",
+     "fonte": "Plascom Incorporadora (tabela de 11/11/2026, válida até 30/11/2026)",
+     "tabela": "11/11/2026",
+     "vistaMar": false
+    },
+    {
+     "unidade": "27",
+     "andar": 2,
+     "tipologia": "3 dorms (1 suíte)",
+     "dorm": 3,
+     "suites": 1,
+     "area": 95.54,
+     "vagas": "2",
+     "valor": 836809.35,
+     "entrada": 143094.4,
+     "chaves": 169872.3,
+     "fluxo": {
+      "entrada": 143094.4,
+      "chaves": 169872.3,
+      "anualQtd": 9,
+      "anualVal": 13017.03,
+      "parcQtd": 110,
+      "parcVal": 3697.18
+     },
+     "status": "disponivel",
+     "obs": "Tabela da Plascom: entrada no ato + 110 mensais + 9 anuais + parcela única em outubro/2027 (no campo chaves). Correção pelo INCC até a entrega e, depois, 1%. Churrasqueira na varanda. Final 7.",
+     "fonte": "Plascom Incorporadora (tabela de 11/11/2026, válida até 30/11/2026)",
+     "tabela": "11/11/2026",
+     "vistaMar": false
+    },
+    {
+     "unidade": "97",
+     "andar": 9,
+     "tipologia": "3 dorms (1 suíte)",
+     "dorm": 3,
+     "suites": 1,
+     "area": 95.54,
+     "vagas": "2",
+     "valor": 847490.18,
+     "entrada": 144920.82,
+     "chaves": 172040.51,
+     "fluxo": {
+      "entrada": 144920.82,
+      "chaves": 172040.51,
+      "anualQtd": 9,
+      "anualVal": 13183.18,
+      "parcQtd": 110,
+      "parcVal": 3744.37
+     },
+     "status": "disponivel",
+     "obs": "Tabela da Plascom: entrada no ato + 110 mensais + 9 anuais + parcela única em outubro/2027 (no campo chaves). Correção pelo INCC até a entrega e, depois, 1%. Churrasqueira na varanda. Final 7.",
+     "fonte": "Plascom Incorporadora (tabela de 11/11/2026, válida até 30/11/2026)",
+     "tabela": "11/11/2026",
+     "vistaMar": false
     }
    ]
   },
@@ -11018,7 +11216,8 @@
    "notas": [
     "Construtora JGA Empreendimentos Imobiliários Ltda. · incorporação R.01/247.327 · Rua Luiz Antônio de Andrade Vieira, 216, sala 1213 - Boqueirão · (13) 3473-9500 · (13) 97403-3946 (Natallia).",
     "Todos os contratos de venda são feitos pela construtora. Correção pela poupança acumulativa (mínimo de 0,5%) até o habite-se; depois, poupança acumulativa (mínimo 0,5%) mais 0,5%.",
-    "Apartamentos entregues sem a pia da cozinha e sem piso nas áreas secas (sala, quartos e hall). Tabela sujeita a alterações."
+    "Apartamentos entregues sem a pia da cozinha e sem piso nas áreas secas (sala, quartos e hall). Tabela sujeita a alterações.",
+    "Tabela de 29/11/2026: vendidos os aptos 52, 61, 122, 132 e 166; 94 e 115 reservados; 124 de volta à venda (R$ 700.000). No apto 85 a tabela escreve R$ 685.000, mas o fluxo soma R$ 645.000 (valor mantido)."
    ],
    "lanc": {
     "gravacao": "a_gravar",
@@ -11029,7 +11228,7 @@
     {
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
      "contato": "(13) 3473-9500 · (13) 97403-3946 (Natallia)",
-     "atualizadoEm": "sem data",
+     "atualizadoEm": "sem data (arquivo de 29/11/2026)",
      "arquivo": "Natalia Maia - Aptos 1, 2, 3 e 4 dorm (Aviação).pdf"
     }
    ],
@@ -11056,7 +11255,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m². Possui área exclusiva descoberta de 8,77 m². Área total 158,79 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11081,7 +11280,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m². Área total 196,73 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11106,7 +11305,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m². Área total 150,00 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11131,32 +11330,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m². Área total 94,89 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
-     "vistaMar": false
-    },
-    {
-     "unidade": "52",
-     "andar": 5,
-     "tipologia": "3 dorms (3 suítes)",
-     "dorm": 3,
-     "suites": 3,
-     "area": 118.34,
-     "vagas": "2 coletivas",
-     "valor": 887000,
-     "entrada": 170000,
-     "chaves": 120000,
-     "fluxo": {
-      "entrada": 170000,
-      "chaves": 120000,
-      "anualQtd": 8,
-      "anualVal": 15000,
-      "parcQtd": 120,
-      "parcVal": 3975
-     },
-     "status": "reservado",
-     "obs": "Área de garagem 20,7 m². Área total 196,73 m². Valor total não impresso (unidade reservada); valor 887.000 calculado somando sinal + chaves + intermediárias + parcelas.",
-     "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11181,7 +11355,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m². Área total 150,00 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11206,7 +11380,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m². Área total 145,10 m². Parcela impressa \"2.833,00\" (provável 2.833,33)",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11231,32 +11405,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m². Área total 94,89 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
-     "vistaMar": false
-    },
-    {
-     "unidade": "61",
-     "andar": 6,
-     "tipologia": "2 dorms (2 suítes)",
-     "dorm": 2,
-     "suites": 2,
-     "area": 92.32,
-     "vagas": "2 coletivas",
-     "valor": 715000,
-     "entrada": 105000,
-     "chaves": 100000,
-     "fluxo": {
-      "entrada": 105000,
-      "chaves": 100000,
-      "anualQtd": 8,
-      "anualVal": 10000,
-      "parcQtd": 120,
-      "parcVal": 3583.33
-     },
-     "status": "reservado",
-     "obs": "Área de garagem 20,7 m². Área total 158,79 m². Valor total não impresso (unidade reservada); valor 715.000 calculado somando sinal + chaves + intermediárias + parcelas.",
-     "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11281,7 +11430,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m². Área total 196,73 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11306,7 +11455,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m². Área total 150,00 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11331,7 +11480,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m². Área total 145,10 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11356,7 +11505,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m². Área total 94,89 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11381,7 +11530,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m². Área total 196,73 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11406,7 +11555,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m². Área total 150,00 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11431,7 +11580,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m². Área total 94,89 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11456,7 +11605,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m². Área total 196,73 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11481,7 +11630,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m². Área total 150,00 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11506,7 +11655,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m². Área total 145,10 m². Total impresso na tabela: R$ 685.000,00, mas os componentes somam R$ 645.000,00; adotado o somatório (coerente com a sequência de preços).",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11531,7 +11680,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m². Área total 196,73 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11553,10 +11702,10 @@
       "parcQtd": 120,
       "parcVal": 3166.66
      },
-     "status": "disponivel",
+     "status": "reservado",
      "obs": "Área de garagem 20,7 m². Área total 150,00 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11581,7 +11730,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m². Área total 196,73 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11606,7 +11755,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m². Área total 145,10 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11631,7 +11780,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m². Área total 94,89 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11656,7 +11805,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m². Área total 150,00 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11678,10 +11827,10 @@
       "parcQtd": 120,
       "parcVal": 3083.33
      },
-     "status": "disponivel",
+     "status": "reservado",
      "obs": "Área de garagem 20,7 m². Área total 145,10 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11706,32 +11855,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m². Área total 94,89 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
-     "vistaMar": false
-    },
-    {
-     "unidade": "122",
-     "andar": 12,
-     "tipologia": "3 dorms (3 suítes)",
-     "dorm": 3,
-     "suites": 3,
-     "area": 118.34,
-     "vagas": "2 coletivas",
-     "valor": 960000,
-     "entrada": 180000,
-     "chaves": 125000,
-     "fluxo": {
-      "entrada": 180000,
-      "chaves": 125000,
-      "anualQtd": 8,
-      "anualVal": 15000,
-      "parcQtd": 120,
-      "parcVal": 4458.33
-     },
-     "status": "disponivel",
-     "obs": "Área de garagem 20,7 m². Área total 196,73 m²",
-     "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11756,32 +11880,32 @@
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m². Área total 94,89 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
-     "unidade": "132",
-     "andar": 13,
-     "tipologia": "3 dorms (3 suítes)",
-     "dorm": 3,
-     "suites": 3,
-     "area": 118.34,
+     "unidade": "124",
+     "andar": 12,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 85.97,
      "vagas": "2 coletivas",
-     "valor": 970000,
-     "entrada": 180000,
-     "chaves": 130000,
+     "valor": 700000,
+     "entrada": 115000,
+     "chaves": 100000,
      "fluxo": {
-      "entrada": 180000,
-      "chaves": 130000,
+      "entrada": 115000,
+      "chaves": 100000,
       "anualQtd": 8,
-      "anualVal": 15000,
+      "anualVal": 10000,
       "parcQtd": 120,
-      "parcVal": 4500
+      "parcVal": 3375
      },
-     "status": "reservado",
-     "obs": "Área de garagem 20,7 m². Área total 196,73 m². Valor total não impresso (unidade reservada); valor 970.000 calculado somando sinal + chaves + intermediárias + parcelas.",
+     "status": "disponivel",
+     "obs": "Área de garagem 20,7 m². Área total 150,00 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11806,7 +11930,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m². Área total 150,00 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11831,7 +11955,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m². Área total 94,89 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11856,7 +11980,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m². Área total 94,89 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11881,32 +12005,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m². Área total 94,89 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
-     "vistaMar": false
-    },
-    {
-     "unidade": "166",
-     "andar": 16,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "suites": 0,
-     "area": 56.86,
-     "vagas": "1 coletiva",
-     "valor": 485000,
-     "entrada": 92500,
-     "chaves": 80000,
-     "fluxo": {
-      "entrada": 92500,
-      "chaves": 80000,
-      "anualQtd": 6,
-      "anualVal": 6250,
-      "parcQtd": 100,
-      "parcVal": 2750
-     },
-     "status": "disponivel",
-     "obs": "Área de garagem 10,35 m². Área total 94,89 m²",
-     "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11931,7 +12030,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 31,05 m². Cobertura duplex. Vagas deduzidas pela área de garagem (10,35 m² por vaga). Área total 304,80 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11956,7 +12055,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 41,4 m². Cobertura duplex. Com piscina privativa. Vagas deduzidas pela área de garagem (10,35 m² por vaga). Área total 362,79 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -11981,7 +12080,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m². Cobertura duplex. Vagas deduzidas pela área de garagem. Área total 250,55 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -12006,7 +12105,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m². Cobertura duplex. Total impresso \"1.424.00,00\" lido como 1.424.000,00 (soma confere). Vagas deduzidas pela área de garagem. Área total 276,94 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -12031,7 +12130,7 @@
      "status": "disponivel",
      "obs": "Área de garagem 41,4 m². Cobertura duplex. Vagas deduzidas pela área de garagem (10,35 m² por vaga). Área total 345,57 m²",
      "fonte": "JGA Empreendimentos (tabela de lançamento)",
-     "tabela": "sem data",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     }
    ]
@@ -48027,8 +48126,9 @@
    ],
    "notas": [
     "Fluxo: entrada de 30% + 120 mensais + 10 anuais + parcela nas chaves. Entrega prevista jul/2028.",
-    "Disponibilidade marcada por cor na tabela do PDF (não aparece no texto): confira antes de oferecer.",
-    "A tabela da RD diz bairro Real; a RJ Investimentos (pasta Frente Mar) escreve Jardim Imperador para o mesmo endereço."
+    "A tabela de 29/11/2026 (JM Incorporadora, pela RD) lista só as unidades à venda, sem marcação de cor.",
+    "A tabela da RD diz bairro Real; a RJ Investimentos (pasta Frente Mar) escreve Jardim Imperador para o mesmo endereço.",
+    "Na tabela de 29/11/2026 saíram os aptos 211, 216, 217, 218 e 228 (finais 06 e 08 não aparecem mais)."
    ],
    "lanc": {
     "gravacao": "a_gravar",
@@ -48039,7 +48139,7 @@
     {
      "fonte": "RD Imóveis (planilha 'Tabelas RD')",
      "contato": "(13) 3477-4039 / (13) 99106-9359",
-     "atualizadoEm": "sem data (arquivo de 23/11/2026)",
+     "atualizadoEm": "sem data (arquivo de 29/11/2026)",
      "arquivo": "Atlantic Flat - Aptos 1 e 2 dorm (Jd real).pdf"
     }
    ],
@@ -48066,7 +48166,7 @@
      "status": "disponivel",
      "obs": "Final 01.",
      "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -48091,7 +48191,7 @@
      "status": "disponivel",
      "obs": "Final 01.",
      "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -48116,7 +48216,7 @@
      "status": "disponivel",
      "obs": "Final 01.",
      "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -48141,32 +48241,7 @@
      "status": "disponivel",
      "obs": "Final 01.",
      "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
-     "vistaMar": false
-    },
-    {
-     "unidade": "211",
-     "andar": 16,
-     "tipologia": "2 dorms",
-     "dorm": 2,
-     "suites": null,
-     "area": 85.19,
-     "vagas": "1",
-     "valor": 1000000,
-     "entrada": 300000,
-     "chaves": 100000,
-     "fluxo": {
-      "entrada": 300000,
-      "chaves": 100000,
-      "anualQtd": 10,
-      "anualVal": 20000,
-      "parcQtd": 120,
-      "parcVal": 3333.33
-     },
-     "status": "disponivel",
-     "obs": "Final 01.",
-     "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -48191,7 +48266,7 @@
      "status": "disponivel",
      "obs": "Final 01.",
      "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -48216,7 +48291,7 @@
      "status": "disponivel",
      "obs": "Final 02.",
      "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -48241,7 +48316,7 @@
      "status": "disponivel",
      "obs": "Final 02.",
      "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -48266,7 +48341,7 @@
      "status": "disponivel",
      "obs": "Final 02.",
      "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -48291,7 +48366,7 @@
      "status": "disponivel",
      "obs": "Final 03.",
      "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -48316,7 +48391,7 @@
      "status": "disponivel",
      "obs": "Final 03.",
      "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -48341,7 +48416,7 @@
      "status": "disponivel",
      "obs": "Final 03.",
      "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -48366,7 +48441,7 @@
      "status": "disponivel",
      "obs": "Final 03.",
      "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -48391,7 +48466,7 @@
      "status": "disponivel",
      "obs": "Final 03.",
      "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -48416,7 +48491,7 @@
      "status": "disponivel",
      "obs": "Final 03.",
      "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -48441,7 +48516,7 @@
      "status": "disponivel",
      "obs": "Final 05.",
      "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -48466,7 +48541,7 @@
      "status": "disponivel",
      "obs": "Final 05.",
      "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -48491,7 +48566,7 @@
      "status": "disponivel",
      "obs": "Final 05.",
      "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -48516,7 +48591,7 @@
      "status": "disponivel",
      "obs": "Final 05.",
      "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -48541,7 +48616,7 @@
      "status": "disponivel",
      "obs": "Final 05.",
      "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -48566,7 +48641,7 @@
      "status": "disponivel",
      "obs": "Final 05.",
      "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -48591,7 +48666,7 @@
      "status": "disponivel",
      "obs": "Final 05.",
      "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -48616,32 +48691,7 @@
      "status": "disponivel",
      "obs": "Final 05.",
      "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
-     "vistaMar": false
-    },
-    {
-     "unidade": "216",
-     "andar": 16,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "suites": null,
-     "area": 44.25,
-     "vagas": "1",
-     "valor": 500000,
-     "entrada": 150000,
-     "chaves": 50000,
-     "fluxo": {
-      "entrada": 150000,
-      "chaves": 50000,
-      "anualQtd": 10,
-      "anualVal": 10000,
-      "parcQtd": 120,
-      "parcVal": 1666.67
-     },
-     "status": "disponivel",
-     "obs": "Final 06.",
-     "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -48666,32 +48716,7 @@
      "status": "disponivel",
      "obs": "Final 07.",
      "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
-     "vistaMar": false
-    },
-    {
-     "unidade": "217",
-     "andar": 16,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "suites": null,
-     "area": 32.73,
-     "vagas": "1",
-     "valor": 440000,
-     "entrada": 132000,
-     "chaves": 44000,
-     "fluxo": {
-      "entrada": 132000,
-      "chaves": 44000,
-      "anualQtd": 10,
-      "anualVal": 8800,
-      "parcQtd": 120,
-      "parcVal": 1466.67
-     },
-     "status": "disponivel",
-     "obs": "Final 07.",
-     "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     },
     {
@@ -48716,57 +48741,7 @@
      "status": "disponivel",
      "obs": "Final 07.",
      "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
-     "vistaMar": false
-    },
-    {
-     "unidade": "218",
-     "andar": 16,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "suites": null,
-     "area": 32.72,
-     "vagas": "1",
-     "valor": 440000,
-     "entrada": 132000,
-     "chaves": 44000,
-     "fluxo": {
-      "entrada": 132000,
-      "chaves": 44000,
-      "anualQtd": 10,
-      "anualVal": 8800,
-      "parcQtd": 120,
-      "parcVal": 1466.67
-     },
-     "status": "disponivel",
-     "obs": "Final 08.",
-     "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
-     "vistaMar": false
-    },
-    {
-     "unidade": "228",
-     "andar": 17,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "suites": null,
-     "area": 32.72,
-     "vagas": "1",
-     "valor": 450000,
-     "entrada": 135000,
-     "chaves": 45000,
-     "fluxo": {
-      "entrada": 135000,
-      "chaves": 45000,
-      "anualQtd": 10,
-      "anualVal": 9000,
-      "parcQtd": 120,
-      "parcVal": 1500
-     },
-     "status": "disponivel",
-     "obs": "Final 08.",
-     "fonte": "RD Imóveis (planilha 'Tabelas RD')",
-     "tabela": "sem data (arquivo de 23/11/2026)",
+     "tabela": "sem data (arquivo de 29/11/2026)",
      "vistaMar": false
     }
    ]

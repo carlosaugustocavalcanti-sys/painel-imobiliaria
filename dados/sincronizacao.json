@@ -564,6 +564,26 @@
       "data": "2026-11-28",
       "arquivos": [],
       "resumo": "Priority (Avenida Construtora, Caiçara) retirado do painel a pedido do Carlos: é multipropriedade, modelo de venda com que a Lesan não trabalha. Saíram o prédio e as 48 unidades de dados/origem/lancamentos.json, a construtora Avenida de dados/construtoras.json e o PDF do Priority da fila de pendentes. Não reimportar tabelas do Priority."
+    },
+    {
+      "data": "2026-11-29",
+      "arquivosLidos": [
+        "Oásis Camboriú - Aptos 2 dorm (Aviação) .pdf",
+        "ALABAMA - Aptos 2 e 3 dorm (Caiçara).pdf",
+        "Praia Mar - Aptos 1 dorm (Vilamar).pdf",
+        "Atlantic Flat - Aptos 1 e 2 dorm (Jd real).pdf",
+        "Plácido Carvalho - Aptos 2 e 3 dorm (Aviação).pdf (Plascom)",
+        "Plácido Carvalho - Aptos 2 e 3 dorm (Aviação) (1).pdf (MEC)",
+        "Napoli (Direto) - Aptos 2 e 3 dorm (Guilhermina).pdf",
+        "Jardim Europa - Aptos 2, 3 e 4 dorm (Caiçara).pdf",
+        "Natalia Maia - Aptos 1, 2, 3 e 4 dorm (Aviação).pdf"
+      ],
+      "resumo": "Lançamentos enviados pelo Carlos (Downloads): Atlantic Flat sem os aptos 211, 216, 217, 218 e 228; Natalia Maia com 52, 61, 122, 132 e 166 vendidos (saem), 94 e 115 reservados e 124 de volta (R$ 700 mil); Napoli Direto pela tabela de 06/11 (entram 52, 122, 103, 113, 144 e 115; saem 121, 114, 125 e 155, também da modalidade Caixa; 61 e 141 subiram); Plácido Carvalho ganha a tabela da Plascom de 11/11 (10 unidades novas, 3 reservadas). Sem mudança: Oásis Camboriú, Alabama, Praia Mar, Jardim Europa e a tabela da MEC do Plácido.",
+      "pendentesDeConferencia": [
+        "Napoli: a tabela Caixa/bancária é a de 30/10/2026; pedir a atual (61 e 141 subiram na Direto).",
+        "Natalia Maia 85: a tabela escreve R$ 685.000, mas o fluxo soma R$ 645.000 (mantido 645 mil).",
+        "Plácido Carvalho 23 (Plascom, reservado): as parcelas somam R$ 673.790,95 e o total diz R$ 680.688,00."
+      ]
     }
   ],
   "pendentes": {
