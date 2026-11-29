@@ -806,6 +806,94 @@
           "rotulo": "Brinquedoteca"
         }
       ]
+    },
+    "alabama": {
+      "nome": "Res. Alabama",
+      "pasta": "~/OneDrive/Outros/Lesan/Lançamentos/ALABAMA - LEO",
+      "pdf": "Book Alabama.pdf",
+      "substituir": "tudo",
+      "fotos": [
+        {
+          "imagem": 1,
+          "rotulo": "Fachada",
+          "corte": [
+            0,
+            0,
+            1156,
+            571
+          ]
+        },
+        {
+          "imagem": 2,
+          "rotulo": "Torre",
+          "corte": [
+            114,
+            588,
+            344,
+            552
+          ]
+        },
+        {
+          "imagem": 1,
+          "rotulo": "Piscina",
+          "corte": [
+            0,
+            583,
+            1156,
+            571
+          ]
+        },
+        {
+          "imagem": 4,
+          "rotulo": "Piscina e varandas",
+          "corte": [
+            0,
+            0,
+            573,
+            571
+          ]
+        },
+        {
+          "imagem": 4,
+          "rotulo": "Academia",
+          "corte": [
+            583,
+            0,
+            573,
+            571
+          ]
+        },
+        {
+          "imagem": 4,
+          "rotulo": "Salão de jogos",
+          "corte": [
+            0,
+            583,
+            573,
+            568
+          ]
+        },
+        {
+          "imagem": 4,
+          "rotulo": "Brinquedoteca",
+          "corte": [
+            583,
+            583,
+            573,
+            568
+          ]
+        },
+        {
+          "imagem": 2,
+          "rotulo": "Hall",
+          "corte": [
+            610,
+            603,
+            532,
+            522
+          ]
+        }
+      ]
     }
   }
 }

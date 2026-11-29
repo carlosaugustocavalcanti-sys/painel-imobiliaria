@@ -1232,6 +1232,52 @@
      "hd": true
     }
    ]
+  },
+  "alabama": {
+   "nome": "Res. Alabama",
+   "noEstoque": true,
+   "fotos": [
+    {
+     "arquivo": "fotos/alabama/hd_01_fachada.jpg",
+     "rotulo": "Fachada",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/alabama/hd_02_torre.jpg",
+     "rotulo": "Torre",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/alabama/hd_03_piscina.jpg",
+     "rotulo": "Piscina",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/alabama/hd_04_piscina-e-varandas.jpg",
+     "rotulo": "Piscina e varandas",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/alabama/hd_05_academia.jpg",
+     "rotulo": "Academia",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/alabama/hd_06_salao-de-jogos.jpg",
+     "rotulo": "Salão de jogos",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/alabama/hd_07_brinquedoteca.jpg",
+     "rotulo": "Brinquedoteca",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/alabama/hd_08_hall.jpg",
+     "rotulo": "Hall",
+     "hd": true
+    }
+   ]
   }
  }
 }
