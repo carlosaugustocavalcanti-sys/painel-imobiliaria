@@ -1289,6 +1289,17 @@
      "hd": true
     }
    ]
+  },
+  "atlantic-flat": {
+   "nome": "Atlantic Flat Residence",
+   "noEstoque": true,
+   "fotos": [
+    {
+     "arquivo": "fotos/atlantic-flat/hd_01_fachada.jpg",
+     "rotulo": "Fachada",
+     "hd": true
+    }
+   ]
   }
  }
 }

@@ -905,6 +905,17 @@
           "rotulo": "Fachada"
         }
       ]
+    },
+    "atlantic-flat": {
+      "nome": "Atlantic Flat Residence",
+      "pasta": "~/OneDrive/Outros/Lesan/Lançamentos/ATLANTIC FLAT - LEO",
+      "substituir": "tudo",
+      "fotos": [
+        {
+          "arquivo": "Atlantic Flat - Fachada (site JM).webp",
+          "rotulo": "Fachada"
+        }
+      ]
     }
   }
 }
