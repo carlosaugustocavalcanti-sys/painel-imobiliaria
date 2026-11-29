@@ -1432,6 +1432,17 @@
      "hd": true
     }
    ]
+  },
+  "jardim-europa": {
+   "nome": "Jardim Europa",
+   "noEstoque": true,
+   "fotos": [
+    {
+     "arquivo": "fotos/jardim-europa/hd_01_fachada.jpg",
+     "rotulo": "Fachada",
+     "hd": true
+    }
+   ]
   }
  }
 }

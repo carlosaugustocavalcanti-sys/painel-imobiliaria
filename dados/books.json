@@ -1026,6 +1026,17 @@
           "rotulo": "Salão de beleza"
         }
       ]
+    },
+    "jardim-europa": {
+      "nome": "Jardim Europa",
+      "pasta": "~/OneDrive/Outros/Lesan/Lançamentos/JARDIM EUROPA - LEO",
+      "substituir": "tudo",
+      "fotos": [
+        {
+          "arquivo": "Jardim Europa - Fachada (site JM).webp",
+          "rotulo": "Fachada"
+        }
+      ]
     }
   }
 }
