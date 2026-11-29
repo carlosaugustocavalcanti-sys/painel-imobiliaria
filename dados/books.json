@@ -766,6 +766,46 @@
           "rotulo": "Piscina"
         }
       ]
+    },
+    "oasis-camboriu": {
+      "nome": "Residencial Oásis Camboriú",
+      "pasta": "~/OneDrive/Outros/Lesan/Lançamentos/OASIS CAMBORIU - LEO",
+      "pdf": "BOOK OASIS CAMBURIU.pdf",
+      "substituir": "tudo",
+      "fotos": [
+        {
+          "imagem": 1,
+          "rotulo": "Fachada"
+        },
+        {
+          "imagem": 14,
+          "rotulo": "Terraço com piscina"
+        },
+        {
+          "imagem": 5,
+          "rotulo": "Piscina"
+        },
+        {
+          "imagem": 6,
+          "rotulo": "Living do apartamento"
+        },
+        {
+          "imagem": 13,
+          "rotulo": "Salão de festas"
+        },
+        {
+          "imagem": 12,
+          "rotulo": "Salão de jogos"
+        },
+        {
+          "imagem": 4,
+          "rotulo": "Academia"
+        },
+        {
+          "imagem": 11,
+          "rotulo": "Brinquedoteca"
+        }
+      ]
     }
   }
 }
