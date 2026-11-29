@@ -1464,6 +1464,67 @@
      "hd": true
     }
    ]
+  },
+  "pettra-itarare": {
+   "nome": "Pettra Itararé",
+   "noEstoque": true,
+   "fotos": [
+    {
+     "arquivo": "fotos/pettra-itarare/hd_01_fachada.jpg",
+     "rotulo": "Fachada",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/pettra-itarare/hd_02_piscina.jpg",
+     "rotulo": "Piscina",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/pettra-itarare/hd_03_salao-de-festas.jpg",
+     "rotulo": "Salão de festas",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/pettra-itarare/hd_04_piscina-e-solarium.jpg",
+     "rotulo": "Piscina e solarium",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/pettra-itarare/hd_05_espaco-fitness.jpg",
+     "rotulo": "Espaço fitness",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/pettra-itarare/hd_06_home-office.jpg",
+     "rotulo": "Home office",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/pettra-itarare/hd_07_sala.jpg",
+     "rotulo": "Sala",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/pettra-itarare/hd_08_sacada-gourmet.jpg",
+     "rotulo": "Sacada gourmet",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/pettra-itarare/hd_09_cozinha.jpg",
+     "rotulo": "Cozinha",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/pettra-itarare/hd_10_dormitorio.jpg",
+     "rotulo": "Dormitório",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/pettra-itarare/hd_11_dormitorio-2.jpg",
+     "rotulo": "Dormitório 2",
+     "hd": true
+    }
+   ]
   }
  }
 }

@@ -1056,6 +1056,123 @@
           "rotulo": "Piscina"
         }
       ]
+    },
+    "pettra-itarare": {
+      "nome": "Pettra Itararé",
+      "pasta": "~/OneDrive/Outros/Lesan/Lançamentos/PETTRA ITARARÉ - DIRETO",
+      "substituir": "tudo",
+      "fotos": [
+        {
+          "arquivo": "Book páginas/p01.jpg",
+          "rotulo": "Fachada",
+          "corte": [
+            1435,
+            1866,
+            849,
+            1295
+          ]
+        },
+        {
+          "arquivo": "Book páginas/p01.jpg",
+          "rotulo": "Piscina",
+          "corte": [
+            1322,
+            281,
+            1158,
+            1088
+          ]
+        },
+        {
+          "arquivo": "Book páginas/p04.jpg",
+          "rotulo": "Salão de festas",
+          "corte": [
+            0,
+            526,
+            1491,
+            912
+          ]
+        },
+        {
+          "arquivo": "Book páginas/p04.jpg",
+          "rotulo": "Piscina e solarium",
+          "corte": [
+            1529,
+            2385,
+            758,
+            740
+          ]
+        },
+        {
+          "arquivo": "Book páginas/p04.jpg",
+          "rotulo": "Espaço fitness",
+          "corte": [
+            1529,
+            1558,
+            758,
+            754
+          ]
+        },
+        {
+          "arquivo": "Book páginas/p04.jpg",
+          "rotulo": "Home office",
+          "corte": [
+            1533,
+            751,
+            754,
+            666
+          ]
+        },
+        {
+          "arquivo": "Book páginas/p03.jpg",
+          "rotulo": "Sala",
+          "corte": [
+            0,
+            526,
+            1326,
+            912
+          ]
+        },
+        {
+          "arquivo": "Book páginas/p03.jpg",
+          "rotulo": "Sacada gourmet",
+          "corte": [
+            1358,
+            716,
+            930,
+            926
+          ]
+        },
+        {
+          "arquivo": "Book páginas/p03.jpg",
+          "rotulo": "Cozinha",
+          "corte": [
+            1354,
+            1768,
+            933,
+            930
+          ]
+        },
+        {
+          "arquivo": "Book páginas/p02.jpg",
+          "rotulo": "Dormitório",
+          "corte": [
+            491,
+            281,
+            1989,
+            1094
+          ]
+        },
+        {
+          "arquivo": "Book páginas/p02.jpg",
+          "rotulo": "Dormitório 2",
+          "corte": [
+            1238,
+            2119,
+            1049,
+            568
+          ]
+        }
+      ]
     }
   }
 }
