@@ -1391,6 +1391,47 @@
      "hd": true
     }
    ]
+  },
+  "napoli": {
+   "nome": "Napoli",
+   "noEstoque": true,
+   "fotos": [
+    {
+     "arquivo": "fotos/napoli/hd_01_fachada.jpg",
+     "rotulo": "Fachada",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/napoli/hd_02_terraco-com-deck.jpg",
+     "rotulo": "Terraço com deck",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/napoli/hd_03_playground.jpg",
+     "rotulo": "Playground",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/napoli/hd_04_academia.jpg",
+     "rotulo": "Academia",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/napoli/hd_05_brinquedoteca.jpg",
+     "rotulo": "Brinquedoteca",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/napoli/hd_06_brinquedoteca-2.jpg",
+     "rotulo": "Brinquedoteca 2",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/napoli/hd_07_salao-de-beleza.jpg",
+     "rotulo": "Salão de beleza",
+     "hd": true
+    }
+   ]
   }
  }
 }

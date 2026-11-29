@@ -991,6 +991,41 @@
           "rotulo": "Espaço pet"
         }
       ]
+    },
+    "napoli": {
+      "nome": "Napoli",
+      "pasta": "~/OneDrive/Outros/Lesan/Lançamentos/NAPOLI - LEO",
+      "substituir": "tudo",
+      "fotos": [
+        {
+          "arquivo": "Fotos/01 Fachada.webp",
+          "rotulo": "Fachada"
+        },
+        {
+          "arquivo": "Fotos/02 Terraço com deck.webp",
+          "rotulo": "Terraço com deck"
+        },
+        {
+          "arquivo": "Fotos/03 Playground.webp",
+          "rotulo": "Playground"
+        },
+        {
+          "arquivo": "Fotos/04 Academia.webp",
+          "rotulo": "Academia"
+        },
+        {
+          "arquivo": "Fotos/05 Brinquedoteca.webp",
+          "rotulo": "Brinquedoteca"
+        },
+        {
+          "arquivo": "Fotos/06 Brinquedoteca 2.webp",
+          "rotulo": "Brinquedoteca 2"
+        },
+        {
+          "arquivo": "Fotos/07 Salão de beleza.webp",
+          "rotulo": "Salão de beleza"
+        }
+      ]
     }
   }
 }
