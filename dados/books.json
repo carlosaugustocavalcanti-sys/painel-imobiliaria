@@ -916,6 +916,81 @@
           "rotulo": "Fachada"
         }
       ]
+    },
+    "placido-carvalho": {
+      "nome": "Residencial Plácido Carvalho",
+      "pasta": "~/OneDrive/Outros/Lesan/Lançamentos/PLACIDO CARVALHO - LEO",
+      "substituir": "tudo",
+      "fotos": [
+        {
+          "arquivo": "Fotos site MEC/01 Fachada.jpg",
+          "rotulo": "Fachada"
+        },
+        {
+          "arquivo": "Fotos site MEC/02 Fachada à noite.jpg",
+          "rotulo": "Fachada à noite"
+        },
+        {
+          "arquivo": "Fotos site MEC/03 Piscina.jpg",
+          "rotulo": "Piscina"
+        },
+        {
+          "arquivo": "Fotos site MEC/04 Bar da piscina.jpg",
+          "rotulo": "Bar da piscina"
+        },
+        {
+          "arquivo": "Fotos site MEC/05 Espaço gourmet.jpg",
+          "rotulo": "Espaço gourmet"
+        },
+        {
+          "arquivo": "Fotos site MEC/06 Salão de festas.jpg",
+          "rotulo": "Salão de festas"
+        },
+        {
+          "arquivo": "Fotos site MEC/07 Churrasqueira.jpg",
+          "rotulo": "Churrasqueira"
+        },
+        {
+          "arquivo": "Fotos site MEC/08 Academia.jpg",
+          "rotulo": "Academia"
+        },
+        {
+          "arquivo": "Fotos site MEC/09 Salão de jogos.jpg",
+          "rotulo": "Salão de jogos"
+        },
+        {
+          "arquivo": "Fotos site MEC/10 Quadra.jpg",
+          "rotulo": "Quadra"
+        },
+        {
+          "arquivo": "Fotos site MEC/11 Espaço office.jpg",
+          "rotulo": "Espaço office"
+        },
+        {
+          "arquivo": "Fotos site MEC/12 Brinquedoteca.jpg",
+          "rotulo": "Brinquedoteca"
+        },
+        {
+          "arquivo": "Fotos site MEC/13 Playground.jpg",
+          "rotulo": "Playground"
+        },
+        {
+          "arquivo": "Fotos site MEC/14 Spa center.jpg",
+          "rotulo": "Spa center"
+        },
+        {
+          "arquivo": "Fotos site MEC/15 Sauna úmida.jpg",
+          "rotulo": "Sauna úmida"
+        },
+        {
+          "arquivo": "Fotos site MEC/16 Sauna seca.jpg",
+          "rotulo": "Sauna seca"
+        },
+        {
+          "arquivo": "Fotos site MEC/17 Espaço pet.jpg",
+          "rotulo": "Espaço pet"
+        }
+      ]
     }
   }
 }
