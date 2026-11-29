@@ -894,6 +894,17 @@
           ]
         }
       ]
+    },
+    "praia-mar": {
+      "nome": "Praia Mar Flat Service",
+      "pasta": "~/OneDrive/Outros/Lesan/Lançamentos/PRAIA MAR - LEO",
+      "substituir": "tudo",
+      "fotos": [
+        {
+          "arquivo": "Praia Mar - Fachada (site JM).webp",
+          "rotulo": "Fachada"
+        }
+      ]
     }
   }
 }
