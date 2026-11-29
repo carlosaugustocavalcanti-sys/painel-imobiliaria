@@ -88,6 +88,20 @@
       </div>
     </div>
     <div class="filtro">
+      <span class="rot" title="Entrada que a tabela informa, no financiamento bancário ou no pagamento direto; unidades sem entrada na tabela saem quando o filtro está ligado">Entrada</span>
+      <div class="valor">
+        <select aria-label="Entrada mínima" (change)="entradaMin(texto($event))">
+          <option value="" [selected]="!fl.emin">De: qualquer</option>
+          @for (v of ENT_STEPS; track v) { <option [value]="v" [selected]="fl.emin === v">{{ fmt.valLabel(v) }}</option> }
+        </select>
+        <span>até</span>
+        <select aria-label="Entrada máxima" (change)="entradaMax(texto($event))">
+          <option value="" [selected]="!fl.emax">Até: qualquer</option>
+          @for (v of ENT_STEPS; track v) { <option [value]="v" [selected]="fl.emax === v">{{ fmt.valLabel(v) }}</option> }
+        </select>
+      </div>
+    </div>
+    <div class="filtro">
       <span class="rot" title="Área útil ou privativa, como a tabela informa; unidades sem área saem quando o filtro está ligado">Área útil ou privativa</span>
       <div class="valor">
         <select aria-label="Área mínima" (change)="areaMin(texto($event))">
@@ -254,7 +268,7 @@
                 </span>
                 <span class="un-info">
                   <b>{{ l.u.tipologia || 'Tipologia não informada' }}</b>
-                  <small>{{ l.u.area ? fmt.m2(l.u.area) : 'área não informada' }}@if (l.u.vagas) { · {{ fmt.vagasTexto(l.u.vagas) }} }@if (l.u.cond) { · cond. {{ fmt.brl(l.u.cond) }} }@if (l.u.entrada) { · entrada {{ fmt.brlK(l.u.entrada) }} }</small>
+                  <small>{{ l.u.area ? fmt.m2(l.u.area) : 'área não informada' }}@if (l.u.vagas) { · {{ fmt.vagasTexto(l.u.vagas) }} }@if (l.u.cond) { · cond. {{ fmt.brl(l.u.cond) }} }@if (l.entrada) { · entrada {{ fmt.brlK(l.entrada) }} }</small>
                 </span>
                 <span class="un-predio">
                   <b>{{ l.p.nome }}</b>

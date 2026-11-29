@@ -1,4 +1,4 @@
-import { Categoria, Dorm, Fase, Mercado, Origem, Predio, Unidade } from './modelo';
+import { Categoria, Dorm, Fase, Mercado, Origem, Predio, RegistroUnidade, Unidade } from './modelo';
 
 /* ---------- lugares: a orla de Praia Grande em ordem geográfica ---------- */
 
@@ -88,6 +88,17 @@ export interface Linha {
   temLazer: boolean;
   /** Mobília que a tabela da unidade cita. Vazio = a tabela não diz. */
   mobilia: Mobilia;
+  /** Entrada que a tabela informa (sozinha ou no fluxo de pagamento direto). 0 = a tabela não diz. */
+  entrada: number;
+}
+
+/** Entrada da unidade: o campo da tabela ou a entrada do fluxo direto, na primeira tabela que informar. */
+export function entradaDe(regs: RegistroUnidade[]): number {
+  for (const r of regs) {
+    const e = r.entrada || r.fluxo?.entrada;
+    if (e && e > 0) return e;
+  }
+  return 0;
 }
 
 export type Mobilia = '' | 'mobiliado' | 'semi';
@@ -297,6 +308,7 @@ export function montarLinhas(predios: Predio[]): Linha[] {
         lazer: lazer.itens,
         temLazer: lazer.algum,
         mobilia: mobiliaDeTexto(regs.map((r) => [r.tipologia, r.det, r.obs, r.vista, r.promo].join(' ')).join(' | ')),
+        entrada: entradaDe(regs),
         texto:
           textoPredio +
           ' ' +
@@ -333,6 +345,9 @@ export interface Filtros {
   amax: number;
   vmin: number;
   vmax: number;
+  /** Entrada informada na tabela, De/Até (0 = sem limite). Unidades sem entrada saem quando o filtro está ligado. */
+  emin: number;
+  emax: number;
   lugares: string[];
   fase: '' | Fase;
   acesso: Acesso;
@@ -363,6 +378,8 @@ export const FILTROS_VAZIOS: Filtros = {
   amax: 0,
   vmin: 0,
   vmax: 0,
+  emin: 0,
+  emax: 0,
   lugares: [],
   fase: '',
   acesso: '',
@@ -381,6 +398,9 @@ export const FILTROS_VAZIOS: Filtros = {
 export const VAL_STEPS = [150, 200, 250, 300, 350, 400, 450, 500, 550, 600, 700, 800, 900, 1000, 1200, 1500, 2000, 3000, 5000, 10000].map(
   (k) => k * 1e3,
 );
+
+/** Faixas De/Até de entrada. */
+export const ENT_STEPS = [20, 30, 40, 50, 60, 70, 80, 100, 120, 150, 200, 250, 300, 400, 500, 700, 1000].map((k) => k * 1e3);
 
 /** Faixas De/Até de área útil ou privativa, em m². */
 export const AREA_STEPS = [30, 40, 50, 60, 70, 80, 90, 100, 120, 150, 200, 300];
@@ -414,6 +434,10 @@ export function passa(l: Linha, f: Filtros, ignorar?: ChaveFiltro): boolean {
     const v = u.valor ?? 0;
     if (!(v > 0) || (f.vmin && v < f.vmin) || (f.vmax && v > f.vmax)) return false;
   }
+  if (usa('emin') && usa('emax') && (f.emin || f.emax)) {
+    const e = l.entrada;
+    if (!(e > 0) || (f.emin && e < f.emin) || (f.emax && e > f.emax)) return false;
+  }
   if (usa('lugares') && f.lugares.length && !f.lugares.includes(l.lugar)) return false;
   if (usa('fase') && f.fase && u.fase !== f.fase) return false;
   if (usa('acesso') && f.acesso && (f.acesso === 'nd' ? !!u.acesso : u.acesso !== f.acesso)) return false;
@@ -441,7 +465,7 @@ export function passa(l: Linha, f: Filtros, ignorar?: ChaveFiltro): boolean {
 
 /** Algum filtro que olha para a unidade (e não só para o prédio) está ligado? */
 export const filtroDeUnidade = (f: Filtros) =>
-  !!(f.categoria || f.vista || f.frente || f.comissao || f.dm || f.vagas || f.amin || f.amax || f.vmin || f.vmax || f.acesso || f.fonte || f.mobilia || f.tipo === 'usados');
+  !!(f.categoria || f.vista || f.frente || f.comissao || f.dm || f.vagas || f.amin || f.amax || f.vmin || f.vmax || f.emin || f.emax || f.acesso || f.fonte || f.mobilia || f.tipo === 'usados');
 
 /* ---------- ordenação ---------- */
 

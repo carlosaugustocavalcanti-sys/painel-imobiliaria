@@ -1,6 +1,7 @@
 import { ChangeDetectionStrategy, Component, afterRenderEffect, computed, effect, inject, signal, untracked } from '@angular/core';
 import {
   AREA_STEPS,
+  ENT_STEPS,
   CATEGORIA_ROTULO,
   DORM_ROTULO,
   FASE_ROTULO,
@@ -75,6 +76,7 @@ export class App {
   protected readonly ORDENS = ORDENS;
   protected readonly VAL_STEPS = VAL_STEPS;
   protected readonly AREA_STEPS = AREA_STEPS;
+  protected readonly ENT_STEPS = ENT_STEPS;
   protected readonly VAGAS_OPCOES = VAGAS_OPCOES;
   protected readonly MOBILIA_OPCOES = MOBILIA_OPCOES;
   protected readonly FASE_ROTULO = FASE_ROTULO;
@@ -293,6 +295,11 @@ export class App {
         rotulo: !f.vmin ? `até ${valLabel(f.vmax)}` : !f.vmax ? `a partir de ${valLabel(f.vmin)}` : `${valLabel(f.vmin)} a ${valLabel(f.vmax)}`,
         limpar: { vmin: 0, vmax: 0 },
       });
+    if (f.emin || f.emax)
+      a.push({
+        rotulo: `Entrada ${!f.emin ? `até ${valLabel(f.emax)}` : !f.emax ? `a partir de ${valLabel(f.emin)}` : `${valLabel(f.emin)} a ${valLabel(f.emax)}`}`,
+        limpar: { emin: 0, emax: 0 },
+      });
     for (const l of f.lugares) a.push({ rotulo: l, limpar: { lugares: f.lugares.filter((x) => x !== l) } });
     if (f.fase) a.push({ rotulo: FASE_ROTULO[f.fase], limpar: { fase: '' } });
     if (f.acesso) a.push({ rotulo: { elevador: 'Com elevador', escada: 'Só escada', nd: 'Acesso não informado' }[f.acesso], limpar: { acesso: '' } });
@@ -362,6 +369,14 @@ export class App {
   protected valorMax(v: string) {
     const n = +v || 0;
     this.mudar({ vmax: n, vmin: this.f().vmin && n && n < this.f().vmin ? 0 : this.f().vmin });
+  }
+  protected entradaMin(v: string) {
+    const n = +v || 0;
+    this.mudar({ emin: n, emax: this.f().emax && n > this.f().emax ? 0 : this.f().emax });
+  }
+  protected entradaMax(v: string) {
+    const n = +v || 0;
+    this.mudar({ emax: n, emin: this.f().emin && n && n < this.f().emin ? 0 : this.f().emin });
   }
   protected areaMin(v: string) {
     const n = +v || 0;

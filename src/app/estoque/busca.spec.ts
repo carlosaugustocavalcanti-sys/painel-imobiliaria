@@ -385,4 +385,25 @@ describe('lazer do condomínio', () => {
     expect(mobiliaDeTexto('Taxa extra (mobiliário das áreas comuns)')).toBe('');
     expect(mobiliaDeTexto('Móveis planejados, sacada')).toBe('');
   });
+
+  it('filtra pela entrada da tabela ou do fluxo direto; sem entrada sai quando o filtro está ligado', () => {
+    const base: Omit<Unidade, 'ref'> = { origem: 'lancamentos', origens: ['lancamentos'], mercado: 'construtora', fase: 'obra', status: 'disponivel' };
+    const fluxo = { entrada: 150000, parcQtd: 100, parcVal: 3000 };
+    const ls = montarLinhas([
+      predio({
+        id: 'a',
+        unidades: [
+          { ...base, ref: 'a:0', unidade: '1', entrada: 50000 },
+          { ...base, ref: 'a:1', unidade: '2', fluxo },
+          { ...base, ref: 'a:2', unidade: '3', entrada: 400000 },
+          { ...base, ref: 'a:3', unidade: '4' },
+        ],
+      }),
+    ]);
+    const un = (f: Partial<Filtros>) => ls.filter((l) => passa(l, F(f))).map((l) => l.u.unidade);
+    expect(un({ emax: 150000 })).toEqual(['1', '2']);
+    expect(un({ emin: 100000, emax: 400000 })).toEqual(['2', '3']);
+    expect(un({ emin: 200000 })).toEqual(['3']);
+    expect(un({})).toEqual(['1', '2', '3', '4']);
+  });
 });
