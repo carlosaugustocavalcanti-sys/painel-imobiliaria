@@ -1037,6 +1037,25 @@
           "rotulo": "Fachada"
         }
       ]
+    },
+    "natalia-maia": {
+      "nome": "Edifício Residencial Natallia Maia",
+      "pasta": "~/OneDrive/Outros/Lesan/Lançamentos/NATALIA MAIA - LEO",
+      "substituir": "tudo",
+      "fotos": [
+        {
+          "arquivo": "Fotos/01 Fachada.jpg",
+          "rotulo": "Fachada"
+        },
+        {
+          "arquivo": "Fotos/02 Portaria.jpg",
+          "rotulo": "Portaria"
+        },
+        {
+          "arquivo": "Fotos/03 Piscina.jpg",
+          "rotulo": "Piscina"
+        }
+      ]
     }
   }
 }
