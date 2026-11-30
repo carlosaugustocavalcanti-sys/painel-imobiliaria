@@ -584,6 +584,11 @@
         "Natalia Maia 85: a tabela escreve R$ 685.000, mas o fluxo soma R$ 645.000 (mantido 645 mil).",
         "Plácido Carvalho 23 (Plascom, reservado): as parcelas somam R$ 673.790,95 e o total diz R$ 680.688,00."
       ]
+    },
+    {
+      "data": "2026-11-30",
+      "arquivos": ["São Bento - Aptos 2 e 3 dorm (Caiçara).pdf (enviado pelo Carlos)"],
+      "resumo": "Residencial São Bento (Casa Grande, Caiçara): a tabela de lançamento de 22/05/2026 confere com o painel nas 62 unidades (área, entrada, chaves e 120 mensais). Saíram as 15 unidades da tabela 'Investidor' (finais 4 e 6, entrada de R$ 35 mil + 9 parcelas, total R$ 350 mil), que duplicavam apartamentos da tabela de lançamento com valores que não batem com ela. Não reimportar a tabela 'São Bento (Investidor)'."
     }
   ],
   "pendentes": {
