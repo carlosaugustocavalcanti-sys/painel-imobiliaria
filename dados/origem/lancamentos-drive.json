@@ -1527,7 +1527,7 @@
    "notas": [
     "Construção e incorporação: Ática Construtora. Projeto: GF Estúdio 55 (Gabriel Fernandes).",
     "A tabela \"poderá ser alterada sem prévio aviso\". Parcelas de entrada reajustadas a 0,7% ao mês. A parcela de conclusão pode ser paga com recursos próprios ou financiamento; no financiamento, as chaves dependem da quitação das parcelas anteriores.",
-    "No PDF, quase todas as unidades estão marcadas RESERVADO; só 5 têm valor impresso."
+    "No PDF de 23/11/2026, quase todas as unidades estão marcadas RESERVADO; só 5 têm valor impresso (16, 21, 35, 54 e 111)."
    ],
    "lanc": {
     "gravacao": "a_gravar",
@@ -1536,8 +1536,8 @@
    },
    "tabelas": [
     {
-     "fonte": "Construtora Ática (tabela interna de 11/11/2026)",
-     "atualizadoEm": "11/11/2026",
+     "fonte": "Construtora Ática (tabela interna de 23/11/2026)",
+     "atualizadoEm": "23/11/2026",
      "arquivo": "Lagos - Aptos 2 dorm (Guilhermina)"
     }
    ],
@@ -1565,8 +1565,8 @@
      },
      "status": "disponivel",
      "obs": "Tipo GARDEN. Entrada R$ 60.000 + 10 mensais fixas de R$ 2.500 + 1 semestral de R$ 15.000 + R$ 60.000 na conclusão de obras + financiamento bancário de R$ 494.227,92. Parcelas reajustadas a 0,7% ao mês. Valor total = 160.000 + financiamento (confere com o total impresso no PDF).",
-     "fonte": "Construtora Ática (tabela interna de 11/11/2026)",
-     "tabela": "11/11/2026",
+     "fonte": "Construtora Ática (tabela interna de 23/11/2026)",
+     "tabela": "23/11/2026",
      "vistaMar": false,
      "entregaUnidade": "Jun/2027"
     },
@@ -1593,8 +1593,8 @@
      },
      "status": "disponivel",
      "obs": "Tipo PADRÃO. Entrada R$ 60.000 + 10 mensais fixas de R$ 2.500 + 1 semestral de R$ 15.000 + R$ 60.000 na conclusão de obras + financiamento bancário de R$ 465.840,00. Parcelas reajustadas a 0,7% ao mês. Valor total = 160.000 + financiamento (confere com o total impresso no PDF).",
-     "fonte": "Construtora Ática (tabela interna de 11/11/2026)",
-     "tabela": "11/11/2026",
+     "fonte": "Construtora Ática (tabela interna de 23/11/2026)",
+     "tabela": "23/11/2026",
      "vistaMar": false,
      "entregaUnidade": "Jun/2027"
     },
@@ -1621,8 +1621,36 @@
      },
      "status": "disponivel",
      "obs": "Tipo PADRÃO. Entrada R$ 60.000 + 10 mensais fixas de R$ 2.500 + 1 semestral de R$ 15.000 + R$ 60.000 na conclusão de obras + financiamento bancário de R$ 479.612,80. Parcelas reajustadas a 0,7% ao mês. Valor total = 160.000 + financiamento (confere com o total impresso no PDF).",
-     "fonte": "Construtora Ática (tabela interna de 11/11/2026)",
-     "tabela": "11/11/2026",
+     "fonte": "Construtora Ática (tabela interna de 23/11/2026)",
+     "tabela": "23/11/2026",
+     "vistaMar": false,
+     "entregaUnidade": "Jun/2027"
+    },
+    {
+     "unidade": "54",
+     "andar": 5,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 77.0,
+     "vagas": "1",
+     "valor": 634665.42,
+     "entrada": 60000,
+     "chaves": 60000,
+     "financ": 474665.42,
+     "fluxo": {
+      "entrada": 60000,
+      "chaves": 60000,
+      "anualQtd": 1,
+      "anualVal": 15000,
+      "periodo": "semestral",
+      "parcQtd": 10,
+      "parcVal": 2500
+     },
+     "status": "disponivel",
+     "obs": "Tipo PADRÃO. Entrada R$ 60.000 + 10 mensais fixas de R$ 2.500 + 1 semestral de R$ 15.000 + R$ 60.000 na conclusão de obras + financiamento bancário de R$ 474.665,42. Parcelas reajustadas a 0,7% ao mês. Valor total = 160.000 + financiamento (confere com o total impresso no PDF).",
+     "fonte": "Construtora Ática (tabela interna de 23/11/2026)",
+     "tabela": "23/11/2026",
      "vistaMar": false,
      "entregaUnidade": "Jun/2027"
     },
@@ -1649,36 +1677,8 @@
      },
      "status": "disponivel",
      "obs": "Tipo PADRÃO. Entrada R$ 60.000 + 10 mensais fixas de R$ 2.500 + 1 semestral de R$ 15.000 + R$ 60.000 na conclusão de obras + financiamento bancário de R$ 559.471,99. Parcelas reajustadas a 0,7% ao mês. Valor total = 160.000 + financiamento (confere com o total impresso no PDF).",
-     "fonte": "Construtora Ática (tabela interna de 11/11/2026)",
-     "tabela": "11/11/2026",
-     "vistaMar": false,
-     "entregaUnidade": "Jun/2027"
-    },
-    {
-     "unidade": "123",
-     "andar": 12,
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 55.97,
-     "vagas": "1",
-     "valor": 494605.6,
-     "entrada": 60000,
-     "chaves": 60000,
-     "financ": 334605.6,
-     "fluxo": {
-      "entrada": 60000,
-      "chaves": 60000,
-      "anualQtd": 1,
-      "anualVal": 15000,
-      "periodo": "semestral",
-      "parcQtd": 10,
-      "parcVal": 2500
-     },
-     "status": "reservado",
-     "obs": "Tipo PADRÃO. Entrada R$ 60.000 + 10 mensais fixas de R$ 2.500 + 1 semestral de R$ 15.000 + R$ 60.000 na conclusão de obras + financiamento bancário de R$ 334.605,60. Parcelas reajustadas a 0,7% ao mês. Valor total = 160.000 + financiamento (confere com o total impresso no PDF).",
-     "fonte": "Construtora Ática (tabela interna de 11/11/2026)",
-     "tabela": "11/11/2026",
+     "fonte": "Construtora Ática (tabela interna de 23/11/2026)",
+     "tabela": "23/11/2026",
      "vistaMar": false,
      "entregaUnidade": "Jun/2027"
     }

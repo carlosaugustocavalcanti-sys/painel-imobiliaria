@@ -11033,7 +11033,7 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "09/10/2026",
+   "atualizadoEm": "26/11/2026",
    "modalidade": "direto",
    "entrega": "Entregue",
    "endereco": "Vila Negro Velho - Quadra E - Lotes 01 pte, 02 pte, 03, 04 pte e 06 - Praia Grande-SP",
@@ -11108,25 +11108,6 @@
   },
   "jocelino-viii": {
    "itens": [
-    {
-     "unidade": "11",
-     "andar": 1,
-     "final": 1,
-     "tipologia": "3 dorms",
-     "area": 123.99,
-     "valor": 970000,
-     "entrada": 485000,
-     "status": "disponivel",
-     "obs": "2 vagas · Cond. R$ 1.213,88; sinal + saldo em 60 meses",
-     "fluxo": {
-      "entrada": 485000,
-      "chaves": null,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 60,
-      "parcVal": 8083.33
-     }
-    },
     {
      "unidade": "12",
      "andar": 1,
@@ -11310,7 +11291,7 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "25/09/2026",
+   "atualizadoEm": "26/11/2026",
    "modalidade": "direto",
    "entrega": "Entregue",
    "endereco": "R. Dr. Júlio de Mesquita Filho, 152 - Aviação - Praia Grande/SP",
