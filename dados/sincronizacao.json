@@ -1,11 +1,11 @@
 {
   "sobre": "Estado da sincronização com o Google Drive. A rotina diária lê só os PDFs modificados depois de ultimaVarredura, dentro da pasta do mês vigente. Ver dados/SINCRONIZACAO.md.",
-  "ultimaVarredura": "2026-11-25T11:29:00Z",
+  "ultimaVarredura": "2026-12-01T19:46:00Z",
   "pastaDoMes": {
     "padraoDoNome": "<Mês por extenso> - Tabelas (ex.: \"Outubro - Tabelas\", \"Novembro - Tabelas\")",
     "idConhecido": "1OEsQ3PXPmAd18fbatoAqfIhNetObWtZr",
-    "mesDoId": "2026-11",
-    "nota": "A pasta de novembro tem o mesmo ID da de outubro (foi renomeada para \"Novembro - Tabelas\")."
+    "mesDoId": "2026-12",
+    "nota": "A pasta de dezembro (\"Dezembro - Tabelas\") tem o mesmo ID das de outubro e novembro (foi renomeada)."
   },
   "subpastasMapeadas": [
     {
@@ -603,6 +603,108 @@
       "data": "2026-12-01",
       "arquivosLidos": [],
       "resumo": "Limpeza pedida pelo Carlos (acordo de 01/12/2026: o que não está à venda sai do painel): saem as 193 unidades que ainda estavam como vendidas. Lançamentos: Villaggio di Fiore 38, Romero 35, Residencial Dunas 31, Giardino 27, Harmony 11, Copenhagen 10, Berilo 4, Alabama 3 (84, 108, 117), Valparaíso 3, Beach Park 2, Bellagio, Atlantic Square e Águia de Haia 1 cada. Usados: 21 apartamentos (16 prédios ficaram sem unidade e saíram). Vista Mar: 4 (grupos g11 e g25 saíram). Frente Mar: Res. Laus Ramos (apto 11). Os leitores do Harmony e do Frente Mar não geram mais unidade vendida."
+    },
+    {
+      "data": "2026-12-01",
+      "arquivosLidos": [
+        "Napoli (Jéssica Cuerba) - Apto 2 dorm (Guilhermina).pdf",
+        "Valparaiso - Aptos 2 dorm (Guilhermina).pdf",
+        "Pedro Menezes - Aptos 2 dorm (Guilhermina).pdf",
+        "Pq. das Amoreiras - Aptos 3 e 4 dorm (Forte).pdf",
+        "Allure - Aptos 2 dorm (Forte).pdf",
+        "Bela Ipanema - Aptos 1, 2 e 3 dorm (Guilhermina).pdf",
+        "The One - Aptos 2 dorm (Guilhermina).pdf",
+        "Infinity One - Aptos 2 dorm (Guilhermina).pdf",
+        "Park Avenue - Aptos 2 e 3 dorm (Guilhermina).pdf",
+        "House Garden (Habite-se) - Aptos 2 dorm (Forte).pdf",
+        "Costa Del Mare - Aptos 2 e 3 dorm (Aviação).pdf",
+        "Miosotis - Aptos 1, 2 e 3 dorm (Flórida).pdf",
+        "Ascot - Aptos 2 dorm (Forte).pdf",
+        "Beach Park - Aptos 2 dorm (Caiçara).pdf",
+        "Flamboyant - Aptos 2 e 3 dorm (Flórida).pdf",
+        "Palazzo - Aptos 1 e 2 dorm (Caiçara).pdf",
+        "Panorama - Aptos 2 e 3 dorm (Solemar).pdf",
+        "Golden Park - Aptos 2 dorm (Caiçara).pdf",
+        "São Bento - Aptos 2 e 3 dorm (Caiçara).pdf",
+        "Romeu (Direto) - Aptos 2 e 3 dorm (Forte).pdf",
+        "Romeu (Bancário) - Aptos 2 e 3 dorm (Forte).pdf",
+        "Rafaela - Aptos 2 dorm (Guilhermina).pdf",
+        "Montreal - Aptos 1 e 2 dorm (Guilhermina).pdf",
+        "Vancouver - Apto 2 dorm (Tupi).pdf",
+        "Melissa Miyazi - Aptos 1 e 2 dorm (Jd.Imperador).pdf",
+        "Vaz 300 - Aptos 3 e 4 dorm (Forte).pdf",
+        "Paolo Veronese - Aptos 1 e 2 dorm (Aviação).pdf",
+        "Manoel Augusto Novais - Aptos 2 dorm (Forte).pdf",
+        "Francisco de Goya - Aptos 2 dorm (Guilhermina).pdf",
+        "Dante Alighieri - Aptos 2 e 3 dorm (Aviação).pdf",
+        "Teresa - Aptos 1 e 2 dorm (Caiçara).pdf",
+        "Napoli (Direto) - Aptos 2 e 3 dorm (Guilhermina).pdf",
+        "Evoque - Aptos 2 dorm (Tupi).pdf",
+        "Porto Marina - Aptos 2 dorm (Caiçara).pdf",
+        "Jardim Europa - Aptos 2, 3 e 4 dorm (Caiçara).pdf",
+        "Praias do Atlantico - Aptos 2 dorm (Vilamar).pdf",
+        "Praia Mar - Aptos 1 dorm (Vilamar).pdf",
+        "Atlantic Flat - Aptos 1 e 2 dorm (Jd real).pdf",
+        "Lagos - Aptos 2 dorm (Guilhermina).pdf",
+        "Jocelino VIII - Aptos 2 e 3 dorm (Aviação).pdf",
+        "Jocelino IX - Aptos 2, 3 e 4 dorm (Tupi) +  Coberturas  (Tupi).pdf",
+        "Maya - Aptos 2 dorm (Guilhermina).pdf",
+        "Villa Verano (Direto) - Aptos 1 e 2 dorm (Guilhermina).pdf",
+        "Villa Verano (Bancário) - Aptos 1 e 2 dorm (Guilhermina).pdf",
+        "Praia do Sancho - Aptos 2 e 3 dorm (Aviação).pdf",
+        "Praia do Sancho A Vista - Aptos 2 e 3 dorm (Aviação).pdf",
+        "Pq. dos Coqueiros - Aptos 2 e 3 dorm (Caiçara).pdf",
+        "Parque dos Pássaros - Apto 2 dorm (Forte) (EXITO).pdf",
+        "Torres - Aptos 2 dorm (Caiçara).pdf",
+        "Bellagio - Aptos 2 e 3 dorm (Guilhermina) (EXITO).pdf",
+        "Studio 65 - Aptos 1 dorm (Boqueirão) (EXITO).pdf",
+        "Havana - Aptos 2 dorm (Tupi) + Tupi - Aptos 2 e 3 dorm (Tupi).pdf",
+        "Rio D'Ouro IX e XII - Aptos 2 e 3 dorm (Ocian).pdf",
+        "Berilo - Aptos 2 dorm (Guilhermina).pdf",
+        "Villaggio Di Fiore - Aptos 2 e 3 dorm (Ocian).pdf",
+        "Vita Nostra - Cobertura 3 dorm (Caiçara).pdf",
+        "Concept - Aptos 2 dorm (Caiçara).pdf",
+        "Perfect - Aptos 2 dorm (Guilhermina).pdf",
+        "Arcoli 3 - Apto 2 dorm (Mirim).pdf",
+        "Arcoli 4 (Torre II) - Aptos 2 dorm (Mirim).pdf",
+        "Arcoli 4 (Torre I) - Aptos 2 dorm (Mirim).pdf",
+        "Essência - Aptos 3 dorm (Forte).pdf",
+        "Le Jardin - Aptos 2 e 3 dorm (Forte).pdf",
+        "Platinus - Aptos 3 dorm (Forte).pdf",
+        "Portugal A - Aptos 2 e 3 dorm (Caiçara).pdf",
+        "Portugal B - Aptos 2 e 3 dorm (Caiçara).pdf",
+        "Azure - Aptos 2 dorm (Guilhermina).pdf",
+        "Azure (Fn.Direto) - Aptos 2 dorm (Guilhermina).pdf",
+        "Oásis Camboriú - Aptos 2 dorm (Aviação).pdf",
+        "Nicolas - Aptos 3 dorm (Guilhermina).pdf",
+        "Atlantic Square - Aptos 2 dorm (Guilhermina).pdf",
+        "Andaraguá - Aptos 1 e 2 dorm (Jd. Real).pdf",
+        "Uruitá - Aptos 1 e 2 dorm (Tupi).pdf",
+        "Viareggio - Aptos 2 dorm (Ocian).pdf",
+        "Costa Atlântica - Aptos 2 dorm (Forte).pdf",
+        "Costa Viva - Aptos 2 e 3 dorm (Tupi).pdf",
+        "Alabama - Aptos 2 e 3 dorm (Caiçara).pdf",
+        "Paradise - Aptos 2 e 3 dorm (Guilhermina).pdf",
+        "Maria Fernandes - Aptos 2 e 3 dorm (Jd. Imperador).pdf",
+        "GOMES E FERREIRA - Aptos 2 e 3 dorm (Caiçara\").pdf",
+        "JEAN DIEGUES - Apto 1 dorm (Guilhermina\") + Apto 3 dorm (Tupi\").pdf",
+        "MARI BIFFI - Kit (Aviação\").pdf",
+        "SAGA - Cobertura 6 dorm (Tupi\").pdf",
+        "ELIANA NEMETH - Apto 2 dorm (Mongaguá-SP\").pdf",
+        "Vision - Aptos 2 dorm (Solemar'').pdf",
+        "VERANEIO - Apto 2 dorm (Jd. Real\").pdf",
+        "ERICK PEREIRA - Apto 2 dorm (Caiçara\").pdf",
+        "METRO QUADRADO - Apto 2 dorm (Caiçara\") + Locação - Apto 3 dorm (Aviação\").pdf",
+        "KALYL - Apto 1 dorm (Boqueirão\") + Apto 2 dorm (Guilhermina\"/Maracanã\") + Aptos 3 dorm (Guilhermina\"/Aviação\").pdf",
+        "VISTA ATLÂNTICO - Aptos 2 dorm (Guilhermina\").pdf",
+        "LEANDRO CABELO - Apto 2 dorm (Forte\").pdf",
+        "EDUARDO STEFANO - Apto 2 dorm (Mongaguá-SP\").pdf",
+        "PGI - Aptos 1 dorm (Tupi\"/Maracanã\").pdf",
+        "ARIANI GALEANO - Apto 2 dorm (Boqueirão\").pdf",
+        "ECTUAL - Apto 3 dorm (Flórida\").pdf",
+        "COLISEUM - Aptos 2 dorm (V.Assunção\"/Flórida\") + Aptos 3 dorm (Solemar\"/Vilamar\").pdf"
+      ],
+      "resumo": "Varredura completa da pasta \"Dezembro - Tabelas\" (102 PDFs alterados desde 25/11). Saíram do painel, por não estarem mais na tabela: Valparaíso 55 e 98; Pedro Menezes 112; Bela Ipanema 71; The One 164, 134, 125, 83, 153, 63 e 142; Costa Del Mare 83; Paolo Veronese 109, 1409, 1410, 1507, 1603 e 1605; Teresa 22; Napoli (direto) 115; Lagos 123; Jocelino VIII 11; Torres 131 a 136 e 138; Andaraguá 93 e 14; Paradise 45 e 55; Villa Verano 1002, 905, 1005 e 507; Costa Atlântica 121; Costa Viva 61. Entraram: Vision 64, Manoel Augusto Novais 46, Napoli 53 (revenda Jéssica Cuerba), Lagos 54, Paradise 151, 161, 52, 152, 33, 53, 73 e 14; Paolo Veronese 403 voltou a disponível. Prédios novos: Residencial Maya (Guilhermina, R. Dr. João Sampaio 458, 29 aptos), Residencial Romeu (Canto do Forte, 38 aptos, 3 reservados) e Residencial Uruitá (Tupi, 7 aptos). Preços novos: Valparaíso (novo fluxo com financiamento), Rafaela (tabela única de 12/11), Torres 137, Costa Atlântica, Vinhas 1203 (R$ 690 → 610 mil), Nicolas (sinal 30%), Parque das Amoreiras (tabela Gomes e Ferreira de novembro), Verde Mar 324 (Black Friday). Tabelas só em imagem (Villa Verano, Viareggio, Costa Atlântica, Costa Viva, Uruitá, Evoque) foram lidas pela imagem. Affinity não entra (multipropriedade); Priority continua fora. Ficaram de fora até confirmar: Jocelino VIII apto 2 dorm de 123,99 m² sem número (R$ 700 mil) e Romeu 92 (vendido numa tabela e livre na outra). Pendentes: Rafaela (só por cor, 44 MB), KF, Kamila Amancio, House Garden Apoio à Produção e Maresias Beach (Veraneio)."
     }
   ],
   "pendentes": {
@@ -705,88 +807,16 @@
         "motivo": "alterado em 28/10; ficou na fila da varredura de 04/11/2026 (não lido)"
       },
       {
-        "id": "1ho838C2_LsUuC_A5g0X18AVoyZQnX2_G",
-        "titulo": "Andaraguá - Aptos 1 e 2 dorm (Jd. Real)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 03/11; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1Ap8FtzWANodrAkcA3W37MviRozOAndiw",
-        "titulo": "Arcoli 3 - Apto 2 dorm (Mirim)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 29/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1SJwvnMgtv2lfc5WoddAQrk1_OIDUHkWm",
-        "titulo": "Arcoli 4 (Torre I) - Aptos 2 dorm (Mirim)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 29/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1-msDOj_tjcp94VJfy08oajF6h9IlqZHV",
-        "titulo": "Arcoli 4 (Torre II) - Aptos 2 dorm (Mirim)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 29/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1Ak5d2o3OJkfDcWMbeIhStft0a8sJ5XB_",
-        "titulo": "Ascot - Aptos 2 dorm (Forte)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 03/11; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1Dw_C2NLCMGDzJKTEhfv3W8_F56OXNLjo",
-        "titulo": "Atlantic Flat - Aptos 1 e 2 dorm (Jd real)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 29/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1pvaOfGLIR_NYB_Fi_BpMQ4Zn4c8iQK6X",
-        "titulo": "Atlantic Square - Aptos 2 dorm (Guilhermina)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 30/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "10_22Tge9597as4qClgyiuvQHFRYFFLhH",
-        "titulo": "Bela Ipanema - Aptos 1, 2 e 3 dorm (Guilhermina)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 03/11; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
         "id": "1RtBG7ECWaq1mE2u0mYIR1zpNJPPRdqdD",
         "titulo": "Bella Collina - Aptos 2 e 3 dorm (Boqueirão)",
         "pasta": "7. LANÇAMENTOS",
         "motivo": "alterado em 03/11; ficou na fila da varredura de 04/11/2026 (não lido)"
       },
       {
-        "id": "1smMLCXC_IX-KkDqa334c4mqSFgNNZF_5",
-        "titulo": "Bellagio - Aptos 2 e 3 dorm (Guilhermina) (EXITO)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 30/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "11URwe3sZ2L8EAljUfiOFAeg7j_pLgtNf",
-        "titulo": "Berilo - Aptos 2 dorm (Guilhermina)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 29/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1L_q2Mv1o2H0e3N8X5gqqKopGU-TDK5cq",
-        "titulo": "Costa Atlântica - Aptos 2 dorm (Forte)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 29/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
         "id": "1ciYtSYzP4b4ChkA4W0r_TYrUZVssBXrx",
         "titulo": "Costa Maggiore - Aptos 3 e 4 dorm (Forte)",
         "pasta": "7. LANÇAMENTOS",
         "motivo": "alterado em 30/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1Hn-mTizQxvjuZjT3JSYjieioizfWeR81",
-        "titulo": "Costa Viva - Aptos 2 e 3 dorm (Tupi)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 29/10; ficou na fila da varredura de 04/11/2026 (não lido)"
       },
       {
         "id": "1MvXBY4PMrSC4EsqfrZUBnknKL8A7-_TI",
@@ -801,18 +831,6 @@
         "motivo": "alterado em 28/10; ficou na fila da varredura de 04/11/2026 (não lido)"
       },
       {
-        "id": "1O9nsy464P-nh3TViw5axYWibz9X0FOz9",
-        "titulo": "Essência - Aptos 3 dorm (Forte)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 28/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1GpWEj8raRJbsSbBX2BIgF0qjXjVe-Z4p",
-        "titulo": "Evoque - Aptos 2 dorm (Tupi)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 03/11; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
         "id": "1C21rMiTXjumzyvCuuqGBmNJgHANpDrPy",
         "titulo": "Évora A - Aptos 2 e 3 dorm (Flórida)",
         "pasta": "7. LANÇAMENTOS",
@@ -821,12 +839,6 @@
       {
         "id": "1GjAZPVL8mmwadf80ug8Vq-5boc6JbuK5",
         "titulo": "Évora B - Aptos 2 e 3 dorm (Flórida)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 28/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1y1YGgk9Ee_-ug76Loxe8gVI0X-L7xDXa",
-        "titulo": "Flamboyant - Aptos 2 e 3 dorm (Flórida)",
         "pasta": "7. LANÇAMENTOS",
         "motivo": "alterado em 28/10; ficou na fila da varredura de 04/11/2026 (não lido)"
       },
@@ -843,20 +855,8 @@
         "motivo": "alterado em 03/11; ficou na fila da varredura de 04/11/2026 (não lido)"
       },
       {
-        "id": "17mg73dbZHBtABe6xpFGeMDS_iLv8roI6",
-        "titulo": "Havana - Aptos 2 dorm (Tupi) + Tupi - Aptos 2 e 3 dorm (Tupi)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 03/11; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
         "id": "1Gu4ll7eWv9eorhyukxWwSX8cs5DrtfWg",
         "titulo": "House Garden (Apoio a Produção) - Aptos 2 dorm (Forte)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 03/11; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1I5ebr96NxTRONACljLK33T9yDB-o3_Ys",
-        "titulo": "House Garden (Habite-se) - Aptos 2 dorm (Forte)",
         "pasta": "7. LANÇAMENTOS",
         "motivo": "alterado em 03/11; ficou na fila da varredura de 04/11/2026 (não lido)"
       },
@@ -885,12 +885,6 @@
         "motivo": "alterado em 29/10; ficou na fila da varredura de 04/11/2026 (não lido)"
       },
       {
-        "id": "1XWFgo7ytE0pK3HgTyg8S4uLxj8tyxtVP",
-        "titulo": "Le Jardin - Aptos 2 e 3 dorm (Forte)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 29/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
         "id": "1rGW6bT8QawsUUe6HkvJrkXAp-8SeY0Ek",
         "titulo": "Maresias Beach - Aptos 2 e 3 dorm (Guilhermina)",
         "pasta": "7. LANÇAMENTOS",
@@ -915,34 +909,10 @@
         "motivo": "alterado em 28/10; ficou na fila da varredura de 04/11/2026 (não lido)"
       },
       {
-        "id": "1xxq1omwr1_qdXM-CgLRfkqLjF4s5wsG8",
-        "titulo": "Miosotis - Aptos 1, 2 e 3 dorm (Flórida)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 03/11; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1s_b8GdFjUMF-n1aBpvn-vuh3t2e97h0A",
-        "titulo": "Montreal - Aptos 1 e 2 dorm (Guilhermina)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 30/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
         "id": "1C5G9vk5H8phYawbcJSciiNRIzYjjO_a0",
         "titulo": "New Jersey - Aptos 1 e 2 dorm (Caiçara)",
         "pasta": "7. LANÇAMENTOS",
         "motivo": "alterado em 30/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1S5SUYJBV8ixA-e94nU0g1VHpZQ1vSpkA",
-        "titulo": "Oásis Camboriú - Aptos 2 dorm (Aviação)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 29/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1NPbq9ci033fnEN3uEVHIazpaXFp0NOkb",
-        "titulo": "Palazzo - Aptos 1 e 2 dorm (Caiçara)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 28/10; ficou na fila da varredura de 04/11/2026 (não lido)"
       },
       {
         "id": "170GsCaA-nML4SvU1aSTVaHMRTMjfddtc",
@@ -951,40 +921,10 @@
         "motivo": "alterado em 30/10; ficou na fila da varredura de 04/11/2026 (não lido)"
       },
       {
-        "id": "1Ye1pPkzapJf8qcutYffEdvjNqFl76jS5",
-        "titulo": "Panorama - Aptos 2 e 3 dorm (Solemar)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 28/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
         "id": "1jsxSx2Kd0IEDmdJ4T8W9FSSOnlNRtWl_",
         "titulo": "Papito I - Aptos 2 dorm (Caiçara)",
         "pasta": "7. LANÇAMENTOS",
         "motivo": "alterado em 29/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1rqp7VwBP-UKFq7ApmmgGlkenUVQ1dtYg",
-        "titulo": "Park Avenue - Aptos 2 e 3 dorm (Guilhermina)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 03/11; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1GXDvbB6rGrvLwLcxxMn1CG8yrIF-Am_u",
-        "titulo": "Parque dos Pássaros - Apto 2 dorm (Forte) (EXITO)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 30/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1zw6EnANrdIEz0kshiYwN2INAWi7cvRXL",
-        "titulo": "Pedro Menezes - Aptos 2 dorm (Guilhermina)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 03/11; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1N5atbyLP2ECs7UGt2T2SJv4TQ5WuJOet",
-        "titulo": "Perfect - Aptos 2 dorm (Guilhermina)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 03/11; ficou na fila da varredura de 04/11/2026 (não lido)"
       },
       {
         "id": "18RIp6dW21TSmL6BtQ839ejlYSv0US6bn",
@@ -993,64 +933,10 @@
         "motivo": "alterado em 03/11; ficou na fila da varredura de 04/11/2026 (não lido)"
       },
       {
-        "id": "1oRoenLA4XrtXGLnMeJmA07bmvWFa3YiT",
-        "titulo": "Platinus - Aptos 3 dorm (Forte)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 28/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
         "id": "1YA0o7BLTzPg2CLjaa4p1yejxH-jJTWhm",
         "titulo": "Plácido Carvalho - Aptos 2 e 3 dorm (Aviação)",
         "pasta": "7. LANÇAMENTOS",
         "motivo": "alterado em 28/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1XEG9Twypv7a8Eldsx2qiZAJTVHxZuq6z",
-        "titulo": "Porto Marina - Aptos 2 dorm (Caiçara)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 30/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1Z_voimibYVivl7GHoYNMeN-H7vLUc2jl",
-        "titulo": "Portugal A - Aptos 2 e 3 dorm (Caiçara)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 28/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1z14sy28JwXxaQYDxhInFPHv528vSKJVn",
-        "titulo": "Portugal B - Aptos 2 e 3 dorm (Caiçara)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 28/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "18BxxbGLfF8CU-Dc5a1Xpm3h90TRI02n_",
-        "titulo": "Pq. das Amoreiras - Aptos 3 e 4 dorm (Forte)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 03/11; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1bNXlJY9lER0AHbODhpVuAkgzQ9AbZQDD",
-        "titulo": "Pq. dos Coqueiros - Aptos 2 e 3 dorm (Caiçara)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 29/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1IOZQgPACmNcwVt7OHt0GXx00nAWCWfIq",
-        "titulo": "Praia Mar - Aptos 1 dorm (Vilamar)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 29/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1RrrstP40hftvEHKWgDd8hza0dAHW-qy7",
-        "titulo": "Praia do Sancho - Aptos 2 e 3 dorm (Aviação)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 29/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "12eFcRw04keGixv6f_3YM5MHN72QBZUg4",
-        "titulo": "Praia do Sancho A Vista - Aptos 2 e 3 dorm (Aviação)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 29/10; ficou na fila da varredura de 04/11/2026 (não lido)"
       },
       {
         "id": "1FKV7muyxvzmDH87ePwsZfCg8TdSq1LEm",
@@ -1083,12 +969,6 @@
         "motivo": "alterado em 31/10; ficou na fila da varredura de 04/11/2026 (não lido)"
       },
       {
-        "id": "1ZkfLN4VhbY94R94eJzuODjUW5Y7qBbNj",
-        "titulo": "Rio D'Ouro IX e XII - Aptos 2 e 3 dorm (Ocian)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 29/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
         "id": "1L0RVFMcKYdgYQg4rhhOp2-DBqc-61mg5",
         "titulo": "Romero - Aptos 2 dorm (Jd Real)",
         "pasta": "7. LANÇAMENTOS",
@@ -1107,124 +987,16 @@
         "motivo": "alterado em 28/10; ficou na fila da varredura de 04/11/2026 (não lido)"
       },
       {
-        "id": "1rVLnJBjBACnZJTb44Li-j5OM8aYsX78-",
-        "titulo": "Studio 65 - Aptos 1 dorm (Boqueirão) (EXITO)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 30/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1ArbTQl584Iv2CxzaRzm0UrH-HmOZrbxO",
-        "titulo": "Teresa - Aptos 1 e 2 dorm (Caiçara)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 30/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "14OscLcjX_ebWGdt-dzQY2lSMAhs8IzfA",
-        "titulo": "The One - Aptos 2 dorm (Guilhermina)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 03/11; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1CLaGBnZEGvkX25iLOr0G_tdDLvNK_zIr",
-        "titulo": "Torres - Aptos 2 dorm (Caiçara)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 30/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
         "id": "1b34NdgpoptQljxEm2UazdGgbxfQAVixo",
         "titulo": "Unique - Aptos 3 dorm (Forte)",
         "pasta": "7. LANÇAMENTOS",
         "motivo": "alterado em 28/10; ficou na fila da varredura de 04/11/2026 (não lido)"
       },
       {
-        "id": "1V8HIoulCDEJauSJGsZvOAP3P-5VztV4C",
-        "titulo": "Vancouver - Apto 2 dorm (Tupi)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 30/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
         "id": "18prgPXlTbLk1U51Xj1COBixdRRyZ0tKs",
         "titulo": "Versalhes - Aptos 2 e 3 dorm (Forte)",
         "pasta": "7. LANÇAMENTOS",
         "motivo": "alterado em 03/11; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1-6sVxvQU0iojFtQwyavBjNEPtQJccgPj",
-        "titulo": "Viareggio - Aptos 2 dorm (Ocian)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 29/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1O_T5bNsfS7D9D0nrdbcwCgQDmZyLv2cq",
-        "titulo": "Villa Verano (Bancário) - Aptos 1 e 2 dorm (Guilhermina)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 30/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "143K5_G25EJ4Qyp5EdxB2MkUEthNLWtzJ",
-        "titulo": "Villa Verano (Direto) - Aptos 1 e 2 dorm (Guilhermina)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 30/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1IMMkk3-NalEwDTBRaPiicjjW6TW5UJNj",
-        "titulo": "Vita Nostra - Cobertura 3 dorm (Caiçara)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 28/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1Gv7fLC_tHxHVIfcE29ttcNCUa3hQAU6b",
-        "titulo": "Pq. das Amoreiras - Aptos 3 e 4 dorm (Forte)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 17/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1Dwgth0LZ7agD8p5jDoCIRzN3oet6hv_L",
-        "titulo": "Park Avenue - Aptos 2 e 3 dorm (Guilhermina)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 17/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1bSCMH7-IqkLD9H-V0ndMizShurYLTa77",
-        "titulo": "House Garden (Apoio a Produção) - Aptos 2 dorm (Forte)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 17/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1l3khnxYVoZVNIPwPzdL_XkBRB_lpL5Y_",
-        "titulo": "House Garden (Habite-se) - Aptos 2 dorm (Forte)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 17/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1aa25ABhuZ_Z81mky_gb8uoZMVZrfAFuZ",
-        "titulo": "Jardim do Forte - Aptos 2 e 3 dorm (Forte)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 17/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1jlxQYb3BCcSfvMx55Moo2tDyqTNlfWpA",
-        "titulo": "Miosotis - Aptos 1, 2 e 3 dorm (Flórida)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 17/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1No7xfRP7tn0wWxH3lIsEBmKdBk5ZGczs",
-        "titulo": "Paradise - Aptos 2 e 3 dorm (Guilhermina)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 17/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1t7VqrbWeDkF0EMaYxIfsn26NfcdrIDLO",
-        "titulo": "Maria Fernandes - Aptos 2 e 3 dorm (Jd. Imperador)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 17/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "16E3xu6JYug9JdWcXLVKfox_YFXTqUwqo",
-        "titulo": "Alabama - Aptos 2 e 3 dorm (Caiçara)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 17/11/2026; não lido na execução de 18/11"
       },
       {
         "id": "10x2CoYLoa7n5FovInWW3EPWiGKUCq-R3",
@@ -1245,30 +1017,6 @@
         "motivo": "alterado em 17/11/2026; não lido na execução de 18/11"
       },
       {
-        "id": "1JKWcLipNa2_ep0-Zip7U3xM8IuzvdOb9",
-        "titulo": "Raimundo Gomes - Apto 2 dorm (Aviação)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 17/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1YrnRQVX2ePR-uoLn_3qLREtzX9EPZKCe",
-        "titulo": "Personnalité - Aptos 2 dorm (Aviação)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 17/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1qT0QqrT25MvfDzwZKFa-09tEfHN82dZH",
-        "titulo": "Romero - Aptos 2 dorm (Jd Real)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 17/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1e8AWUXOwIdZ8QDS2ojIg4s8KK2VfQfEg",
-        "titulo": "Harmony - Aptos 2 e 3 dorm (Aviação)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 16/11/2026; não lido na execução de 18/11"
-      },
-      {
         "id": "1dvO0kwFSctq1QqEVI7x_u2tLOq1Chbrk",
         "titulo": "Apolo - Aptos 2 dorm (Guilhermina)",
         "pasta": "7. LANÇAMENTOS",
@@ -1281,80 +1029,8 @@
         "motivo": "alterado em 16/11/2026; não lido na execução de 18/11"
       },
       {
-        "id": "1oaXJ11_UzUN11CFcPuiVbq40iOzDxMgE",
-        "titulo": "Jocelino VIII - Aptos 2 e 3 dorm (Aviação)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 16/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1lktaAcMb1Fd54Nt3KlLKoY2HNT_zAmcv",
-        "titulo": "Jocelino IX - Aptos 2, 3 e 4 dorm (Tupi) +  Coberturas  (Tupi)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 16/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1hkWBq0E86TLbtHSBc4x8pcO8V2t47hN9",
-        "titulo": "Praia Mar - Aptos 1 dorm (Vilamar)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 16/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1m9QgFr7KmFGSNRNBECsfdcTR3PH6JDmb",
-        "titulo": "Atlantic Flat - Aptos 1 e 2 dorm (Jd real)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 16/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1vRxqF5yhkAPsAU6zXNWjLc5WuPdatF2A",
-        "titulo": "Rafaela - Aptos 2 dorm (Guilhermina)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 16/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1SU8mpk7UQ3X5L-HEkubxjrNOpUserc-8",
-        "titulo": "Jardim Europa - Aptos 2, 3 e 4 dorm (Caiçara)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 16/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "12qVf5szTx26E8YR6TH193L4omaQPtuvy",
-        "titulo": "Costa Atlântica - Aptos 2 dorm (Forte)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 16/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1qS0MI41H6_IRYjZmA3fLGAJ4AFHjCbBk",
-        "titulo": "Costa Viva - Aptos 2 e 3 dorm (Tupi)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 16/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1Zt2wswR2wSx4Jd8I4uzL8YZrZ7-1T7Es",
-        "titulo": "Innovare II - Apto 2 dorm (Mirim)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 16/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1nvhhNW4vH5shYl29nP7y9AsxAwbGcK4G",
-        "titulo": "Viareggio - Aptos 2 dorm (Ocian)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 16/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1TrGvuvrvR83a496X4Fk_voZUDa7KUXNy",
-        "titulo": "Uruitá - Aptos 1 e 2 dorm (Tupi)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 16/11/2026; não lido na execução de 18/11"
-      },
-      {
         "id": "16QcqNG7QwXcmO4igscDZ_EFVewDZ9xVM",
         "titulo": "Grená - Aptos 1 e 2 dorm (Caiçara)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 16/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1vAtJUDoXu9ik1jpjtrHMbq3J6oo9wsDz",
-        "titulo": "Marino - Aptos 2 dorm (Forte)",
         "pasta": "7. LANÇAMENTOS",
         "motivo": "alterado em 16/11/2026; não lido na execução de 18/11"
       },
@@ -1377,30 +1053,6 @@
         "motivo": "alterado em 16/11/2026; não lido na execução de 18/11"
       },
       {
-        "id": "1psdi0T_aNvf7Rj8FsJc-dJViSBfqRpFC",
-        "titulo": "Atlantic Square - Aptos 2 dorm (Guilhermina)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 14/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1haII8HiTkC3QM25ZZuyIwOuhgYQFVtCg",
-        "titulo": "Safira - Aptos 2 e 3 dorm (Guilhermina)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 13/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1zz-RHbBdDaGgfmlH0WCaH2Ch1WdBMLOq",
-        "titulo": "Teresa - Aptos 1 e 2 dorm (Caiçara)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 13/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1r4uYq-alT_d8_PUbyuydrkXy0fjewbfD",
-        "titulo": "Francisco de Goya - Aptos 2 dorm (Guilhermina)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 13/11/2026; não lido na execução de 18/11"
-      },
-      {
         "id": "1MRHImC2G3rrtldzOInLyU-FbRCC8ELuu",
         "titulo": "Copenhagen - Aptos 2 e 3 dorm (Forte) (Banco)",
         "pasta": "7. LANÇAMENTOS",
@@ -1411,60 +1063,6 @@
         "titulo": "Copenhagen - Aptos 2 e 3 dorm (Forte)",
         "pasta": "7. LANÇAMENTOS",
         "motivo": "alterado em 13/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "11QE2O5dbiGHiRIhZxS0djnMPzc8pSj7S",
-        "titulo": "Paolo Veronese - Aptos 1 e 2 dorm (Aviação)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 13/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1vZdqeHQte3jb_fnnBVKHGtV_CjxVkDJk",
-        "titulo": "Manoel Augusto Novais - Aptos 2 dorm (Forte)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 13/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "19be76KNpEl_FwQM8KVA8dgUDuGcGLX3V",
-        "titulo": "Dante Alighieri - Aptos 2 e 3 dorm (Aviação)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 13/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1sg_fLQho_S3_-1YFa5iyMQKqgZ28ObZj",
-        "titulo": "Villa Verano (Direto) - Aptos 1 e 2 dorm (Guilhermina)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 13/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1sXjIKISo2k6YbBwgZfiefiWKWy1KEPKI",
-        "titulo": "Villa Verano (Bancário) - Aptos 1 e 2 dorm (Guilhermina)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 13/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1H_Qs8w1uzCDnHZzV-WIRvqrptA-MX0jc",
-        "titulo": "Porto Marina - Aptos 2 dorm (Caiçara)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 13/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1xON0ps0vortGaHFwSqSIo65A07zrRLiC",
-        "titulo": "Maresias Beach - Aptos 2 e 3 dorm (Guilhermina)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 13/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "12ryypEYq9hEt-eg0MBvZYI65VbugifCL",
-        "titulo": "Bella Collina - Aptos 2 e 3 dorm (Boqueirão)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 12/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "18htHeRzGmLR_NOJYo_A1oORYS0nrWz2v",
-        "titulo": "Arcoli 4 (Torre I) - Aptos 2 dorm (Mirim)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 12/11/2026; não lido na execução de 18/11"
       },
       {
         "id": "17yroz9ljv1z5I7E7cH2ffQ-0AuwoJMa7",
@@ -1491,24 +1089,6 @@
         "motivo": "alterado em 12/11/2026; não lido na execução de 18/11"
       },
       {
-        "id": "1LctMPSdIOvJzuo-3R6m7FPvOgR99j0DX",
-        "titulo": "Azure - Aptos 2 dorm (Guilhermina)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 12/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1ZcV5ej2m2wM6AMUh4P8IWXkPjhz3Ix7E",
-        "titulo": "Azure (Fn.Direto) - Aptos 2 dorm (Guilhermina)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 12/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "13WCOYBtlD63Ydd28mso8POK6Ic1ws-md",
-        "titulo": "Vaz 300 - Aptos 3 e 4 dorm (Forte)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 12/11/2026; não lido na execução de 18/11"
-      },
-      {
         "id": "1VlNxcXx0b8LKsviBfveqQb_YZLdvwPjH",
         "titulo": "Trinon IX (Fim 1 e 2) - Aptos 2 dorm (Ocian)",
         "pasta": "7. LANÇAMENTOS",
@@ -1527,64 +1107,40 @@
         "motivo": "alterado em 11/11/2026; não lido na execução de 18/11"
       },
       {
-        "id": "1k_Nj3coXUeEm-WCl1j22fCzz5hUlHQdt",
-        "titulo": "Plácido Carvalho - Aptos 2 e 3 dorm (Aviação)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 11/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1JilHUQQCz1EA9gG66h0GpjvjpHIPsbgy",
-        "titulo": "Platinus - Aptos 3 dorm (Forte)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 11/11/2026; não lido na execução de 18/11"
-      },
-      {
         "id": "1S2aIHVucqbk9UUO08Cr0csc5hiK-0E9j",
         "titulo": "Turim - Aptos 2 e 3 dorm (Caiçara)",
         "pasta": "7. LANÇAMENTOS",
         "motivo": "alterado em 11/11/2026; não lido na execução de 18/11"
       },
       {
-        "id": "1O1HdcB4sotVYDvDFxnPpFICB7EOp29Gh",
-        "titulo": "Unique - Aptos 3 dorm (Forte)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 11/11/2026; não lido na execução de 18/11"
+        "id": "1vRxqF5yhkAPsAU6zXNWjLc5WuPdatF2A",
+        "titulo": "Rafaela - Aptos 2 dorm (Guilhermina)",
+        "pasta": "Dezembro - Tabelas / 7. LANÇAMENTOS",
+        "motivo": "44 MB (acima do limite de download); disponibilidade marcada por cor: no painel só as 11 unidades que já estavam disponíveis"
       },
       {
-        "id": "1giZ0McanxAmi8aL4gKejFHDLu41WNOAX",
-        "titulo": "Évora B - Aptos 2 e 3 dorm (Flórida)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 11/11/2026; não lido na execução de 18/11"
+        "id": "1_cjRE12rf-cmbmpyPG9u3nqCw_NrVDIE",
+        "titulo": "KF - Aptos 1 dorm (Tupi\"/Caiçara\") + Aptos 2 dorm (Flórida\"/Jd.Real\") + Aptos 3 dorm (Caiçara\"/Jd.Real\")",
+        "pasta": "Dezembro - Tabelas / 5. FRENTE MAR",
+        "motivo": "67 MB, PDF sem texto"
       },
       {
-        "id": "1VYKKzGWb2xIm8wl3xZJBU7F7sz0TcUxp",
-        "titulo": "Évora A - Aptos 2 e 3 dorm (Flórida)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 11/11/2026; não lido na execução de 18/11"
+        "id": "1YWHJLre9lEkBYg48lgdmk4JKLgvsGo_1",
+        "titulo": "KAMILA AMANCIO - Aptos 2 dorm (Mongaguá-SP\") + Aptos 3 dorm (Mongaguá-SP\"/Flórida\")",
+        "pasta": "Dezembro - Tabelas / 5. FRENTE MAR",
+        "motivo": "169 MB"
       },
       {
-        "id": "13g5Rb36MApY5KSHJGAEpzoQJSY23Tmlk",
-        "titulo": "Merlot Residence - Aptos 2 e 3 dorm (Ocian)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 11/11/2026; não lido na execução de 18/11"
+        "id": "1bSCMH7-IqkLD9H-V0ndMizShurYLTa77",
+        "titulo": "House Garden (Apoio a Produção) - Aptos 2 dorm (Forte)",
+        "pasta": "Dezembro - Tabelas / 7. LANÇAMENTOS",
+        "motivo": "não relido (Habite-se de 15/10/2026 conferiu igual)"
       },
       {
-        "id": "1zEbpn9AmXpDvlg-u5nara6tB_veZrWgO",
-        "titulo": "Villaggio Di Fiore - Aptos 2 e 3 dorm (Ocian)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 11/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1BH4og47AsvLsI7IH7_vxcnzKV0UrfWGZ",
-        "titulo": "Vita Nostra - Cobertura 3 dorm (Caiçara)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 11/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1h43-c6Zn-yIkHB38OEFtgYnG0Y1Iip8j",
-        "titulo": "Concept - Aptos 2 dorm (Caiçara)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 11/11/2026; não lido na execução de 18/11"
+        "id": "1KDM-3qCJtETy4xW-DOsx_eq-NTsDIidp",
+        "titulo": "Maresias Beach - Aptos 2 e 3 dorm (Guilhermina)",
+        "pasta": "Dezembro - Tabelas / 7. LANÇAMENTOS",
+        "motivo": "tabela da Veraneio com preço \"a partir de\" por final e coberturas com texto embaralhado; o painel tem as unidades da revenda Morais"
       }
     ],
     "casasEComerciais": [
