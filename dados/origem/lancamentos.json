@@ -3372,8 +3372,8 @@
      "area": 44.12,
      "valor": 361784,
      "entrada": 50000,
-     "status": "disponivel",
-     "obs": "Disponível na tabela de fluxo de 22/11/2026 (voltou à venda em 23/11/2026, informado por Carlos)."
+     "status": "vendido",
+     "obs": "Saiu da tabela de fluxo de 01/12/2026 (vendida ou reservada; a tabela não diz). Estava disponível na de 22/11/2026."
     },
     {
      "unidade": "43",
@@ -3497,7 +3497,7 @@
     }
    ],
    "fonte": "Tabela Habitare – Res. Fátima II",
-   "atualizadoEm": "22/11/2026",
+   "atualizadoEm": "01/12/2026",
    "entrega": "Jul/2027",
    "endereco": "Rua 23 de Maio, 282 – Vila Mirim",
    "contato": "",
@@ -26363,6 +26363,6 @@
   "Para reservar: sinal e proposta entregues de imediato no escritório; consulta Serasa nacional, cópia de CPF, RG, e-mail, telefone, comprovante de residência e certidão de casamento; somente pessoa física com residência e documentação no Brasil.",
   "Construtora não autoriza alterações antes da entrega das chaves e não fornece revestimentos para modificações.",
   "Conta da construtora (Habitare Construtora e Incorporadora Ltda-EPP, CNPJ 18.778.400/0001-98): Bradesco, ag. 1978, c/c 38056-3. PIX: habitare.construtora@hotmail.com",
-  "Tabela de fluxo de 22/11/2026; as informações desta tabela se sobrepõem às anteriores."
+  "Tabela de fluxo de 01/12/2026; as informações desta tabela se sobrepõem às anteriores."
  ]
 }
