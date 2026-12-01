@@ -10,7 +10,7 @@ Rotina diária (tarefa agendada `sincronizar-drive-painel`) que mantém o painel
 6. `npx ng build` e `npx ng test --watch=false` devem passar.
 7. Atualizar `ultimaVarredura` para o horário do início da execução, acrescentar uma linha em `historico` (data, arquivos lidos, resumo, pendências), commit e push para `main` (publica no GitHub Pages).
 
-Regras: nunca apagar unidade que sumiu de uma tabela sem registrar em `historico`; nunca inventar valor; arquivo ilegível vira pendência, não palpite.
+Regras: unidade que está no painel e não aparece mais na tabela nova **sai do painel** (sumiu da tabela = vendeu, acordo do Carlos de 01/12/2026); o mesmo vale para unidade escrita como VENDIDO. Não deixe unidade com status "vendido": tire e registre em `historico` quais saíram. Nunca inventar valor; arquivo ilegível vira pendência, não palpite.
 
 Fora do painel: Priority (Avenida Construtora, Caiçara) e qualquer outra multipropriedade (cotas/frações de imóvel). A Lesan não trabalha com esse modelo de venda; se aparecer PDF dele, não leia e só registre em `historico` que foi ignorado.
 

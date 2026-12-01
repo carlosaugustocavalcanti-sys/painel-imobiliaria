@@ -3356,66 +3356,6 @@
      "obs": ""
     },
     {
-     "unidade": "23",
-     "andar": 2,
-     "tipologia": "1 dorm",
-     "area": 44.12,
-     "valor": 352960,
-     "entrada": 50000,
-     "status": "vendido",
-     "obs": "Vendida (informado por Carlos em 08/11/2026; a tabela ainda a mostrava como reservada)"
-    },
-    {
-     "unidade": "33",
-     "andar": 3,
-     "tipologia": "1 dorm",
-     "area": 44.12,
-     "valor": 361784,
-     "entrada": 50000,
-     "status": "vendido",
-     "obs": "Saiu da tabela de fluxo de 01/12/2026 (vendida ou reservada; a tabela não diz). Estava disponível na de 22/11/2026."
-    },
-    {
-     "unidade": "43",
-     "andar": 4,
-     "tipologia": "1 dorm",
-     "area": 44.12,
-     "valor": 361784,
-     "entrada": 50000,
-     "status": "vendido",
-     "obs": "Vendida (informado por Carlos em 08/11/2026; a tabela ainda a mostrava como reservada)"
-    },
-    {
-     "unidade": "53",
-     "andar": 5,
-     "tipologia": "1 dorm",
-     "area": 44.12,
-     "valor": 361784,
-     "entrada": 50000,
-     "status": "vendido",
-     "obs": "Não consta na tabela de 05/11/2026 (antes reservada): reservada ou vendida; confirmar"
-    },
-    {
-     "unidade": "63",
-     "andar": 6,
-     "tipologia": "1 dorm",
-     "area": 44.12,
-     "valor": 361784,
-     "entrada": 50000,
-     "status": "vendido",
-     "obs": "Não consta na tabela de 08/10/2026 (antes reservada): reservada ou vendida; confirmar"
-    },
-    {
-     "unidade": "83",
-     "andar": 8,
-     "tipologia": "1 dorm",
-     "area": 44.12,
-     "valor": 361784,
-     "entrada": 50000,
-     "status": "vendido",
-     "obs": "Não consta na tabela de 08/10/2026 (antes reservada): reservada ou vendida; confirmar"
-    },
-    {
      "unidade": "24",
      "andar": 2,
      "tipologia": "1 dorm (1 suíte)",
@@ -26153,14 +26093,6 @@
    120,
    2518.66
   ],
-  "23": [
-   50000,
-   50000,
-   8,
-   5000,
-   96,
-   2218.33
-  ],
   "24": [
    60000,
    60000,
@@ -26184,14 +26116,6 @@
    7000,
    120,
    2761.33
-  ],
-  "33": [
-   50000,
-   50000,
-   8,
-   5000,
-   96,
-   2310.25
   ],
   "34": [
    60000,
@@ -26224,14 +26148,6 @@
    7000,
    120,
    2761.33
-  ],
-  "43": [
-   50000,
-   50000,
-   8,
-   5000,
-   96,
-   2310.25
   ],
   "44": [
    60000,
