@@ -111,7 +111,6 @@ const predios = [
 
   /* ---------- M² Imóveis: Av. Castelo Branco ---------- */
   predio('res-rei-david-frente-mar', 'Res. Rei David', 'Aviação', CB('4304'), ['m2'], [
-    un('m2', { unidade: '305 A', dorm: 1, area: 45, vagas: '1', valor: 285000, iptu: 228, cond: 581, vista: 'Av. Pres. Castelo Branco', det: 'sala, cozinha, mobiliado; salão de jogos e de festas, elevador, portaria 24h', obs: 'Chaves: agendar. À vista ou financiamento bancário; aceita carro sob avaliação. Comissão 5%.' }),
     un('m2', { unidade: '704 A', dorm: 2, area: 76, vagas: '1', valor: 360000, iptu: 262, cond: 871, vista: 'Vista mar · Av. Pres. Castelo Branco', det: 'sala, cozinha, mobiliado; salão de jogos e de festas, elevador, portaria 24h', obs: 'Visitas de segunda a sexta, das 9h às 17h, e sábado até 12h. À vista ou financiamento bancário; aceita carro sob avaliação. Comissão 5%.' }),
   ]),
   predio('res-rei-salomao-frente-mar', 'Res. Rei Salomão', 'Aviação', CB('4284'), ['m2'], [

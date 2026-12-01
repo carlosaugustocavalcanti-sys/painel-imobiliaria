@@ -1,7 +1,7 @@
 {
  "arquivo": "Google Drive/5. FRENTE MAR",
  "lidoEm": "2026-11-25",
- "sobre": "Apartamentos escritos \"frente mar\" ou na Av. Pres. Castelo Branco, tirados das tabelas em PDF da pasta \"5. FRENTE MAR\" do Drive (54 prédios, 65 unidades). Casas, locações e unidades só com \"vista mar\" fora da Av. Castelo Branco ficaram de fora. Quando o prédio não tem nome na tabela, o código do anúncio vira o nome.",
+ "sobre": "Apartamentos escritos \"frente mar\" ou na Av. Pres. Castelo Branco, tirados das tabelas em PDF da pasta \"5. FRENTE MAR\" do Drive (54 prédios, 64 unidades). Casas, locações e unidades só com \"vista mar\" fora da Av. Castelo Branco ficaram de fora. Quando o prédio não tem nome na tabela, o código do anúncio vira o nome.",
  "predios": [
   {
    "id": "guayi-frente-mar",
@@ -253,26 +253,6 @@
    "endereco": "Av. Pres. Castelo Branco, 4304",
    "fase": "pronto",
    "unidades": [
-    {
-     "unidade": "305 A",
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "suites": 0,
-     "status": "disponivel",
-     "area": 45,
-     "vagas": "1",
-     "valor": 285000,
-     "iptu": 228,
-     "cond": 581,
-     "det": "sala, cozinha, mobiliado; salão de jogos e de festas, elevador, portaria 24h",
-     "obs": "Chaves: agendar. À vista ou financiamento bancário; aceita carro sob avaliação. Comissão 5%.",
-     "fonte": "M² Imóveis (tabela de 30/11/2026)",
-     "contato": "Gustavo (13) 99727-7776 · M² Imóveis (13) 3596-1322",
-     "tabela": "30/11/2026",
-     "vistaMar": true,
-     "vista": "Av. Pres. Castelo Branco",
-     "fase": "pronto"
-    },
     {
      "unidade": "704 A",
      "tipologia": "2 dorms",
