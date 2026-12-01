@@ -12,13 +12,13 @@ const FONTES = {
   terral: { fonte: 'Terral (Guayi, tabela de agosto/2026)', contato: 'Mario Sérgio (13) 99670-5456 · Terral (13) 99115-5075', data: '08/2026', arquivo: 'Guayi - Aptos 2 e 3 dorm (Aviação).pdf' },
   costaReal: { fonte: 'Costa Real Imóveis', contato: 'Samir (13) 97405-3825', data: '28/11/2026', arquivo: 'COSTA REAL - Apto 1 dorm (Aviação_) .pdf' },
   grandlar: { fonte: 'GrandLar Imóveis (tabela de 08/10/2026)', contato: 'Angelica Klein (13) 97405-5450', data: '08/10/2026', arquivo: 'GRANDLAR - Apto 2 dorm (Mirim).pdf' },
-  m2: { fonte: 'M² Imóveis (tabela de 13/11/2026)', contato: 'Gustavo (13) 99727-7776 · M² Imóveis (13) 3596-1322', data: '13/11/2026', arquivo: 'METRO QUADRADO - Apto 2 dorm (Caiçara) + Locação - Apto 3 dorm (Aviação).pdf' },
-  m2vinicius: { fonte: 'M² Imóveis (tabela de 13/11/2026)', contato: 'Vinicius (13) 99102-7652 · M² Imóveis (13) 3596-1322', data: '13/11/2026', arquivo: 'METRO QUADRADO - Apto 2 dorm (Caiçara) + Locação - Apto 3 dorm (Aviação).pdf' },
+  m2: { fonte: 'M² Imóveis (tabela de 30/11/2026)', contato: 'Gustavo (13) 99727-7776 · M² Imóveis (13) 3596-1322', data: '30/11/2026', arquivo: 'METRO QUADRADO - Apto 2 dorm (Caiçara) + Locação - Apto 3 dorm (Aviação).pdf' },
+  m2vinicius: { fonte: 'M² Imóveis (tabela de 30/11/2026)', contato: 'Vinicius (13) 99102-7652 · M² Imóveis (13) 3596-1322', data: '30/11/2026', arquivo: 'METRO QUADRADO - Apto 2 dorm (Caiçara) + Locação - Apto 3 dorm (Aviação).pdf' },
   vistaAtlantico: { fonte: 'Vista Atlântico Imóveis (tabela de 17/11/2026)', contato: 'Vista Atlântico (13) 3494-5840', data: '17/11/2026', arquivo: 'VISTA ATLÂNTICO - Aptos 2 dorm (Guilhermina).pdf' },
-  kalyl: { fonte: 'Kalyl Imóveis (tabela de 24/11/2026)', contato: 'Kalyl Imóveis (13) 98850-1016', data: '24/11/2026', arquivo: 'KALYL - Apto 1 dorm (Boqueirão) + Apto 2 dorm (Maracanã) + Aptos 3 dorm (Guilhermina-Aviação).pdf' },
+  kalyl: { fonte: 'Kalyl Imóveis (tabela de 28/11/2026)', contato: 'Kalyl Imóveis (13) 98850-1016', data: '28/11/2026', arquivo: 'KALYL - Apto 1 dorm (Boqueirão) + Apto 2 dorm (Maracanã) + Aptos 3 dorm (Guilhermina-Aviação).pdf' },
   lucato: { fonte: 'Lucato Imóveis (tabela de 27/10/2026)', contato: 'Lucato (13) 98835-4051 · (13) 99161-8893', data: '27/10/2026', arquivo: 'LUCATO - Apto 1 dorm (Guilhermina).pdf' },
   veraneio: { fonte: 'Veraneio Imóveis (tabela de 23/11/2026)', contato: 'Veraneio (13) 97405-5688 (gerente de vendas)', data: '23/11/2026', arquivo: 'VERANEIO - Apto 2 dorm (Jd. Real).pdf' },
-  leandro: { fonte: 'Imóveis Leandro Carvalho (Cabelo)', contato: 'Leandro Carvalho (Cabelo)', data: '19/10/2026', arquivo: 'LEANDRO CABELO - Apto 2 dorm (Forte).pdf' },
+  leandro: { fonte: 'Imóveis Leandro Carvalho (Cabelo), tabela Black Friday', contato: 'Leandro Carvalho (Cabelo)', data: '11/2026 (Black Friday)', arquivo: 'LEANDRO CABELO - Apto 2 dorm (Forte).pdf' },
   saga: { fonte: 'Saga Imóveis (tabela de 18/11/2026)', contato: 'Saga (13) 97411-3677 · (13) 97405-8119', data: '18/11/2026', arquivo: 'SAGA - Cobertura 6 dorm (Tupi).pdf' },
   pgi: { fonte: 'PGI (tabela de 19/11/2026)', contato: 'Luis Moraes (13) 97600-2278', data: '19/11/2026', arquivo: 'PGI - Aptos 1 dorm (Tupi-Maracanã).pdf' },
   mariBiffi: { fonte: 'Mari Biffi (arquivo de 24/11/2026)', contato: 'Mari Biffi (corretora) (11) 95116-8141', data: 'sem data (arquivo de 24/11/2026)', arquivo: 'MARI BIFFI - Kit (Aviação).pdf' },
@@ -29,8 +29,8 @@ const FONTES = {
   jean: { fonte: 'Jean Diegues Imóveis (arquivo de 24/11/2026)', contato: '(13) 99807-8987 · (13) 98156-9018', data: 'sem data (arquivo de 24/11/2026)', arquivo: 'JEAN DIEGUES - Apto 3 dorm (Tupi).pdf' },
   kfKatia: { fonte: 'Kátia Tavares e Flávio Belchior (tabela de 15/10/2026)', contato: 'Kátia (13) 99679-4782', data: '15/10/2026', arquivo: 'KF - Kit (Guilhermina) + Aptos 1 dorm (Tupi-Caiçara) + Aptos 2 dorm (Flórida-Jd.Real) + Aptos 3 dorm (Caiçara-Jd.Real).pdf' },
   kfFlavio: { fonte: 'Kátia Tavares e Flávio Belchior (tabela de 15/10/2026)', contato: 'Flávio (13) 99782-6694', data: '15/10/2026', arquivo: 'KF - Kit (Guilhermina) + Aptos 1 dorm (Tupi-Caiçara) + Aptos 2 dorm (Flórida-Jd.Real) + Aptos 3 dorm (Caiçara-Jd.Real).pdf' },
-  coliseum: { fonte: 'Coliseum Imóveis (tabela de 23/11/2026)', contato: 'Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049', data: '23/11/2026', arquivo: 'COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf' },
-  gomes: { fonte: 'Gomes e Ferreira', contato: '(13) 99149-9526 · Reinaldo (13) 99183-0576', data: '20/10/2026', arquivo: 'GOMES E FERREIRA - Aptos 2 e 3 dorm (Caiçara).pdf' },
+  coliseum: { fonte: 'Coliseum Imóveis (tabela de 25/11/2026)', contato: 'Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049', data: '25/11/2026', arquivo: 'COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf' },
+  gomes: { fonte: 'Gomes e Ferreira (tabela de revendas de novembro/2026)', contato: '(13) 99149-9526 · Reinaldo (13) 99183-0576', data: '11/2026', arquivo: 'GOMES E FERREIRA - Aptos 2 e 3 dorm (Caiçara).pdf' },
   stefano: { fonte: 'Eduardo Stefano Negócios Imobiliários (arquivo de 20/11/2026)', contato: 'Eduardo Stefano (meuzap.in/stefano)', data: 'sem data (arquivo de 20/11/2026)', arquivo: 'EDUARDO STEFANO - Apto 2 dorm (Mongaguá-SP).pdf' },
   rj: { fonte: 'RJ Investimentos (tabela de vendas, arquivo de 27/10/2026)', contato: 'Diego Xavier (13) 98854-7879', data: 'sem data (arquivo de 27/10/2026)', arquivo: 'RJ INVESTIMENTOS - Aptos 2 dorm (Ocian-Imperador) + Aptos 3 dorm (Caiçara).pdf' },
   eliana: { fonte: 'Eliana Nemeth (tabela de 24/11/2026)', contato: 'Eliana Nemeth (13) 99633-1220', data: '24/11/2026', arquivo: 'ELIANA NEMETH - Apto 2 dorm (Mongaguá-SP).pdf' },
@@ -149,7 +149,7 @@ const predios = [
 
   /* ---------- Leandro Cabelo ---------- */
   predio('ed-verde-mar-frente-mar', 'Ed. Verde Mar', 'Canto do Forte', `${CB('340')} (portaria) · 2ª entrada R. General Euclides Figueiredo, 340 - Canto do Forte`, ['leandro'], [
-    un('leandro', { unidade: '324 · bloco 6', andar: 3, dorm: 2, area: 52, vagas: '1', valor: 325000, iptu: 209.65, cond: 491.82, acesso: 'escada', det: '100% reformado, cozinha grande', obs: '3º andar por escada, prédio com portaria 24h, salão de festas e duas entradas. Documentação ok para financiamento; aceita financiamento bancário e estuda imóvel de menor valor. Chaves na portaria. Comissão 5%.' }),
+    un('leandro', { unidade: '324 · bloco 6', andar: 3, dorm: 2, area: 52, vagas: '1', valor: 309000, iptu: 209.65, cond: 491.82, acesso: 'escada', det: '100% reformado, cozinha grande', obs: 'Preço de promoção Black Friday (antes R$ 325 mil). 3º andar por escada, prédio com portaria 24h, salão de festas e duas entradas. Documentação ok para financiamento; aceita financiamento bancário e estuda imóvel de menor valor. Chaves na portaria. Comissão 5%.' }),
   ]),
 
   /* ---------- PGI ---------- */
@@ -217,7 +217,6 @@ const predios = [
 
   /* ---------- Jean Diegues ---------- */
   semNome('jean', 'Ref. 682', 'Tupi', null, un('jean', { dorm: 3, suites: 3, area: 113, vagas: '1', valor: 850000, iptu: 535, cond: 1368, det: 'área gourmet, lazer completo', obs: 'À vista ou financiamento. Comissão 6%. A tabela não nomeia o prédio.' })),
-  semNome('jean', 'Ref. 713', 'Guilhermina', null, un('jean', { prefixo: 'Kitnet · ', dorm: 1, area: 30, vagas: '1', valor: 250000, iptu: 90, cond: 328.5, andar: 1, vista: 'Frente praia', det: 'mobiliado, bicicletário', obs: 'Tabela diz "frente praia". 1º andar. À vista ou financiamento. Comissão 5%. Não aparece nas tabelas de 17/11 e 24/11/2026; confirmar com a imobiliária se ainda está à venda.' })),
   semNome('jean', 'Ref. 716', 'Guilhermina', null, un('jean', { dorm: 1, area: 37, vagas: '1', valor: 350000, iptu: 105, cond: 440, andar: 11, vista: 'Frente praia', det: 'mobiliado, bicicletário', obs: 'Tabela diz "frente praia". 11º andar. À vista ou financiamento. Comissão 5%.' })),
   semNome('jean', 'Ref. 712', 'Guilhermina', null, un('jean', { dorm: 1, area: 38, vagas: '1', valor: 315000, iptu: 150, cond: 500, andar: 5, vista: 'Frente praia', det: 'mobiliado, bicicletário', obs: 'Tabela diz "frente praia". 5º andar. À vista ou financiamento. Comissão fifty.' })),
   semNome('jean', 'Ref. 728', 'Caiçara', null, un('jean', { dorm: 1, area: 55, vagas: '1', valor: 345000, iptu: 271, cond: 493, andar: 2, vista: 'Prédio frente mar · vista mar', det: 'mobiliado; portaria 24h, elevador, piscina, churrasqueira, salão de festas, solário', obs: 'Novo na tabela de 17/11/2026. 2º andar. À vista ou financiamento. Comissão 5%. A tabela não nomeia o prédio.' })),

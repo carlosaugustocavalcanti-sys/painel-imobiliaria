@@ -7481,7 +7481,7 @@
     "1 vaga de garagem"
    ],
    "notas": [
-    "Tabela de outubro/2026, validade 31/10/2026, gerada em 03/10/2026. Valores reajustados pelo INCC."
+    "Tabela de novembro/2026, validade 30/11/2026, gerada em 05/11/2026. Valores reajustados pelo INCC."
    ],
    "lanc": {
     "gravacao": "a_gravar",
@@ -7490,8 +7490,8 @@
    },
    "tabelas": [
     {
-     "fonte": "Fortcon Empreendimentos Imobiliários (tabela de outubro/2026)",
-     "atualizadoEm": "03/10/2026",
+     "fonte": "Fortcon Empreendimentos Imobiliários (tabela de novembro/2026)",
+     "atualizadoEm": "05/11/2026",
      "arquivo": "Vision - Aptos 2 dorm (Solemar).pdf"
     }
    ],
@@ -7517,8 +7517,8 @@
      },
      "status": "disponivel",
      "obs": "Final 1. Entrada + 9 mensais + parcela na conclusão da obra + financiamento bancário (valores com INCC).",
-     "fonte": "Fortcon Empreendimentos Imobiliários (tabela de outubro/2026)",
-     "tabela": "03/10/2026",
+     "fonte": "Fortcon Empreendimentos Imobiliários (tabela de novembro/2026)",
+     "tabela": "05/11/2026",
      "vistaMar": false
     },
     {
@@ -7542,8 +7542,8 @@
      },
      "status": "disponivel",
      "obs": "Final 3. Entrada + 9 mensais + parcela na conclusão da obra + financiamento bancário (valores com INCC).",
-     "fonte": "Fortcon Empreendimentos Imobiliários (tabela de outubro/2026)",
-     "tabela": "03/10/2026",
+     "fonte": "Fortcon Empreendimentos Imobiliários (tabela de novembro/2026)",
+     "tabela": "05/11/2026",
      "vistaMar": false
     },
     {
@@ -7567,8 +7567,33 @@
      },
      "status": "disponivel",
      "obs": "Final 3. Entrada + 9 mensais + parcela na conclusão da obra + financiamento bancário (valores com INCC).",
-     "fonte": "Fortcon Empreendimentos Imobiliários (tabela de outubro/2026)",
-     "tabela": "03/10/2026",
+     "fonte": "Fortcon Empreendimentos Imobiliários (tabela de novembro/2026)",
+     "tabela": "05/11/2026",
+     "vistaMar": false
+    },
+    {
+     "unidade": "64",
+     "andar": 6,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "suites": null,
+     "area": 47.73,
+     "vagas": "1",
+     "valor": 480000,
+     "entrada": 48000,
+     "chaves": 48000,
+     "fluxo": {
+      "entrada": 48000,
+      "chaves": 48000,
+      "anualQtd": 0,
+      "parcQtd": 9,
+      "parcVal": 2666.67,
+      "financiamento": 360000
+     },
+     "status": "disponivel",
+     "obs": "Final 4. Entrada + 9 mensais + parcela na conclusão da obra + financiamento bancário (valores com INCC). Nova na tabela de novembro/2026.",
+     "fonte": "Fortcon Empreendimentos Imobiliários (tabela de novembro/2026)",
+     "tabela": "05/11/2026",
      "vistaMar": false
     },
     {
@@ -7592,8 +7617,8 @@
      },
      "status": "disponivel",
      "obs": "Final 4. Entrada + 9 mensais + parcela na conclusão da obra + financiamento bancário (valores com INCC).",
-     "fonte": "Fortcon Empreendimentos Imobiliários (tabela de outubro/2026)",
-     "tabela": "03/10/2026",
+     "fonte": "Fortcon Empreendimentos Imobiliários (tabela de novembro/2026)",
+     "tabela": "05/11/2026",
      "vistaMar": false
     },
     {
@@ -7617,8 +7642,8 @@
      },
      "status": "disponivel",
      "obs": "Final 4. Entrada + 9 mensais + parcela na conclusão da obra + financiamento bancário (valores com INCC).",
-     "fonte": "Fortcon Empreendimentos Imobiliários (tabela de outubro/2026)",
-     "tabela": "03/10/2026",
+     "fonte": "Fortcon Empreendimentos Imobiliários (tabela de novembro/2026)",
+     "tabela": "05/11/2026",
      "vistaMar": false
     },
     {
@@ -7642,8 +7667,8 @@
      },
      "status": "disponivel",
      "obs": "Final 4. Entrada + 9 mensais + parcela na conclusão da obra + financiamento bancário (valores com INCC).",
-     "fonte": "Fortcon Empreendimentos Imobiliários (tabela de outubro/2026)",
-     "tabela": "03/10/2026",
+     "fonte": "Fortcon Empreendimentos Imobiliários (tabela de novembro/2026)",
+     "tabela": "05/11/2026",
      "vistaMar": false
     }
    ]

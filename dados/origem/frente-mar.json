@@ -1,7 +1,7 @@
 {
  "arquivo": "Google Drive/5. FRENTE MAR",
  "lidoEm": "2026-11-25",
- "sobre": "Apartamentos escritos \"frente mar\" ou na Av. Pres. Castelo Branco, tirados das tabelas em PDF da pasta \"5. FRENTE MAR\" do Drive (55 prédios, 66 unidades). Casas, locações e unidades só com \"vista mar\" fora da Av. Castelo Branco ficaram de fora. Quando o prédio não tem nome na tabela, o código do anúncio vira o nome.",
+ "sobre": "Apartamentos escritos \"frente mar\" ou na Av. Pres. Castelo Branco, tirados das tabelas em PDF da pasta \"5. FRENTE MAR\" do Drive (54 prédios, 65 unidades). Casas, locações e unidades só com \"vista mar\" fora da Av. Castelo Branco ficaram de fora. Quando o prédio não tem nome na tabela, o código do anúncio vira o nome.",
  "predios": [
   {
    "id": "guayi-frente-mar",
@@ -266,9 +266,9 @@
      "cond": 581,
      "det": "sala, cozinha, mobiliado; salão de jogos e de festas, elevador, portaria 24h",
      "obs": "Chaves: agendar. À vista ou financiamento bancário; aceita carro sob avaliação. Comissão 5%.",
-     "fonte": "M² Imóveis (tabela de 13/11/2026)",
+     "fonte": "M² Imóveis (tabela de 30/11/2026)",
      "contato": "Gustavo (13) 99727-7776 · M² Imóveis (13) 3596-1322",
-     "tabela": "13/11/2026",
+     "tabela": "30/11/2026",
      "vistaMar": true,
      "vista": "Av. Pres. Castelo Branco",
      "fase": "pronto"
@@ -286,9 +286,9 @@
      "cond": 871,
      "det": "sala, cozinha, mobiliado; salão de jogos e de festas, elevador, portaria 24h",
      "obs": "Visitas de segunda a sexta, das 9h às 17h, e sábado até 12h. À vista ou financiamento bancário; aceita carro sob avaliação. Comissão 5%.",
-     "fonte": "M² Imóveis (tabela de 13/11/2026)",
+     "fonte": "M² Imóveis (tabela de 30/11/2026)",
      "contato": "Gustavo (13) 99727-7776 · M² Imóveis (13) 3596-1322",
-     "tabela": "13/11/2026",
+     "tabela": "30/11/2026",
      "vistaMar": true,
      "vista": "Vista mar · Av. Pres. Castelo Branco",
      "fase": "pronto"
@@ -298,9 +298,9 @@
    "notas": [],
    "tabelas": [
     {
-     "fonte": "M² Imóveis (tabela de 13/11/2026)",
+     "fonte": "M² Imóveis (tabela de 30/11/2026)",
      "contato": "Gustavo (13) 99727-7776 · M² Imóveis (13) 3596-1322",
-     "atualizadoEm": "13/11/2026",
+     "atualizadoEm": "30/11/2026",
      "arquivo": "METRO QUADRADO - Apto 2 dorm (Caiçara) + Locação - Apto 3 dorm (Aviação).pdf"
     }
    ]
@@ -325,9 +325,9 @@
      "cond": 1080,
      "det": "sala, cozinha, área de serviço, semi mobiliado; elevador, lazer, portaria 24h",
      "obs": "À vista ou financiamento bancário; aceita carro sob avaliação. Comissão 5%.",
-     "fonte": "M² Imóveis (tabela de 13/11/2026)",
+     "fonte": "M² Imóveis (tabela de 30/11/2026)",
      "contato": "Gustavo (13) 99727-7776 · M² Imóveis (13) 3596-1322",
-     "tabela": "13/11/2026",
+     "tabela": "30/11/2026",
      "vistaMar": true,
      "vista": "Av. Pres. Castelo Branco",
      "fase": "pronto"
@@ -337,9 +337,9 @@
    "notas": [],
    "tabelas": [
     {
-     "fonte": "M² Imóveis (tabela de 13/11/2026)",
+     "fonte": "M² Imóveis (tabela de 30/11/2026)",
      "contato": "Gustavo (13) 99727-7776 · M² Imóveis (13) 3596-1322",
-     "atualizadoEm": "13/11/2026",
+     "atualizadoEm": "30/11/2026",
      "arquivo": "METRO QUADRADO - Apto 2 dorm (Caiçara) + Locação - Apto 3 dorm (Aviação).pdf"
     }
    ]
@@ -364,9 +364,9 @@
      "cond": 1200,
      "det": "sacada, mobiliado; portaria 24h, lazer completo",
      "obs": "À vista ou financiamento bancário. Comissão 5%.",
-     "fonte": "M² Imóveis (tabela de 13/11/2026)",
+     "fonte": "M² Imóveis (tabela de 30/11/2026)",
      "contato": "Vinicius (13) 99102-7652 · M² Imóveis (13) 3596-1322",
-     "tabela": "13/11/2026",
+     "tabela": "30/11/2026",
      "vistaMar": true,
      "vista": "Vista mar · Av. Pres. Castelo Branco",
      "fase": "pronto"
@@ -376,9 +376,9 @@
    "notas": [],
    "tabelas": [
     {
-     "fonte": "M² Imóveis (tabela de 13/11/2026)",
+     "fonte": "M² Imóveis (tabela de 30/11/2026)",
      "contato": "Vinicius (13) 99102-7652 · M² Imóveis (13) 3596-1322",
-     "atualizadoEm": "13/11/2026",
+     "atualizadoEm": "30/11/2026",
      "arquivo": "METRO QUADRADO - Apto 2 dorm (Caiçara) + Locação - Apto 3 dorm (Aviação).pdf"
     }
    ]
@@ -540,9 +540,9 @@
      "cond": 756.21,
      "det": "sacada envidraçada com vista mar, lazer e portaria 24h",
      "obs": "Código Kalyl 11239. R$ 570 mil à vista; R$ 590 mil no financiamento bancário ou permuta. Condomínio R$ 756,21 (+ taxa de elevador R$ 38,12). Chaves: portaria ou Kalyl; enviar CRECI para autorizar. Comissão 5%.",
-     "fonte": "Kalyl Imóveis (tabela de 24/11/2026)",
+     "fonte": "Kalyl Imóveis (tabela de 28/11/2026)",
      "contato": "Kalyl Imóveis (13) 98850-1016",
-     "tabela": "24/11/2026",
+     "tabela": "28/11/2026",
      "vistaMar": true,
      "vista": "Frente mar",
      "fase": "pronto"
@@ -552,9 +552,9 @@
    "notas": [],
    "tabelas": [
     {
-     "fonte": "Kalyl Imóveis (tabela de 24/11/2026)",
+     "fonte": "Kalyl Imóveis (tabela de 28/11/2026)",
      "contato": "Kalyl Imóveis (13) 98850-1016",
-     "atualizadoEm": "24/11/2026",
+     "atualizadoEm": "28/11/2026",
      "arquivo": "KALYL - Apto 1 dorm (Boqueirão) + Apto 2 dorm (Maracanã) + Aptos 3 dorm (Guilhermina-Aviação).pdf"
     }
    ]
@@ -651,15 +651,15 @@
      "andar": 3,
      "area": 52,
      "vagas": "1",
-     "valor": 325000,
+     "valor": 309000,
      "iptu": 209.65,
      "cond": 491.82,
      "acesso": "escada",
      "det": "100% reformado, cozinha grande",
-     "obs": "3º andar por escada, prédio com portaria 24h, salão de festas e duas entradas. Documentação ok para financiamento; aceita financiamento bancário e estuda imóvel de menor valor. Chaves na portaria. Comissão 5%.",
-     "fonte": "Imóveis Leandro Carvalho (Cabelo)",
+     "obs": "Preço de promoção Black Friday (antes R$ 325 mil). 3º andar por escada, prédio com portaria 24h, salão de festas e duas entradas. Documentação ok para financiamento; aceita financiamento bancário e estuda imóvel de menor valor. Chaves na portaria. Comissão 5%.",
+     "fonte": "Imóveis Leandro Carvalho (Cabelo), tabela Black Friday",
      "contato": "Leandro Carvalho (Cabelo)",
-     "tabela": "19/10/2026",
+     "tabela": "11/2026 (Black Friday)",
      "vistaMar": true,
      "vista": "Frente mar",
      "fase": "pronto"
@@ -669,9 +669,9 @@
    "notas": [],
    "tabelas": [
     {
-     "fonte": "Imóveis Leandro Carvalho (Cabelo)",
+     "fonte": "Imóveis Leandro Carvalho (Cabelo), tabela Black Friday",
      "contato": "Leandro Carvalho (Cabelo)",
-     "atualizadoEm": "19/10/2026",
+     "atualizadoEm": "11/2026 (Black Friday)",
      "arquivo": "LEANDRO CABELO - Apto 2 dorm (Forte).pdf"
     }
    ]
@@ -1061,9 +1061,9 @@
      "cond": 634,
      "det": "lavabo, lazer completo, pronto para morar",
      "obs": "10% de desconto à vista.",
-     "fonte": "Gomes e Ferreira",
+     "fonte": "Gomes e Ferreira (tabela de revendas de novembro/2026)",
      "contato": "(13) 99149-9526 · Reinaldo (13) 99183-0576",
-     "tabela": "20/10/2026",
+     "tabela": "11/2026",
      "vistaMar": true,
      "vista": "Frente mar",
      "fase": "pronto"
@@ -1080,9 +1080,9 @@
      "cond": 656.35,
      "det": "lavabo, lazer completo, pronto para morar",
      "obs": "10% de desconto à vista.",
-     "fonte": "Gomes e Ferreira",
+     "fonte": "Gomes e Ferreira (tabela de revendas de novembro/2026)",
      "contato": "(13) 99149-9526 · Reinaldo (13) 99183-0576",
-     "tabela": "20/10/2026",
+     "tabela": "11/2026",
      "vistaMar": true,
      "vista": "Frente mar",
      "fase": "pronto"
@@ -1092,9 +1092,9 @@
    "notas": [],
    "tabelas": [
     {
-     "fonte": "Gomes e Ferreira",
+     "fonte": "Gomes e Ferreira (tabela de revendas de novembro/2026)",
      "contato": "(13) 99149-9526 · Reinaldo (13) 99183-0576",
-     "atualizadoEm": "20/10/2026",
+     "atualizadoEm": "11/2026",
      "arquivo": "GOMES E FERREIRA - Aptos 2 e 3 dorm (Caiçara).pdf"
     }
    ]
@@ -1344,46 +1344,6 @@
      "tabela": "sem data (arquivo de 24/11/2026)",
      "vistaMar": true,
      "vista": "Frente mar",
-     "fase": "pronto"
-    }
-   ],
-   "cidade": "Praia Grande",
-   "notas": [],
-   "tabelas": [
-    {
-     "fonte": "Jean Diegues Imóveis (arquivo de 24/11/2026)",
-     "contato": "(13) 99807-8987 · (13) 98156-9018",
-     "atualizadoEm": "sem data (arquivo de 24/11/2026)",
-     "arquivo": "JEAN DIEGUES - Apto 3 dorm (Tupi).pdf"
-    }
-   ]
-  },
-  {
-   "id": "jean-ref. 713",
-   "nome": "Prédio frente mar · Ref. 713",
-   "bairro": "Guilhermina",
-   "endereco": null,
-   "fase": "pronto",
-   "unidades": [
-    {
-     "unidade": "—",
-     "tipologia": "Kitnet · 1 dorm",
-     "dorm": 1,
-     "suites": 0,
-     "status": "disponivel",
-     "area": 30,
-     "vagas": "1",
-     "valor": 250000,
-     "iptu": 90,
-     "cond": 328.5,
-     "andar": 1,
-     "det": "mobiliado, bicicletário",
-     "obs": "Tabela diz \"frente praia\". 1º andar. À vista ou financiamento. Comissão 5%. Não aparece nas tabelas de 17/11 e 24/11/2026; confirmar com a imobiliária se ainda está à venda.",
-     "fonte": "Jean Diegues Imóveis (arquivo de 24/11/2026)",
-     "contato": "(13) 99807-8987 · (13) 98156-9018",
-     "tabela": "sem data (arquivo de 24/11/2026)",
-     "vistaMar": true,
-     "vista": "Frente praia",
      "fase": "pronto"
     }
    ],
@@ -1931,9 +1891,9 @@
      "cond": 596.43,
      "det": "varanda gourmet envidraçada",
      "obs": "Chaves: agendar. Comissão fifty 6%.",
-     "fonte": "Coliseum Imóveis (tabela de 23/11/2026)",
+     "fonte": "Coliseum Imóveis (tabela de 25/11/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "tabela": "23/11/2026",
+     "tabela": "25/11/2026",
      "vistaMar": true,
      "vista": "Prédio frente mar · vista mar",
      "fase": "pronto"
@@ -1943,9 +1903,9 @@
    "notas": [],
    "tabelas": [
     {
-     "fonte": "Coliseum Imóveis (tabela de 23/11/2026)",
+     "fonte": "Coliseum Imóveis (tabela de 25/11/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "atualizadoEm": "23/11/2026",
+     "atualizadoEm": "25/11/2026",
      "arquivo": "COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf"
     }
    ]
@@ -1970,9 +1930,9 @@
      "cond": 596.43,
      "det": "mobiliado; lazer completo (piscina, quadra, espaço gourmet)",
      "obs": "Chaves: agendar. Condomínio e IPTU saem iguais aos do AP3753 na tabela. Comissão fifty 6%.",
-     "fonte": "Coliseum Imóveis (tabela de 23/11/2026)",
+     "fonte": "Coliseum Imóveis (tabela de 25/11/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "tabela": "23/11/2026",
+     "tabela": "25/11/2026",
      "vistaMar": true,
      "vista": "Prédio frente mar · sacadas com vista mar",
      "fase": "pronto"
@@ -1982,9 +1942,9 @@
    "notas": [],
    "tabelas": [
     {
-     "fonte": "Coliseum Imóveis (tabela de 23/11/2026)",
+     "fonte": "Coliseum Imóveis (tabela de 25/11/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "atualizadoEm": "23/11/2026",
+     "atualizadoEm": "25/11/2026",
      "arquivo": "COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf"
     }
    ]
@@ -2009,9 +1969,9 @@
      "cond": 600,
      "det": "sacada, mobiliado; elevador e salão de jogos",
      "obs": "À vista; aceita financiamento bancário. Chaves: agendar. Comissão fifty 6%.",
-     "fonte": "Coliseum Imóveis (tabela de 23/11/2026)",
+     "fonte": "Coliseum Imóveis (tabela de 25/11/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "tabela": "23/11/2026",
+     "tabela": "25/11/2026",
      "vistaMar": true,
      "vista": "Frente mar",
      "fase": "pronto"
@@ -2021,9 +1981,9 @@
    "notas": [],
    "tabelas": [
     {
-     "fonte": "Coliseum Imóveis (tabela de 23/11/2026)",
+     "fonte": "Coliseum Imóveis (tabela de 25/11/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "atualizadoEm": "23/11/2026",
+     "atualizadoEm": "25/11/2026",
      "arquivo": "COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf"
     }
    ]
@@ -2048,9 +2008,9 @@
      "cond": 587,
      "det": "elevador e salão de jogos",
      "obs": "À vista; aceita financiamento bancário. Chaves: agendar. Comissão fifty 6%.",
-     "fonte": "Coliseum Imóveis (tabela de 23/11/2026)",
+     "fonte": "Coliseum Imóveis (tabela de 25/11/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "tabela": "23/11/2026",
+     "tabela": "25/11/2026",
      "vistaMar": true,
      "vista": "Frente mar · sacadas vista mar",
      "fase": "pronto"
@@ -2060,9 +2020,9 @@
    "notas": [],
    "tabelas": [
     {
-     "fonte": "Coliseum Imóveis (tabela de 23/11/2026)",
+     "fonte": "Coliseum Imóveis (tabela de 25/11/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "atualizadoEm": "23/11/2026",
+     "atualizadoEm": "25/11/2026",
      "arquivo": "COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf"
     }
    ]
@@ -2087,9 +2047,9 @@
      "cond": 740,
      "det": "sacada gourmet envidraçada; salão de festas e piscina",
      "obs": "À vista; estuda proposta de financiamento bancário. Chaves: agendar. Comissão fifty 6%.",
-     "fonte": "Coliseum Imóveis (tabela de 23/11/2026)",
+     "fonte": "Coliseum Imóveis (tabela de 25/11/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "tabela": "23/11/2026",
+     "tabela": "25/11/2026",
      "vistaMar": true,
      "vista": "Prédio frente mar · vista para o mar",
      "fase": "pronto"
@@ -2099,9 +2059,9 @@
    "notas": [],
    "tabelas": [
     {
-     "fonte": "Coliseum Imóveis (tabela de 23/11/2026)",
+     "fonte": "Coliseum Imóveis (tabela de 25/11/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "atualizadoEm": "23/11/2026",
+     "atualizadoEm": "25/11/2026",
      "arquivo": "COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf"
     }
    ]
@@ -2126,9 +2086,9 @@
      "cond": 600,
      "det": "sacada gourmet envidraçada; salão de festas e piscina",
      "obs": "À vista; estuda proposta de financiamento bancário. Chaves: agendar. Comissão fifty 6%.",
-     "fonte": "Coliseum Imóveis (tabela de 23/11/2026)",
+     "fonte": "Coliseum Imóveis (tabela de 25/11/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "tabela": "23/11/2026",
+     "tabela": "25/11/2026",
      "vistaMar": true,
      "vista": "Prédio frente mar · vista livre",
      "fase": "pronto"
@@ -2138,9 +2098,9 @@
    "notas": [],
    "tabelas": [
     {
-     "fonte": "Coliseum Imóveis (tabela de 23/11/2026)",
+     "fonte": "Coliseum Imóveis (tabela de 25/11/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "atualizadoEm": "23/11/2026",
+     "atualizadoEm": "25/11/2026",
      "arquivo": "COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf"
     }
    ]
@@ -2165,9 +2125,9 @@
      "cond": 773.8,
      "det": "lazer com elevador, salão de jogos e salão de festas",
      "obs": "À vista ou financiamento bancário. Chaves: agendar. Comissão fifty 6%.",
-     "fonte": "Coliseum Imóveis (tabela de 23/11/2026)",
+     "fonte": "Coliseum Imóveis (tabela de 25/11/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "tabela": "23/11/2026",
+     "tabela": "25/11/2026",
      "vistaMar": true,
      "vista": "Em frente ao mar · vista para o mar",
      "fase": "pronto"
@@ -2177,9 +2137,9 @@
    "notas": [],
    "tabelas": [
     {
-     "fonte": "Coliseum Imóveis (tabela de 23/11/2026)",
+     "fonte": "Coliseum Imóveis (tabela de 25/11/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "atualizadoEm": "23/11/2026",
+     "atualizadoEm": "25/11/2026",
      "arquivo": "COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf"
     }
    ]
@@ -2204,9 +2164,9 @@
      "cond": 1200,
      "det": "varanda gourmet, elevador, lazer",
      "obs": "À vista ou financiamento bancário. Chaves: agendar. Comissão fifty 6%.",
-     "fonte": "Coliseum Imóveis (tabela de 23/11/2026)",
+     "fonte": "Coliseum Imóveis (tabela de 25/11/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "tabela": "23/11/2026",
+     "tabela": "25/11/2026",
      "vistaMar": true,
      "vista": "Frente mar",
      "fase": "pronto"
@@ -2216,9 +2176,9 @@
    "notas": [],
    "tabelas": [
     {
-     "fonte": "Coliseum Imóveis (tabela de 23/11/2026)",
+     "fonte": "Coliseum Imóveis (tabela de 25/11/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "atualizadoEm": "23/11/2026",
+     "atualizadoEm": "25/11/2026",
      "arquivo": "COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf"
     }
    ]
@@ -2241,9 +2201,9 @@
      "valor": 950000,
      "det": "mobiliado; portaria 24h, piscina, academia, playground, churrasqueira, brinquedoteca, salão de festas",
      "obs": "Aceita financiamento. Chaves: agendar. Comissão fifty.",
-     "fonte": "Coliseum Imóveis (tabela de 23/11/2026)",
+     "fonte": "Coliseum Imóveis (tabela de 25/11/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "tabela": "23/11/2026",
+     "tabela": "25/11/2026",
      "vistaMar": true,
      "vista": "Prédio frente mar · varanda com vista mar",
      "fase": "pronto"
@@ -2253,9 +2213,9 @@
    "notas": [],
    "tabelas": [
     {
-     "fonte": "Coliseum Imóveis (tabela de 23/11/2026)",
+     "fonte": "Coliseum Imóveis (tabela de 25/11/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "atualizadoEm": "23/11/2026",
+     "atualizadoEm": "25/11/2026",
      "arquivo": "COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf"
     }
    ]
@@ -2278,9 +2238,9 @@
      "valor": 350000,
      "det": "sala 2 ambientes, sacada com vista para o mar; portaria 24h, piscina, salão de jogos e de festas, espaço gourmet, elevador",
      "obs": "Novo na tabela de 03/11/2026. Também para locação (R$ 2.500/mês). À vista; aceita financiamento bancário. A tabela não traz condomínio nem IPTU. Chaves: agendar. Comissão fifty 6%.",
-     "fonte": "Coliseum Imóveis (tabela de 23/11/2026)",
+     "fonte": "Coliseum Imóveis (tabela de 25/11/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "tabela": "23/11/2026",
+     "tabela": "25/11/2026",
      "vistaMar": true,
      "vista": "Frente mar",
      "fase": "pronto"
@@ -2290,9 +2250,9 @@
    "notas": [],
    "tabelas": [
     {
-     "fonte": "Coliseum Imóveis (tabela de 23/11/2026)",
+     "fonte": "Coliseum Imóveis (tabela de 25/11/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "atualizadoEm": "23/11/2026",
+     "atualizadoEm": "25/11/2026",
      "arquivo": "COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf"
     }
    ]
