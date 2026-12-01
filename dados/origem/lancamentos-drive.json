@@ -11294,8 +11294,8 @@
    },
    "tabelas": [
     {
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "atualizadoEm": "Outubro/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "atualizadoEm": "sem data (arquivo de 25/11/2026)",
      "arquivo": "Costa Viva - Aptos 2 e 3 dorm (Tupi).pdf"
     }
    ],
@@ -11311,8 +11311,8 @@
      "valor": 640530,
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m²; área total 122,166 m². Listada no primeiro bloco (cabeçalho \"UNIDADES GARDEM\").",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11326,8 +11326,8 @@
      "valor": 924000,
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m²; área total 187,421 m². Listada no primeiro bloco (cabeçalho \"UNIDADES GARDEM\").",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11341,8 +11341,8 @@
      "valor": 625000,
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m²; área total 123,155 m². Listada no primeiro bloco (cabeçalho \"UNIDADES GARDEM\").",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11356,8 +11356,8 @@
      "valor": 589338,
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m²; área total 116,71 m². Listada no primeiro bloco (cabeçalho \"UNIDADES GARDEM\").",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11371,8 +11371,8 @@
      "valor": 606000,
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m²; área total 122,166 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11386,8 +11386,8 @@
      "valor": 824000,
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m²; área total 174,198 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11401,8 +11401,8 @@
      "valor": 618000,
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m²; área total 123,155 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11416,8 +11416,8 @@
      "valor": 606000,
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m²; área total 122,166 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11431,8 +11431,8 @@
      "valor": 908000,
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m²; área total 187,421 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11446,23 +11446,8 @@
      "valor": 618000,
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m²; área total 123,155 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
-     "vistaMar": false
-    },
-    {
-     "unidade": "61",
-     "andar": 6,
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 71.17,
-     "vagas": "1 coletiva",
-     "valor": 606000,
-     "status": "disponivel",
-     "obs": "Área de garagem 10,35 m²; área total 122,166 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11476,8 +11461,8 @@
      "valor": 908000,
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m²; área total 187,421 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11491,8 +11476,8 @@
      "valor": 618000,
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m²; área total 123,155 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11506,8 +11491,8 @@
      "valor": 589338,
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m²; área total 116,71 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11521,8 +11506,8 @@
      "valor": 616000,
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m²; área total 122,166 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11536,8 +11521,8 @@
      "valor": 918000,
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m²; área total 187,421 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11551,8 +11536,8 @@
      "valor": 628000,
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m²; área total 123,155 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11566,8 +11551,8 @@
      "valor": 589338,
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m²; área total 116,71 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11581,8 +11566,8 @@
      "valor": 616000,
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m²; área total 122,166 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11596,8 +11581,8 @@
      "valor": 918000,
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m²; área total 187,421 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11611,8 +11596,8 @@
      "valor": 628000,
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m²; área total 123,155 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11626,8 +11611,8 @@
      "valor": 598000,
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m²; área total 116,71 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11641,8 +11626,8 @@
      "valor": 626000,
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m²; área total 122,166 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11656,8 +11641,8 @@
      "valor": 918000,
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m²; área total 187,421 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11671,8 +11656,8 @@
      "valor": 628000,
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m²; área total 123,155 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11686,8 +11671,8 @@
      "valor": 598000,
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m²; área total 116,71 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11701,8 +11686,8 @@
      "valor": 626000,
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m²; área total 122,166 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11716,8 +11701,8 @@
      "valor": 928000,
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m²; área total 187,421 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11731,8 +11716,8 @@
      "valor": 632000,
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m²; área total 123,155 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11746,8 +11731,8 @@
      "valor": 604000,
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m²; área total 116,71 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11761,8 +11746,8 @@
      "valor": 636000,
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m²; área total 122,166 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11776,8 +11761,8 @@
      "valor": 928000,
      "status": "disponivel",
      "obs": "Área de garagem 20,7 m²; área total 187,421 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11791,8 +11776,8 @@
      "valor": 604000,
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m²; área total 116,71 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11806,8 +11791,8 @@
      "valor": 618000,
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m²; área total 116,71 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     },
     {
@@ -11821,8 +11806,8 @@
      "valor": 618000,
      "status": "disponivel",
      "obs": "Área de garagem 10,35 m²; área total 116,71 m².",
-     "fonte": "Tabela de vendas outubro/2026 (Drive)",
-     "tabela": "10/2026",
+     "fonte": "Ramos & Santos (tabela oficial do Drive, novembro/2026)",
+     "tabela": "sem data (arquivo de 25/11/2026)",
      "vistaMar": false
     }
    ]

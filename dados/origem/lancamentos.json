@@ -414,11 +414,9 @@
     "Todos os aptos possuem dependência de empregada",
     "Garagem para carros de médio porte"
    ],
-   "pendencias": [
-    "tabela desatualizada (31/01/2026)"
-   ],
+   "pendencias": [],
    "confirmar": true,
-   "notas": "Tabela não informa contato, registro de incorporação, correção monetária nem situação de entrega ('Entregue' assumido) • Apenas o apto 404 listado",
+   "notas": "Tabela não informa registro de incorporação, correção monetária nem situação de entrega ('Entregue' assumido) • Apenas o apto 404 listado",
    "site": false,
    "cat": "pronto"
   },
@@ -1189,11 +1187,9 @@
    "status": "a_gravar",
    "ordem": 81,
    "diferenciais": [],
-   "pendencias": [
-    "tabela desatualizada (31/01/2026)"
-   ],
+   "pendencias": [],
    "confirmar": true,
-   "notas": "Aritmética não fecha: sinal 300.000,00 + 36 x 16.250,00 = 885.000,00 vs valor 690.000,00 (diferença R$ 195.000,00). Com 24 parcelas fecharia exato (300.000 + 24 x 16.250 = 690.000); a tabela escreve 'SALDO EM 36 PRCELAS' (provável erro de digitação) - confirmar • Construtora, contato, registro, entrega ('Entregue' assumido) e correção não constam; bairro Guilhermina conforme classificação do PDF",
+   "notas": "Construtora Vila Verde; registro, entrega ('Entregue' assumido) e correção não constam; bairro Guilhermina conforme classificação do PDF",
    "site": false,
    "cat": "pronto"
   },
@@ -4898,7 +4894,7 @@
     }
    ],
    "fonte": "Tabela Construtora Navegantes – Atlantic Square",
-   "atualizadoEm": "20/11/2026",
+   "atualizadoEm": "25/11/2026",
    "entrega": "Dez/2028",
    "endereco": "Rua Canadá, 185 – Vila Guilhermina",
    "contato": "(13) 97414-8929 (Alex) · (11) 97074-3981 (Joaquim)",
@@ -7149,44 +7145,6 @@
      }
     },
     {
-     "unidade": "93",
-     "andar": 9,
-     "final": 3,
-     "tipologia": "1 dormitório",
-     "area": 43.7,
-     "valor": 470000,
-     "entrada": 188000,
-     "status": "disponivel",
-     "obs": "1 vaga · Final 3; área total 71,05 m2",
-     "fluxo": {
-      "entrada": 188000,
-      "chaves": null,
-      "anualQtd": 7,
-      "anualVal": 5371.43,
-      "parcQtd": 84,
-      "parcVal": 2909.52
-     }
-    },
-    {
-     "unidade": "14",
-     "andar": 1,
-     "final": 4,
-     "tipologia": "2 dormitórios",
-     "area": 52.4,
-     "valor": 419200,
-     "entrada": 167680,
-     "status": "disponivel",
-     "obs": "1 vaga · Final 4; área total 85,39 m2",
-     "fluxo": {
-      "entrada": 167680,
-      "chaves": null,
-      "anualQtd": 7,
-      "anualVal": 4790.86,
-      "parcQtd": 84,
-      "parcVal": 2595.05
-     }
-    },
-    {
      "unidade": "94",
      "andar": 9,
      "final": 4,
@@ -7559,7 +7517,7 @@
      "final": 2,
      "tipologia": "2 dorms, 1 suíte",
      "area": 67.72,
-     "valor": 632500,
+     "valor": 639000,
      "status": "disponivel",
      "obs": "1 · condomínio médio R$ 850,00"
     },
@@ -7569,7 +7527,7 @@
      "final": 1,
      "tipologia": "2 dorms, 1 suíte",
      "area": 68.13,
-     "valor": 637600,
+     "valor": 649000,
      "status": "disponivel",
      "obs": "1 · condomínio médio R$ 850,00"
     },
@@ -7579,17 +7537,7 @@
      "final": 3,
      "tipologia": "2 dorms",
      "area": 60.43,
-     "valor": 539000,
-     "status": "disponivel",
-     "obs": "1 · condomínio médio R$ 850,00"
-    },
-    {
-     "unidade": "121",
-     "andar": 12,
-     "final": 1,
-     "tipologia": "2 dorms, 1 suíte",
-     "area": 68.13,
-     "valor": 679000,
+     "valor": 549000,
      "status": "disponivel",
      "obs": "1 · condomínio médio R$ 850,00"
     },
@@ -7605,7 +7553,7 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "Outubro/2026",
+   "atualizadoEm": "sem data (arquivo de 25/11/2026)",
    "modalidade": "direto",
    "entrega": "Entregue",
    "endereco": "R. Tiradentes, 735 - Canto do Forte - Praia Grande/SP",
@@ -8121,27 +8069,27 @@
      "tipologia": "3 dormitórios",
      "area": 149.64,
      "valor": 1100000,
-     "entrada": 440000,
+     "entrada": 330000,
      "status": "disponivel",
      "obs": "2 demarcadas (21-22 - subsolo) · Final 4 vista mar; área comum 66,37; área total 216,01; cond. R$ 1.287,00; IPTU R$ 747,00; dependência de empregada",
      "fluxo": {
-      "entrada": 440000,
+      "entrada": 330000,
       "chaves": null,
       "anualQtd": 0,
       "anualVal": 0,
       "parcQtd": 24,
-      "parcVal": 27500
+      "parcVal": 32083.33
      }
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "Janeiro 2026",
+   "atualizadoEm": "Novembro 2026",
    "modalidade": "ambos",
    "entrega": "Entregue",
    "endereco": "Av. Presidente Castelo Branco, 3236 - Guilhermina",
-   "notaValor": "Sinal 40% + saldo em 24 parcelas; aceita financiamento bancário",
+   "notaValor": "Sinal 30% + saldo em 24 parcelas; aceita financiamento bancário",
    "fluxoInfo": [
-    "Sinal 40% e saldo em 24 parcelas",
+    "Sinal 30% e saldo em 24 parcelas",
     "Aceita financiamento bancário",
     "Comissão 5% - tragam suas propostas para análise"
    ],
@@ -8163,7 +8111,8 @@
      "Construtora: Vila Verde Emp. Imob. Ltda"
     ]
    },
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.%20Presidente%20Castelo%20Branco%2C%203236%20-%20Guilhermina%2C%20Praia%20Grande%2C%20SP"
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.%20Presidente%20Castelo%20Branco%2C%203236%20-%20Guilhermina%2C%20Praia%20Grande%2C%20SP",
+   "contato": "Vila Verde (13) 99712-8365"
   },
   "essencia-residencial": {
    "itens": [
@@ -15835,26 +15784,26 @@
      "final": 3,
      "tipologia": "3 dormitórios",
      "area": 131.41,
-     "valor": 690000,
-     "entrada": 300000,
+     "valor": 610000,
+     "entrada": 183000,
      "status": "disponivel",
-     "obs": "1 coletiva + 1 fechada · Área comum 46,09; total 177,50; cond. R$ 1.310,00; IPTU R$ 698,00. Parcelas conforme tabela (36) - ver pendências",
+     "obs": "1 coletiva + 1 demarcada · Área comum 46,09; total 177,50; cond. R$ 1.310,00; IPTU R$ 695,00. Valor baixou de R$ 690 mil para R$ 610 mil na tabela de novembro/2026",
      "fluxo": {
-      "entrada": 300000,
+      "entrada": 183000,
       "chaves": null,
       "anualQtd": 0,
       "anualVal": 0,
-      "parcQtd": 36,
-      "parcVal": 16250
+      "parcQtd": 24,
+      "parcVal": 17791.66
      }
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "Janeiro 2026 (bloco no PDF do Edifício Nicolas)",
+   "atualizadoEm": "Novembro 2026 (bloco no PDF do Edifício Nicolas)",
    "modalidade": "direto",
    "entrega": "Entregue",
    "endereco": "Av. Castelo Branco, 2514",
-   "notaValor": "Sinal + saldo em parcelas (tabela diz 36)",
+   "notaValor": "Sinal 30% + saldo em 24 parcelas",
    "fluxoInfo": [
     "Comissão 5% - tragam suas propostas para análise"
    ],
@@ -15864,7 +15813,8 @@
      "Condomínio R$ 1.310,00 | IPTU R$ 698,00"
     ]
    },
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.%20Castelo%20Branco%2C%202514%2C%20Praia%20Grande%2C%20SP"
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.%20Castelo%20Branco%2C%202514%2C%20Praia%20Grande%2C%20SP",
+   "contato": "Vila Verde (13) 99712-8365"
   },
   "rio-douro-ix": {
    "itens": [
@@ -17925,7 +17875,7 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "Outubro/2026",
+   "atualizadoEm": "sem data (arquivo de 25/11/2026)",
    "modalidade": "ambos",
    "entrega": "Entregue",
    "endereco": "R. Guilherme de Almeida, 04 - Ocian - Praia Grande",
@@ -17955,72 +17905,6 @@
   },
   "villa-verano": {
    "itens": [
-    {
-     "unidade": "1002",
-     "andar": 10,
-     "final": 2,
-     "tipologia": "2 dormitórios com suíte",
-     "area": 81.55,
-     "valor": 707376,
-     "entrada": 70740,
-     "financ": 565900,
-     "status": "disponivel",
-     "obs": "Valor bancário: R$ 707.370 · 2 vagas · Cond. R$ 885,10; bancário: entrada 120.250 + 30 dias 21.220 + financ. banco 565.900",
-     "fluxo": {
-      "entrada": 70740,
-      "chaves": 106110,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 60,
-      "parcVal": 8842
-     },
-     "parcela": 6694.7,
-     "renda": 22400
-    },
-    {
-     "unidade": "905",
-     "andar": 9,
-     "final": 5,
-     "tipologia": "1 dormitório com suíte",
-     "area": 47.18,
-     "valor": 417754,
-     "entrada": 41780,
-     "financ": 334200,
-     "status": "disponivel",
-     "obs": "Valor bancário: R$ 417.750 · 1 vaga · Cond. R$ 512,07; bancário: entrada 71.020 + 30 dias 12.530 + financ. banco 334.200",
-     "fluxo": {
-      "entrada": 41780,
-      "chaves": 62660,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 60,
-      "parcVal": 5222
-     },
-     "parcela": 3963.88,
-     "renda": 13300
-    },
-    {
-     "unidade": "1005",
-     "andar": 10,
-     "final": 5,
-     "tipologia": "1 dormitório com suíte",
-     "area": 47.18,
-     "valor": 421874,
-     "entrada": 42190,
-     "financ": 337500,
-     "status": "disponivel",
-     "obs": "Valor bancário: R$ 421.870 · 1 vaga · Cond. R$ 512,07; bancário: entrada 71.710 + 30 dias 12.660 + financ. banco 337.500",
-     "fluxo": {
-      "entrada": 42190,
-      "chaves": 63280,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 60,
-      "parcVal": 5273
-     },
-     "parcela": 4002.78,
-     "renda": 13400
-    },
     {
      "unidade": "206",
      "andar": 2,
@@ -18086,28 +17970,6 @@
      },
      "parcela": 5207.3,
      "renda": 17400
-    },
-    {
-     "unidade": "507",
-     "andar": 5,
-     "final": 7,
-     "tipologia": "2 dormitórios com suíte",
-     "area": 66.4,
-     "valor": 561000,
-     "entrada": 56100,
-     "financ": 448800,
-     "status": "disponivel",
-     "obs": "1 vaga · Cond. R$ 720,66; bancário: entrada 95.370 + 30 dias 16.830 + financ. banco 448.800",
-     "fluxo": {
-      "entrada": 56100,
-      "chaves": 84150,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 60,
-      "parcVal": 7013
-     },
-     "parcela": 5314.56,
-     "renda": 17800
     },
     {
      "unidade": "607",
@@ -18278,7 +18140,7 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "Outubro 2026",
+   "atualizadoEm": "Novembro 2026",
    "modalidade": "ambos",
    "entrega": "Entregue",
    "endereco": "Rua Panamá, nº 472 - Guilhermina - Praia Grande/SP",
@@ -22486,6 +22348,44 @@
      }
     },
     {
+     "unidade": "151",
+     "andar": 15,
+     "final": 1,
+     "tipologia": "3 dormitórios (1 suíte)",
+     "area": 100,
+     "valor": 1001021.21,
+     "entrada": 400408.48,
+     "status": "disponivel",
+     "obs": "2 demarcadas",
+     "fluxo": {
+      "entrada": 400408.48,
+      "chaves": null,
+      "anualQtd": 5,
+      "anualVal": 15000,
+      "parcQtd": 60,
+      "parcVal": 8760.21
+     }
+    },
+    {
+     "unidade": "161",
+     "andar": 16,
+     "final": 1,
+     "tipologia": "3 dormitórios (1 suíte)",
+     "area": 100,
+     "valor": 1006290.15,
+     "entrada": 402516.06,
+     "status": "disponivel",
+     "obs": "2 demarcadas",
+     "fluxo": {
+      "entrada": 402516.06,
+      "chaves": null,
+      "anualQtd": 5,
+      "anualVal": 15000,
+      "parcQtd": 60,
+      "parcVal": 8812.9
+     }
+    },
+    {
      "unidade": "12",
      "andar": 1,
      "final": 2,
@@ -22543,6 +22443,25 @@
      }
     },
     {
+     "unidade": "52",
+     "andar": 5,
+     "final": 2,
+     "tipologia": "3 dormitórios (1 suíte)",
+     "area": 103,
+     "valor": 976154.44,
+     "entrada": 390461.78,
+     "status": "disponivel",
+     "obs": "2 demarcadas",
+     "fluxo": {
+      "entrada": 390461.78,
+      "chaves": null,
+      "anualQtd": 5,
+      "anualVal": 15000,
+      "parcQtd": 60,
+      "parcVal": 8511.54
+     }
+    },
+    {
      "unidade": "112",
      "andar": 11,
      "final": 2,
@@ -22597,6 +22516,82 @@
       "anualVal": 15000,
       "parcQtd": 60,
       "parcVal": 8933.03
+     }
+    },
+    {
+     "unidade": "152",
+     "andar": 15,
+     "final": 2,
+     "tipologia": "3 dormitórios (1 suíte)",
+     "area": 103,
+     "valor": 1028839.87,
+     "entrada": 411535.95,
+     "status": "disponivel",
+     "obs": "2 demarcadas",
+     "fluxo": {
+      "entrada": 411535.95,
+      "chaves": null,
+      "anualQtd": 5,
+      "anualVal": 15000,
+      "parcQtd": 60,
+      "parcVal": 9038.4
+     }
+    },
+    {
+     "unidade": "33",
+     "andar": 3,
+     "final": 3,
+     "tipologia": "2 dormitórios (1 suíte)",
+     "area": 76,
+     "valor": 646975.63,
+     "entrada": 258790.25,
+     "status": "disponivel",
+     "obs": "1 vaga",
+     "fluxo": {
+      "entrada": 258790.25,
+      "chaves": null,
+      "anualQtd": 5,
+      "anualVal": 10000,
+      "parcQtd": 60,
+      "parcVal": 5636.42
+     }
+    },
+    {
+     "unidade": "53",
+     "andar": 5,
+     "final": 3,
+     "tipologia": "2 dormitórios (1 suíte)",
+     "area": 76,
+     "valor": 653298.96,
+     "entrada": 261319.58,
+     "status": "disponivel",
+     "obs": "1 vaga",
+     "fluxo": {
+      "entrada": 261319.58,
+      "chaves": null,
+      "anualQtd": 5,
+      "anualVal": 10000,
+      "parcQtd": 60,
+      "parcVal": 5699.66
+     }
+    },
+    {
+     "unidade": "73",
+     "andar": 7,
+     "final": 3,
+     "tipologia": "2 dormitórios (1 suíte)",
+     "area": 76,
+     "valor": 664679.97,
+     "entrada": 265871.99,
+     "status": "disponivel",
+     "obs": "2 coletivas",
+     "fluxo": {
+      "entrada": 265871.99,
+      "chaves": null,
+      "anualQtd": 5,
+      "anualVal": 10000,
+      "parcQtd": 60,
+      "parcVal": 5813.47
      }
     },
     {
@@ -22730,6 +22725,25 @@
       "anualVal": 10000,
       "parcQtd": 60,
       "parcVal": 6287.62
+     }
+    },
+    {
+     "unidade": "14",
+     "andar": 1,
+     "final": 4,
+     "tipologia": "2 suítes",
+     "area": 81,
+     "valor": 725477.59,
+     "entrada": 290191.03,
+     "status": "disponivel",
+     "obs": "2 demarcadas",
+     "fluxo": {
+      "entrada": 290191.03,
+      "chaves": null,
+      "anualQtd": 5,
+      "anualVal": 10000,
+      "parcQtd": 60,
+      "parcVal": 6421.44
      }
     },
     {
@@ -22920,44 +22934,6 @@
       "anualVal": 10000,
       "parcQtd": 60,
       "parcVal": 6474.13
-     }
-    },
-    {
-     "unidade": "45",
-     "andar": 4,
-     "final": 5,
-     "tipologia": "2 suítes",
-     "area": 81,
-     "valor": 741283.42,
-     "entrada": 296513.37,
-     "status": "disponivel",
-     "obs": "2 demarcadas",
-     "fluxo": {
-      "entrada": 296513.37,
-      "chaves": null,
-      "anualQtd": 5,
-      "anualVal": 10000,
-      "parcQtd": 60,
-      "parcVal": 6579.5
-     }
-    },
-    {
-     "unidade": "55",
-     "andar": 5,
-     "final": 5,
-     "tipologia": "2 suítes",
-     "area": 81,
-     "valor": 746551.36,
-     "entrada": 298620.54,
-     "status": "disponivel",
-     "obs": "2 demarcadas",
-     "fluxo": {
-      "entrada": 298620.54,
-      "chaves": null,
-      "anualQtd": 5,
-      "anualVal": 10000,
-      "parcQtd": 60,
-      "parcVal": 6632.18
      }
     },
     {
@@ -23266,7 +23242,7 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor, pasta 2026)",
-   "atualizadoEm": "08/09/2026",
+   "atualizadoEm": "26/10/2026",
    "modalidade": "direto",
    "entrega": "2026",
    "endereco": "Rua Alberto Santos Dumont, 141 - Guilhermina - Praia Grande/SP",
@@ -25426,88 +25402,18 @@
   "torres": {
    "itens": [
     {
-     "unidade": "131",
-     "andar": 13,
-     "final": 1,
-     "tipologia": "2 dorm",
-     "area": 79.88,
-     "valor": 514100,
-     "status": "disponivel",
-     "obs": ""
-    },
-    {
-     "unidade": "132",
-     "andar": 13,
-     "final": 2,
-     "tipologia": "2 dorm",
-     "area": 79.88,
-     "valor": 514100,
-     "status": "disponivel",
-     "obs": ""
-    },
-    {
-     "unidade": "133",
-     "andar": 13,
-     "final": 3,
-     "tipologia": "2 dorm",
-     "area": 71.94,
-     "valor": 462499.2,
-     "status": "disponivel",
-     "obs": ""
-    },
-    {
-     "unidade": "134",
-     "andar": 13,
-     "final": 4,
-     "tipologia": "2 dorm",
-     "area": 71.94,
-     "valor": 462499.2,
-     "status": "disponivel",
-     "obs": ""
-    },
-    {
-     "unidade": "135",
-     "andar": 13,
-     "final": 5,
-     "tipologia": "2 dorm",
-     "area": 71.94,
-     "valor": 462499.2,
-     "status": "disponivel",
-     "obs": ""
-    },
-    {
-     "unidade": "136",
-     "andar": 13,
-     "final": 6,
-     "tipologia": "2 dorm",
-     "area": 71.94,
-     "valor": 462499.2,
-     "status": "disponivel",
-     "obs": ""
-    },
-    {
      "unidade": "137",
      "andar": 13,
      "final": 7,
      "tipologia": "2 dorm",
      "area": 79.88,
-     "valor": 514100,
-     "status": "disponivel",
-     "obs": ""
-    },
-    {
-     "unidade": "138",
-     "andar": 13,
-     "final": 8,
-     "tipologia": "2 dorm",
-     "area": 79.88,
-     "valor": 514100,
+     "valor": 534100,
      "status": "disponivel",
      "obs": ""
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor, pasta 2026)",
-   "atualizadoEm": "Gerada em 11/09/2026",
+   "atualizadoEm": "Gerada em 26/11/2026",
    "modalidade": "ambos",
    "entrega": "2026",
    "endereco": "Av. São Romério, nº 15 - Caiçara, Praia Grande/SP (Residencial Torres - Bloco B)",
