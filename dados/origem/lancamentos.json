@@ -6075,12 +6075,20 @@
      "tipologia": "2 suítes",
      "area": 72.47,
      "valor": 648971.42,
-     "entrada": 40236.23,
-     "financ": 449723.48,
+     "entrada": 38938.29,
+     "financ": 480802.42,
      "status": "disponivel",
      "obs": "1 vaga",
-     "parcela": 5325.39,
-     "renda": 17800
+     "chaves": 51917.71,
+     "fluxo": {
+      "entrada": 38938.29,
+      "chaves": 51917.71,
+      "anualQtd": 1,
+      "anualVal": 25959,
+      "parcQtd": 18,
+      "parcVal": 2853,
+      "financiamento": 480802.42
+     }
     },
     {
      "unidade": "31",
@@ -6088,12 +6096,20 @@
      "tipologia": "2 suítes",
      "area": 72.47,
      "valor": 656790.74,
-     "entrada": 42691.4,
-     "financ": 453171.08,
+     "entrada": 40721.03,
+     "financ": 485288.45,
      "status": "disponivel",
      "obs": "1 vaga",
-     "parcela": 5366.02,
-     "renda": 17900
+     "chaves": 52543.26,
+     "fluxo": {
+      "entrada": 40721.03,
+      "chaves": 52543.26,
+      "anualQtd": 1,
+      "anualVal": 26272,
+      "parcQtd": 18,
+      "parcVal": 2887,
+      "financiamento": 485288.45
+     }
     },
     {
      "unidade": "41",
@@ -6101,12 +6117,20 @@
      "tipologia": "2 suítes",
      "area": 72.47,
      "valor": 664610.04,
-     "entrada": 46522.7,
-     "financ": 455242.53,
+     "entrada": 41870.43,
+     "financ": 490407.8,
      "status": "disponivel",
      "obs": "1 vaga",
-     "parcela": 5390.43,
-     "renda": 18000
+     "chaves": 53168.8,
+     "fluxo": {
+      "entrada": 41870.43,
+      "chaves": 53168.8,
+      "anualQtd": 1,
+      "anualVal": 26585,
+      "parcQtd": 18,
+      "parcVal": 2921,
+      "financiamento": 490407.8
+     }
     },
     {
      "unidade": "71",
@@ -6114,12 +6138,20 @@
      "tipologia": "2 suítes",
      "area": 72.47,
      "valor": 688067.96,
-     "entrada": 48852.83,
-     "financ": 470620.7,
+     "entrada": 44036.35,
+     "financ": 507013.17,
      "status": "disponivel",
      "obs": "1 vaga",
-     "parcela": 5571.68,
-     "renda": 18600
+     "chaves": 55045.44,
+     "fluxo": {
+      "entrada": 44036.35,
+      "chaves": 55045.44,
+      "anualQtd": 1,
+      "anualVal": 27523,
+      "parcQtd": 18,
+      "parcVal": 3025,
+      "financiamento": 507013.17
+     }
     },
     {
      "unidade": "81",
@@ -6127,12 +6159,20 @@
      "tipologia": "2 suítes",
      "area": 72.47,
      "valor": 695887.27,
-     "entrada": 50103.88,
-     "financ": 475272.4,
+     "entrada": 45232.67,
+     "financ": 512085.62,
      "status": "disponivel",
      "obs": "1 vaga",
-     "parcela": 5626.5,
-     "renda": 18800
+     "chaves": 55670.98,
+     "fluxo": {
+      "entrada": 45232.67,
+      "chaves": 55670.98,
+      "anualQtd": 1,
+      "anualVal": 27836,
+      "parcQtd": 18,
+      "parcVal": 3059,
+      "financiamento": 512085.62
+     }
     },
     {
      "unidade": "91",
@@ -6140,12 +6180,20 @@
      "tipologia": "2 suítes",
      "area": 72.47,
      "valor": 703706.58,
-     "entrada": 50666.87,
-     "financ": 480612.18,
+     "entrada": 46444.63,
+     "financ": 517142.42,
      "status": "disponivel",
      "obs": "1 vaga",
-     "parcela": 5689.44,
-     "renda": 19000
+     "chaves": 56296.53,
+     "fluxo": {
+      "entrada": 46444.63,
+      "chaves": 56296.53,
+      "anualQtd": 1,
+      "anualVal": 28149,
+      "parcQtd": 18,
+      "parcVal": 3093,
+      "financiamento": 517142.42
+     }
     },
     {
      "unidade": "32",
@@ -6153,12 +6201,20 @@
      "tipologia": "3 suítes",
      "area": 90.24,
      "valor": 839475,
-     "entrada": 59602.73,
-     "financ": 569987.53,
+     "entrada": 50368.5,
+     "financ": 613554.75,
      "status": "disponivel",
      "obs": "2 vagas demarcadas",
-     "parcela": 6742.8,
-     "renda": 22500
+     "chaves": 75552.75,
+     "fluxo": {
+      "entrada": 50368.5,
+      "chaves": 75552.75,
+      "anualQtd": 1,
+      "anualVal": 33579,
+      "parcQtd": 18,
+      "parcVal": 3690,
+      "financiamento": 613554.75
+     }
     },
     {
      "unidade": "42",
@@ -6166,12 +6222,20 @@
      "tipologia": "3 suítes",
      "area": 90.24,
      "valor": 852958.58,
-     "entrada": 60560.06,
-     "financ": 579156.25,
+     "entrada": 52883.43,
+     "financ": 621707.88,
      "status": "disponivel",
      "obs": "2 vagas demarcadas",
-     "parcela": 6850.87,
-     "renda": 22900
+     "chaves": 76766.27,
+     "fluxo": {
+      "entrada": 52883.43,
+      "chaves": 76766.27,
+      "anualQtd": 1,
+      "anualVal": 34119,
+      "parcQtd": 18,
+      "parcVal": 3749,
+      "financiamento": 621707.88
+     }
     },
     {
      "unidade": "62",
@@ -6179,12 +6243,20 @@
      "tipologia": "3 suítes",
      "area": 90.24,
      "valor": 872431.86,
-     "entrada": 63687.53,
-     "financ": 590633.47,
+     "entrada": 54963.21,
+     "financ": 635021.79,
      "status": "disponivel",
      "obs": "2 vagas demarcadas",
-     "parcela": 6986.13,
-     "renda": 23300
+     "chaves": 78518.87,
+     "fluxo": {
+      "entrada": 54963.21,
+      "chaves": 78518.87,
+      "anualQtd": 1,
+      "anualVal": 34898,
+      "parcQtd": 18,
+      "parcVal": 3835,
+      "financiamento": 635021.79
+     }
     },
     {
      "unidade": "72",
@@ -6192,12 +6264,20 @@
      "tipologia": "3 suítes",
      "area": 90.24,
      "valor": 882431.8,
-     "entrada": 66182.39,
-     "financ": 595625.55,
+     "entrada": 56475.64,
+     "financ": 641417.3,
      "status": "disponivel",
      "obs": "2 vagas demarcadas",
-     "parcela": 7044.97,
-     "renda": 23500
+     "chaves": 79418.86,
+     "fluxo": {
+      "entrada": 56475.64,
+      "chaves": 79418.86,
+      "anualQtd": 1,
+      "anualVal": 35298,
+      "parcQtd": 18,
+      "parcVal": 3879,
+      "financiamento": 641417.3
+     }
     },
     {
      "unidade": "82",
@@ -6205,12 +6285,20 @@
      "tipologia": "3 suítes",
      "area": 90.24,
      "valor": 891905.13,
-     "entrada": 71352.41,
-     "financ": 597573.26,
+     "entrada": 57973.83,
+     "financ": 647422.83,
      "status": "disponivel",
      "obs": "2 vagas demarcadas",
-     "parcela": 7067.93,
-     "renda": 23600
+     "chaves": 80271.46,
+     "fluxo": {
+      "entrada": 57973.83,
+      "chaves": 80271.46,
+      "anualQtd": 1,
+      "anualVal": 35677,
+      "parcQtd": 18,
+      "parcVal": 3920,
+      "financiamento": 647422.83
+     }
     },
     {
      "unidade": "92",
@@ -6218,12 +6306,20 @@
      "tipologia": "3 suítes",
      "area": 90.24,
      "valor": 901641.78,
-     "entrada": 73032.98,
-     "financ": 603194.04,
+     "entrada": 59508.36,
+     "financ": 653585.66,
      "status": "disponivel",
      "obs": "2 vagas demarcadas",
-     "parcela": 7134.17,
-     "renda": 23800
+     "chaves": 81147.76,
+     "fluxo": {
+      "entrada": 59508.36,
+      "chaves": 81147.76,
+      "anualQtd": 1,
+      "anualVal": 36066,
+      "parcQtd": 18,
+      "parcVal": 3963,
+      "financiamento": 653585.66
+     }
     },
     {
      "unidade": "24",
@@ -6232,11 +6328,19 @@
      "area": 63.67,
      "valor": 544583.06,
      "entrada": 32674.98,
-     "financ": 381191.6,
+     "financ": 394820.6,
      "status": "disponivel",
      "obs": "1 vaga",
-     "parcela": 4517.68,
-     "renda": 15100
+     "chaves": 49012.48,
+     "fluxo": {
+      "entrada": 32674.98,
+      "chaves": 49012.48,
+      "anualQtd": 1,
+      "anualVal": 19061,
+      "parcQtd": 18,
+      "parcVal": 2723,
+      "financiamento": 394820.6
+     }
     },
     {
      "unidade": "34",
@@ -6245,11 +6349,19 @@
      "area": 63.67,
      "valor": 561957.71,
      "entrada": 34279.42,
-     "financ": 392808.1,
+     "financ": 406853.1,
      "status": "disponivel",
      "obs": "1 vaga",
-     "parcela": 4654.59,
-     "renda": 15600
+     "chaves": 50576.19,
+     "fluxo": {
+      "entrada": 34279.42,
+      "chaves": 50576.19,
+      "anualQtd": 1,
+      "anualVal": 19669,
+      "parcQtd": 18,
+      "parcVal": 2810,
+      "financiamento": 406853.1
+     }
     },
     {
      "unidade": "84",
@@ -6258,11 +6370,19 @@
      "area": 63.67,
      "valor": 585801.94,
      "entrada": 36319.72,
-     "financ": 408292.24,
+     "financ": 423516.05,
      "status": "disponivel",
      "obs": "1 vaga",
-     "parcela": 4837.08,
-     "renda": 16200
+     "chaves": 52722.17,
+     "fluxo": {
+      "entrada": 36319.72,
+      "chaves": 52722.17,
+      "anualQtd": 1,
+      "anualVal": 20504,
+      "parcQtd": 18,
+      "parcVal": 2930,
+      "financiamento": 423516.05
+     }
     },
     {
      "unidade": "94",
@@ -6271,24 +6391,19 @@
      "area": 63.67,
      "valor": 587524.52,
      "entrada": 38189.09,
-     "financ": 406559.65,
+     "financ": 423010.22,
      "status": "disponivel",
      "obs": "1 vaga",
-     "parcela": 4816.66,
-     "renda": 16100
-    },
-    {
-     "unidade": "55",
-     "andar": 5,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 63.67,
-     "valor": 532028.52,
-     "entrada": 32453.74,
-     "financ": 371876.21,
-     "status": "reservado",
-     "obs": "1 vaga",
-     "parcela": 4407.89,
-     "renda": 14700
+     "chaves": 52877.21,
+     "fluxo": {
+      "entrada": 38189.09,
+      "chaves": 52877.21,
+      "anualQtd": 1,
+      "anualVal": 20564,
+      "parcQtd": 18,
+      "parcVal": 2938,
+      "financiamento": 423010.22
+     }
     },
     {
      "unidade": "95",
@@ -6296,12 +6411,20 @@
      "tipologia": "2 dorms (1 suíte)",
      "area": 63.67,
      "valor": 545618.54,
-     "entrada": 34373.97,
-     "financ": 380277.9,
+     "entrada": 32737.11,
+     "financ": 401514.76,
      "status": "disponivel",
      "obs": "1 vaga",
-     "parcela": 4506.91,
-     "renda": 15100
+     "chaves": 49105.67,
+     "fluxo": {
+      "entrada": 32737.11,
+      "chaves": 49105.67,
+      "anualQtd": 1,
+      "anualVal": 19097,
+      "parcQtd": 18,
+      "parcVal": 2398,
+      "financiamento": 401514.76
+     }
     },
     {
      "unidade": "105",
@@ -6309,12 +6432,20 @@
      "tipologia": "2 dorms (1 suíte)",
      "area": 63.67,
      "valor": 550077.56,
-     "entrada": 34654.89,
-     "financ": 382841.62,
+     "entrada": 33004.65,
+     "financ": 404788.93,
      "status": "disponivel",
      "obs": "1 vaga",
-     "parcela": 4537.12,
-     "renda": 15200
+     "chaves": 49506.98,
+     "fluxo": {
+      "entrada": 33004.65,
+      "chaves": 49506.98,
+      "anualQtd": 1,
+      "anualVal": 19253,
+      "parcQtd": 18,
+      "parcVal": 2418,
+      "financiamento": 404788.93
+     }
     },
     {
      "unidade": "36",
@@ -6323,11 +6454,19 @@
      "area": 63.37,
      "valor": 548928.08,
      "entrada": 32935.68,
-     "financ": 384246.87,
+     "financ": 397965.87,
      "status": "disponivel",
      "obs": "1 vaga",
-     "parcela": 4553.69,
-     "renda": 15200
+     "chaves": 49403.53,
+     "fluxo": {
+      "entrada": 32935.68,
+      "chaves": 49403.53,
+      "anualQtd": 1,
+      "anualVal": 19213,
+      "parcQtd": 18,
+      "parcVal": 2745,
+      "financiamento": 397965.87
+     }
     },
     {
      "unidade": "86",
@@ -6336,11 +6475,19 @@
      "area": 63.37,
      "valor": 583115.31,
      "entrada": 36153.15,
-     "financ": 407008.78,
+     "financ": 421583.78,
      "status": "disponivel",
      "obs": "1 vaga",
-     "parcela": 4821.96,
-     "renda": 16100
+     "chaves": 52480.38,
+     "fluxo": {
+      "entrada": 36153.15,
+      "chaves": 52480.38,
+      "anualQtd": 1,
+      "anualVal": 20410,
+      "parcQtd": 18,
+      "parcVal": 2916,
+      "financiamento": 421583.78
+     }
     },
     {
      "unidade": "96",
@@ -6349,11 +6496,19 @@
      "area": 63.37,
      "valor": 589952.75,
      "entrada": 37756.98,
-     "financ": 408824.12,
+     "financ": 425351.03,
      "status": "disponivel",
      "obs": "1 vaga",
-     "parcela": 4843.35,
-     "renda": 16200
+     "chaves": 53095.75,
+     "fluxo": {
+      "entrada": 37756.98,
+      "chaves": 53095.75,
+      "anualQtd": 1,
+      "anualVal": 20649,
+      "parcQtd": 18,
+      "parcVal": 2950,
+      "financiamento": 425351.03
+     }
     },
     {
      "unidade": "106",
@@ -6362,11 +6517,19 @@
      "area": 63.37,
      "valor": 596790.19,
      "entrada": 38194.57,
-     "financ": 414168.92,
+     "financ": 430284.5,
      "status": "disponivel",
      "obs": "1 vaga",
-     "parcela": 4906.34,
-     "renda": 16400
+     "chaves": 53711.12,
+     "fluxo": {
+      "entrada": 38194.57,
+      "chaves": 53711.12,
+      "anualQtd": 1,
+      "anualVal": 20888,
+      "parcQtd": 18,
+      "parcVal": 2984,
+      "financiamento": 430284.5
+     }
     },
     {
      "unidade": "28",
@@ -6375,11 +6538,19 @@
      "area": 62.8,
      "valor": 537355.05,
      "entrada": 32241.3,
-     "financ": 375598.79,
+     "financ": 389577.79,
      "status": "disponivel",
      "obs": "1 vaga",
-     "parcela": 4451.76,
-     "renda": 14900
+     "chaves": 48361.95,
+     "fluxo": {
+      "entrada": 32241.3,
+      "chaves": 48361.95,
+      "anualQtd": 1,
+      "anualVal": 18808,
+      "parcQtd": 18,
+      "parcVal": 2687,
+      "financiamento": 389577.79
+     }
     },
     {
      "unidade": "88",
@@ -6388,24 +6559,19 @@
      "area": 62.8,
      "valor": 578010.69,
      "entrada": 35836.66,
-     "financ": 403438.07,
+     "financ": 417884.07,
      "status": "disponivel",
      "obs": "1 vaga",
-     "parcela": 4779.87,
-     "renda": 16000
-    },
-    {
-     "unidade": "98",
-     "andar": 9,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 62.8,
-     "valor": 584786.64,
-     "entrada": 38011.13,
-     "financ": 406419.71,
-     "status": "disponivel",
-     "obs": "1 vaga",
-     "parcela": 4815.01,
-     "renda": 16100
+     "chaves": 52020.96,
+     "fluxo": {
+      "entrada": 35836.66,
+      "chaves": 52020.96,
+      "anualQtd": 1,
+      "anualVal": 20231,
+      "parcQtd": 18,
+      "parcVal": 2891,
+      "financiamento": 417884.07
+     }
     },
     {
      "unidade": "108",
@@ -6414,11 +6580,19 @@
      "area": 62.8,
      "valor": 591562.58,
      "entrada": 40226.26,
-     "financ": 407170.69,
+     "financ": 424146.69,
      "status": "disponivel",
      "obs": "1 vaga",
-     "parcela": 4823.86,
-     "renda": 16100
+     "chaves": 53240.63,
+     "fluxo": {
+      "entrada": 40226.26,
+      "chaves": 53240.63,
+      "anualQtd": 1,
+      "anualVal": 20705,
+      "parcQtd": 18,
+      "parcVal": 2958,
+      "financiamento": 424146.69
+     }
     },
     {
      "unidade": "99",
@@ -6426,20 +6600,28 @@
      "tipologia": "2 dorms (1 suíte)",
      "area": 63.81,
      "valor": 545746.21,
-     "entrada": 33836.27,
-     "financ": 381471.53,
+     "entrada": 32744.77,
+     "financ": 401600.28,
      "status": "disponivel",
      "obs": "1 vaga",
-     "parcela": 4520.98,
-     "renda": 15100
+     "chaves": 49117.16,
+     "fluxo": {
+      "entrada": 32744.77,
+      "chaves": 49117.16,
+      "anualQtd": 1,
+      "anualVal": 19102,
+      "parcQtd": 18,
+      "parcVal": 2399,
+      "financiamento": 401600.28
+     }
     }
    ],
    "fonte": "Tabela de vendas – Residencial Valparaíso",
-   "atualizadoEm": "set/2026",
+   "atualizadoEm": "dez/2026 (arquivo de 01/12/2026)",
    "entrega": "Jun/2028",
    "endereco": "Endereço completo não consta na tabela · Guilhermina, Praia Grande/SP",
    "contato": "WhatsApp (13) 99162-7186",
-   "notaValor": "Entrada + 21 mensais + 2 intermediárias + chaves + financiamento bancário (corrigido INCC-DI)",
+   "notaValor": "Entrada + 18 mensais + 1 intermediária + chaves (nota de 8% a 9%) + financiamento bancário (saldo corrigido pelo INCC-DI)",
    "modalidade": "bancario",
    "mapa": "https://www.google.com/maps/search/?api=1&query=Valpara%C3%ADso%2C%20Guilhermina%2C%20Praia%20Grande%2C%20SP"
   },
@@ -8423,7 +8605,7 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "Outubro 2026 (REF: 02/10/2026)",
+   "atualizadoEm": "Novembro 2026 (REF: 02/11/2026)",
    "modalidade": "bancario",
    "entrega": "Entregue",
    "contato": "WhatsApp (13) 99775-7001",
@@ -13382,16 +13564,6 @@
   "paolo-veronese": {
    "itens": [
     {
-     "unidade": "109",
-     "andar": 1,
-     "final": 9,
-     "tipologia": "1 dorm",
-     "area": 38.74,
-     "valor": 385000,
-     "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
-    },
-    {
      "unidade": "110",
      "andar": 1,
      "final": 10,
@@ -13428,7 +13600,7 @@
      "tipologia": "1 dorm",
      "area": 38.54,
      "valor": 384100,
-     "status": "reservado",
+     "status": "disponivel",
      "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
     },
     {
@@ -13472,36 +13644,6 @@
      "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
     },
     {
-     "unidade": "1409",
-     "andar": 14,
-     "final": 9,
-     "tipologia": "1 dorm",
-     "area": 38.74,
-     "valor": 427500,
-     "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
-    },
-    {
-     "unidade": "1410",
-     "andar": 14,
-     "final": 10,
-     "tipologia": "1 dorm",
-     "area": 38.74,
-     "valor": 427500,
-     "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
-    },
-    {
-     "unidade": "1507",
-     "andar": 15,
-     "final": 7,
-     "tipologia": "2 dorms",
-     "area": 58.14,
-     "valor": 601500,
-     "status": "reservado",
-     "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
-    },
-    {
      "unidade": "1509",
      "andar": 15,
      "final": 9,
@@ -13522,29 +13664,9 @@
      "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
     },
     {
-     "unidade": "1603",
-     "andar": 16,
-     "final": 3,
-     "tipologia": "1 dorm",
-     "area": 38.54,
-     "valor": 422100,
-     "status": "reservado",
-     "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
-    },
-    {
      "unidade": "1604",
      "andar": 16,
      "final": 4,
-     "tipologia": "1 dorm",
-     "area": 37,
-     "valor": 399400,
-     "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
-    },
-    {
-     "unidade": "1605",
-     "andar": 16,
-     "final": 5,
      "tipologia": "1 dorm",
      "area": 37,
      "valor": 399400,
@@ -13633,7 +13755,7 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "13/11/2026",
+   "atualizadoEm": "30/11/2026",
    "modalidade": "direto",
    "entrega": "Abr/2028",
    "endereco": "Rua Doutor Júlio de Mesquita Filho, 176, Quadra C - Lote 10 - Aviação - Praia Grande/SP",
@@ -14225,21 +14347,6 @@
      "renda": 21600
     },
     {
-     "unidade": "112",
-     "andar": 11,
-     "final": 2,
-     "tipologia": "2 dormitórios (1 suíte)",
-     "area": 67.85,
-     "valor": 669025,
-     "entrada": 121825,
-     "financ": 547200,
-     "laudo": 608000,
-     "status": "disponivel",
-     "obs": "1",
-     "parcela": 6474.3,
-     "renda": 21600
-    },
-    {
      "unidade": "34",
      "andar": 3,
      "final": 4,
@@ -14271,7 +14378,7 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "Julho/2026",
+   "atualizadoEm": "Setembro/2026 (arquivo de 01/12/2026)",
    "modalidade": "bancario",
    "entrega": "Obra em fase final (jul/2026)",
    "endereco": "Rua Argentina, 220 - Guilhermina, Praia Grande/SP",
@@ -15570,15 +15677,6 @@
      }
     },
     {
-     "unidade": "22",
-     "andar": 2,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 70.92,
-     "valor": 602820,
-     "status": "disponivel",
-     "obs": "Final 2 (frente lado praia). Condomínio R$ 698,51; IPTU R$ 431,12. Só valor total (sem fluxo)."
-    },
-    {
      "unidade": "32",
      "andar": 3,
      "tipologia": "2 dorms (1 suíte)",
@@ -15598,7 +15696,7 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "06/10/2026",
+   "atualizadoEm": "18/11/2026",
    "modalidade": "direto",
    "entrega": "Entregue",
    "endereco": "Rua São Benedito, 207, Vila Caiçara, Praia Grande/SP, CEP 11706-250",
@@ -17626,74 +17724,10 @@
      "valor": 600000,
      "status": "disponivel",
      "obs": "1 privativa livre · revenda"
-    },
-    {
-     "unidade": "164",
-     "andar": 16,
-     "final": 4,
-     "tipologia": "1 suíte + 1 dormitório",
-     "area": 154.21,
-     "valor": 1300000,
-     "status": "disponivel",
-     "obs": "3 privativas · 6 meses de condomínio pagos pela GMV; cond. R$ 1.651,75 | IPTU R$ 974,25"
-    },
-    {
-     "unidade": "134",
-     "andar": 13,
-     "tipologia": "2 dorms (1 suíte + 1 dorm)",
-     "area": 71.58,
-     "valor": 645000,
-     "status": "disponivel",
-     "obs": "Final 4. Correção 0,7% a.m. só sobre o saldo."
-    },
-    {
-     "unidade": "125",
-     "andar": 12,
-     "tipologia": "1 suíte",
-     "area": 47.62,
-     "valor": 480000,
-     "status": "disponivel",
-     "obs": "Final 5."
-    },
-    {
-     "unidade": "83",
-     "andar": 8,
-     "tipologia": "2 dorms (1 suíte + 1 dorm)",
-     "area": 69.28,
-     "valor": 610000,
-     "status": "disponivel",
-     "obs": "Só na tabela de junho/2026 (ausente da de out/2026). Final 3."
-    },
-    {
-     "unidade": "153",
-     "andar": 15,
-     "tipologia": "2 dorms (1 suíte + 1 dorm)",
-     "area": 69.28,
-     "valor": 640000,
-     "status": "disponivel",
-     "obs": "Só na tabela de junho/2026 (ausente da de out/2026). Final 3."
-    },
-    {
-     "unidade": "63",
-     "andar": 6,
-     "tipologia": "2 dorms (1 suíte + 1 dorm)",
-     "area": 69.28,
-     "valor": null,
-     "status": "reservado",
-     "obs": "Tabela de junho/2026: \"COM PROPOSTA\", sem valor. Final 3."
-    },
-    {
-     "unidade": "142",
-     "andar": 14,
-     "tipologia": "2 dorms (1 suíte + 1 dorm)",
-     "area": 70.96,
-     "valor": null,
-     "status": "reservado",
-     "obs": "Tabela de junho/2026: \"COM PROPOSTA\", sem valor. Final 2."
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "outubro/2026",
+   "atualizadoEm": "novembro/2026",
    "modalidade": "ambos",
    "entrega": "Entregue",
    "endereco": "Rua Fumio Myazi, 1.202 - Guilhermina - Praia Grande",
@@ -19877,18 +19911,6 @@
      "obs": "1 vaga privativa · área exclusiva 32,15 m²; saldo final (parcelas de conclusão)"
     },
     {
-     "unidade": "71",
-     "andar": 7,
-     "final": 1,
-     "tipologia": "2 suítes",
-     "area": 85.09,
-     "valor": 930000,
-     "entrada": 65100,
-     "financ": 864900,
-     "status": "disponivel",
-     "obs": "1 vaga coletiva · saldo final (parcelas de conclusão)"
-    },
-    {
      "unidade": "12",
      "andar": 1,
      "final": 2,
@@ -19902,7 +19924,7 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor, pasta 2026)",
-   "atualizadoEm": "atualizada 06/10/2026",
+   "atualizadoEm": "27/11/2026",
    "modalidade": "direto",
    "entrega": "Nov/2026",
    "endereco": "Rua Ipanema, 187 - Guilhermina - Praia Grande/SP",
@@ -20280,7 +20302,7 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor, pasta 2026)",
-   "atualizadoEm": "13/11/2026",
+   "atualizadoEm": "30/11/2026",
    "modalidade": "bancario",
    "entrega": "Fev/2027",
    "endereco": "Rua Doutor João Sampaio, 569 - Jardim Guilhermina - Praia Grande/SP",
