@@ -3458,17 +3458,6 @@
      "status": "disponivel"
     },
     {
-     "unidade": "21",
-     "andar": 2,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 62.09,
-     "valor": 440393.61,
-     "entrada": 34924.15,
-     "financ": 405469.46,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
-    },
-    {
      "unidade": "31",
      "andar": 3,
      "tipologia": "2 dorms (1 suíte)",
@@ -3491,17 +3480,6 @@
      "status": "disponivel",
      "parcela": 4810.87,
      "renda": 16100
-    },
-    {
-     "unidade": "51",
-     "andar": 5,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 62.09,
-     "valor": 450618.1,
-     "entrada": 44016.8,
-     "financ": 406601.3,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
     },
     {
      "unidade": "61",
@@ -3529,17 +3507,6 @@
      "renda": 16200
     },
     {
-     "unidade": "81",
-     "andar": 8,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 62.09,
-     "valor": 460951.04,
-     "entrada": 52281.9,
-     "financ": 408669.14,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
-    },
-    {
      "unidade": "91",
      "andar": 9,
      "tipologia": "2 dorms (1 suíte)",
@@ -3550,17 +3517,6 @@
      "status": "disponivel",
      "parcela": 4842.29,
      "renda": 16200
-    },
-    {
-     "unidade": "101",
-     "andar": 10,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 62.09,
-     "valor": 467899.92,
-     "entrada": 59100.22,
-     "financ": 408799.7,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
     },
     {
      "unidade": "12",
@@ -3575,107 +3531,6 @@
      "renda": 15600
     },
     {
-     "unidade": "22",
-     "andar": 2,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 62.03,
-     "valor": 453766.74,
-     "entrada": 58105.85,
-     "financ": 395660.89,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)",
-     "parcela": 4688.21,
-     "renda": 15700
-    },
-    {
-     "unidade": "32",
-     "andar": 3,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 62.03,
-     "valor": 457200.09,
-     "entrada": 59641.92,
-     "financ": 397558.17,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
-    },
-    {
-     "unidade": "42",
-     "andar": 4,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 62.03,
-     "valor": 460645.49,
-     "entrada": 62106.04,
-     "financ": 398539.45,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
-    },
-    {
-     "unidade": "52",
-     "andar": 5,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 62.03,
-     "valor": 464102.94,
-     "entrada": 65498.21,
-     "financ": 398604.73,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
-    },
-    {
-     "unidade": "62",
-     "andar": 6,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 62.03,
-     "valor": 467572.43,
-     "entrada": 68902.42,
-     "financ": 398670.01,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
-    },
-    {
-     "unidade": "72",
-     "andar": 7,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 62.03,
-     "valor": 471053.98,
-     "entrada": 72318.69,
-     "financ": 398735.29,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
-    },
-    {
-     "unidade": "82",
-     "andar": 8,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 62.03,
-     "valor": 474547.58,
-     "entrada": 75747.01,
-     "financ": 398800.57,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
-    },
-    {
-     "unidade": "92",
-     "andar": 9,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 62.03,
-     "valor": 478053.22,
-     "entrada": 79187.37,
-     "financ": 398865.85,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
-    },
-    {
-     "unidade": "102",
-     "andar": 10,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 62.03,
-     "valor": 481570.92,
-     "entrada": 82639.79,
-     "financ": 398931.13,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
-    },
-    {
      "unidade": "13",
      "andar": 1,
      "tipologia": "2 dorms",
@@ -3687,105 +3542,6 @@
      "obs": "",
      "parcela": 4178.76,
      "renda": 14000
-    },
-    {
-     "unidade": "23",
-     "andar": 2,
-     "tipologia": "2 dorms",
-     "area": 56.3,
-     "valor": 384672.24,
-     "entrada": 32171.24,
-     "financ": 352501.0,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
-    },
-    {
-     "unidade": "33",
-     "andar": 3,
-     "tipologia": "2 dorms",
-     "area": 56.3,
-     "valor": 387913.21,
-     "entrada": 35346.93,
-     "financ": 352566.28,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
-    },
-    {
-     "unidade": "43",
-     "andar": 4,
-     "tipologia": "2 dorms",
-     "area": 56.3,
-     "valor": 391166.24,
-     "entrada": 38534.68,
-     "financ": 352631.56,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
-    },
-    {
-     "unidade": "53",
-     "andar": 5,
-     "tipologia": "2 dorms",
-     "area": 56.3,
-     "valor": 394431.31,
-     "entrada": 41734.47,
-     "financ": 352696.84,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
-    },
-    {
-     "unidade": "63",
-     "andar": 6,
-     "tipologia": "2 dorms",
-     "area": 56.3,
-     "valor": 397708.43,
-     "entrada": 44946.31,
-     "financ": 352762.12,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
-    },
-    {
-     "unidade": "73",
-     "andar": 7,
-     "tipologia": "2 dorms",
-     "area": 56.3,
-     "valor": 400997.6,
-     "entrada": 48170.2,
-     "financ": 352827.4,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
-    },
-    {
-     "unidade": "83",
-     "andar": 8,
-     "tipologia": "2 dorms",
-     "area": 56.3,
-     "valor": 404298.83,
-     "entrada": 51406.15,
-     "financ": 352892.68,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
-    },
-    {
-     "unidade": "93",
-     "andar": 9,
-     "tipologia": "2 dorms",
-     "area": 56.3,
-     "valor": 407612.1,
-     "entrada": 54654.14,
-     "financ": 352957.96,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
-    },
-    {
-     "unidade": "103",
-     "andar": 10,
-     "tipologia": "2 dorms",
-     "area": 56.3,
-     "valor": 410937.42,
-     "entrada": 57914.18,
-     "financ": 353023.24,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
     },
     {
      "unidade": "14",
@@ -3824,32 +3580,6 @@
      "renda": 14000
     },
     {
-     "unidade": "44",
-     "andar": 4,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 56.71,
-     "valor": 395648.76,
-     "entrada": 43748.76,
-     "financ": 351900,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)",
-     "parcela": 4172.45,
-     "renda": 14000
-    },
-    {
-     "unidade": "54",
-     "andar": 5,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 56.71,
-     "valor": 398926.25,
-     "entrada": 47026.25,
-     "financ": 351900,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)",
-     "parcela": 4172.45,
-     "renda": 14000
-    },
-    {
      "unidade": "64",
      "andar": 6,
      "tipologia": "2 dorms (1 suíte)",
@@ -3860,65 +3590,6 @@
      "status": "disponivel",
      "parcela": 4172.45,
      "renda": 14000
-    },
-    {
-     "unidade": "74",
-     "andar": 7,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 56.71,
-     "valor": 405517.36,
-     "entrada": 53617.36,
-     "financ": 351900,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
-    },
-    {
-     "unidade": "84",
-     "andar": 8,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 56.71,
-     "valor": 408831.0,
-     "entrada": 56931.0,
-     "financ": 351900,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
-    },
-    {
-     "unidade": "94",
-     "andar": 9,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 56.71,
-     "valor": 412156.68,
-     "entrada": 60256.68,
-     "financ": 351900,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)",
-     "parcela": 4172.45,
-     "renda": 14000
-    },
-    {
-     "unidade": "104",
-     "andar": 10,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 56.71,
-     "valor": 415494.41,
-     "entrada": 63594.41,
-     "financ": 351900,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
-    },
-    {
-     "unidade": "15",
-     "andar": 1,
-     "tipologia": "2 dorms + lavabo",
-     "area": 59.4,
-     "valor": 385888.62,
-     "entrada": 28117.67,
-     "financ": 357770.95,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)",
-     "parcela": 4241.64,
-     "renda": 14200
     },
     {
      "unidade": "25",
@@ -3943,17 +3614,6 @@
      "renda": 14200
     },
     {
-     "unidade": "45",
-     "andar": 4,
-     "tipologia": "2 dorms + lavabo",
-     "area": 59.4,
-     "valor": 395648.77,
-     "entrada": 36998.77,
-     "financ": 358650,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
-    },
-    {
      "unidade": "55",
      "andar": 5,
      "tipologia": "2 dorms + lavabo",
@@ -3962,61 +3622,6 @@
      "entrada": 40276.26,
      "financ": 358650,
      "status": "disponivel"
-    },
-    {
-     "unidade": "65",
-     "andar": 6,
-     "tipologia": "2 dorms + lavabo",
-     "area": 59.4,
-     "valor": 402215.79,
-     "entrada": 43565.79,
-     "financ": 358650,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
-    },
-    {
-     "unidade": "75",
-     "andar": 7,
-     "tipologia": "2 dorms + lavabo",
-     "area": 59.4,
-     "valor": 405517.37,
-     "entrada": 46867.37,
-     "financ": 358650,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
-    },
-    {
-     "unidade": "85",
-     "andar": 8,
-     "tipologia": "2 dorms + lavabo",
-     "area": 59.4,
-     "valor": 408831.01,
-     "entrada": 50181.01,
-     "financ": 358650,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
-    },
-    {
-     "unidade": "95",
-     "andar": 9,
-     "tipologia": "2 dorms + lavabo",
-     "area": 59.4,
-     "valor": 412156.69,
-     "entrada": 53506.69,
-     "financ": 358650,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
-    },
-    {
-     "unidade": "105",
-     "andar": 10,
-     "tipologia": "2 dorms + lavabo",
-     "area": 59.4,
-     "valor": 415494.42,
-     "entrada": 56844.42,
-     "financ": 358650,
-     "status": "vendido",
-     "obs": "Reservado ou vendido (a tabela não separa)"
     }
    ],
    "fonte": "Tabela SAC Caixa – Residencial Romero",
@@ -5279,17 +4884,6 @@
      "renda": 20200
     },
     {
-     "unidade": "141",
-     "andar": 14,
-     "tipologia": "2 suítes",
-     "area": 83.6,
-     "entrada": null,
-     "valor": null,
-     "financ": null,
-     "status": "vendido",
-     "obs": ""
-    },
-    {
      "unidade": "145",
      "andar": 14,
      "tipologia": "2 suítes",
@@ -6083,42 +5677,6 @@
       "parcQtd": 6,
       "parcVal": 16885.53
      }
-    },
-    {
-     "unidade": "133",
-     "andar": 13,
-     "tipologia": "2 suítes – lateral",
-     "area": 87.07,
-     "valor": null,
-     "status": "vendido",
-     "obs": ""
-    },
-    {
-     "unidade": "113",
-     "andar": 11,
-     "tipologia": "2 suítes – lateral",
-     "area": 87.07,
-     "valor": null,
-     "status": "vendido",
-     "obs": ""
-    },
-    {
-     "unidade": "144",
-     "andar": 14,
-     "tipologia": "2 suítes – fundos",
-     "area": 90.11,
-     "valor": null,
-     "status": "vendido",
-     "obs": ""
-    },
-    {
-     "unidade": "103",
-     "andar": 10,
-     "tipologia": "2 suítes – lateral",
-     "area": 87.07,
-     "valor": null,
-     "status": "vendido",
-     "obs": ""
     }
    ],
    "fonte": "Tabela Pegrati – Residencial Berilo (V2026_11)",
@@ -6874,33 +6432,6 @@
      "obs": "1 vaga",
      "parcela": 4520.98,
      "renda": 15100
-    },
-    {
-     "unidade": "93",
-     "andar": 9,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 59.04,
-     "valor": null,
-     "status": "vendido",
-     "obs": "Final 100% vendido"
-    },
-    {
-     "unidade": "107",
-     "andar": 10,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 59.08,
-     "valor": null,
-     "status": "vendido",
-     "obs": "Final 100% vendido"
-    },
-    {
-     "unidade": "510",
-     "andar": 51,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 63.81,
-     "valor": null,
-     "status": "vendido",
-     "obs": "Final 100% vendido"
     }
    ],
    "fonte": "Tabela de vendas – Residencial Valparaíso",
@@ -18963,25 +18494,6 @@
      }
     },
     {
-     "unidade": "82",
-     "andar": 8,
-     "final": 2,
-     "tipologia": "2 dorms",
-     "area": 100.822,
-     "valor": 945761.65,
-     "entrada": 283728.5,
-     "status": "vendido",
-     "obs": "1 demarcada (nº 40 T) · área útil apto+terraço+trasteiro 100.822 m²; garagem 10.350 m²; área total real global 164.192 m²",
-     "fluxo": {
-      "entrada": 283728.5,
-      "chaves": null,
-      "anualQtd": 6,
-      "anualVal": 10000,
-      "parcQtd": 70,
-      "parcVal": 8600.47
-     }
-    },
-    {
      "unidade": "144",
      "andar": 14,
      "final": 4,
@@ -20115,19 +19627,6 @@
      "financ": 414000
     },
     {
-     "unidade": "73",
-     "andar": 7,
-     "final": 3,
-     "tipologia": "1 dorm (suíte)",
-     "area": 51.94,
-     "valor": 378000,
-     "entrada": 60000,
-     "status": "vendido",
-     "obs": "Vendido (marcado em azul na tabela de 23/11/2026); Entrada R$ 60.000 + chaves R$ 60.000 + financiamento bancário; área total 92.78 m²",
-     "chaves": 60000,
-     "financ": 258000
-    },
-    {
      "unidade": "74",
      "andar": 7,
      "final": 4,
@@ -20243,19 +19742,6 @@
      "obs": "Entrada R$ 80.000 + chaves R$ 80.000 + financiamento bancário; área total 134.52 m²",
      "chaves": 80000,
      "financ": 422000
-    },
-    {
-     "unidade": "93",
-     "andar": 9,
-     "final": 3,
-     "tipologia": "1 dorm (suíte)",
-     "area": 51.94,
-     "valor": 378000,
-     "entrada": 60000,
-     "status": "vendido",
-     "obs": "Vendido (marcado em azul na tabela de 23/11/2026); Entrada R$ 60.000 + chaves R$ 60.000 + financiamento bancário; área total 92.78 m²",
-     "chaves": 60000,
-     "financ": 258000
     },
     {
      "unidade": "94",

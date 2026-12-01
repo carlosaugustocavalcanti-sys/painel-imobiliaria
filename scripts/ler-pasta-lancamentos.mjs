@@ -59,8 +59,9 @@ function harmony() {
       area: decimal(area),
       vagas: `${vagas} privativas`,
     });
-    if (/VENDIDA/.test(bloco)) unidades.push({ ...base, status: 'vendido' });
-    else if (/RESERVADA/.test(bloco)) unidades.push({ ...base, status: 'reservado' });
+    // vendida sai do painel (acordo de 01/12/2026: o que não está à venda não entra)
+    if (/VENDIDA/.test(bloco)) continue;
+    if (/RESERVADA/.test(bloco)) unidades.push({ ...base, status: 'reservado' });
     else {
       const v = (bloco.match(MONEY) ?? []).map(dinheiro);
       if (v.length !== 6) falhar(`Harmony ${unidade}: esperava 6 valores, achei ${v.length}`);

@@ -196,9 +196,6 @@ const predios = [
   ]),
 
   /* ---------- Eduardo Stefano ---------- */
-  predio('res-laus-ramos-frente-mar', 'Res. Laus Ramos', 'Flórida', CB('19.684'), ['stefano'], [
-    un('stefano', { unidade: '11', dorm: 2, area: 64, vagas: '1', valor: 365000, iptu: 272, cond: 643, acesso: 'escada', status: 'vendido', vista: 'Frente mar · Av. Pres. Castelo Branco', det: 'varanda, semi mobiliado, sem elevador', obs: 'Vendido (tabela de 31/10/2026). Aceita financiamento bancário. Enviar foto do CRECI para autorizar visita. Comissão 5%.' }),
-  ]),
   predio('res-solarium-frente-mar', 'Res. Solarium', 'Flórida', CB('18.358'), ['stefano'], [
     un('stefano', { unidade: '127', dorm: 2, suites: 1, area: 72, vagas: '1', valor: 565000, iptu: 412.75, cond: 511.52, vista: 'Vista mar · Av. Pres. Castelo Branco', det: 'mobiliado, cozinha planejada, varanda gourmet, vaga coletiva', obs: 'Aceita financiamento bancário. Visitas aos sábados só até as 14h. Comissão 5%.' }),
   ]),

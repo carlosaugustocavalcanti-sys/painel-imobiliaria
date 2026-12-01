@@ -143,16 +143,6 @@
    ]
   },
   {
-   "id": "carlos-eduardo-tupi",
-   "nome": "Ed. Carlos Eduardo",
-   "bairro": "Tupi",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Leon Gurgel"
-   ]
-  },
-  {
    "id": "casa-grande-iii-caicara",
    "nome": "Ed. Casa Grande III",
    "bairro": "Caiçara",
@@ -166,16 +156,6 @@
    "id": "chopin-boqueirao",
    "nome": "Ed. Chopin",
    "bairro": "Boqueirão",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Nova Casarão"
-   ]
-  },
-  {
-   "id": "cleopatra-aviacao",
-   "nome": "Ed. Cleópatra",
-   "bairro": "Aviação",
    "cat": "pronto",
    "entrega": "Entregue",
    "fontes": [
@@ -283,16 +263,6 @@
    ]
   },
   {
-   "id": "gian-de-lucca-guilhermina",
-   "nome": "Ed. Gian de Lucca",
-   "bairro": "Guilhermina",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Nova Casarão"
-   ]
-  },
-  {
    "id": "guarama-guilhermina",
    "nome": "Ed. Guaramá",
    "bairro": "Guilhermina",
@@ -370,16 +340,6 @@
    "entrega": "Entregue",
    "fontes": [
     "LEC"
-   ]
-  },
-  {
-   "id": "laguna-tupi",
-   "nome": "Ed. Laguna",
-   "bairro": "Tupi",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Leon Gurgel"
    ]
   },
   {
@@ -483,16 +443,6 @@
    ]
   },
   {
-   "id": "miami-beach-boqueirao",
-   "nome": "Ed. Miami Beach",
-   "bairro": "Boqueirão",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Nova Casarão"
-   ]
-  },
-  {
    "id": "mourelos-ii-tupi",
    "nome": "Ed. Mourelos II",
    "bairro": "Tupi",
@@ -533,16 +483,6 @@
    ]
   },
   {
-   "id": "netuno-vila-assuncao",
-   "nome": "Ed. Netuno",
-   "bairro": "Vila Assunção",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Nova Casarão"
-   ]
-  },
-  {
    "id": "nossolar-vi-canto-do-forte",
    "nome": "Ed. Nossolar VI",
    "bairro": "Canto do Forte",
@@ -563,16 +503,6 @@
    ]
   },
   {
-   "id": "patrick-vanderlei-guilhermina",
-   "nome": "Ed. Patrick Vanderlei",
-   "bairro": "Guilhermina",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Nova Casarão"
-   ]
-  },
-  {
    "id": "paysage-tupi",
    "nome": "Ed. Paysage",
    "bairro": "Tupi",
@@ -580,16 +510,6 @@
    "entrega": "Entregue",
    "fontes": [
     "Nova Casarão"
-   ]
-  },
-  {
-   "id": "petra-ii-boqueirao",
-   "nome": "Ed. Petra II",
-   "bairro": "Boqueirão",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Leon Gurgel"
    ]
   },
   {
@@ -634,16 +554,6 @@
    ]
   },
   {
-   "id": "praia-das-asturias-guilhermina",
-   "nome": "Ed. Praia das Astúrias",
-   "bairro": "Guilhermina",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Leon Gurgel"
-   ]
-  },
-  {
    "id": "praia-de-copacabana-boqueirao",
    "nome": "Ed. Praia de Copacabana",
    "bairro": "Boqueirão",
@@ -674,16 +584,6 @@
    ]
   },
   {
-   "id": "raquel-aviacao",
-   "nome": "Ed. Raquel",
-   "bairro": "Aviação",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Leon Gurgel"
-   ]
-  },
-  {
    "id": "roma-aviacao",
    "nome": "Ed. Roma",
    "bairro": "Aviação",
@@ -697,16 +597,6 @@
    "id": "saint-regis-guilhermina",
    "nome": "Ed. Saint Regis",
    "bairro": "Guilhermina",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Nova Casarão"
-   ]
-  },
-  {
-   "id": "santarem-boqueirao",
-   "nome": "Ed. Santarém",
-   "bairro": "Boqueirão",
    "cat": "pronto",
    "entrega": "Entregue",
    "fontes": [
@@ -754,16 +644,6 @@
    ]
   },
   {
-   "id": "santo-expedito-x-aviacao",
-   "nome": "Ed. Santo Expedito X",
-   "bairro": "Aviação",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Nova Casarão"
-   ]
-  },
-  {
    "id": "siroco-ocian",
    "nome": "Ed. Siroco",
    "bairro": "Ocian",
@@ -786,16 +666,6 @@
   {
    "id": "sao-bento-tupi",
    "nome": "Ed. São Bento",
-   "bairro": "Tupi",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Nova Casarão"
-   ]
-  },
-  {
-   "id": "sao-mateus-tupi",
-   "nome": "Ed. São Mateus",
    "bairro": "Tupi",
    "cat": "pronto",
    "entrega": "Entregue",
@@ -842,16 +712,6 @@
    "entrega": "Entregue",
    "fontes": [
     "LEC",
-    "Leon Gurgel"
-   ]
-  },
-  {
-   "id": "triunfo-ocian",
-   "nome": "Ed. Triunfo",
-   "bairro": "Ocian",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
     "Leon Gurgel"
    ]
   },
@@ -996,16 +856,6 @@
    ]
   },
   {
-   "id": "gisele-aviacao",
-   "nome": "Res. Gisele",
-   "bairro": "Aviação",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "D&S Investimentos"
-   ]
-  },
-  {
    "id": "ilha-de-salina-boqueirao",
    "nome": "Res. Ilha de Salina",
    "bairro": "Boqueirão",
@@ -1113,16 +963,6 @@
    "bairro": "Caiçara",
    "cat": "obra",
    "entrega": "A confirmar",
-   "fontes": [
-    "D&S Investimentos"
-   ]
-  },
-  {
-   "id": "praia-da-gloria-canto-do-forte",
-   "nome": "Res. Praia da Glória",
-   "bairro": "Canto do Forte",
-   "cat": "pronto",
-   "entrega": "Entregue",
    "fontes": [
     "D&S Investimentos"
    ]
@@ -1757,31 +1597,6 @@
    "fonte": "Leon Gurgel (Comissão 5%)",
    "atualizadoEm": "27/11/2026"
   },
-  "triunfo-ocian": {
-   "itens": [
-    {
-     "unidade": "23",
-     "tipologia": "1 dorm",
-     "det": "amplo",
-     "area": 47.6,
-     "valor": 310000,
-     "vfin": 320000,
-     "cond": 598.5,
-     "iptu": 295.52,
-     "vg": "1",
-     "fonte": "Leon Gurgel",
-     "status": "vendido",
-     "obs": "Não consta na tabela de 27/11/2026 (antes disponível): reservada ou vendida; confirmar. À vista R$ 310 mil; banco, permuta ou carro R$ 320 mil. 100 m da praia, sacada, permite Airbnb. Elevadores, piscina, salões de jogos e festas, churrasqueira, portaria 24h. Chaves: fechadura eletrônica (enviar CRECI para liberação na portaria).",
-     "conf": false,
-     "acesso": "elevador"
-    }
-   ],
-   "endereco": "Rua Libero Badaró, 107 · Ocian",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Libero+Badar%C3%B3%2C+107%2C+Ocian+Praia+Grande%2C+SP",
-   "contato": "Leon Gurgel (13) 99789-7529",
-   "fonte": "Leon Gurgel (Comissão 5%)",
-   "atualizadoEm": "27/11/2026"
-  },
   "casa-grande-iii-caicara": {
    "itens": [
     {
@@ -1804,31 +1619,6 @@
    ],
    "endereco": "Av. Juscelino Kubitschek com Rua São José · Caiçara",
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Juscelino+Kubitschek+com+Rua+S%C3%A3o+Jos%C3%A9%2C+Cai%C3%A7ara+Praia+Grande%2C+SP",
-   "contato": "Leon Gurgel (13) 99789-7529",
-   "fonte": "Leon Gurgel (Comissão 5%)",
-   "atualizadoEm": "27/11/2026"
-  },
-  "praia-das-asturias-guilhermina": {
-   "itens": [
-    {
-     "unidade": "14",
-     "tipologia": "1 dorm",
-     "det": "terraço garden",
-     "area": 69.02,
-     "valor": 345000,
-     "vfin": 355000,
-     "cond": 537.85,
-     "iptu": 307.39,
-     "vg": "1",
-     "fonte": "Leon Gurgel",
-     "status": "vendido",
-     "obs": "Não consta na tabela de 27/11/2026 (antes disponível): reservada ou vendida; confirmar. À vista R$ 345 mil; banco, permuta ou carro R$ 355 mil. Sala 2 ambientes com ampla sacada (terraço privativo gourmet). Elevador, salão de festas e churrasqueira na cobertura. 350 m da praia. Entregue pintado padrão Gurgel. Chaves na portaria (solicitar liberação antecipada com o zelador Samuel).",
-     "conf": false,
-     "acesso": "elevador"
-    }
-   ],
-   "endereco": "Rua Venezuela, 350 · Guilhermina",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Venezuela%2C+350%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Leon Gurgel (13) 99789-7529",
    "fonte": "Leon Gurgel (Comissão 5%)",
    "atualizadoEm": "27/11/2026"
@@ -1873,56 +1663,6 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Bol%C3%ADvia%2C+51%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas) | Leon Gurgel (13) 99789-7529",
    "fonte": "LEC, Leon Gurgel (Comissão 5%)",
-   "atualizadoEm": "27/11/2026"
-  },
-  "laguna-tupi": {
-   "itens": [
-    {
-     "unidade": "62",
-     "tipologia": "2 dorms",
-     "det": "1 suíte, vista mar",
-     "area": 67.63,
-     "valor": 390000,
-     "vfin": 395000,
-     "cond": 737.14,
-     "iptu": 397.18,
-     "vg": "1",
-     "fonte": "Leon Gurgel",
-     "status": "vendido",
-     "obs": "Não consta na tabela de 27/11/2026 (antes reservado): reservada ou vendida; confirmar. À vista R$ 390 mil; banco, permuta ou carro R$ 395 mil. 100 m da praia. Elevador e piscina. Chaves: Nova Geração (R. Caiapós, 737-A) ou Maiorano Imóveis (Av. Pres. Castelo Branco, 5278).",
-     "conf": false,
-     "acesso": "elevador"
-    }
-   ],
-   "endereco": "Rua Caiapós, 302 · Tupi",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Caiap%C3%B3s%2C+302%2C+Tupi+Praia+Grande%2C+SP",
-   "contato": "Leon Gurgel (13) 99789-7529",
-   "fonte": "Leon Gurgel (Comissão 5%)",
-   "atualizadoEm": "27/11/2026"
-  },
-  "raquel-aviacao": {
-   "itens": [
-    {
-     "unidade": "66",
-     "tipologia": "2 dorms",
-     "det": "1 suíte, sacada gourmet",
-     "area": 63.8,
-     "valor": 400000,
-     "vfin": 420000,
-     "cond": 680,
-     "iptu": 403.03,
-     "vg": "1",
-     "fonte": "Leon Gurgel",
-     "status": "vendido",
-     "obs": "Não consta na tabela de 27/11/2026 (antes disponível): reservada ou vendida; confirmar. À vista R$ 400 mil; banco, permuta ou carro R$ 420 mil. Cozinha com planejados. 350 m da praia. Salão de jogos e festas, piscina, academia, brinquedoteca e minimercado. Condomínio + FR R$ 32,68. Chaves: fechadura eletrônica.",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Rua São Pedro, 362 · Aviação",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+S%C3%A3o+Pedro%2C+362%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
-   "contato": "Leon Gurgel (13) 99789-7529",
-   "fonte": "Leon Gurgel (Comissão 5%)",
    "atualizadoEm": "27/11/2026"
   },
   "marbelle-ii-canto-do-forte": {
@@ -2017,56 +1757,6 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Fumio+Miyazi%2C+1202%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas) | Leon Gurgel (13) 99789-7529",
    "fonte": "LEC, Leon Gurgel (Comissão 5%)",
-   "atualizadoEm": "27/11/2026"
-  },
-  "carlos-eduardo-tupi": {
-   "itens": [
-    {
-     "unidade": "12",
-     "tipologia": "3 dorms",
-     "det": "2 suítes, vista parcial mar",
-     "area": 131.4,
-     "valor": 650000,
-     "vfin": 670000,
-     "cond": 914,
-     "iptu": 604.2,
-     "vg": "2",
-     "fonte": "Leon Gurgel",
-     "status": "vendido",
-     "obs": "Não consta na tabela de 27/11/2026 (antes disponível): reservada ou vendida; confirmar. À vista R$ 650 mil; banco, permuta ou carro R$ 670 mil. Sacada gourmet com churrasqueira a carvão. 100 m da praia. Piscina, sauna, academia, salões de festas e jogos. Condomínio + R$ 130,27 de fundo de reserva. Entregue pintado padrão Gurgel.",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Rua Caiapós, 1066 · Tupi",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Caiap%C3%B3s%2C+1066%2C+Tupi+Praia+Grande%2C+SP",
-   "contato": "Leon Gurgel (13) 99789-7529",
-   "fonte": "Leon Gurgel (Comissão 5%)",
-   "atualizadoEm": "27/11/2026"
-  },
-  "petra-ii-boqueirao": {
-   "itens": [
-    {
-     "unidade": "122",
-     "tipologia": "2 dorms",
-     "det": "2 suítes, vista mar",
-     "area": 91.96,
-     "valor": 770000,
-     "vfin": 790000,
-     "cond": 648.35,
-     "iptu": 574.51,
-     "vg": "2",
-     "fonte": "Leon Gurgel",
-     "status": "vendido",
-     "obs": "Não consta na tabela de 27/11/2026 (antes disponível): reservada ou vendida; confirmar. À vista R$ 770 mil; banco, permuta ou carro R$ 790 mil. Sacada gourmet envolvente fechada em vidro, armários planejados, lavabo. 300 m da praia. Piscina, sauna, academia, salão de festas com churrasqueira, jogos, playground. Condomínio + 17x R$ 110 (lavagem da fachada). Chaves: fechadura eletrônica (enviar CRECI).",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Rua Jaú, 1352 · Boqueirão",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Ja%C3%BA%2C+1352%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
-   "contato": "Leon Gurgel (13) 99789-7529",
-   "fonte": "Leon Gurgel (Comissão 5%)",
    "atualizadoEm": "27/11/2026"
   },
   "senna-eiffel-boqueirao": {
@@ -3221,31 +2911,6 @@
    "fonte": "D&S Investimentos (Comissão paga após 100% do processo concluído)",
    "atualizadoEm": "03/11/2026"
   },
-  "gisele-aviacao": {
-   "itens": [
-    {
-     "unidade": "36 (Bloco B)",
-     "tipologia": "2 dorms",
-     "det": "3º andar",
-     "area": 47,
-     "valor": 285000,
-     "vfin": null,
-     "cond": 300,
-     "iptu": 180,
-     "vg": "rotativa",
-     "fonte": "D&S Investimentos",
-     "status": "vendido",
-     "obs": "Não consta na tabela de 03/11/2026 (antes disponível): reservada ou vendida; confirmar. Imóvel só é reservado mediante proposta assinada e sinal na conta da D&S. Só imóvel próprio. Aceita permuta, veículo e financiamento bancário. Chaves: Agência da Praia (Av. Castelo Branco, 4762) ou Costa do Sol.",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Rua Vasco da Gama, 183 · Aviação",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Vasco+da+Gama%2C+183%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
-   "contato": "Alexandre (13) 98102-3336 · Maurício (13) 97407-0700",
-   "fonte": "D&S Investimentos (Comissão paga após 100% do processo concluído)",
-   "atualizadoEm": "03/11/2026"
-  },
   "mexico-sao-bernardo-do-campo": {
    "itens": [
     {
@@ -3268,31 +2933,6 @@
    ],
    "endereco": "Rua México, 379 · São Bernardo do Campo",
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+M%C3%A9xico%2C+379%2C++S%C3%A3o+Bernardo+do+Campo%2C+SP",
-   "contato": "Alexandre (13) 98102-3336 · Maurício (13) 97407-0700",
-   "fonte": "D&S Investimentos (Comissão paga após 100% do processo concluído)",
-   "atualizadoEm": "03/11/2026"
-  },
-  "praia-da-gloria-canto-do-forte": {
-   "itens": [
-    {
-     "unidade": "22",
-     "tipologia": "2 dorms",
-     "det": "2 suítes",
-     "area": 55,
-     "valor": 450000,
-     "vfin": null,
-     "cond": 720,
-     "iptu": null,
-     "vg": "1",
-     "fonte": "D&S Investimentos",
-     "status": "vendido",
-     "obs": "Não consta na tabela de 03/11/2026 (antes disponível): reservada ou vendida; confirmar. Imóvel só é reservado mediante proposta assinada e sinal na conta da D&S. Aceita permuta e veículo (tabela não cita financiamento). IPTU ainda não disponível. Porta aberta: enviar CRECI para cadastro antes da visita.",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Av. Costa Machado, 659 · Canto do Forte",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Costa+Machado%2C+659%2C+Canto+do+Forte+Praia+Grande%2C+SP",
    "contato": "Alexandre (13) 98102-3336 · Maurício (13) 97407-0700",
    "fonte": "D&S Investimentos (Comissão paga após 100% do processo concluído)",
    "atualizadoEm": "03/11/2026"
@@ -3530,22 +3170,6 @@
      "conf": false,
      "acesso": "",
      "fotos": "https://drive.google.com/drive/folders/1PSXLxucxKJeke9eFejS2nhyHH4p6unP8"
-    },
-    {
-     "unidade": "112 C",
-     "tipologia": "2 dorms",
-     "det": "1 suíte, sacada",
-     "area": 69,
-     "valor": 705000,
-     "vfin": null,
-     "cond": 503,
-     "iptu": 410,
-     "vg": "1",
-     "fonte": "Nova Casarão",
-     "status": "vendido",
-     "obs": "Não consta na tabela de 26/11/2026 (antes disponível): reservada ou vendida; confirmar. REF AP33408. Lazer completo (piscinas, quadras, SPA, cinema e mais). Aceita financiamento. Chaves com Auricélia (13) 98188-0870. Confirmar disponibilidade e valores (tabela Nova Casarão 01/10/2026). ",
-     "conf": false,
-     "acesso": ""
     }
    ],
    "endereco": "Rua Bahia, 650 · Boqueirão",
@@ -3556,22 +3180,6 @@
   },
   "volpi-e-monet-caicara": {
    "itens": [
-    {
-     "unidade": "27",
-     "tipologia": "2 dorms",
-     "det": "1 suíte, lazer completo",
-     "area": 80,
-     "valor": 550000,
-     "vfin": null,
-     "cond": null,
-     "iptu": null,
-     "vg": "2",
-     "fonte": "D&S Investimentos",
-     "status": "vendido",
-     "obs": "Não consta na tabela de 03/11/2026 (antes disponível): reservada ou vendida; confirmar. Condição: 50% de entrada e saldo em até 36x. Aceita permuta e proposta. Só imóvel próprio.",
-     "conf": false,
-     "acesso": ""
-    },
     {
      "unidade": "42",
      "tipologia": "3 dorms",
@@ -3776,51 +3384,10 @@
      "obs": "REF KN0315. Portão eletrônico e interfone. Chaves com Franklin Camacho (13) 99739-0221. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
      "conf": false,
      "acesso": ""
-    },
-    {
-     "unidade": "51",
-     "tipologia": "Kitnet",
-     "det": "mobiliada",
-     "area": 30,
-     "valor": 215000,
-     "vfin": null,
-     "cond": 340,
-     "iptu": 116.5,
-     "vg": "—",
-     "fonte": "Nova Casarão",
-     "status": "vendido",
-     "obs": "Não consta na tabela de 26/11/2026 (antes disponível): reservada ou vendida; confirmar. REF KN1233. Chaves com Franklin Camacho (13) 99739-0221. Confirmar disponibilidade e valores (tabela Nova Casarão 01/10/2026). ",
-     "conf": false,
-     "acesso": ""
     }
    ],
    "endereco": "Rua Guaranis, 205 · Tupi",
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Guaranis%2C+205%2C+Tupi+Praia+Grande%2C+SP",
-   "contato": "Corretor indicado em cada imóvel",
-   "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
-  },
-  "patrick-vanderlei-guilhermina": {
-   "itens": [
-    {
-     "unidade": "71",
-     "tipologia": "1 dorm",
-     "det": "",
-     "area": 48.56,
-     "valor": 325000,
-     "vfin": null,
-     "cond": 657,
-     "iptu": 290,
-     "vg": "—",
-     "fonte": "Nova Casarão",
-     "status": "vendido",
-     "obs": "Não consta na tabela de 26/11/2026 (antes reservado): reservada ou vendida; confirmar. REF AP33704. Tabela marca \"Com Proposta\". Chaves: Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 01/10/2026). ",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Endereço a confirmar com a imobiliária · Guilhermina",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Endere%C3%A7o+a+confirmar+com+a+imobili%C3%A1ria%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
    "atualizadoEm": "26/11/2026"
@@ -3953,22 +3520,6 @@
   "pettra-iii-guilhermina": {
    "itens": [
     {
-     "unidade": "64",
-     "tipologia": "1 dorm",
-     "det": "sacada gourmet",
-     "area": 47,
-     "valor": 334000,
-     "vfin": null,
-     "cond": 650,
-     "iptu": 339.67,
-     "vg": "1",
-     "fonte": "Nova Casarão",
-     "status": "vendido",
-     "obs": "Não consta na tabela de 26/11/2026 (antes disponível): reservada ou vendida; confirmar. REF AP33272. Chaves com Lucimara Ximenes (13) 9974-94626. Confirmar disponibilidade e valores (tabela Nova Casarão 01/10/2026). ",
-     "conf": false,
-     "acesso": "elevador"
-    },
-    {
      "unidade": "22",
      "tipologia": "1 dorm",
      "det": "suíte, varanda gourmet, mobiliado",
@@ -4058,56 +3609,6 @@
    "fonte": "Nova Casarão (Comissão 5%)",
    "atualizadoEm": "26/11/2026"
   },
-  "gian-de-lucca-guilhermina": {
-   "itens": [
-    {
-     "unidade": "33",
-     "tipologia": "1 dorm",
-     "det": "",
-     "area": 60,
-     "valor": 355000,
-     "vfin": null,
-     "cond": null,
-     "iptu": null,
-     "vg": "—",
-     "fonte": "Nova Casarão",
-     "status": "vendido",
-     "obs": "Não consta na tabela de 26/11/2026 (antes reservado): reservada ou vendida; confirmar. REF AP34125. Tabela marca \"Com Proposta\". Aceita financiamento. Confirmar disponibilidade e valores (tabela Nova Casarão 01/10/2026). ",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Endereço a confirmar com a imobiliária · Guilhermina",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Endere%C3%A7o+a+confirmar+com+a+imobili%C3%A1ria%2C+Guilhermina+Praia+Grande%2C+SP",
-   "contato": "Corretor indicado em cada imóvel",
-   "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
-  },
-  "cleopatra-aviacao": {
-   "itens": [
-    {
-     "unidade": "33",
-     "tipologia": "1 dorm",
-     "det": "",
-     "area": 60,
-     "valor": 260000,
-     "vfin": null,
-     "cond": 797,
-     "iptu": 167,
-     "vg": "—",
-     "fonte": "Nova Casarão",
-     "status": "vendido",
-     "obs": "Não consta na tabela de 26/11/2026 (antes disponível): reservada ou vendida; confirmar. REF AP29418. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 01/10/2026). ",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Av. General Marcondes Salgado, 20 · Aviação",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+General+Marcondes+Salgado%2C+20%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
-   "contato": "Corretor indicado em cada imóvel",
-   "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
-  },
   "larissa-ocian": {
    "itens": [
     {
@@ -4129,31 +3630,6 @@
    ],
    "endereco": "Rua Gonçalves Dias, 544 · Ocian",
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Gon%C3%A7alves+Dias%2C+544%2C+Ocian+Praia+Grande%2C+SP",
-   "contato": "Corretor indicado em cada imóvel",
-   "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
-  },
-  "sao-mateus-tupi": {
-   "itens": [
-    {
-     "unidade": "308",
-     "tipologia": "1 dorm",
-     "det": "",
-     "area": 48.87,
-     "valor": 270000,
-     "vfin": null,
-     "cond": 489,
-     "iptu": 209,
-     "vg": "1 coletiva",
-     "fonte": "Nova Casarão",
-     "status": "vendido",
-     "obs": "Não consta na tabela de 26/11/2026 (antes disponível): reservada ou vendida; confirmar. REF AP23675. Chaves com Franklin Camacho (13) 9973-90221. Confirmar disponibilidade e valores (tabela Nova Casarão 01/10/2026). ",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Rua Potiguares, 80 · Tupi",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Potiguares%2C+80%2C+Tupi+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
    "atualizadoEm": "26/11/2026"
@@ -4245,31 +3721,6 @@
    ],
    "endereco": "Av. Rio Branco, 399 · Canto do Forte",
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Rio+Branco%2C+399%2C+Canto+do+Forte+Praia+Grande%2C+SP",
-   "contato": "Corretor indicado em cada imóvel",
-   "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
-  },
-  "santarem-boqueirao": {
-   "itens": [
-    {
-     "unidade": "304 (Bl. B)",
-     "tipologia": "2 dorms",
-     "det": "",
-     "area": 64,
-     "valor": 270000,
-     "vfin": null,
-     "cond": 456,
-     "iptu": 214.94,
-     "vg": "1",
-     "fonte": "Nova Casarão",
-     "status": "vendido",
-     "obs": "Não consta na tabela de 26/11/2026 (antes disponível): reservada ou vendida; confirmar. REF AP32708. Chaves com Auricélia Santana (13) 98188-0870. Confirmar disponibilidade e valores (tabela Nova Casarão 01/10/2026). ",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Rua Bahia, 742 · Boqueirão",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Bahia%2C+742%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
    "atualizadoEm": "26/11/2026"
@@ -4424,31 +3875,6 @@
    "fonte": "Nova Casarão (Comissão 5%)",
    "atualizadoEm": "26/11/2026"
   },
-  "miami-beach-boqueirao": {
-   "itens": [
-    {
-     "unidade": "902 B",
-     "tipologia": "2 dorms",
-     "det": "vista frente mar, mobiliado",
-     "area": 59,
-     "valor": 379000,
-     "vfin": null,
-     "cond": 1226.57,
-     "iptu": 259,
-     "vg": "1",
-     "fonte": "Nova Casarão",
-     "status": "vendido",
-     "obs": "Não consta na tabela de 26/11/2026 (antes disponível): reservada ou vendida; confirmar. REF AP25248. 270 m do mar. Aceita financiamento. Chaves com Darcson Ferreira (11) 93208-3707. Confirmar disponibilidade e valores (tabela Nova Casarão 01/10/2026). ",
-     "conf": false,
-     "acesso": "elevador"
-    }
-   ],
-   "endereco": "Av. Pres. Costa e Silva, 293 · Boqueirão",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Pres.+Costa+e+Silva%2C+293%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
-   "contato": "Corretor indicado em cada imóvel",
-   "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
-  },
   "patrick-samuel-tupi": {
    "itens": [
     {
@@ -4539,22 +3965,6 @@
      "fonte": "Nova Casarão",
      "status": "disponivel",
      "obs": "REF AP32768. Tabela traz também R$ 780.000 como valor de destaque. Aceita permuta; financiamento direto com 60% de entrada + semestrais e mensais. Chaves com Fabiano Evaristo (13) 99650-9923. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
-     "conf": false,
-     "acesso": ""
-    },
-    {
-     "unidade": "163",
-     "tipologia": "2 dorms",
-     "det": "2 suítes, sacada gourmet",
-     "area": 92,
-     "valor": 850000,
-     "vfin": null,
-     "cond": null,
-     "iptu": null,
-     "vg": "2",
-     "fonte": "Nova Casarão",
-     "status": "vendido",
-     "obs": "Não consta na tabela de 26/11/2026 (antes reservado): reservada ou vendida; confirmar. REF AP28916. Marcado SUSPENSO na tabela. Confirmar disponibilidade e valores (tabela Nova Casarão 01/10/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -4690,31 +4100,6 @@
    "fonte": "Nova Casarão (Comissão 5%)",
    "atualizadoEm": "26/11/2026"
   },
-  "netuno-vila-assuncao": {
-   "itens": [
-    {
-     "unidade": "202",
-     "tipologia": "3 dorms",
-     "det": "1 suíte, semi-mobiliado",
-     "area": 100,
-     "valor": 420000,
-     "vfin": null,
-     "cond": 909,
-     "iptu": 390,
-     "vg": "1",
-     "fonte": "Nova Casarão",
-     "status": "vendido",
-     "obs": "Não consta na tabela de 26/11/2026 (antes disponível): reservada ou vendida; confirmar. REF AP1631. 20 m da praia. Aceita financiamento. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 01/10/2026). ",
-     "conf": false,
-     "acesso": "elevador"
-    }
-   ],
-   "endereco": "Rua Oceânica Amábile, 45 · Vila Assunção",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Oce%C3%A2nica+Am%C3%A1bile%2C+45%2C+Vila+Assun%C3%A7%C3%A3o+Praia+Grande%2C+SP",
-   "contato": "Corretor indicado em cada imóvel",
-   "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
-  },
   "santo-expedito-v-aviacao": {
    "itens": [
     {
@@ -4736,31 +4121,6 @@
    ],
    "endereco": "Rua Pero Vaz de Caminha, 205 · Aviação",
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Pero+Vaz+de+Caminha%2C+205%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
-   "contato": "Corretor indicado em cada imóvel",
-   "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
-  },
-  "santo-expedito-x-aviacao": {
-   "itens": [
-    {
-     "unidade": "62",
-     "tipologia": "3 dorms",
-     "det": "3 suítes, sacada gourmet",
-     "area": 129,
-     "valor": 1150000,
-     "vfin": null,
-     "cond": null,
-     "iptu": null,
-     "vg": "2",
-     "fonte": "Nova Casarão",
-     "status": "vendido",
-     "obs": "Não consta na tabela de 26/11/2026 (antes disponível): reservada ou vendida; confirmar. REF AP33640. Chaves com Renata Cristina Cunha Andorni (13) 99100-5990. Confirmar disponibilidade e valores (tabela Nova Casarão 01/10/2026). ",
-     "conf": false,
-     "acesso": "elevador"
-    }
-   ],
-   "endereco": "Rua Caribas, 85 · Aviação",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Caribas%2C+85%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
    "atualizadoEm": "26/11/2026"

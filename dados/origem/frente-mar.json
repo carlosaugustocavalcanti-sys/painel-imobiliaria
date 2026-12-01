@@ -1,7 +1,7 @@
 {
  "arquivo": "Google Drive/5. FRENTE MAR",
  "lidoEm": "2026-11-25",
- "sobre": "Apartamentos escritos \"frente mar\" ou na Av. Pres. Castelo Branco, tirados das tabelas em PDF da pasta \"5. FRENTE MAR\" do Drive (56 prédios, 67 unidades). Casas, locações e unidades só com \"vista mar\" fora da Av. Castelo Branco ficaram de fora. Quando o prédio não tem nome na tabela, o código do anúncio vira o nome.",
+ "sobre": "Apartamentos escritos \"frente mar\" ou na Av. Pres. Castelo Branco, tirados das tabelas em PDF da pasta \"5. FRENTE MAR\" do Drive (55 prédios, 66 unidades). Casas, locações e unidades só com \"vista mar\" fora da Av. Castelo Branco ficaram de fora. Quando o prédio não tem nome na tabela, o código do anúncio vira o nome.",
  "predios": [
   {
    "id": "guayi-frente-mar",
@@ -1096,46 +1096,6 @@
      "contato": "(13) 99149-9526 · Reinaldo (13) 99183-0576",
      "atualizadoEm": "20/10/2026",
      "arquivo": "GOMES E FERREIRA - Aptos 2 e 3 dorm (Caiçara).pdf"
-    }
-   ]
-  },
-  {
-   "id": "res-laus-ramos-frente-mar",
-   "nome": "Res. Laus Ramos",
-   "bairro": "Flórida",
-   "endereco": "Av. Pres. Castelo Branco, 19.684",
-   "fase": "pronto",
-   "unidades": [
-    {
-     "unidade": "11",
-     "tipologia": "2 dorms",
-     "dorm": 2,
-     "suites": 0,
-     "status": "vendido",
-     "area": 64,
-     "vagas": "1",
-     "valor": 365000,
-     "iptu": 272,
-     "cond": 643,
-     "acesso": "escada",
-     "det": "varanda, semi mobiliado, sem elevador",
-     "obs": "Vendido (tabela de 31/10/2026). Aceita financiamento bancário. Enviar foto do CRECI para autorizar visita. Comissão 5%.",
-     "fonte": "Eduardo Stefano Negócios Imobiliários (arquivo de 20/11/2026)",
-     "contato": "Eduardo Stefano (meuzap.in/stefano)",
-     "tabela": "sem data (arquivo de 20/11/2026)",
-     "vistaMar": true,
-     "vista": "Frente mar · Av. Pres. Castelo Branco",
-     "fase": "pronto"
-    }
-   ],
-   "cidade": "Praia Grande",
-   "notas": [],
-   "tabelas": [
-    {
-     "fonte": "Eduardo Stefano Negócios Imobiliários (arquivo de 20/11/2026)",
-     "contato": "Eduardo Stefano (meuzap.in/stefano)",
-     "atualizadoEm": "sem data (arquivo de 20/11/2026)",
-     "arquivo": "EDUARDO STEFANO - Apto 2 dorm (Mongaguá-SP).pdf"
     }
    ]
   },
