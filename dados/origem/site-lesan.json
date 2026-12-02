@@ -1,8 +1,1749 @@
 {
  "arquivo": "https://www.lesanimoveis.com.br/imoveis/a-venda",
- "lidoEm": "2026-11-25",
+ "lidoEm": "2026-12-02",
  "sobre": "Imóveis à venda no site da Lesan Imóveis.",
  "predios": [
+  {
+   "id": "lesan-site-122",
+   "nome": "Rua Professora Maria José Barone Fernandes da Silva, 45",
+   "cidade": "Praia Grande",
+   "bairro": "Balneário Maracanã",
+   "fase": "pronto",
+   "endereco": "Rua Professora Maria José Barone Fernandes da Silva, 45 - Balneário Maracanã - Praia Grande/SP",
+   "lazer": [
+    "Academia",
+    "Churrasqueira",
+    "Cinema",
+    "Espaço Gourmet",
+    "Espaço Pet",
+    "Piscina",
+    "Piscina Infantil",
+    "Piscina para Adulto",
+    "Salão de Festas",
+    "Salão de Jogos",
+    "Sauna",
+    "Área de Lazer",
+    "Aceita Pet",
+    "Espaço Fitness",
+    "Minimercado",
+    "Playground"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 122)",
+     "contato": "Sandro Souza (CRECI 278186-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    },
+    {
+     "fonte": "Site Lesan Imóveis (cód. 16)",
+     "contato": "Sandro Souza (CRECI 278186-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "52",
+     "andar": 5,
+     "tipologia": "3 dorms (3 suítes)",
+     "dorm": 3,
+     "suites": 3,
+     "area": 110,
+     "vagas": "2",
+     "valor": 1500000,
+     "cond": 945,
+     "iptu": 690,
+     "acesso": "elevador",
+     "vista": "Frente para o mar",
+     "status": "disponivel",
+     "obs": "Viva de Frente para o Mar: Apartamento Exclusivo no Maracanã. Armário Embutido, Armário no Banheiro, Box Blindex, Cozinha Americana, Cozinha Gourmet, Frente para o mar, Lavabo, Lavanderia, Mobiliado, Móveis Planejados, Sacada, Sacada Fechada com Vidro, Sacada Gourmet, Sala Grande, Sala de jantar, Varanda, Varanda Fechada com Vidro, Varanda Gourmet, Vista para o Mar. Mesmo apartamento do anúncio cód. 16",
+     "fonte": "Site Lesan Imóveis (cód. 122)",
+     "contato": "Sandro Souza (CRECI 278186-F) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-3-quartos-balneario-maracana-praia-grande-sp-110m2-id-122"
+    },
+    {
+     "unidade": "52",
+     "tipologia": "3 dorms (3 suítes)",
+     "dorm": 3,
+     "suites": 3,
+     "area": 114,
+     "vagas": "2",
+     "valor": 1500000,
+     "cond": 800,
+     "iptu": 655,
+     "acesso": "elevador",
+     "vista": "Vista para o mar",
+     "status": "disponivel",
+     "obs": "Vista Definitiva para o Mar: Apartamento de Alto Padrão no Maracanã. Bloco A. Armário Embutido, Armário de Cozinha, Armário no Banheiro, Box Blindex, Cozinha Americana, Cozinha Gourmet, Cozinha Grande, Frente para o mar, Lavabo, Lavanderia, Mobiliado, Móveis Planejados, Sacada, Sacada Fechada com Vidro, Sacada Gourmet, Sala Grande, Sala de jantar, Varanda, Varanda Gourmet, Vista Panorâmica, Vista para a Montanha, Vista para o Mar. Mesmo apartamento do anúncio cód. 122",
+     "fonte": "Site Lesan Imóveis (cód. 16)",
+     "contato": "Sandro Souza (CRECI 278186-F) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-3-quartos-balneario-maracana-praia-grande-sp-114m2-id-16"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-329",
+   "nome": "Tierra Blanca",
+   "cidade": "Santos",
+   "bairro": "Aparecida",
+   "fase": "pronto",
+   "endereco": "Avenida Almirante Cochrane, 40 - Aparecida - Santos/SP",
+   "lazer": [
+    "Aceita Pet"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 329)",
+     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
+     "atualizadoEm": "02/12/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "56",
+     "andar": 5,
+     "tipologia": "2 dorms",
+     "dorm": 2,
+     "area": 91,
+     "vagas": "1",
+     "valor": 750000,
+     "cond": 680,
+     "iptu": 217,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "Ar condicionado, Armário de Cozinha, Armário no Banheiro, Box Blindex, Cozinha Grande, Sacada, Sala Grande, Sala de jantar",
+     "fonte": "Site Lesan Imóveis (cód. 329)",
+     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
+     "tabela": "02/12/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-aparecida-santos-sp-91m2-id-329"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-328",
+   "nome": "Ed. Mirai",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "fase": "pronto",
+   "endereco": "Rua Caribas, 55 - Aviação - Praia Grande/SP",
+   "lazer": [],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 328)",
+     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
+     "atualizadoEm": "02/12/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "105",
+     "andar": 5,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 38,
+     "vagas": "1",
+     "valor": 285000,
+     "cond": 350,
+     "iptu": 89,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "Armário de Cozinha, Box Blindex, Mobiliado, Móveis Planejados",
+     "fonte": "Site Lesan Imóveis (cód. 328)",
+     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
+     "tabela": "02/12/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-aviacao-praia-grande-sp-38m2-id-328"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-327",
+   "nome": "Avenida Rio Branco, 207",
+   "cidade": "Praia Grande",
+   "bairro": "Canto do Forte",
+   "fase": "pronto",
+   "endereco": "Avenida Rio Branco, 207 - Canto do Forte - Praia Grande/SP",
+   "lazer": [
+    "Churrasqueira à Carvão"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 327)",
+     "contato": "Anna de Moraes (CRECI 053401-J) · Lesan (13) 99786-4368",
+     "atualizadoEm": "02/12/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "20",
+     "andar": 2,
+     "tipologia": "2 dorms",
+     "dorm": 2,
+     "area": 60,
+     "vagas": "1",
+     "valor": 380000,
+     "cond": 847,
+     "iptu": 350,
+     "status": "disponivel",
+     "obs": "Apartamento à venda no Canto do Forte com 2 quartos e vaga. Ambientes Integrados, Ar condicionado, Armário de Cozinha, Armário no Banheiro, Box Blindex, Semimobiliado",
+     "fonte": "Site Lesan Imóveis (cód. 327)",
+     "contato": "Anna de Moraes (CRECI 053401-J) · Lesan (13) 99786-4368",
+     "tabela": "02/12/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-canto-do-forte-praia-grande-sp-60m2-id-327"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-30",
+   "nome": "Avenida Paris, 664",
+   "cidade": "Praia Grande",
+   "bairro": "Boqueirão",
+   "fase": "pronto",
+   "endereco": "Avenida Paris, 664 - Boqueirão - Praia Grande/SP",
+   "lazer": [],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 30)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "24",
+     "andar": 3,
+     "tipologia": "Kitnet",
+     "dorm": 0,
+     "area": 34,
+     "vagas": "1",
+     "valor": 240000,
+     "cond": 250,
+     "iptu": 127,
+     "status": "disponivel",
+     "obs": "Kitnet Mobiliada à Venda no Boqueirão: Pronta para Morar!. Área total 54 m². Armário de Cozinha, Mobiliado. Entregue em 2010",
+     "fonte": "Site Lesan Imóveis (cód. 30)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/kitnet-a-venda-1-quarto-boqueirao-praia-grande-sp-34m2-id-30"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-42",
+   "nome": "Avenida Rio Branco, 227",
+   "cidade": "Praia Grande",
+   "bairro": "Canto do Forte",
+   "fase": "pronto",
+   "endereco": "Avenida Rio Branco, 227 - Canto do Forte - Praia Grande/SP",
+   "lazer": [
+    "Churrasqueira",
+    "Salão de Festas",
+    "Salão de Jogos",
+    "Área de Lazer"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 42)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    },
+    {
+     "fonte": "Site Lesan Imóveis (cód. 45)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "36",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 76,
+     "vagas": "1",
+     "valor": 550000,
+     "cond": 1000,
+     "iptu": 330,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "Oportunidade no Canto do Forte: Apartamento com Suíte e Sacada. Lavanderia, Sacada. Entregue em 2000",
+     "fonte": "Site Lesan Imóveis (cód. 42)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-canto-do-forte-praia-grande-sp-76m2-id-42"
+    },
+    {
+     "unidade": "93",
+     "andar": 9,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 76,
+     "vagas": "1",
+     "valor": 550000,
+     "cond": 1000,
+     "iptu": 330,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "Sua Oportunidade no Canto do Forte: 2 Quartos e Excelente Localização. Lavanderia, Sacada. Entregue em 2000",
+     "fonte": "Site Lesan Imóveis (cód. 45)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-canto-do-forte-praia-grande-sp-76m2-id-45"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-47",
+   "nome": "Rua Nicaragua, 640",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Guilhermina",
+   "fase": "pronto",
+   "endereco": "Rua Nicaragua, 640 - Vila Guilhermina - Praia Grande/SP",
+   "lazer": [
+    "Piscina",
+    "Salão de Festas",
+    "Salão de Jogos",
+    "Área de Lazer"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 47)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "56",
+     "andar": 5,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 61,
+     "vagas": "1",
+     "valor": 465000,
+     "cond": 550,
+     "iptu": 267,
+     "status": "disponivel",
+     "obs": "Oportunidade na Guilhermina: 2 Quartos e Lazer Completo. Box Blindex, Churrasqueira na Sacada, Churrasqueira na Varanda, Lavanderia, Sacada, Sala de jantar",
+     "fonte": "Site Lesan Imóveis (cód. 47)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-guilhermina-praia-grande-sp-61m2-id-47"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-51",
+   "nome": "Rua Deputado Laércio Corte, 421",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Caiçara",
+   "fase": "pronto",
+   "endereco": "Rua Deputado Laércio Corte, 421 - Vila Caiçara - Praia Grande/SP",
+   "lazer": [
+    "Churrasqueira à Carvão",
+    "Piscina",
+    "Área de Lazer"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 51)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "56",
+     "tipologia": "Casa 2 dorms",
+     "categoria": "casa",
+     "dorm": 2,
+     "area": 150,
+     "vagas": "1",
+     "valor": 750000,
+     "iptu": 540,
+     "status": "disponivel",
+     "obs": "Seu Novo Lar na Vila Caiçara com Piscina e Quintal Espaçoso. Área total 303 m². Armário de Cozinha, Box Blindex, Cozinha Grande, Lavanderia, Quintal, Sala Grande, Sala de jantar",
+     "fonte": "Site Lesan Imóveis (cód. 51)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/casa-a-venda-2-quartos-vila-caicara-praia-grande-sp-id-51"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-52",
+   "nome": "Rua General Otelo Rodrigues, 38",
+   "cidade": "Praia Grande",
+   "bairro": "Canto do Forte",
+   "fase": "pronto",
+   "endereco": "Rua General Otelo Rodrigues, 38 - Canto do Forte - Praia Grande/SP",
+   "lazer": [
+    "Churrasqueira",
+    "Piscina",
+    "Salão de Festas",
+    "Salão de Jogos",
+    "Área de Lazer"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 52)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "602",
+     "tipologia": "4 dorms (3 suítes)",
+     "dorm": 4,
+     "suites": 3,
+     "area": 170,
+     "vagas": "1",
+     "valor": 1600000,
+     "cond": 1506,
+     "iptu": 697,
+     "acesso": "elevador",
+     "vista": "Vista para o mar",
+     "status": "disponivel",
+     "obs": "Viva o Melhor do Litoral: Com 4 dormitórios e Vista Mar no Canto do Forte. Churrasqueira na Varanda, Sacada, Sacada Gourmet, Sala Grande, Sala de jantar, Vista para o Mar. Entregue em 2000",
+     "fonte": "Site Lesan Imóveis (cód. 52)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-4-quartos-canto-do-forte-praia-grande-sp-170m2-id-52"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-53",
+   "nome": "Rua Santana de Ipanema, 924",
+   "cidade": "Praia Grande",
+   "bairro": "Cidade Ocian",
+   "fase": "pronto",
+   "endereco": "Rua Santana de Ipanema, 924 - Cidade Ocian - Praia Grande/SP",
+   "lazer": [
+    "Churrasqueira",
+    "Churrasqueira à Carvão",
+    "Piscina",
+    "Área de Lazer"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 53)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "Cód. 53",
+     "tipologia": "Casa 2 dorms",
+     "categoria": "casa",
+     "dorm": 2,
+     "area": 135,
+     "vagas": "2",
+     "valor": 750000,
+     "iptu": 330,
+     "status": "disponivel",
+     "obs": "Casa Ampla com Quintal, Piscina e Churrasqueira na Ocian. Armário Embutido, Armário de Cozinha, Armário no Banheiro, Box Blindex, Cozinha Grande, Móveis Planejados, Quintal, Sala Grande, Sala de jantar",
+     "fonte": "Site Lesan Imóveis (cód. 53)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/casa-a-venda-2-quartos-cidade-ocian-praia-grande-sp-id-53"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-56",
+   "nome": "Rua Jaú, 421",
+   "cidade": "Praia Grande",
+   "bairro": "Canto do Forte",
+   "fase": "pronto",
+   "endereco": "Rua Jaú, 421 - Canto do Forte - Praia Grande/SP",
+   "lazer": [
+    "Churrasqueira",
+    "Churrasqueira à Carvão",
+    "Salão de Festas",
+    "Área de Lazer"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 56)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "41",
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 67,
+     "vagas": "1",
+     "valor": 340000,
+     "cond": 490,
+     "iptu": 192,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "Seu Apê no Canto do Forte Já Está Te Esperando. Armário de Cozinha, Lavanderia, Sala Grande. Entregue em 2000",
+     "fonte": "Site Lesan Imóveis (cód. 56)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-canto-do-forte-praia-grande-sp-67m2-id-56"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-57",
+   "nome": "Avenida Nossa Senhora de Fátima, 100",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Caiçara",
+   "fase": "pronto",
+   "endereco": "Avenida Nossa Senhora de Fátima, 100 - Vila Caiçara - Praia Grande/SP",
+   "lazer": [
+    "Academia",
+    "Aceita Pet",
+    "Brinquedoteca",
+    "Churrasqueira",
+    "Churrasqueira à Carvão",
+    "Cinema",
+    "Espaço Gourmet",
+    "Mini Quadra",
+    "Piscina",
+    "Piscina Infantil",
+    "Piscina para Adulto",
+    "Quadra Poliesportiva",
+    "Sala de Massagem",
+    "Salão de Festas",
+    "Salão de Jogos",
+    "Sauna",
+    "Spa",
+    "Área de Lazer",
+    "Espaço Yoga"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 57)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    },
+    {
+     "fonte": "Site Lesan Imóveis (cód. 135)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "44",
+     "tipologia": "3 dorms (2 suítes)",
+     "dorm": 3,
+     "suites": 2,
+     "area": 163,
+     "vagas": "2",
+     "valor": 1100000,
+     "cond": 697,
+     "iptu": 680,
+     "acesso": "elevador",
+     "vista": "Vista para o mar",
+     "status": "disponivel",
+     "obs": "Mais que um Apartamento: Um Novo Estilo de Vida na Caiçara. Aquário, Armário Embutido, Armário de Cozinha, Banheira, Box Blindex, Churrasqueira na Sacada, Cozinha Grande, Lavabo, Lavanderia, Móveis Planejados, Sacada, Sacada Gourmet, Sala de jantar, Varanda Gourmet, Vista para o Mar",
+     "fonte": "Site Lesan Imóveis (cód. 57)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-garden-a-venda-3-quartos-vila-caicara-praia-grande-sp-163m2-id-57"
+    },
+    {
+     "unidade": "123",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 128,
+     "vagas": "2",
+     "valor": 790000,
+     "cond": 690,
+     "iptu": 493,
+     "status": "disponivel",
+     "obs": "Viva com Conforto no Caiçara: 2 Quartos e Estrutura Completa. Armário de Cozinha, Box Blindex, Churrasqueira na Sacada, Churrasqueira na Varanda, Cozinha Grande, Lavabo, Lavanderia, Móveis Planejados, Sacada, Sacada Gourmet, Sala Grande, Sala de jantar",
+     "fonte": "Site Lesan Imóveis (cód. 135)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-caicara-praia-grande-sp-128m2-id-135"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-59",
+   "nome": "Rua Panamá, 440",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Guilhermina",
+   "fase": "pronto",
+   "endereco": "Rua Panamá, 440 - Vila Guilhermina - Praia Grande/SP",
+   "lazer": [],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 59)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "201",
+     "andar": 2,
+     "tipologia": "2 dorms",
+     "dorm": 2,
+     "area": 68.46,
+     "vagas": "1",
+     "valor": 320000,
+     "cond": 518,
+     "iptu": 285,
+     "acesso": "escada",
+     "status": "disponivel",
+     "obs": "Apartamento Amplo na Guilhermina por Apenas R$ 320 Mil. Box Blindex, Cozinha Grande, Sala Grande. Entregue em 2000",
+     "fonte": "Site Lesan Imóveis (cód. 59)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-guilhermina-praia-grande-sp-68m2-id-59"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-61",
+   "nome": "Rua Tiradentes, 153",
+   "cidade": "Praia Grande",
+   "bairro": "Canto do Forte",
+   "fase": "pronto",
+   "endereco": "Rua Tiradentes, 153 - Canto do Forte - Praia Grande/SP",
+   "lazer": [
+    "Academia",
+    "Aceita Pet",
+    "Brinquedoteca",
+    "Churrasqueira",
+    "Espaço Fitness",
+    "Piscina",
+    "Salão de Festas",
+    "Salão de Jogos",
+    "Área de Lazer"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 61)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "21",
+     "tipologia": "3 dorms (1 suíte)",
+     "dorm": 3,
+     "suites": 1,
+     "area": 131,
+     "vagas": "2",
+     "valor": 900000,
+     "cond": 1250,
+     "iptu": 740,
+     "acesso": "elevador",
+     "vista": "Vista para o mar",
+     "status": "disponivel",
+     "obs": "Apartamento Amplo com 3 Dormitórios e Lazer Completo no Forte. Armário Embutido, Armário de Cozinha, Box Blindex, Lavanderia, Sacada, Sala Grande, Sala de jantar, Vista para a Montanha, Vista para o Mar",
+     "fonte": "Site Lesan Imóveis (cód. 61)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-3-quartos-canto-do-forte-praia-grande-sp-131m2-id-61"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-62",
+   "nome": "Rua Ôceanica Amábile, 555",
+   "cidade": "Praia Grande",
+   "bairro": "Cidade Ocian",
+   "fase": "pronto",
+   "endereco": "Rua Ôceanica Amábile, 555 - Cidade Ocian - Praia Grande/SP",
+   "lazer": [
+    "Churrasqueira",
+    "Piscina",
+    "Salão de Festas",
+    "Salão de Jogos",
+    "Área de Lazer"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 62)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "24/11/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "22",
+     "tipologia": "2 dorms",
+     "dorm": 2,
+     "area": 54,
+     "vagas": "1",
+     "valor": 430000,
+     "cond": 530,
+     "iptu": 272,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "Apartamento à Venda na Ocian com Piscina e Sacada Envidraçada. Armário Embutido, Armário no Banheiro, Box Blindex, Lavanderia, Móveis Planejados, Sacada, Sacada Fechada com Vidro, Sala Grande, Sala de jantar, Varanda Fechada com Vidro",
+     "fonte": "Site Lesan Imóveis (cód. 62)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "24/11/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-cidade-ocian-praia-grande-sp-54m2-id-62"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-113",
+   "nome": "Rua 1 de Janeiro, 110",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Mirim",
+   "fase": "pronto",
+   "endereco": "Rua 1 de Janeiro, 110 - Vila Mirim - Praia Grande/SP",
+   "lazer": [
+    "Academia",
+    "Piscina",
+    "Piscina para Adulto",
+    "Salão de Festas",
+    "Salão de Jogos",
+    "Área de Lazer",
+    "Brinquedoteca",
+    "Espaço Gourmet",
+    "Churrasqueira",
+    "Playground",
+    "Sauna"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 113)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    },
+    {
+     "fonte": "Site Lesan Imóveis (cód. 148)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "138",
+     "andar": 13,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 78.57,
+     "vagas": "1",
+     "valor": 690000,
+     "cond": 616,
+     "iptu": 509,
+     "acesso": "elevador",
+     "vista": "Vista para o mar",
+     "status": "disponivel",
+     "obs": "Apartamento à Venda no Mirim com Vista para o Mar e Lazer Completo. Sacada, Sala Grande, Vista para o Mar",
+     "fonte": "Site Lesan Imóveis (cód. 113)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-mirim-praia-grande-sp-78m2-id-113"
+    },
+    {
+     "unidade": "124",
+     "andar": 12,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 78.57,
+     "vagas": "1",
+     "valor": 610000,
+     "cond": 670,
+     "iptu": 448,
+     "acesso": "elevador",
+     "vista": "Vista para o mar",
+     "status": "disponivel",
+     "obs": "Vista para o Mar e Lazer Completo na Vila Mirim. Bloco A. Box Blindex, Cozinha Gourmet, Cozinha Grande, Fechadura Digital, Lavanderia, Mobiliado, Sacada, Sacada Fechada com Vidro, Sacada Gourmet, Sala Grande, Sala de jantar, Varanda Gourmet, Vista para o Mar",
+     "fonte": "Site Lesan Imóveis (cód. 148)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-mirim-praia-grande-sp-78m2-id-148"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-115",
+   "nome": "Rua Dona Olga Villanova, 172",
+   "cidade": "Praia Grande",
+   "bairro": "Sítio do Campo",
+   "fase": "pronto",
+   "endereco": "Rua Dona Olga Villanova, 172 - Sítio do Campo - Praia Grande/SP",
+   "lazer": [],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 115)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "3",
+     "tipologia": "Casa de Condomínio 2 dorms",
+     "categoria": "casa",
+     "dorm": 2,
+     "area": 62,
+     "vagas": "1",
+     "valor": 350000,
+     "iptu": 187,
+     "status": "disponivel",
+     "obs": "Invista no Seu Futuro! Casa em Condomínio à Venda em Praia Grande",
+     "fonte": "Site Lesan Imóveis (cód. 115)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/casa-de-condominio-a-venda-2-quartos-sitio-do-campo-praia-grande-sp-id-115"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-123",
+   "nome": "Avenida Rio Branco, 440",
+   "cidade": "Praia Grande",
+   "bairro": "Canto do Forte",
+   "fase": "pronto",
+   "endereco": "Avenida Rio Branco, 440 - Canto do Forte - Praia Grande/SP",
+   "lazer": [],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 123)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    },
+    {
+     "fonte": "Site Lesan Imóveis (cód. 316)",
+     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
+     "atualizadoEm": "18/11/2026"
+    },
+    {
+     "fonte": "Site Lesan Imóveis (cód. 200)",
+     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    },
+    {
+     "fonte": "Site Lesan Imóveis (cód. 179)",
+     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "44",
+     "andar": 2,
+     "tipologia": "2 dorms",
+     "dorm": 2,
+     "area": 48,
+     "vagas": "1",
+     "valor": 299000,
+     "cond": 413,
+     "iptu": 153,
+     "status": "disponivel",
+     "obs": "More no Canto do Forte | Apartamento com Vaga por R$ 299 Mil. Lavanderia",
+     "fonte": "Site Lesan Imóveis (cód. 123)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-canto-do-forte-praia-grande-sp-48m2-id-123"
+    },
+    {
+     "unidade": "18",
+     "andar": 1,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 45,
+     "vagas": "1",
+     "valor": 270000,
+     "status": "disponivel",
+     "obs": "Seu Imóvel no Canto do Forte: 45 m² Próximos ao Mar",
+     "fonte": "Site Lesan Imóveis (cód. 316)",
+     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
+     "tabela": "18/11/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-canto-do-forte-praia-grande-sp-45m2-id-316"
+    },
+    {
+     "unidade": "29",
+     "andar": 1,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 38,
+     "vagas": "1",
+     "valor": 270000,
+     "iptu": 150,
+     "status": "disponivel",
+     "obs": "Apartamento Compacto e Bem Localizado no Canto do Forte",
+     "fonte": "Site Lesan Imóveis (cód. 200)",
+     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-canto-do-forte-praia-grande-sp-38m2-id-200"
+    },
+    {
+     "unidade": "41",
+     "andar": 2,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 44,
+     "vagas": "1",
+     "valor": 270000,
+     "cond": 378,
+     "iptu": 147,
+     "status": "disponivel",
+     "obs": "More no Canto do Forte por Apenas R$ 270 Mil",
+     "fonte": "Site Lesan Imóveis (cód. 179)",
+     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-canto-do-forte-praia-grande-sp-44m2-id-179"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-124",
+   "nome": "Avenida Presidente Castelo Branco, 4520",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "fase": "pronto",
+   "endereco": "Avenida Presidente Castelo Branco, 4520 - Aviação - Praia Grande/SP",
+   "lazer": [
+    "Academia",
+    "Brinquedoteca",
+    "Churrasqueira",
+    "Piscina",
+    "Piscina Infantil",
+    "Piscina para Adulto",
+    "Salão de Festas",
+    "Salão de Jogos",
+    "Sauna",
+    "Área de Lazer"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 124)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "32",
+     "tipologia": "3 dorms (3 suítes)",
+     "dorm": 3,
+     "suites": 3,
+     "area": 130,
+     "vagas": "2",
+     "valor": 1290000,
+     "cond": 1340,
+     "iptu": 689,
+     "acesso": "elevador",
+     "vista": "Vista para o mar",
+     "status": "disponivel",
+     "obs": "Viva com Luxo na Aviação | 130m², 3 Suítes e Lazer Completo. Armário Embutido, Armário no Banheiro, Box Blindex, Churrasqueira na Sacada, Churrasqueira na Varanda, Cozinha Gourmet, Lavabo, Lavanderia, Móveis Planejados, Sacada, Sacada Fechada com Vidro, Sala Grande, Sala de jantar, Varanda, Varanda Fechada com Vidro, Varanda Gourmet, Vista Panorâmica, Vista para o Mar",
+     "fonte": "Site Lesan Imóveis (cód. 124)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-3-quartos-aviacao-praia-grande-sp-130m2-id-124"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-125",
+   "nome": "Rua Balneária, 523",
+   "cidade": "Praia Grande",
+   "bairro": "Imperador",
+   "fase": "pronto",
+   "endereco": "Rua Balneária, 523 - Imperador - Praia Grande/SP",
+   "lazer": [
+    "Churrasqueira"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 125)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "7",
+     "tipologia": "Casa de Condomínio 2 dorms",
+     "categoria": "casa",
+     "dorm": 2,
+     "area": 62,
+     "vagas": "1",
+     "valor": 357000,
+     "cond": 70,
+     "iptu": 220,
+     "status": "disponivel",
+     "obs": "Seu Novo Lar em Praia Grande: Casa com 2 Quartos e Churrasqueira. Lavabo, Lavanderia",
+     "fonte": "Site Lesan Imóveis (cód. 125)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/casa-de-condominio-a-venda-2-quartos-imperador-praia-grande-sp-id-125"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-128",
+   "nome": "Rua Acaris, 52",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Tupi",
+   "fase": "pronto",
+   "endereco": "Rua Acaris, 52 - Vila Tupi - Praia Grande/SP",
+   "lazer": [
+    "Brinquedoteca",
+    "Churrasqueira",
+    "Churrasqueira à Carvão",
+    "Piscina",
+    "Salão de Festas",
+    "Salão de Jogos",
+    "Área de Lazer"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 128)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "61",
+     "andar": 6,
+     "tipologia": "3 dorms (1 suíte)",
+     "dorm": 3,
+     "suites": 1,
+     "area": 122,
+     "vagas": "1",
+     "valor": 745000,
+     "cond": 850,
+     "iptu": 500,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "Apartamento à Venda na Vila Tupi com 122m² e Excelente Lazer. Box Blindex, Cozinha Grande, Lavanderia, Sacada, Sala Grande, Sala de jantar",
+     "fonte": "Site Lesan Imóveis (cód. 128)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-3-quartos-vila-tupi-praia-grande-sp-122m2-id-128"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-136",
+   "nome": "Rua Espírito Santo, 141",
+   "cidade": "Praia Grande",
+   "bairro": "Canto do Forte",
+   "fase": "pronto",
+   "endereco": "Rua Espírito Santo, 141 - Canto do Forte - Praia Grande/SP",
+   "lazer": [
+    "Brinquedoteca",
+    "Churrasqueira",
+    "Churrasqueira à Carvão",
+    "Espaço Gourmet",
+    "Minimercado",
+    "Piscina",
+    "Piscina Infantil",
+    "Piscina Olímpica",
+    "Piscina para Adulto",
+    "Quadra Poliesportiva",
+    "Sala de Massagem",
+    "Salão de Festas",
+    "Salão de Jogos",
+    "Spa"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 136)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "31B",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 76.94,
+     "vagas": "2",
+     "valor": 799000,
+     "cond": 1473,
+     "iptu": 469,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "Viva com Estilo no Canto do Forte: Garden Mobiliado e Lazer Completo. Armário de Cozinha, Box Blindex, Churrasqueira na Sacada, Churrasqueira na Varanda, Cozinha Gourmet, Cozinha Grande, Lavanderia, Mobiliado, Móveis Planejados, Sacada, Sacada Fechada com Vidro, Sacada Gourmet, Sala Grande, Sala de jantar",
+     "fonte": "Site Lesan Imóveis (cód. 136)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-garden-a-venda-2-quartos-canto-do-forte-praia-grande-sp-76m2-id-136"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-149",
+   "nome": "Av. Costa Machado, 89",
+   "cidade": "Praia Grande",
+   "bairro": "Canto do Forte",
+   "fase": "pronto",
+   "endereco": "Av. Costa Machado, 89 - Canto do Forte - Praia Grande/SP",
+   "lazer": [],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 149)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "93",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 99.32,
+     "vagas": "1",
+     "valor": 789000,
+     "cond": 1473,
+     "iptu": 469,
+     "acesso": "elevador",
+     "vista": "Vista para o mar",
+     "status": "disponivel",
+     "obs": "Apartamento Mobiliado com Vista para o Mar no Canto do Forte. Área total 137,14 m². Ar condicionado, Armário Embutido, Armário de Cozinha, Armário no Banheiro, Box Blindex, Cozinha Grande, Lavanderia, Mobiliado, Sacada, Sacada Fechada com Vidro, Vista para a Montanha, Vista para o Mar",
+     "fonte": "Site Lesan Imóveis (cód. 149)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-canto-do-forte-praia-grande-sp-99m2-id-149"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-150",
+   "nome": "Rua Xixova, 459",
+   "cidade": "Praia Grande",
+   "bairro": "Canto do Forte",
+   "fase": "pronto",
+   "endereco": "Rua Xixova, 459 - Canto do Forte - Praia Grande/SP",
+   "lazer": [],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 150)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "201",
+     "andar": 2,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 59,
+     "vagas": "1",
+     "valor": 350000,
+     "cond": 527,
+     "iptu": 260,
+     "status": "disponivel",
+     "obs": "Oportunidade no Canto do Forte: 1 Dormitório por R$ 350 Mil. Armário de Cozinha, Box Blindex, Lavanderia, Sacada, Sala Grande",
+     "fonte": "Site Lesan Imóveis (cód. 150)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-canto-do-forte-praia-grande-sp-59m2-id-150"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-163",
+   "nome": "Avenida Presidente Castelo Branco, 2424",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Guilhermina",
+   "fase": "pronto",
+   "endereco": "Avenida Presidente Castelo Branco, 2424 - Vila Guilhermina - Praia Grande/SP",
+   "lazer": [
+    "Salão de Festas",
+    "Salão de Jogos"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 163)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    },
+    {
+     "fonte": "Site Lesan Imóveis (cód. 166)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "1301",
+     "andar": 13,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 48,
+     "vagas": "1",
+     "valor": 375000,
+     "cond": 613,
+     "iptu": 250,
+     "acesso": "elevador",
+     "vista": "Vista para o mar",
+     "status": "disponivel",
+     "obs": "Seu Apartamento na Guilhermina com Vista para o Mar Espera por Você. Box Blindex, Sacada, Sala Grande, Vista para o Mar. Entregue em 2000",
+     "fonte": "Site Lesan Imóveis (cód. 163)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-vila-guilhermina-praia-grande-sp-48m2-id-163"
+    },
+    {
+     "unidade": "706",
+     "andar": 7,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 76,
+     "vagas": "1",
+     "valor": 450000,
+     "cond": 556,
+     "iptu": 152,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "Apartamento de 76m² com Suíte e Sacada à Venda na Guilhermina. Box Blindex, Sacada, Sala Grande",
+     "fonte": "Site Lesan Imóveis (cód. 166)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-guilhermina-praia-grande-sp-76m2-id-166"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-170",
+   "nome": "Res. Maria Eduarda Arjonas",
+   "cidade": "Praia Grande",
+   "bairro": "Tupi",
+   "fase": "pronto",
+   "lazer": [
+    "Churrasqueira",
+    "Piscina",
+    "Salão de Festas",
+    "Salão de Jogos",
+    "Área de Lazer"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 170)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "41",
+     "tipologia": "2 dorms (2 suítes)",
+     "dorm": 2,
+     "suites": 2,
+     "area": 105,
+     "vagas": "1",
+     "valor": 685000,
+     "cond": 812,
+     "iptu": 608,
+     "acesso": "elevador",
+     "vista": "Frente para o mar",
+     "status": "disponivel",
+     "obs": "Apartamento Frente para o Mar: 2 Suítes, 105m² e Lazer Completo. Armário Embutido, Armário de Cozinha, Box Blindex, Escritório, Frente para o mar, Lavabo, Lavanderia, Móveis Planejados, Sala Grande, Vista para o Mar",
+     "fonte": "Site Lesan Imóveis (cód. 170)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-tupi-praia-grande-sp-105m2-id-170"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-171",
+   "nome": "Rua Martin Afonso de Souza, 1050",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "fase": "pronto",
+   "endereco": "Rua Martin Afonso de Souza, 1050 - Aviação - Praia Grande/SP",
+   "lazer": [
+    "Academia",
+    "Brinquedoteca",
+    "Churrasqueira",
+    "Churrasqueira à Carvão",
+    "Piscina",
+    "Salão de Festas",
+    "Salão de Jogos",
+    "Sauna",
+    "Spa",
+    "Área de Lazer"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 171)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "55",
+     "andar": 5,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 35,
+     "vagas": "1",
+     "valor": 299000,
+     "cond": 536,
+     "iptu": 182,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "Apartamento Mobiliado na Aviação com Churrasqueira e Lazer Completo. Box Blindex, Churrasqueira na Sacada, Churrasqueira na Varanda, Cozinha Americana, Lavanderia, Mobiliado, Sacada, Sala Grande. Entregue em 2000",
+     "fonte": "Site Lesan Imóveis (cód. 171)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-aviacao-praia-grande-sp-35m2-id-171"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-180",
+   "nome": "Rua José Bestilleiro Lopes, 618",
+   "cidade": "Praia Grande",
+   "bairro": "Mirim",
+   "fase": "pronto",
+   "endereco": "Rua José Bestilleiro Lopes, 618 - Mirim - Praia Grande/SP",
+   "lazer": [],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 180)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "01",
+     "tipologia": "Casa de Condomínio 2 dorms",
+     "categoria": "casa",
+     "dorm": 2,
+     "area": 77,
+     "vagas": "1",
+     "valor": 290000,
+     "iptu": 242,
+     "status": "disponivel",
+     "obs": "Casa de Condomínio em Mirim: Conforto e Praticidade por R$ 290 Mil. Armário de Cozinha, Cozinha Americana, Cozinha Grande, Lavabo, Sacada, Sala Grande",
+     "fonte": "Site Lesan Imóveis (cód. 180)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/casa-de-condominio-a-venda-2-quartos-mirim-praia-grande-sp-id-180"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-183",
+   "nome": "Rua dos Alecrins, 60",
+   "cidade": "Praia Grande",
+   "bairro": "Balneário Flórida",
+   "fase": "pronto",
+   "endereco": "Rua dos Alecrins, 60 - Balneário Flórida - Praia Grande/SP",
+   "lazer": [
+    "Piscina"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 183)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "02/11/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "Cód. 183",
+     "tipologia": "Casa 5 dorms (5 suítes)",
+     "categoria": "casa",
+     "dorm": 5,
+     "suites": 5,
+     "area": 175,
+     "vagas": "3",
+     "valor": 1450000,
+     "iptu": 450,
+     "status": "disponivel",
+     "obs": "A 50m do mar: sobrado de alto padrão com 5 suítes e piscina. Armário Embutido, Armário no Banheiro, Banheira, Box Blindex, Cozinha Gourmet, Cozinha Grande, Lavabo, Lavanderia, Quintal, Sacada, Sacada Fechada com Vidro, Sala Grande, Sala de jantar",
+     "fonte": "Site Lesan Imóveis (cód. 183)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "02/11/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/casa-a-venda-5-quartos-balneario-florida-praia-grande-sp-175m2-id-183"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-184",
+   "nome": "Avenida Marechal Hermes, 394",
+   "cidade": "Praia Grande",
+   "bairro": "Canto do Forte",
+   "fase": "pronto",
+   "endereco": "Avenida Marechal Hermes, 394 - Canto do Forte - Praia Grande/SP",
+   "lazer": [],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 184)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "41",
+     "andar": 2,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 38.88,
+     "vagas": "1",
+     "valor": 290000,
+     "cond": 415,
+     "iptu": 147,
+     "status": "disponivel",
+     "obs": "Seu Apartamento no Canto do Forte por apenas R$ 290 Mil!. Entregue em 2000",
+     "fonte": "Site Lesan Imóveis (cód. 184)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-canto-do-forte-praia-grande-sp-38m2-id-184"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-199",
+   "nome": "Rua Artur Marques dos Santos, 1052",
+   "cidade": "Praia Grande",
+   "bairro": "Balneário Maracanã",
+   "fase": "pronto",
+   "endereco": "Rua Artur Marques dos Santos, 1052 - Balneário Maracanã - Praia Grande/SP",
+   "lazer": [
+    "Piscina"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 199)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "Cód. 199",
+     "tipologia": "Casa 9 dorms (9 suítes)",
+     "categoria": "casa",
+     "dorm": 9,
+     "suites": 9,
+     "area": 400,
+     "vagas": "9",
+     "valor": null,
+     "iptu": 444,
+     "status": "disponivel",
+     "conf": true,
+     "obs": "Casa no Maracanã com 9 suítes, piscina e 9 vagas. Ar condicionado, Armário de Cozinha, Armário no Banheiro, Box Blindex, Cozinha Gourmet, Cozinha Grande, Lavanderia, Mobiliado, Quintal, Sala Grande, Sala de jantar. O site anuncia por R$ 2.599.000.000, provável erro de digitação: confirmar o valor",
+     "fonte": "Site Lesan Imóveis (cód. 199)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/casa-a-venda-9-quartos-balneario-maracana-praia-grande-sp-id-199"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-268",
+   "nome": "R. Uirapuru, 194",
+   "cidade": "Praia Grande",
+   "bairro": "Tupi",
+   "fase": "pronto",
+   "endereco": "R. Uirapuru, 194 - Tupi - Praia Grande/SP",
+   "lazer": [
+    "Churrasqueira",
+    "Salão de Jogos"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 268)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "53",
+     "andar": 5,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 56.98,
+     "vagas": "1",
+     "valor": 340000,
+     "cond": 510,
+     "iptu": 298,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "Porteira Fechada na Tupi, na Quadra da Praia – R$ 340 Mil. Área total 89,89 m². Armário de Cozinha, Armário no Banheiro, Box Blindex, Lavanderia, Mobiliado, Sacada, Sala Grande. Entregue em 2000",
+     "fonte": "Site Lesan Imóveis (cód. 268)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-tupi-praia-grande-sp-56m2-id-268"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-269",
+   "nome": "Rua Monte Castelo, 295",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "fase": "pronto",
+   "endereco": "Rua Monte Castelo, 295 - Aviação - Praia Grande/SP",
+   "lazer": [
+    "Piscina",
+    "Salão de Festas",
+    "Salão de Jogos"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 269)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "115",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 86.26,
+     "vagas": "1",
+     "valor": 640000,
+     "cond": 626,
+     "iptu": 433,
+     "status": "disponivel",
+     "obs": "Apartamento na Aviação com Piscina e Sacada Gourmet por R$ 640 Mil. Área total 125,11 m². Box Blindex, Churrasqueira na Varanda, Cozinha Grande, Lavanderia, Móveis Planejados, Sacada, Sacada Gourmet, Sala Grande. Entregue em 2000",
+     "fonte": "Site Lesan Imóveis (cód. 269)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-aviacao-praia-grande-sp-86m2-id-269"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-270",
+   "nome": "Avenida Presidente Costa e Silva, 257",
+   "cidade": "Praia Grande",
+   "bairro": "Boqueirão",
+   "fase": "pronto",
+   "endereco": "Avenida Presidente Costa e Silva, 257 - Boqueirão - Praia Grande/SP",
+   "lazer": [],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 270)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "38",
+     "andar": 2,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 38,
+     "vagas": "1",
+     "valor": 235000,
+     "cond": 320,
+     "iptu": 100,
+     "status": "disponivel",
+     "obs": "Excelente oportunidade: 1 quarto e vaga no Boqueirão por R$ 235 mil. Armário de Cozinha, Sala Grande",
+     "fonte": "Site Lesan Imóveis (cód. 270)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-boqueirao-praia-grande-sp-38m2-id-270"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-271",
+   "nome": "Rua Honduras, 37",
+   "cidade": "Praia Grande",
+   "bairro": "Boqueirão",
+   "fase": "pronto",
+   "endereco": "Rua Honduras, 37 - Boqueirão - Praia Grande/SP",
+   "lazer": [],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 271)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "Cód. 271",
+     "andar": 2,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 40,
+     "valor": 230000,
+     "cond": 400,
+     "iptu": 310,
+     "vista": "Vista para o mar",
+     "status": "disponivel",
+     "obs": "Oportunidade no Boqueirão: Apartamento com Vista para o Mar. Vista para o Mar. Entregue em 2000",
+     "fonte": "Site Lesan Imóveis (cód. 271)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-boqueirao-praia-grande-sp-40m2-id-271"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-290",
+   "nome": "Rua Bahia, 226",
+   "cidade": "Praia Grande",
+   "bairro": "Canto do Forte",
+   "fase": "pronto",
+   "endereco": "Rua Bahia, 226 - Canto do Forte - Praia Grande/SP",
+   "lazer": [],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 290)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "26",
+     "andar": 2,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 52,
+     "vagas": "1",
+     "valor": 300000,
+     "cond": 640,
+     "iptu": 160,
+     "status": "disponivel",
+     "obs": "Oportunidade no Canto do Forte: Apartamento de 1 Quarto por R$ 300 Mil. Lavanderia. Entregue em 2000",
+     "fonte": "Site Lesan Imóveis (cód. 290)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-canto-do-forte-praia-grande-sp-52m2-id-290"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-297",
+   "nome": "Rua Sebastião Batista Ramos, 63",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Mirim",
+   "fase": "pronto",
+   "endereco": "Rua Sebastião Batista Ramos, 63 - Vila Mirim - Praia Grande/SP",
+   "lazer": [],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 297)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "Cód. 297",
+     "tipologia": "Casa 1 dorm",
+     "categoria": "casa",
+     "dorm": 1,
+     "area": 77.76,
+     "vagas": "2",
+     "valor": 350000,
+     "iptu": 151,
+     "status": "disponivel",
+     "obs": "Oportunidade na Vila Mirim: Casa com 2 Vagas por R$ 350 Mil!. Entregue em 2000",
+     "fonte": "Site Lesan Imóveis (cód. 297)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/casa-a-venda-1-quarto-vila-mirim-praia-grande-sp-id-297"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-298",
+   "nome": "Rua Copacabana, 222",
+   "cidade": "Praia Grande",
+   "bairro": "Guilhermina",
+   "fase": "pronto",
+   "endereco": "Rua Copacabana, 222 - Guilhermina - Praia Grande/SP",
+   "lazer": [],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 298)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "14",
+     "andar": 2,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 40,
+     "vagas": "1",
+     "valor": 275000,
+     "cond": 360,
+     "iptu": 125,
+     "status": "disponivel",
+     "obs": "Pronto para Morar! Apartamento de 40 m² à Venda na Guilhermina. Entregue em 2000",
+     "fonte": "Site Lesan Imóveis (cód. 298)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-guilhermina-praia-grande-sp-40m2-id-298"
+    }
+   ]
+  },
   {
    "id": "lesan-site-247",
    "nome": "Ed. Solar das Oliveiras",
@@ -207,48 +1948,6 @@
      "contato": "Sandro Souza (CRECI 278186-F) · Lesan (13) 99786-4368",
      "tabela": "25/11/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-mirim-praia-grande-sp-66m2-id-131"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-62",
-   "nome": "Rua Ôceanica Amábile, 555",
-   "cidade": "Praia Grande",
-   "bairro": "Cidade Ocian",
-   "fase": "pronto",
-   "endereco": "Rua Ôceanica Amábile, 555 - Cidade Ocian - Praia Grande/SP",
-   "lazer": [
-    "Churrasqueira",
-    "Piscina",
-    "Salão de Festas",
-    "Salão de Jogos",
-    "Área de Lazer"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 62)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "24/11/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "22",
-     "tipologia": "2 dorms",
-     "dorm": 2,
-     "area": 54,
-     "vagas": "1",
-     "valor": 430000,
-     "cond": 530,
-     "iptu": 272,
-     "acesso": "elevador",
-     "status": "disponivel",
-     "obs": "Apartamento à Venda na Ocian com Piscina e Sacada Envidraçada. Armário Embutido, Armário no Banheiro, Box Blindex, Lavanderia, Móveis Planejados, Sacada, Sacada Fechada com Vidro, Sala Grande, Sala de jantar, Varanda Fechada com Vidro",
-     "fonte": "Site Lesan Imóveis (cód. 62)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "24/11/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-cidade-ocian-praia-grande-sp-54m2-id-62"
     }
    ]
   },
@@ -2109,105 +3808,6 @@
    ]
   },
   {
-   "id": "lesan-site-316",
-   "nome": "Avenida Rio Branco, 440",
-   "cidade": "Praia Grande",
-   "bairro": "Canto do Forte",
-   "fase": "pronto",
-   "endereco": "Avenida Rio Branco, 440 - Canto do Forte - Praia Grande/SP",
-   "lazer": [],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 316)",
-     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
-     "atualizadoEm": "18/11/2026"
-    },
-    {
-     "fonte": "Site Lesan Imóveis (cód. 200)",
-     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    },
-    {
-     "fonte": "Site Lesan Imóveis (cód. 123)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    },
-    {
-     "fonte": "Site Lesan Imóveis (cód. 179)",
-     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "18",
-     "andar": 1,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 45,
-     "vagas": "1",
-     "valor": 270000,
-     "status": "disponivel",
-     "obs": "Seu Imóvel no Canto do Forte: 45 m² Próximos ao Mar",
-     "fonte": "Site Lesan Imóveis (cód. 316)",
-     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
-     "tabela": "18/11/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-canto-do-forte-praia-grande-sp-45m2-id-316"
-    },
-    {
-     "unidade": "29",
-     "andar": 1,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 38,
-     "vagas": "1",
-     "valor": 270000,
-     "iptu": 150,
-     "status": "disponivel",
-     "obs": "Apartamento Compacto e Bem Localizado no Canto do Forte",
-     "fonte": "Site Lesan Imóveis (cód. 200)",
-     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-canto-do-forte-praia-grande-sp-38m2-id-200"
-    },
-    {
-     "unidade": "44",
-     "andar": 2,
-     "tipologia": "2 dorms",
-     "dorm": 2,
-     "area": 48,
-     "vagas": "1",
-     "valor": 299000,
-     "cond": 413,
-     "iptu": 153,
-     "status": "disponivel",
-     "obs": "More no Canto do Forte | Apartamento com Vaga por R$ 299 Mil. Lavanderia",
-     "fonte": "Site Lesan Imóveis (cód. 123)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-canto-do-forte-praia-grande-sp-48m2-id-123"
-    },
-    {
-     "unidade": "41",
-     "andar": 2,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 44,
-     "vagas": "1",
-     "valor": 270000,
-     "cond": 378,
-     "iptu": 147,
-     "status": "disponivel",
-     "obs": "More no Canto do Forte por Apenas R$ 270 Mil",
-     "fonte": "Site Lesan Imóveis (cód. 179)",
-     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-canto-do-forte-praia-grande-sp-44m2-id-179"
-    }
-   ]
-  },
-  {
    "id": "lesan-site-315",
    "nome": "Rua Alberto Santos Dumont, 91",
    "cidade": "Praia Grande",
@@ -3243,44 +4843,6 @@
    ]
   },
   {
-   "id": "lesan-site-183",
-   "nome": "Rua dos Alecrins, 60",
-   "cidade": "Praia Grande",
-   "bairro": "Balneário Flórida",
-   "fase": "pronto",
-   "endereco": "Rua dos Alecrins, 60 - Balneário Flórida - Praia Grande/SP",
-   "lazer": [
-    "Piscina"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 183)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "02/11/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "Cód. 183",
-     "tipologia": "Casa 5 dorms (5 suítes)",
-     "categoria": "casa",
-     "dorm": 5,
-     "suites": 5,
-     "area": 175,
-     "vagas": "3",
-     "valor": 1450000,
-     "iptu": 450,
-     "status": "disponivel",
-     "obs": "A 50m do mar: sobrado de alto padrão com 5 suítes e piscina. Armário Embutido, Armário no Banheiro, Banheira, Box Blindex, Cozinha Gourmet, Cozinha Grande, Lavabo, Lavanderia, Quintal, Sacada, Sacada Fechada com Vidro, Sala Grande, Sala de jantar",
-     "fonte": "Site Lesan Imóveis (cód. 183)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "02/11/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/casa-a-venda-5-quartos-balneario-florida-praia-grande-sp-175m2-id-183"
-    }
-   ]
-  },
-  {
    "id": "lesan-site-301",
    "nome": "Avenida Duque de Caxias, 93",
    "cidade": "Praia Grande",
@@ -3442,77 +5004,6 @@
    ]
   },
   {
-   "id": "lesan-site-298",
-   "nome": "Rua Copacabana, 222",
-   "cidade": "Praia Grande",
-   "bairro": "Guilhermina",
-   "fase": "pronto",
-   "endereco": "Rua Copacabana, 222 - Guilhermina - Praia Grande/SP",
-   "lazer": [],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 298)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "14",
-     "andar": 2,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 40,
-     "vagas": "1",
-     "valor": 275000,
-     "cond": 360,
-     "iptu": 125,
-     "status": "disponivel",
-     "obs": "Pronto para Morar! Apartamento de 40 m² à Venda na Guilhermina. Entregue em 2000",
-     "fonte": "Site Lesan Imóveis (cód. 298)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-guilhermina-praia-grande-sp-40m2-id-298"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-297",
-   "nome": "Rua Sebastião Batista Ramos, 63",
-   "cidade": "Praia Grande",
-   "bairro": "Vila Mirim",
-   "fase": "pronto",
-   "endereco": "Rua Sebastião Batista Ramos, 63 - Vila Mirim - Praia Grande/SP",
-   "lazer": [],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 297)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "Cód. 297",
-     "tipologia": "Casa 1 dorm",
-     "categoria": "casa",
-     "dorm": 1,
-     "area": 77.76,
-     "vagas": "2",
-     "valor": 350000,
-     "iptu": 151,
-     "status": "disponivel",
-     "obs": "Oportunidade na Vila Mirim: Casa com 2 Vagas por R$ 350 Mil!. Entregue em 2000",
-     "fonte": "Site Lesan Imóveis (cód. 297)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/casa-a-venda-1-quarto-vila-mirim-praia-grande-sp-id-297"
-    }
-   ]
-  },
-  {
    "id": "lesan-site-285",
    "nome": "Avenida 31 de Março, 126",
    "cidade": "Praia Grande",
@@ -3627,54 +5118,6 @@
      "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
      "tabela": "29/10/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-vila-tupi-praia-grande-sp-47m2-id-295"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-171",
-   "nome": "Rua Martin Afonso de Souza, 1050",
-   "cidade": "Praia Grande",
-   "bairro": "Aviação",
-   "fase": "pronto",
-   "endereco": "Rua Martin Afonso de Souza, 1050 - Aviação - Praia Grande/SP",
-   "lazer": [
-    "Academia",
-    "Brinquedoteca",
-    "Churrasqueira",
-    "Churrasqueira à Carvão",
-    "Piscina",
-    "Salão de Festas",
-    "Salão de Jogos",
-    "Sauna",
-    "Spa",
-    "Área de Lazer"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 171)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "55",
-     "andar": 5,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 35,
-     "vagas": "1",
-     "valor": 299000,
-     "cond": 536,
-     "iptu": 182,
-     "acesso": "elevador",
-     "status": "disponivel",
-     "obs": "Apartamento Mobiliado na Aviação com Churrasqueira e Lazer Completo. Box Blindex, Churrasqueira na Sacada, Churrasqueira na Varanda, Cozinha Americana, Lavanderia, Mobiliado, Sacada, Sala Grande. Entregue em 2000",
-     "fonte": "Site Lesan Imóveis (cód. 171)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-aviacao-praia-grande-sp-35m2-id-171"
     }
    ]
   },
@@ -3805,42 +5248,6 @@
      "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
      "tabela": "29/10/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/sobrado-a-venda-3-quartos-canto-do-forte-praia-grande-sp-128m2-id-292"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-290",
-   "nome": "Rua Bahia, 226",
-   "cidade": "Praia Grande",
-   "bairro": "Canto do Forte",
-   "fase": "pronto",
-   "endereco": "Rua Bahia, 226 - Canto do Forte - Praia Grande/SP",
-   "lazer": [],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 290)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "26",
-     "andar": 2,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 52,
-     "vagas": "1",
-     "valor": 300000,
-     "cond": 640,
-     "iptu": 160,
-     "status": "disponivel",
-     "obs": "Oportunidade no Canto do Forte: Apartamento de 1 Quarto por R$ 300 Mil. Lavanderia. Entregue em 2000",
-     "fonte": "Site Lesan Imóveis (cód. 290)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-canto-do-forte-praia-grande-sp-52m2-id-290"
     }
    ]
   },
@@ -4354,42 +5761,6 @@
    ]
   },
   {
-   "id": "lesan-site-271",
-   "nome": "Rua Honduras, 37",
-   "cidade": "Praia Grande",
-   "bairro": "Boqueirão",
-   "fase": "pronto",
-   "endereco": "Rua Honduras, 37 - Boqueirão - Praia Grande/SP",
-   "lazer": [],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 271)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "Cód. 271",
-     "andar": 2,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 40,
-     "valor": 230000,
-     "cond": 400,
-     "iptu": 310,
-     "vista": "Vista para o mar",
-     "status": "disponivel",
-     "obs": "Oportunidade no Boqueirão: Apartamento com Vista para o Mar. Vista para o Mar. Entregue em 2000",
-     "fonte": "Site Lesan Imóveis (cód. 271)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-boqueirao-praia-grande-sp-40m2-id-271"
-    }
-   ]
-  },
-  {
    "id": "lesan-site-274",
    "nome": "Ed. Maiara",
    "cidade": "Praia Grande",
@@ -4512,122 +5883,6 @@
      "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
      "tabela": "29/10/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-boqueirao-praia-grande-sp-50m2-id-272"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-270",
-   "nome": "Avenida Presidente Costa e Silva, 257",
-   "cidade": "Praia Grande",
-   "bairro": "Boqueirão",
-   "fase": "pronto",
-   "endereco": "Avenida Presidente Costa e Silva, 257 - Boqueirão - Praia Grande/SP",
-   "lazer": [],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 270)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "38",
-     "andar": 2,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 38,
-     "vagas": "1",
-     "valor": 235000,
-     "cond": 320,
-     "iptu": 100,
-     "status": "disponivel",
-     "obs": "Excelente oportunidade: 1 quarto e vaga no Boqueirão por R$ 235 mil. Armário de Cozinha, Sala Grande",
-     "fonte": "Site Lesan Imóveis (cód. 270)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-boqueirao-praia-grande-sp-38m2-id-270"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-268",
-   "nome": "R. Uirapuru, 194",
-   "cidade": "Praia Grande",
-   "bairro": "Tupi",
-   "fase": "pronto",
-   "endereco": "R. Uirapuru, 194 - Tupi - Praia Grande/SP",
-   "lazer": [
-    "Churrasqueira",
-    "Salão de Jogos"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 268)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "53",
-     "andar": 5,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 56.98,
-     "vagas": "1",
-     "valor": 340000,
-     "cond": 510,
-     "iptu": 298,
-     "acesso": "elevador",
-     "status": "disponivel",
-     "obs": "Porteira Fechada na Tupi, na Quadra da Praia – R$ 340 Mil. Área total 89,89 m². Armário de Cozinha, Armário no Banheiro, Box Blindex, Lavanderia, Mobiliado, Sacada, Sala Grande. Entregue em 2000",
-     "fonte": "Site Lesan Imóveis (cód. 268)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-tupi-praia-grande-sp-56m2-id-268"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-269",
-   "nome": "Rua Monte Castelo, 295",
-   "cidade": "Praia Grande",
-   "bairro": "Aviação",
-   "fase": "pronto",
-   "endereco": "Rua Monte Castelo, 295 - Aviação - Praia Grande/SP",
-   "lazer": [
-    "Piscina",
-    "Salão de Festas",
-    "Salão de Jogos"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 269)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "115",
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 86.26,
-     "vagas": "1",
-     "valor": 640000,
-     "cond": 626,
-     "iptu": 433,
-     "status": "disponivel",
-     "obs": "Apartamento na Aviação com Piscina e Sacada Gourmet por R$ 640 Mil. Área total 125,11 m². Box Blindex, Churrasqueira na Varanda, Cozinha Grande, Lavanderia, Móveis Planejados, Sacada, Sacada Gourmet, Sala Grande. Entregue em 2000",
-     "fonte": "Site Lesan Imóveis (cód. 269)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-aviacao-praia-grande-sp-86m2-id-269"
     }
    ]
   },
@@ -5622,42 +6877,6 @@
    ]
   },
   {
-   "id": "lesan-site-184",
-   "nome": "Avenida Marechal Hermes, 394",
-   "cidade": "Praia Grande",
-   "bairro": "Canto do Forte",
-   "fase": "pronto",
-   "endereco": "Avenida Marechal Hermes, 394 - Canto do Forte - Praia Grande/SP",
-   "lazer": [],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 184)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "41",
-     "andar": 2,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 38.88,
-     "vagas": "1",
-     "valor": 290000,
-     "cond": 415,
-     "iptu": 147,
-     "status": "disponivel",
-     "obs": "Seu Apartamento no Canto do Forte por apenas R$ 290 Mil!. Entregue em 2000",
-     "fonte": "Site Lesan Imóveis (cód. 184)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-canto-do-forte-praia-grande-sp-38m2-id-184"
-    }
-   ]
-  },
-  {
    "id": "lesan-site-234",
    "nome": "Rua Copacabana, 80",
    "cidade": "Praia Grande",
@@ -6009,45 +7228,6 @@
      "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
      "tabela": "29/10/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-aviacao-praia-grande-sp-49m2-id-212"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-199",
-   "nome": "Rua Artur Marques dos Santos, 1052",
-   "cidade": "Praia Grande",
-   "bairro": "Balneário Maracanã",
-   "fase": "pronto",
-   "endereco": "Rua Artur Marques dos Santos, 1052 - Balneário Maracanã - Praia Grande/SP",
-   "lazer": [
-    "Piscina"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 199)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "Cód. 199",
-     "tipologia": "Casa 9 dorms (9 suítes)",
-     "categoria": "casa",
-     "dorm": 9,
-     "suites": 9,
-     "area": 400,
-     "vagas": "9",
-     "valor": null,
-     "iptu": 444,
-     "status": "disponivel",
-     "conf": true,
-     "obs": "Casa no Maracanã com 9 suítes, piscina e 9 vagas. Ar condicionado, Armário de Cozinha, Armário no Banheiro, Box Blindex, Cozinha Gourmet, Cozinha Grande, Lavanderia, Mobiliado, Quintal, Sala Grande, Sala de jantar. O site anuncia por R$ 2.599.000.000, provável erro de digitação: confirmar o valor",
-     "fonte": "Site Lesan Imóveis (cód. 199)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/casa-a-venda-9-quartos-balneario-maracana-praia-grande-sp-id-199"
     }
    ]
   },
@@ -6477,148 +7657,6 @@
    ]
   },
   {
-   "id": "lesan-site-163",
-   "nome": "Avenida Presidente Castelo Branco, 2424",
-   "cidade": "Praia Grande",
-   "bairro": "Vila Guilhermina",
-   "fase": "pronto",
-   "endereco": "Avenida Presidente Castelo Branco, 2424 - Vila Guilhermina - Praia Grande/SP",
-   "lazer": [
-    "Salão de Festas",
-    "Salão de Jogos"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 163)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    },
-    {
-     "fonte": "Site Lesan Imóveis (cód. 166)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "1301",
-     "andar": 13,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 48,
-     "vagas": "1",
-     "valor": 375000,
-     "cond": 613,
-     "iptu": 250,
-     "acesso": "elevador",
-     "vista": "Vista para o mar",
-     "status": "disponivel",
-     "obs": "Seu Apartamento na Guilhermina com Vista para o Mar Espera por Você. Box Blindex, Sacada, Sala Grande, Vista para o Mar. Entregue em 2000",
-     "fonte": "Site Lesan Imóveis (cód. 163)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-vila-guilhermina-praia-grande-sp-48m2-id-163"
-    },
-    {
-     "unidade": "706",
-     "andar": 7,
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 76,
-     "vagas": "1",
-     "valor": 450000,
-     "cond": 556,
-     "iptu": 152,
-     "acesso": "elevador",
-     "status": "disponivel",
-     "obs": "Apartamento de 76m² com Suíte e Sacada à Venda na Guilhermina. Box Blindex, Sacada, Sala Grande",
-     "fonte": "Site Lesan Imóveis (cód. 166)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-guilhermina-praia-grande-sp-76m2-id-166"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-47",
-   "nome": "Rua Nicaragua, 640",
-   "cidade": "Praia Grande",
-   "bairro": "Vila Guilhermina",
-   "fase": "pronto",
-   "endereco": "Rua Nicaragua, 640 - Vila Guilhermina - Praia Grande/SP",
-   "lazer": [
-    "Piscina",
-    "Salão de Festas",
-    "Salão de Jogos",
-    "Área de Lazer"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 47)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "56",
-     "andar": 5,
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 61,
-     "vagas": "1",
-     "valor": 465000,
-     "cond": 550,
-     "iptu": 267,
-     "status": "disponivel",
-     "obs": "Oportunidade na Guilhermina: 2 Quartos e Lazer Completo. Box Blindex, Churrasqueira na Sacada, Churrasqueira na Varanda, Lavanderia, Sacada, Sala de jantar",
-     "fonte": "Site Lesan Imóveis (cód. 47)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-guilhermina-praia-grande-sp-61m2-id-47"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-180",
-   "nome": "Rua José Bestilleiro Lopes, 618",
-   "cidade": "Praia Grande",
-   "bairro": "Mirim",
-   "fase": "pronto",
-   "endereco": "Rua José Bestilleiro Lopes, 618 - Mirim - Praia Grande/SP",
-   "lazer": [],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 180)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "01",
-     "tipologia": "Casa de Condomínio 2 dorms",
-     "categoria": "casa",
-     "dorm": 2,
-     "area": 77,
-     "vagas": "1",
-     "valor": 290000,
-     "iptu": 242,
-     "status": "disponivel",
-     "obs": "Casa de Condomínio em Mirim: Conforto e Praticidade por R$ 290 Mil. Armário de Cozinha, Cozinha Americana, Cozinha Grande, Lavabo, Sacada, Sala Grande",
-     "fonte": "Site Lesan Imóveis (cód. 180)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/casa-de-condominio-a-venda-2-quartos-mirim-praia-grande-sp-id-180"
-    }
-   ]
-  },
-  {
    "id": "lesan-site-176",
    "nome": "Rua Timbiras, 100",
    "cidade": "Praia Grande",
@@ -6736,49 +7774,6 @@
      "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
      "tabela": "29/10/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-canto-do-forte-praia-grande-sp-85m2-id-172"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-170",
-   "nome": "Res. Maria Eduarda Arjonas",
-   "cidade": "Praia Grande",
-   "bairro": "Tupi",
-   "fase": "pronto",
-   "lazer": [
-    "Churrasqueira",
-    "Piscina",
-    "Salão de Festas",
-    "Salão de Jogos",
-    "Área de Lazer"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 170)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "41",
-     "tipologia": "2 dorms (2 suítes)",
-     "dorm": 2,
-     "suites": 2,
-     "area": 105,
-     "vagas": "1",
-     "valor": 685000,
-     "cond": 812,
-     "iptu": 608,
-     "acesso": "elevador",
-     "vista": "Frente para o mar",
-     "status": "disponivel",
-     "obs": "Apartamento Frente para o Mar: 2 Suítes, 105m² e Lazer Completo. Armário Embutido, Armário de Cozinha, Box Blindex, Escritório, Frente para o mar, Lavabo, Lavanderia, Móveis Planejados, Sala Grande, Vista para o Mar",
-     "fonte": "Site Lesan Imóveis (cód. 170)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-tupi-praia-grande-sp-105m2-id-170"
     }
    ]
   },
@@ -6946,47 +7941,6 @@
    ]
   },
   {
-   "id": "lesan-site-158",
-   "nome": "Avenida Presidente Castelo Branco, 10656",
-   "cidade": "Praia Grande",
-   "bairro": "Maracanã",
-   "fase": "pronto",
-   "endereco": "Avenida Presidente Castelo Branco, 10656 - Maracanã - Praia Grande/SP",
-   "lazer": [
-    "Aceita Pet",
-    "Salão de Festas"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 158)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "33",
-     "andar": 3,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 50,
-     "vagas": "1",
-     "valor": 310000,
-     "cond": 450,
-     "iptu": 238,
-     "acesso": "elevador",
-     "vista": "Vista para o mar",
-     "status": "disponivel",
-     "obs": "Oportunidade no Maracanã: 50m², Mobiliado e Vista para o Mar. Armário de Cozinha, Armário no Banheiro, Box Blindex, Cozinha Americana, Frente para o mar, Mobiliado, Sala Grande, Vista para o Mar",
-     "fonte": "Site Lesan Imóveis (cód. 158)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-maracana-praia-grande-sp-50m2-id-158"
-    }
-   ]
-  },
-  {
    "id": "lesan-site-157",
    "nome": "Rua Doutor Júlio de Mesquita Filho, 152",
    "cidade": "Praia Grande",
@@ -7131,156 +8085,6 @@
    ]
   },
   {
-   "id": "lesan-site-150",
-   "nome": "Rua Xixova, 459",
-   "cidade": "Praia Grande",
-   "bairro": "Canto do Forte",
-   "fase": "pronto",
-   "endereco": "Rua Xixova, 459 - Canto do Forte - Praia Grande/SP",
-   "lazer": [],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 150)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "201",
-     "andar": 2,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 59,
-     "vagas": "1",
-     "valor": 350000,
-     "cond": 527,
-     "iptu": 260,
-     "status": "disponivel",
-     "obs": "Oportunidade no Canto do Forte: 1 Dormitório por R$ 350 Mil. Armário de Cozinha, Box Blindex, Lavanderia, Sacada, Sala Grande",
-     "fonte": "Site Lesan Imóveis (cód. 150)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-canto-do-forte-praia-grande-sp-59m2-id-150"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-149",
-   "nome": "Av. Costa Machado, 89",
-   "cidade": "Praia Grande",
-   "bairro": "Canto do Forte",
-   "fase": "pronto",
-   "endereco": "Av. Costa Machado, 89 - Canto do Forte - Praia Grande/SP",
-   "lazer": [],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 149)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "93",
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 99.32,
-     "vagas": "1",
-     "valor": 789000,
-     "cond": 1473,
-     "iptu": 469,
-     "acesso": "elevador",
-     "vista": "Vista para o mar",
-     "status": "disponivel",
-     "obs": "Apartamento Mobiliado com Vista para o Mar no Canto do Forte. Área total 137,14 m². Ar condicionado, Armário Embutido, Armário de Cozinha, Armário no Banheiro, Box Blindex, Cozinha Grande, Lavanderia, Mobiliado, Sacada, Sacada Fechada com Vidro, Vista para a Montanha, Vista para o Mar",
-     "fonte": "Site Lesan Imóveis (cód. 149)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-canto-do-forte-praia-grande-sp-99m2-id-149"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-148",
-   "nome": "Rua 1 de Janeiro, 110",
-   "cidade": "Praia Grande",
-   "bairro": "Mirim",
-   "fase": "pronto",
-   "endereco": "Rua 1 de Janeiro, 110 - Mirim - Praia Grande/SP",
-   "lazer": [
-    "Academia",
-    "Brinquedoteca",
-    "Piscina",
-    "Piscina para Adulto",
-    "Salão de Festas",
-    "Salão de Jogos",
-    "Área de Lazer",
-    "Espaço Gourmet",
-    "Churrasqueira",
-    "Playground",
-    "Sauna"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 148)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    },
-    {
-     "fonte": "Site Lesan Imóveis (cód. 113)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "124",
-     "andar": 12,
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 78.57,
-     "vagas": "1",
-     "valor": 610000,
-     "cond": 670,
-     "iptu": 448,
-     "acesso": "elevador",
-     "vista": "Vista para o mar",
-     "status": "disponivel",
-     "obs": "Vista para o Mar e Lazer Completo na Vila Mirim. Bloco A. Box Blindex, Cozinha Gourmet, Cozinha Grande, Fechadura Digital, Lavanderia, Mobiliado, Sacada, Sacada Fechada com Vidro, Sacada Gourmet, Sala Grande, Sala de jantar, Varanda Gourmet, Vista para o Mar",
-     "fonte": "Site Lesan Imóveis (cód. 148)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-mirim-praia-grande-sp-78m2-id-148"
-    },
-    {
-     "unidade": "138",
-     "andar": 13,
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 78.57,
-     "vagas": "1",
-     "valor": 690000,
-     "cond": 616,
-     "iptu": 509,
-     "acesso": "elevador",
-     "vista": "Vista para o mar",
-     "status": "disponivel",
-     "obs": "Apartamento à Venda no Mirim com Vista para o Mar e Lazer Completo. Sacada, Sala Grande, Vista para o Mar",
-     "fonte": "Site Lesan Imóveis (cód. 113)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-mirim-praia-grande-sp-78m2-id-113"
-    }
-   ]
-  },
-  {
    "id": "lesan-site-129",
    "nome": "Rua Alberto Santos Dumont, 148",
    "cidade": "Praia Grande",
@@ -7368,166 +8172,6 @@
      "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
      "tabela": "29/10/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-guilhermina-praia-grande-sp-88m2-id-130"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-135",
-   "nome": "Avenida Nossa Senhora de Fatima, 100",
-   "cidade": "Praia Grande",
-   "bairro": "Vila Caiçara",
-   "fase": "pronto",
-   "endereco": "Avenida Nossa Senhora de Fatima, 100 - Vila Caiçara - Praia Grande/SP",
-   "lazer": [
-    "Academia",
-    "Brinquedoteca",
-    "Churrasqueira",
-    "Churrasqueira à Carvão",
-    "Cinema",
-    "Espaço Yoga",
-    "Mini Quadra",
-    "Piscina",
-    "Piscina Infantil",
-    "Piscina para Adulto",
-    "Sala de Massagem",
-    "Salão de Festas",
-    "Salão de Jogos",
-    "Sauna",
-    "Spa",
-    "Área de Lazer",
-    "Aceita Pet",
-    "Espaço Gourmet",
-    "Quadra Poliesportiva"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 135)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    },
-    {
-     "fonte": "Site Lesan Imóveis (cód. 57)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "123",
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 128,
-     "vagas": "2",
-     "valor": 790000,
-     "cond": 690,
-     "iptu": 493,
-     "status": "disponivel",
-     "obs": "Viva com Conforto no Caiçara: 2 Quartos e Estrutura Completa. Armário de Cozinha, Box Blindex, Churrasqueira na Sacada, Churrasqueira na Varanda, Cozinha Grande, Lavabo, Lavanderia, Móveis Planejados, Sacada, Sacada Gourmet, Sala Grande, Sala de jantar",
-     "fonte": "Site Lesan Imóveis (cód. 135)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-caicara-praia-grande-sp-128m2-id-135"
-    },
-    {
-     "unidade": "44",
-     "tipologia": "3 dorms (2 suítes)",
-     "dorm": 3,
-     "suites": 2,
-     "area": 163,
-     "vagas": "2",
-     "valor": 1100000,
-     "cond": 697,
-     "iptu": 680,
-     "acesso": "elevador",
-     "vista": "Vista para o mar",
-     "status": "disponivel",
-     "obs": "Mais que um Apartamento: Um Novo Estilo de Vida na Caiçara. Aquário, Armário Embutido, Armário de Cozinha, Banheira, Box Blindex, Churrasqueira na Sacada, Cozinha Grande, Lavabo, Lavanderia, Móveis Planejados, Sacada, Sacada Gourmet, Sala de jantar, Varanda Gourmet, Vista para o Mar",
-     "fonte": "Site Lesan Imóveis (cód. 57)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-garden-a-venda-3-quartos-vila-caicara-praia-grande-sp-163m2-id-57"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-122",
-   "nome": "Rua Professora Maria José Barone Fernandes da Silva, 45",
-   "cidade": "Praia Grande",
-   "bairro": "Balneário Maracanã",
-   "fase": "pronto",
-   "endereco": "Rua Professora Maria José Barone Fernandes da Silva, 45 - Balneário Maracanã - Praia Grande/SP",
-   "lazer": [
-    "Academia",
-    "Churrasqueira",
-    "Cinema",
-    "Espaço Gourmet",
-    "Espaço Pet",
-    "Piscina",
-    "Piscina Infantil",
-    "Piscina para Adulto",
-    "Salão de Festas",
-    "Salão de Jogos",
-    "Sauna",
-    "Área de Lazer",
-    "Aceita Pet",
-    "Espaço Fitness",
-    "Minimercado",
-    "Playground"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 122)",
-     "contato": "Sandro Souza (CRECI 278186-F) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    },
-    {
-     "fonte": "Site Lesan Imóveis (cód. 16)",
-     "contato": "Sandro Souza (CRECI 278186-F) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "52",
-     "andar": 5,
-     "tipologia": "3 dorms (3 suítes)",
-     "dorm": 3,
-     "suites": 3,
-     "area": 110,
-     "vagas": "2",
-     "valor": 1500000,
-     "cond": 945,
-     "iptu": 690,
-     "acesso": "elevador",
-     "vista": "Frente para o mar",
-     "status": "disponivel",
-     "obs": "Viva de Frente para o Mar: Apartamento Exclusivo no Maracanã. Armário Embutido, Armário no Banheiro, Box Blindex, Cozinha Americana, Cozinha Gourmet, Frente para o mar, Lavabo, Lavanderia, Mobiliado, Móveis Planejados, Sacada, Sacada Fechada com Vidro, Sacada Gourmet, Sala Grande, Sala de jantar, Varanda, Varanda Fechada com Vidro, Varanda Gourmet, Vista para o Mar. Mesmo apartamento do anúncio cód. 16",
-     "fonte": "Site Lesan Imóveis (cód. 122)",
-     "contato": "Sandro Souza (CRECI 278186-F) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-3-quartos-balneario-maracana-praia-grande-sp-110m2-id-122"
-    },
-    {
-     "unidade": "52",
-     "tipologia": "3 dorms (3 suítes)",
-     "dorm": 3,
-     "suites": 3,
-     "area": 114,
-     "vagas": "2",
-     "valor": 1500000,
-     "cond": 800,
-     "iptu": 655,
-     "acesso": "elevador",
-     "vista": "Vista para o mar",
-     "status": "disponivel",
-     "obs": "Vista Definitiva para o Mar: Apartamento de Alto Padrão no Maracanã. Bloco A. Armário Embutido, Armário de Cozinha, Armário no Banheiro, Box Blindex, Cozinha Americana, Cozinha Gourmet, Cozinha Grande, Frente para o mar, Lavabo, Lavanderia, Mobiliado, Móveis Planejados, Sacada, Sacada Fechada com Vidro, Sacada Gourmet, Sala Grande, Sala de jantar, Varanda, Varanda Gourmet, Vista Panorâmica, Vista para a Montanha, Vista para o Mar. Mesmo apartamento do anúncio cód. 122",
-     "fonte": "Site Lesan Imóveis (cód. 16)",
-     "contato": "Sandro Souza (CRECI 278186-F) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-3-quartos-balneario-maracana-praia-grande-sp-114m2-id-16"
     }
    ]
   },
@@ -7695,104 +8339,6 @@
    ]
   },
   {
-   "id": "lesan-site-136",
-   "nome": "Rua Espírito Santo, 141",
-   "cidade": "Praia Grande",
-   "bairro": "Canto do Forte",
-   "fase": "pronto",
-   "endereco": "Rua Espírito Santo, 141 - Canto do Forte - Praia Grande/SP",
-   "lazer": [
-    "Brinquedoteca",
-    "Churrasqueira",
-    "Churrasqueira à Carvão",
-    "Espaço Gourmet",
-    "Minimercado",
-    "Piscina",
-    "Piscina Infantil",
-    "Piscina Olímpica",
-    "Piscina para Adulto",
-    "Quadra Poliesportiva",
-    "Sala de Massagem",
-    "Salão de Festas",
-    "Salão de Jogos",
-    "Spa"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 136)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "31B",
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 76.94,
-     "vagas": "2",
-     "valor": 799000,
-     "cond": 1473,
-     "iptu": 469,
-     "acesso": "elevador",
-     "status": "disponivel",
-     "obs": "Viva com Estilo no Canto do Forte: Garden Mobiliado e Lazer Completo. Armário de Cozinha, Box Blindex, Churrasqueira na Sacada, Churrasqueira na Varanda, Cozinha Gourmet, Cozinha Grande, Lavanderia, Mobiliado, Móveis Planejados, Sacada, Sacada Fechada com Vidro, Sacada Gourmet, Sala Grande, Sala de jantar",
-     "fonte": "Site Lesan Imóveis (cód. 136)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-garden-a-venda-2-quartos-canto-do-forte-praia-grande-sp-76m2-id-136"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-128",
-   "nome": "Rua Acaris, 52",
-   "cidade": "Praia Grande",
-   "bairro": "Vila Tupi",
-   "fase": "pronto",
-   "endereco": "Rua Acaris, 52 - Vila Tupi - Praia Grande/SP",
-   "lazer": [
-    "Brinquedoteca",
-    "Churrasqueira",
-    "Churrasqueira à Carvão",
-    "Piscina",
-    "Salão de Festas",
-    "Salão de Jogos",
-    "Área de Lazer"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 128)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "61",
-     "andar": 6,
-     "tipologia": "3 dorms (1 suíte)",
-     "dorm": 3,
-     "suites": 1,
-     "area": 122,
-     "vagas": "1",
-     "valor": 745000,
-     "cond": 850,
-     "iptu": 500,
-     "acesso": "elevador",
-     "status": "disponivel",
-     "obs": "Apartamento à Venda na Vila Tupi com 122m² e Excelente Lazer. Box Blindex, Cozinha Grande, Lavanderia, Sacada, Sala Grande, Sala de jantar",
-     "fonte": "Site Lesan Imóveis (cód. 128)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-3-quartos-vila-tupi-praia-grande-sp-122m2-id-128"
-    }
-   ]
-  },
-  {
    "id": "lesan-site-46",
    "nome": "Rua Marilia, 58",
    "cidade": "Praia Grande",
@@ -7843,137 +8389,6 @@
    ]
   },
   {
-   "id": "lesan-site-52",
-   "nome": "Rua General Otelo Rodrigues, 38",
-   "cidade": "Praia Grande",
-   "bairro": "Canto do Forte",
-   "fase": "pronto",
-   "endereco": "Rua General Otelo Rodrigues, 38 - Canto do Forte - Praia Grande/SP",
-   "lazer": [
-    "Churrasqueira",
-    "Piscina",
-    "Salão de Festas",
-    "Salão de Jogos",
-    "Área de Lazer"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 52)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "602",
-     "tipologia": "4 dorms (3 suítes)",
-     "dorm": 4,
-     "suites": 3,
-     "area": 170,
-     "vagas": "1",
-     "valor": 1600000,
-     "cond": 1506,
-     "iptu": 697,
-     "acesso": "elevador",
-     "vista": "Vista para o mar",
-     "status": "disponivel",
-     "obs": "Viva o Melhor do Litoral: Com 4 dormitórios e Vista Mar no Canto do Forte. Churrasqueira na Varanda, Sacada, Sacada Gourmet, Sala Grande, Sala de jantar, Vista para o Mar. Entregue em 2000",
-     "fonte": "Site Lesan Imóveis (cód. 52)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-4-quartos-canto-do-forte-praia-grande-sp-170m2-id-52"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-125",
-   "nome": "Rua Balneária, 523",
-   "cidade": "Praia Grande",
-   "bairro": "Imperador",
-   "fase": "pronto",
-   "endereco": "Rua Balneária, 523 - Imperador - Praia Grande/SP",
-   "lazer": [
-    "Churrasqueira"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 125)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "7",
-     "tipologia": "Casa de Condomínio 2 dorms",
-     "categoria": "casa",
-     "dorm": 2,
-     "area": 62,
-     "vagas": "1",
-     "valor": 357000,
-     "cond": 70,
-     "iptu": 220,
-     "status": "disponivel",
-     "obs": "Seu Novo Lar em Praia Grande: Casa com 2 Quartos e Churrasqueira. Lavabo, Lavanderia",
-     "fonte": "Site Lesan Imóveis (cód. 125)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/casa-de-condominio-a-venda-2-quartos-imperador-praia-grande-sp-id-125"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-124",
-   "nome": "Avenida Presidente Castelo Branco, 4520",
-   "cidade": "Praia Grande",
-   "bairro": "Aviação",
-   "fase": "pronto",
-   "endereco": "Avenida Presidente Castelo Branco, 4520 - Aviação - Praia Grande/SP",
-   "lazer": [
-    "Academia",
-    "Brinquedoteca",
-    "Churrasqueira",
-    "Piscina",
-    "Piscina Infantil",
-    "Piscina para Adulto",
-    "Salão de Festas",
-    "Salão de Jogos",
-    "Sauna",
-    "Área de Lazer"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 124)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "32",
-     "tipologia": "3 dorms (3 suítes)",
-     "dorm": 3,
-     "suites": 3,
-     "area": 130,
-     "vagas": "2",
-     "valor": 1290000,
-     "cond": 1340,
-     "iptu": 689,
-     "acesso": "elevador",
-     "vista": "Vista para o mar",
-     "status": "disponivel",
-     "obs": "Viva com Luxo na Aviação | 130m², 3 Suítes e Lazer Completo. Armário Embutido, Armário no Banheiro, Box Blindex, Churrasqueira na Sacada, Churrasqueira na Varanda, Cozinha Gourmet, Lavabo, Lavanderia, Móveis Planejados, Sacada, Sacada Fechada com Vidro, Sala Grande, Sala de jantar, Varanda, Varanda Fechada com Vidro, Varanda Gourmet, Vista Panorâmica, Vista para o Mar",
-     "fonte": "Site Lesan Imóveis (cód. 124)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-3-quartos-aviacao-praia-grande-sp-130m2-id-124"
-    }
-   ]
-  },
-  {
    "id": "lesan-site-116",
    "nome": "Rua Deputado Pinheiro Júnior, 182",
    "cidade": "Praia Grande",
@@ -8017,41 +8432,6 @@
      "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
      "tabela": "29/10/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-vila-caicara-praia-grande-sp-47m2-id-116"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-115",
-   "nome": "Rua Dona Olga Villanova, 172",
-   "cidade": "Praia Grande",
-   "bairro": "Sítio do Campo",
-   "fase": "pronto",
-   "endereco": "Rua Dona Olga Villanova, 172 - Sítio do Campo - Praia Grande/SP",
-   "lazer": [],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 115)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "3",
-     "tipologia": "Casa de Condomínio 2 dorms",
-     "categoria": "casa",
-     "dorm": 2,
-     "area": 62,
-     "vagas": "1",
-     "valor": 350000,
-     "iptu": 187,
-     "status": "disponivel",
-     "obs": "Invista no Seu Futuro! Casa em Condomínio à Venda em Praia Grande",
-     "fonte": "Site Lesan Imóveis (cód. 115)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/casa-de-condominio-a-venda-2-quartos-sitio-do-campo-praia-grande-sp-id-115"
     }
    ]
   },
@@ -8781,83 +9161,6 @@
    ]
   },
   {
-   "id": "lesan-site-53",
-   "nome": "Rua Santana de Ipanema, 924",
-   "cidade": "Praia Grande",
-   "bairro": "Cidade Ocian",
-   "fase": "pronto",
-   "endereco": "Rua Santana de Ipanema, 924 - Cidade Ocian - Praia Grande/SP",
-   "lazer": [
-    "Churrasqueira",
-    "Churrasqueira à Carvão",
-    "Piscina",
-    "Área de Lazer"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 53)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "Cód. 53",
-     "tipologia": "Casa 2 dorms",
-     "categoria": "casa",
-     "dorm": 2,
-     "area": 135,
-     "vagas": "2",
-     "valor": 750000,
-     "iptu": 330,
-     "status": "disponivel",
-     "obs": "Casa Ampla com Quintal, Piscina e Churrasqueira na Ocian. Armário Embutido, Armário de Cozinha, Armário no Banheiro, Box Blindex, Cozinha Grande, Móveis Planejados, Quintal, Sala Grande, Sala de jantar",
-     "fonte": "Site Lesan Imóveis (cód. 53)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/casa-a-venda-2-quartos-cidade-ocian-praia-grande-sp-id-53"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-59",
-   "nome": "Rua Panamá, 440",
-   "cidade": "Praia Grande",
-   "bairro": "Vila Guilhermina",
-   "fase": "pronto",
-   "endereco": "Rua Panamá, 440 - Vila Guilhermina - Praia Grande/SP",
-   "lazer": [],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 59)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "201",
-     "andar": 2,
-     "tipologia": "2 dorms",
-     "dorm": 2,
-     "area": 68.46,
-     "vagas": "1",
-     "valor": 320000,
-     "cond": 518,
-     "iptu": 285,
-     "acesso": "escada",
-     "status": "disponivel",
-     "obs": "Apartamento Amplo na Guilhermina por Apenas R$ 320 Mil. Box Blindex, Cozinha Grande, Sala Grande. Entregue em 2000",
-     "fonte": "Site Lesan Imóveis (cód. 59)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-guilhermina-praia-grande-sp-68m2-id-59"
-    }
-   ]
-  },
-  {
    "id": "lesan-site-31",
    "nome": "Av Costa e Silva, 224",
    "cidade": "Praia Grande",
@@ -8933,134 +9236,6 @@
    ]
   },
   {
-   "id": "lesan-site-61",
-   "nome": "Rua Tiradentes, 153",
-   "cidade": "Praia Grande",
-   "bairro": "Canto do Forte",
-   "fase": "pronto",
-   "endereco": "Rua Tiradentes, 153 - Canto do Forte - Praia Grande/SP",
-   "lazer": [
-    "Academia",
-    "Aceita Pet",
-    "Brinquedoteca",
-    "Churrasqueira",
-    "Espaço Fitness",
-    "Piscina",
-    "Salão de Festas",
-    "Salão de Jogos",
-    "Área de Lazer"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 61)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "21",
-     "tipologia": "3 dorms (1 suíte)",
-     "dorm": 3,
-     "suites": 1,
-     "area": 131,
-     "vagas": "2",
-     "valor": 900000,
-     "cond": 1250,
-     "iptu": 740,
-     "acesso": "elevador",
-     "vista": "Vista para o mar",
-     "status": "disponivel",
-     "obs": "Apartamento Amplo com 3 Dormitórios e Lazer Completo no Forte. Armário Embutido, Armário de Cozinha, Box Blindex, Lavanderia, Sacada, Sala Grande, Sala de jantar, Vista para a Montanha, Vista para o Mar",
-     "fonte": "Site Lesan Imóveis (cód. 61)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-3-quartos-canto-do-forte-praia-grande-sp-131m2-id-61"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-56",
-   "nome": "Rua Jaú, 421",
-   "cidade": "Praia Grande",
-   "bairro": "Canto do Forte",
-   "fase": "pronto",
-   "endereco": "Rua Jaú, 421 - Canto do Forte - Praia Grande/SP",
-   "lazer": [
-    "Churrasqueira",
-    "Churrasqueira à Carvão",
-    "Salão de Festas",
-    "Área de Lazer"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 56)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "41",
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 67,
-     "vagas": "1",
-     "valor": 340000,
-     "cond": 490,
-     "iptu": 192,
-     "acesso": "elevador",
-     "status": "disponivel",
-     "obs": "Seu Apê no Canto do Forte Já Está Te Esperando. Armário de Cozinha, Lavanderia, Sala Grande. Entregue em 2000",
-     "fonte": "Site Lesan Imóveis (cód. 56)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-canto-do-forte-praia-grande-sp-67m2-id-56"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-51",
-   "nome": "Rua Deputado Laércio Corte, 421",
-   "cidade": "Praia Grande",
-   "bairro": "Vila Caiçara",
-   "fase": "pronto",
-   "endereco": "Rua Deputado Laércio Corte, 421 - Vila Caiçara - Praia Grande/SP",
-   "lazer": [
-    "Churrasqueira à Carvão",
-    "Piscina",
-    "Área de Lazer"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 51)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "56",
-     "tipologia": "Casa 2 dorms",
-     "categoria": "casa",
-     "dorm": 2,
-     "area": 150,
-     "vagas": "1",
-     "valor": 750000,
-     "iptu": 540,
-     "status": "disponivel",
-     "obs": "Seu Novo Lar na Vila Caiçara com Piscina e Quintal Espaçoso. Área total 303 m². Armário de Cozinha, Box Blindex, Cozinha Grande, Lavanderia, Quintal, Sala Grande, Sala de jantar",
-     "fonte": "Site Lesan Imóveis (cód. 51)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/casa-a-venda-2-quartos-vila-caicara-praia-grande-sp-id-51"
-    }
-   ]
-  },
-  {
    "id": "lesan-site-48",
    "nome": "Rua Maria Tognini, 296",
    "cidade": "Praia Grande",
@@ -9101,72 +9276,6 @@
      "contato": "Vitor Matheus Rodrigues Silva (CRECI 300851) · Lesan (13) 99786-4368",
      "tabela": "29/10/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-vila-caicara-praia-grande-sp-45m2-id-48"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-45",
-   "nome": "Avenida Rio Branco, 227",
-   "cidade": "Praia Grande",
-   "bairro": "Canto do Forte",
-   "fase": "pronto",
-   "endereco": "Avenida Rio Branco, 227 - Canto do Forte - Praia Grande/SP",
-   "lazer": [
-    "Churrasqueira",
-    "Salão de Festas",
-    "Salão de Jogos",
-    "Área de Lazer"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 45)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    },
-    {
-     "fonte": "Site Lesan Imóveis (cód. 42)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "93",
-     "andar": 9,
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 76,
-     "vagas": "1",
-     "valor": 550000,
-     "cond": 1000,
-     "iptu": 330,
-     "acesso": "elevador",
-     "status": "disponivel",
-     "obs": "Sua Oportunidade no Canto do Forte: 2 Quartos e Excelente Localização. Lavanderia, Sacada. Entregue em 2000",
-     "fonte": "Site Lesan Imóveis (cód. 45)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-canto-do-forte-praia-grande-sp-76m2-id-45"
-    },
-    {
-     "unidade": "36",
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 76,
-     "vagas": "1",
-     "valor": 550000,
-     "cond": 1000,
-     "iptu": 330,
-     "acesso": "elevador",
-     "status": "disponivel",
-     "obs": "Oportunidade no Canto do Forte: Apartamento com Suíte e Sacada. Lavanderia, Sacada. Entregue em 2000",
-     "fonte": "Site Lesan Imóveis (cód. 42)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-canto-do-forte-praia-grande-sp-76m2-id-42"
     }
    ]
   },
@@ -9215,42 +9324,6 @@
      "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
      "tabela": "29/10/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-caicara-praia-grande-sp-80m2-id-36"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-30",
-   "nome": "Avenida Paris, 664",
-   "cidade": "Praia Grande",
-   "bairro": "Boqueirão",
-   "fase": "pronto",
-   "endereco": "Avenida Paris, 664 - Boqueirão - Praia Grande/SP",
-   "lazer": [],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 30)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "24",
-     "andar": 3,
-     "tipologia": "Kitnet",
-     "dorm": 0,
-     "area": 34,
-     "vagas": "1",
-     "valor": 240000,
-     "cond": 250,
-     "iptu": 127,
-     "status": "disponivel",
-     "obs": "Kitnet Mobiliada à Venda no Boqueirão: Pronta para Morar!. Área total 54 m². Armário de Cozinha, Mobiliado. Entregue em 2010",
-     "fonte": "Site Lesan Imóveis (cód. 30)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/kitnet-a-venda-1-quarto-boqueirao-praia-grande-sp-34m2-id-30"
     }
    ]
   },
