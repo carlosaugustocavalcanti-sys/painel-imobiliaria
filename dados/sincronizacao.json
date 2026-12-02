@@ -1,6 +1,6 @@
 {
   "sobre": "Estado da sincronização com o Google Drive. A rotina diária lê só os PDFs modificados depois de ultimaVarredura, dentro da pasta do mês vigente. Ver dados/SINCRONIZACAO.md.",
-  "ultimaVarredura": "2026-12-01T19:46:00Z",
+  "ultimaVarredura": "2026-12-02T10:12:00Z",
   "pastaDoMes": {
     "padraoDoNome": "<Mês por extenso> - Tabelas (ex.: \"Outubro - Tabelas\", \"Novembro - Tabelas\")",
     "idConhecido": "1OEsQ3PXPmAd18fbatoAqfIhNetObWtZr",
@@ -705,6 +705,19 @@
         "COLISEUM - Aptos 2 dorm (V.Assunção\"/Flórida\") + Aptos 3 dorm (Solemar\"/Vilamar\").pdf"
       ],
       "resumo": "Varredura completa da pasta \"Dezembro - Tabelas\" (102 PDFs alterados desde 25/11). Saíram do painel, por não estarem mais na tabela: Valparaíso 55 e 98; Pedro Menezes 112; Bela Ipanema 71; The One 164, 134, 125, 83, 153, 63 e 142; Costa Del Mare 83; Paolo Veronese 109, 1409, 1410, 1507, 1603 e 1605; Teresa 22; Napoli (direto) 115; Lagos 123; Jocelino VIII 11; Torres 131 a 136 e 138; Andaraguá 93 e 14; Paradise 45 e 55; Villa Verano 1002, 905, 1005 e 507; Costa Atlântica 121; Costa Viva 61. Entraram: Vision 64, Manoel Augusto Novais 46, Napoli 53 (revenda Jéssica Cuerba), Lagos 54, Paradise 151, 161, 52, 152, 33, 53, 73 e 14; Paolo Veronese 403 voltou a disponível. Prédios novos: Residencial Maya (Guilhermina, R. Dr. João Sampaio 458, 29 aptos), Residencial Romeu (Canto do Forte, 38 aptos, 3 reservados) e Residencial Uruitá (Tupi, 7 aptos). Preços novos: Valparaíso (novo fluxo com financiamento), Rafaela (tabela única de 12/11), Torres 137, Costa Atlântica, Vinhas 1203 (R$ 690 → 610 mil), Nicolas (sinal 30%), Parque das Amoreiras (tabela Gomes e Ferreira de novembro), Verde Mar 324 (Black Friday). Tabelas só em imagem (Villa Verano, Viareggio, Costa Atlântica, Costa Viva, Uruitá, Evoque) foram lidas pela imagem. Affinity não entra (multipropriedade); Priority continua fora. Ficaram de fora até confirmar: Jocelino VIII apto 2 dorm de 123,99 m² sem número (R$ 700 mil) e Romeu 92 (vendido numa tabela e livre na outra). Pendentes: Rafaela (só por cor, 44 MB), KF, Kamila Amancio, House Garden Apoio à Produção e Maresias Beach (Veraneio)."
+    },
+    {
+      "data": "2026-12-02",
+      "arquivosLidos": [
+        "5. FRENTE MAR: KALYL - Apto 1 dorm (Boqueirão) + Apto 2 dorm (Guilhermina/Maracanã) + Aptos 3 dorm (tabela de 01/12/2026)"
+      ],
+      "resumo": "Kalyl (pasta 5): Ônix 1205 segue a R$ 570 mil à vista / R$ 590 mil financiado, sem mudança de valor; só a data da tabela passou para 01/12/2026. Demais itens da Kalyl são casas, vista mar fora da Castelo Branco ou prédios já em outras origens; nada novo. Pasta 7 (Lançamentos): nenhum PDF alterado.",
+      "semOrigemMapeada": [
+        "2. CASAS ISOLADAS/GEMINADAS: IMIGRANTES (casa 4 dorm + sobrado 4 dorm), APÊ E CASA (casas 3 dorm), KALYL (casa 1 dorm + casas 2 e 3 dorm + sobrado 4 dorm)",
+        "6. INVESTIDORES: IMIGRANTES (kits e aptos), Alexandre Doido (Kits/Aptos 1-3 dorm, Obras), Leon Gurgel",
+        "10. VISTA MAR: IMIGRANTES - Aptos 2 dorm (Tupi/Caiçara), KALYL - Aptos 2 e 3 dorm, LEON GURGEL - Apto 1 e 2 dorm",
+        "Fora da pasta do mês (descartados): RX Santos, JMDL (Pierre, Maldivas, Beira Mar, De Lucca), MS Imóveis, Apê e Casa, Kalyl (pastas de corretor)"
+      ]
     }
   ],
   "pendentes": {
