@@ -7,8 +7,8 @@
    "nome": "Max 10",
    "bairro": "Guilhermina (divisa c/ Aviação)",
    "padrao": "Médio",
-   "entrega": "Nov/2026",
-   "entregaSort": "2026-11",
+   "entrega": "Ago/2026",
+   "entregaSort": "2026-08",
    "status": "gravado",
    "ordem": 1,
    "diferenciais": [
@@ -17,7 +17,7 @@
    ],
    "pendencias": [],
    "confirmar": false,
-   "notas": "",
+   "notas": "Site da Murray Lançamentos (conferido em 04/12/2026): 250 m do mar, incorporação R.01/241.424, entrega prevista Ago/2026, valores da ficha de 30/10/2026. A entrega estava como Nov/2026 no painel e passou a seguir o site.",
    "site": false
   },
   {
@@ -109,7 +109,7 @@
     "Padrão: valores de R$ 712 mil a 1,18 mi (alto?)"
    ],
    "confirmar": false,
-   "notas": "",
+   "notas": "Site da Murray Lançamentos (conferido em 04/12/2026): 450 m do mar, incorporação R.02/250.768, entrega prevista Jan/2029, valores da ficha de 30/10/2026.",
    "site": true
   },
   {
@@ -130,7 +130,7 @@
     "Padrão"
    ],
    "confirmar": false,
-   "notas": "",
+   "notas": "Site da Murray Lançamentos (conferido em 04/12/2026): 800 m do mar, incorporação R.02/241.410, entrega prevista Jul/2028, valores da ficha de 30/10/2026.",
    "site": false
   },
   {
@@ -138,8 +138,8 @@
    "nome": "Valparaíso",
    "bairro": "Guilhermina",
    "padrao": "",
-   "entrega": "Jun/2028",
-   "entregaSort": "2028-06",
+   "entrega": "Ago/2028",
+   "entregaSort": "2028-08",
    "status": "a_gravar",
    "ordem": 7,
    "diferenciais": [
@@ -151,7 +151,7 @@
     "Confirmar se já foi gravado"
    ],
    "confirmar": true,
-   "notas": "",
+   "notas": "Site da Murray Lançamentos (conferido em 04/12/2026): 400 m do mar, incorporação R.03/238.816, entrega prevista Ago/2028, valores da ficha de 11/11/2026. A entrega estava como Jun/2028 no painel e passou a seguir o site.",
    "site": false
   },
   {
@@ -172,7 +172,7 @@
     "Padrão"
    ],
    "confirmar": false,
-   "notas": "",
+   "notas": "Site da Murray Lançamentos (conferido em 04/12/2026): 400 m do mar, incorporação R.01/248.447, entrega prevista Dez/2028, valores da ficha de 30/10/2026.",
    "site": false
   },
   {
@@ -891,7 +891,7 @@
    ],
    "pendencias": [],
    "confirmar": true,
-   "notas": "Está na pasta de Entregues, mas a obra ainda não terminou (previsão de término 30/04/2028) • Tabela traz só valor total; valores de sinal, chaves e parcelas não foram calculados • Tipologia deduzida pela área (58,14 m² = 2 dorms; demais 1 dorm) e pela descrição do prédio • Contato não consta na tabela",
+   "notas": "Está na pasta de Entregues, mas a obra ainda não terminou (previsão de término 30/04/2028) • Tabela traz só valor total; valores de sinal, chaves e parcelas não foram calculados • Tipologia deduzida pela área (58,14 m² = 2 dorms; demais 1 dorm) e pela descrição do prédio • Contato não consta na tabela • Site da Murray Lançamentos (conferido em 04/12/2026): 50 m do mar, incorporação R.28/213.190, entrega prevista Abr/2028, valores da ficha de 30/10/2026.",
    "site": false,
    "cat": "obra"
   },
@@ -1508,7 +1508,7 @@
    ],
    "pendencias": [],
    "confirmar": true,
-   "notas": "Entrega: empreendimento \"pronto para morar\" (sem data); entregaSort estimado como mês da tabela • Tipologia de suítes dos finais 3 a 6 não detalhada (2 dorm)",
+   "notas": "Entrega: empreendimento \"pronto para morar\" (sem data); entregaSort estimado como mês da tabela • Tipologia de suítes dos finais 3 a 6 não detalhada (2 dorm) • Site da Murray Lançamentos (conferido em 04/12/2026): 200 m do mar, incorporação R.01/233.145, entrega prevista Ago/2026, valores da ficha de 30/10/2026. O site ainda mostra o Arcoli 4 em obras, com entrega prevista para agosto/2026; mantido como entregue, conforme a tabela de novembro.",
    "site": false,
    "cat": "pronto"
   },
@@ -1530,7 +1530,7 @@
    ],
    "pendencias": [],
    "confirmar": true,
-   "notas": "Entrega: empreendimento \"pronto para morar\" (sem data); entregaSort estimado como mês da tabela • Tipologia de suítes dos finais 3 a 6 não detalhada (2 dorm)",
+   "notas": "Entrega: empreendimento \"pronto para morar\" (sem data); entregaSort estimado como mês da tabela • Tipologia de suítes dos finais 3 a 6 não detalhada (2 dorm) • Site da Murray Lançamentos (conferido em 04/12/2026): 200 m do mar, incorporação R.01/233.145, entrega prevista Ago/2026, valores da ficha de 30/10/2026. O site ainda mostra o Arcoli 4 em obras, com entrega prevista para agosto/2026; mantido como entregue, conforme a tabela de novembro.",
    "site": false,
    "cat": "pronto"
   },
@@ -3162,7 +3162,7 @@
    ],
    "fonte": "Tabela Spaso/Maxcon (bancário ou direto com alienação fiduciária)",
    "atualizadoEm": "sem data",
-   "entrega": "Nov/2026",
+   "entrega": "Ago/2026",
    "endereco": "R. Alberto Santos Dumont, 272 – Guilhermina",
    "contato": "(13) 99644-2077",
    "notaValor": "Valor = preço total no financiamento bancário; Direto = preço total no financiamento direto 60x",
@@ -6614,8 +6614,8 @@
    ],
    "fonte": "Tabela de vendas – Residencial Valparaíso",
    "atualizadoEm": "dez/2026 (arquivo de 01/12/2026)",
-   "entrega": "Jun/2028",
-   "endereco": "Endereço completo não consta na tabela · Guilhermina, Praia Grande/SP",
+   "entrega": "Ago/2028",
+   "endereco": "Rua Chile, 417 - Guilhermina - Praia Grande/SP",
    "contato": "WhatsApp (13) 99162-7186",
    "notaValor": "Entrada + 18 mensais + 1 intermediária + chaves (nota de 8% a 9%) + financiamento bancário (saldo corrigido pelo INCC-DI)",
    "modalidade": "bancario",
