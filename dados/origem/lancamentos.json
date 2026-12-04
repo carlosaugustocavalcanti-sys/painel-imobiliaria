@@ -891,7 +891,7 @@
    ],
    "pendencias": [],
    "confirmar": true,
-   "notas": "Está na pasta de Entregues, mas a obra ainda não terminou (previsão de término 30/04/2028) • Tabela traz só valor total; valores de sinal, chaves e parcelas não foram calculados • Tipologia deduzida pela área (58,14 m² = 2 dorms; demais 1 dorm) e pela descrição do prédio • Contato não consta na tabela • Site da Murray Lançamentos (conferido em 04/12/2026): 50 m do mar, incorporação R.28/213.190, entrega prevista Abr/2028, valores da ficha de 30/10/2026.",
+   "notas": "Está na pasta de Entregues, mas a obra ainda não terminou (previsão de término 30/04/2028) • Tabela traz só valor total; valores de sinal, chaves e parcelas não foram calculados • Tipologia deduzida pela área (58,14 m² = 2 dorms; demais 1 dorm) e pela descrição do prédio • Contato não consta na tabela • Site da Murray Lançamentos (conferido em 04/12/2026): 50 m do mar, incorporação R.28/213.190, entrega prevista Abr/2028, valores da ficha de 30/10/2026. • Book da Credlar (recebido em 04/12/2026) importado: 13 fotos. A tabela que veio junto é de 04/09/2026, mais antiga que a de 30/11 já usada no painel; os preços não foram trocados.",
    "site": false,
    "cat": "obra"
   },
@@ -13700,7 +13700,11 @@
    "book": {
     "resumo": [
      "Lazer na cobertura",
-     "Unidades com área privativa de 37,00 a 38,74 m² (1 dorm) e 58,14 m² (2 dorms)"
+     "Unidades com área privativa de 37,00 a 38,74 m² (1 dorm) e 58,14 m² (2 dorms)",
+     "Flat service (linha Select da Credlar), a 50 m da praia",
+     "Projeto do arquiteto Reinaldo Lozano: 1 bloco, 10 apartamentos por andar, 3 elevadores (2 sociais e 1 de serviço)",
+     "Terreno de 1.352,44 m² e 15.876,53 m² de área construída",
+     "Sacada gourmet nos apartamentos"
     ],
     "lazer": [
      "Espaço restaurante",
@@ -13711,7 +13715,8 @@
      "Piscina infantil",
      "Área de recreação descoberta",
      "Guarita",
-     "Portões automatizados"
+     "Portões automatizados",
+     "Solarium com ducha e lava-pés"
     ],
     "lazerTitulo": "",
     "condicoes": [

@@ -1525,6 +1525,77 @@
      "hd": true
     }
    ]
+  },
+  "paolo-veronese": {
+   "nome": "Paolo Veronese",
+   "noEstoque": true,
+   "fotos": [
+    {
+     "arquivo": "fotos/paolo-veronese/hd_01_fachada.jpg",
+     "rotulo": "Fachada",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/paolo-veronese/hd_02_portaria.jpg",
+     "rotulo": "Portaria",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/paolo-veronese/hd_03_varanda-com-vista-mar.jpg",
+     "rotulo": "Varanda com vista mar",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/paolo-veronese/hd_04_piscina-na-cobertura.jpg",
+     "rotulo": "Piscina na cobertura",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/paolo-veronese/hd_05_restaurante.jpg",
+     "rotulo": "Restaurante",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/paolo-veronese/hd_06_salao-de-jogos.jpg",
+     "rotulo": "Salão de jogos",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/paolo-veronese/hd_07_lavanderia-coletiva.jpg",
+     "rotulo": "Lavanderia coletiva",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/paolo-veronese/hd_08_hall.jpg",
+     "rotulo": "Hall",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/paolo-veronese/hd_09_sacada-gourmet.jpg",
+     "rotulo": "Sacada gourmet",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/paolo-veronese/hd_10_living.jpg",
+     "rotulo": "Living",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/paolo-veronese/hd_11_cozinha.jpg",
+     "rotulo": "Cozinha",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/paolo-veronese/hd_12_dormitorio.jpg",
+     "rotulo": "Dormitório",
+     "hd": true
+    },
+    {
+     "arquivo": "fotos/paolo-veronese/hd_13_dormitorio-2-dorms.jpg",
+     "rotulo": "Dormitório (2 dorms)",
+     "hd": true
+    }
+   ]
   }
  }
 }

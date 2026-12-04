@@ -1173,6 +1173,144 @@
           ]
         }
       ]
+    },
+    "paolo-veronese": {
+      "nome": "Paolo Veronese",
+      "pasta": "~/Library/CloudStorage/OneDrive-Pessoal/Outros/Lesan/Lançamentos/Paolo Veronese - Credlar",
+      "pdf": "Book Paolo Veronese.pdf",
+      "substituir": "tudo",
+      "fotos": [
+        {
+          "imagem": 1,
+          "rotulo": "Fachada",
+          "corte": [
+            1330,
+            210,
+            850,
+            2230
+          ]
+        },
+        {
+          "imagem": 3,
+          "rotulo": "Portaria",
+          "corte": [
+            350,
+            375,
+            2540,
+            1540
+          ]
+        },
+        {
+          "imagem": 4,
+          "rotulo": "Varanda com vista mar",
+          "corte": [
+            350,
+            375,
+            2540,
+            1540
+          ]
+        },
+        {
+          "imagem": 5,
+          "rotulo": "Piscina na cobertura",
+          "corte": [
+            350,
+            375,
+            2540,
+            1540
+          ]
+        },
+        {
+          "imagem": 6,
+          "rotulo": "Restaurante",
+          "corte": [
+            1665,
+            375,
+            1240,
+            650
+          ]
+        },
+        {
+          "imagem": 6,
+          "rotulo": "Salão de jogos",
+          "corte": [
+            350,
+            1165,
+            1290,
+            650
+          ]
+        },
+        {
+          "imagem": 6,
+          "rotulo": "Lavanderia coletiva",
+          "corte": [
+            350,
+            375,
+            1290,
+            650
+          ]
+        },
+        {
+          "imagem": 6,
+          "rotulo": "Hall",
+          "corte": [
+            1665,
+            1165,
+            1240,
+            650
+          ]
+        },
+        {
+          "imagem": 7,
+          "rotulo": "Sacada gourmet",
+          "corte": [
+            350,
+            375,
+            2540,
+            1400
+          ]
+        },
+        {
+          "imagem": 8,
+          "rotulo": "Living",
+          "corte": [
+            1465,
+            640,
+            1790,
+            1170
+          ]
+        },
+        {
+          "imagem": 8,
+          "rotulo": "Cozinha",
+          "corte": [
+            40,
+            395,
+            1240,
+            1410
+          ]
+        },
+        {
+          "imagem": 9,
+          "rotulo": "Dormitório",
+          "corte": [
+            350,
+            375,
+            2540,
+            1540
+          ]
+        },
+        {
+          "imagem": 10,
+          "rotulo": "Dormitório (2 dorms)",
+          "corte": [
+            350,
+            375,
+            2540,
+            1540
+          ]
+        }
+      ]
     }
   }
 }
