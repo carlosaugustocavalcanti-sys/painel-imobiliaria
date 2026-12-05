@@ -1,6 +1,6 @@
 import { ehFrenteMar, ehVistaMar } from '../estoque/busca';
 import { brl2 } from '../estoque/formato';
-import { Predio, Unidade, rotuloPeriodicas } from '../estoque/modelo';
+import { Fluxo, Predio, Unidade, rotuloPeriodicas } from '../estoque/modelo';
 
 /** Tudo o que o card mostra, já em texto. O gerador deixa editar cada campo antes de exportar. */
 export interface CardDados {
@@ -79,6 +79,16 @@ function lazerDe(p: Predio, u: Unidade): string[] {
   return LAZER.filter(([, re]) => re.test(texto)).map(([nome]) => nome).slice(0, 8);
 }
 
+/** "Entrada" e, quando a entrada é dividida, a linha de cada vez ("3× de (ato, 30 e 60 dias)"). */
+function linhasEntrada(fl: Fluxo): { rotulo: string; valor: string }[] {
+  const linhas = [{ rotulo: 'Entrada', valor: brl2(fl.entrada) }];
+  if (fl.entradaQtd && fl.entradaQtd > 1) {
+    const prazos = fl.entradaPrazos ? ` (${fl.entradaPrazos})` : '';
+    linhas.push({ rotulo: `${fl.entradaQtd}× de${prazos}`, valor: brl2(fl.entrada / fl.entradaQtd) });
+  }
+  return linhas;
+}
+
 function pagamentosDe(p: Predio, u: Unidade): Pagamento[] {
   const fl = u.fluxo;
   const temDireto = !!((fl && fl.parcQtd && fl.parcVal) || u.valorDireto);
@@ -107,7 +117,7 @@ function pagamentosDe(p: Predio, u: Unidade): Pagamento[] {
           sufixo: `por mês · ${fl.parcQtd} parcelas`,
           sufixo2: '',
           linhas: [
-            { rotulo: 'Entrada', valor: brl2(fl.entrada) },
+            ...linhasEntrada(fl),
             ...(fl.chaves ? [{ rotulo: 'Nas chaves', valor: brl2(fl.chaves) }] : []),
             ...(fl.anualQtd && fl.anualVal ? [{ rotulo: `${rotuloPeriodicas(fl)} de`, valor: brl2(fl.anualVal) }] : []),
           ],
@@ -130,7 +140,7 @@ function pagamentoDe(p: Predio, u: Unidade): Pagamento {
   const total = { totalRotulo: 'Valor total', totalValor: u.valor ? brl2(u.valor) : 'Sob consulta' };
   const fl = u.fluxo;
   if (fl && fl.parcQtd && fl.parcVal) {
-    const linhas = [{ rotulo: 'Entrada', valor: brl2(fl.entrada) }];
+    const linhas = linhasEntrada(fl);
     if (fl.chaves) linhas.push({ rotulo: 'Nas chaves', valor: brl2(fl.chaves) });
     if (fl.anualQtd && fl.anualVal) linhas.push({ rotulo: `${rotuloPeriodicas(fl)} de`, valor: brl2(fl.anualVal) });
     if (fl.unica) linhas.push({ rotulo: 'Parcela única', valor: brl2(fl.unica) });

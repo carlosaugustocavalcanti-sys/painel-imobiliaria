@@ -891,7 +891,7 @@
    ],
    "pendencias": [],
    "confirmar": true,
-   "notas": "Está na pasta de Entregues, mas a obra ainda não terminou (previsão de término 30/04/2028) • Tabela traz só valor total; valores de sinal, chaves e parcelas não foram calculados • Tipologia deduzida pela área (58,14 m² = 2 dorms; demais 1 dorm) e pela descrição do prédio • Contato não consta na tabela • Site da Murray Lançamentos (conferido em 04/12/2026): 50 m do mar, incorporação R.28/213.190, entrega prevista Abr/2028, valores da ficha de 30/10/2026. • Book da Credlar (recebido em 04/12/2026) importado: 13 fotos. A tabela que veio junto é de 04/09/2026, mais antiga que a de 30/11 já usada no painel; os preços não foram trocados.",
+   "notas": "Está na pasta de Entregues, mas a obra ainda não terminou (previsão de término 30/04/2028) • Tabela traz só valor total; fluxo calculado pela regra informada pelo Carlos em 05/12/2026: 6% de entrada em 3 vezes (ato, 30 e 60), 12% nas chaves e o restante em 80 mensais • Tipologia deduzida pela área (58,14 m² = 2 dorms; demais 1 dorm) e pela descrição do prédio • Contato não consta na tabela • Site da Murray Lançamentos (conferido em 04/12/2026): 50 m do mar, incorporação R.28/213.190, entrega prevista Abr/2028, valores da ficha de 30/10/2026. • Book da Credlar (recebido em 04/12/2026) importado: 13 fotos. A tabela que veio junto é de 04/09/2026, mais antiga que a de 30/11 já usada no painel; os preços não foram trocados.",
    "site": false,
    "cat": "obra"
   },
@@ -13501,7 +13501,16 @@
      "area": 38.74,
      "valor": 385000,
      "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
+     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
+     "entrada": 23100.0,
+     "fluxo": {
+      "entrada": 23100.0,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 46200.0,
+      "parcQtd": 80,
+      "parcVal": 3946.25
+     }
     },
     {
      "unidade": "307",
@@ -13511,7 +13520,16 @@
      "area": 58.14,
      "valor": 547000,
      "status": "reservado",
-     "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
+     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
+     "entrada": 32820.0,
+     "fluxo": {
+      "entrada": 32820.0,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 65640.0,
+      "parcQtd": 80,
+      "parcVal": 5606.75
+     }
     },
     {
      "unidade": "310",
@@ -13521,7 +13539,16 @@
      "area": 38.74,
      "valor": 391500,
      "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
+     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
+     "entrada": 23490.0,
+     "fluxo": {
+      "entrada": 23490.0,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 46980.0,
+      "parcQtd": 80,
+      "parcVal": 4012.88
+     }
     },
     {
      "unidade": "403",
@@ -13531,7 +13558,16 @@
      "area": 38.54,
      "valor": 384100,
      "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
+     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
+     "entrada": 23046.0,
+     "fluxo": {
+      "entrada": 23046.0,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 46092.0,
+      "parcQtd": 80,
+      "parcVal": 3937.03
+     }
     },
     {
      "unidade": "410",
@@ -13541,7 +13577,16 @@
      "area": 38.74,
      "valor": 394900,
      "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
+     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
+     "entrada": 23694.0,
+     "fluxo": {
+      "entrada": 23694.0,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 47388.0,
+      "parcQtd": 80,
+      "parcVal": 4047.73
+     }
     },
     {
      "unidade": "510",
@@ -13551,7 +13596,16 @@
      "area": 38.74,
      "valor": 397600,
      "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
+     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
+     "entrada": 23856.0,
+     "fluxo": {
+      "entrada": 23856.0,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 47712.0,
+      "parcQtd": 80,
+      "parcVal": 4075.4
+     }
     },
     {
      "unidade": "1310",
@@ -13561,7 +13615,16 @@
      "area": 38.74,
      "valor": 424200,
      "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
+     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
+     "entrada": 25452.0,
+     "fluxo": {
+      "entrada": 25452.0,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 50904.0,
+      "parcQtd": 80,
+      "parcVal": 4348.05
+     }
     },
     {
      "unidade": "1406",
@@ -13571,7 +13634,16 @@
      "area": 38.54,
      "valor": 415800,
      "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
+     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
+     "entrada": 24948.0,
+     "fluxo": {
+      "entrada": 24948.0,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 49896.0,
+      "parcQtd": 80,
+      "parcVal": 4261.95
+     }
     },
     {
      "unidade": "1509",
@@ -13581,7 +13653,16 @@
      "area": 38.74,
      "valor": 430900,
      "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
+     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
+     "entrada": 25854.0,
+     "fluxo": {
+      "entrada": 25854.0,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 51708.0,
+      "parcQtd": 80,
+      "parcVal": 4416.73
+     }
     },
     {
      "unidade": "1510",
@@ -13591,7 +13672,16 @@
      "area": 38.74,
      "valor": 430900,
      "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
+     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
+     "entrada": 25854.0,
+     "fluxo": {
+      "entrada": 25854.0,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 51708.0,
+      "parcQtd": 80,
+      "parcVal": 4416.73
+     }
     },
     {
      "unidade": "1604",
@@ -13601,7 +13691,16 @@
      "area": 37,
      "valor": 399400,
      "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
+     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
+     "entrada": 23964.0,
+     "fluxo": {
+      "entrada": 23964.0,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 47928.0,
+      "parcQtd": 80,
+      "parcVal": 4093.85
+     }
     },
     {
      "unidade": "1606",
@@ -13611,7 +13710,16 @@
      "area": 38.54,
      "valor": 422100,
      "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
+     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
+     "entrada": 25326.0,
+     "fluxo": {
+      "entrada": 25326.0,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 50652.0,
+      "parcQtd": 80,
+      "parcVal": 4326.53
+     }
     },
     {
      "unidade": "1609",
@@ -13621,7 +13729,16 @@
      "area": 38.74,
      "valor": 434100,
      "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
+     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
+     "entrada": 26046.0,
+     "fluxo": {
+      "entrada": 26046.0,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 52092.0,
+      "parcQtd": 80,
+      "parcVal": 4449.53
+     }
     },
     {
      "unidade": "1610",
@@ -13631,7 +13748,16 @@
      "area": 38.74,
      "valor": 434100,
      "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
+     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
+     "entrada": 26046.0,
+     "fluxo": {
+      "entrada": 26046.0,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 52092.0,
+      "parcQtd": 80,
+      "parcVal": 4449.53
+     }
     },
     {
      "unidade": "1703",
@@ -13641,7 +13767,16 @@
      "area": 38.54,
      "valor": 426400,
      "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
+     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
+     "entrada": 25584.0,
+     "fluxo": {
+      "entrada": 25584.0,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 51168.0,
+      "parcQtd": 80,
+      "parcVal": 4370.6
+     }
     },
     {
      "unidade": "1705",
@@ -13651,7 +13786,16 @@
      "area": 37,
      "valor": 403000,
      "status": "reservado",
-     "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
+     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
+     "entrada": 24180.0,
+     "fluxo": {
+      "entrada": 24180.0,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 48360.0,
+      "parcQtd": 80,
+      "parcVal": 4130.75
+     }
     },
     {
      "unidade": "1706",
@@ -13661,7 +13805,16 @@
      "area": 38.54,
      "valor": 426400,
      "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
+     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
+     "entrada": 25584.0,
+     "fluxo": {
+      "entrada": 25584.0,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 51168.0,
+      "parcQtd": 80,
+      "parcVal": 4370.6
+     }
     },
     {
      "unidade": "1709",
@@ -13671,7 +13824,16 @@
      "area": 38.74,
      "valor": 437400,
      "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
+     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
+     "entrada": 26244.0,
+     "fluxo": {
+      "entrada": 26244.0,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 52488.0,
+      "parcQtd": 80,
+      "parcVal": 4483.35
+     }
     },
     {
      "unidade": "1710",
@@ -13681,7 +13843,16 @@
      "area": 38.74,
      "valor": 437400,
      "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; valor total conforme tabela"
+     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
+     "entrada": 26244.0,
+     "fluxo": {
+      "entrada": 26244.0,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 52488.0,
+      "parcQtd": 80,
+      "parcVal": 4483.35
+     }
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",

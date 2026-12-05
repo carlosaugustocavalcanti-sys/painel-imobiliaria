@@ -12,6 +12,9 @@ export type Dorm = 'k' | '1' | '2' | '3' | '4';
 
 export interface Fluxo {
   entrada: number;
+  /** Entrada dividida em vezes (Paolo Veronese: 3, no ato, 30 e 60 dias). */
+  entradaQtd?: number;
+  entradaPrazos?: string;
   chaves?: number;
   anualQtd?: number;
   anualVal?: number;
