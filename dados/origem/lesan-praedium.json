@@ -1,6 +1,6 @@
 {
  "arquivo": "Praedium (app.praedium.com.br/imoveis, imóveis ativos da Lesan)",
- "lidoEm": "2026-11-11",
+ "lidoEm": "2026-12-09",
  "sobre": "Endereço de cada imóvel anunciado no site da Lesan, pelo código do anúncio, como está no cadastro interno da Praedium (lido com o login do Carlos). Sem dados de proprietário.",
  "enderecos": {
   "1": "Canto do Forte, Praia Grande/SP - Rua Xixová, 548, Apto 116 - 11º Andar",
@@ -273,6 +273,9 @@
   "326": "Vila Mirim, Praia Grande/SP - Rua Vinte e Três de Maio, 282, 25 - 2º Andar",
   "327": "Canto do Forte, Praia Grande/SP - Avenida Rio Branco, 207, 20 - 2º Andar",
   "328": "Aviação, Praia Grande/SP - Rua Caribas, 55, 105 - 5º Andar - Edificio Mirai",
-  "329": "Aparecida, Santos/SP - Avenida Almirante Cochrane, 40, 56 - 5º Andar - Tierra Blanca"
+  "329": "Aparecida, Santos/SP - Avenida Almirante Cochrane, 40, 56 - 5º Andar - Tierra Blanca",
+  "330": "Canto do Forte, Praia Grande/SP - Avenida Costa Machado, 291 - 10º Andar",
+  "331": "Vila Tupi, Praia Grande/SP - Rua Tupinambás, 326, 73 A - 7º Andar",
+  "332": "Aviação, Praia Grande/SP - Avenida Presidente Castelo Branco, 4388, 76 - 7º Andar"
  }
 }

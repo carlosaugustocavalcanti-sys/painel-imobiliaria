@@ -1,8 +1,392 @@
 {
  "arquivo": "https://www.lesanimoveis.com.br/imoveis/a-venda",
- "lidoEm": "2026-12-02",
+ "lidoEm": "2026-12-09",
  "sobre": "Imóveis à venda no site da Lesan Imóveis.",
  "predios": [
+  {
+   "id": "lesan-site-330",
+   "nome": "Avenida Costa Machado, 291",
+   "cidade": "Praia Grande",
+   "bairro": "Canto do Forte",
+   "fase": "pronto",
+   "endereco": "Avenida Costa Machado, 291 - Canto do Forte - Praia Grande/SP",
+   "lazer": [
+    "Brinquedoteca",
+    "Mini Quadra",
+    "Minimercado",
+    "Piscina para Adulto",
+    "Salão de Festas",
+    "Salão de Jogos",
+    "Área de Lazer"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 330)",
+     "contato": "Anna de Moraes (CRECI 338993) · Lesan (13) 99786-4368",
+     "atualizadoEm": "09/12/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "Cód. 330",
+     "andar": 10,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 55,
+     "vagas": "1",
+     "valor": 460000,
+     "cond": 780,
+     "iptu": 330,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "Apartamento à Venda no Canto do Forte, 2 dormitórios, 1 suite e 1 vaga. Ar condicionado, Lavanderia, Mobiliado, Varanda",
+     "fonte": "Site Lesan Imóveis (cód. 330)",
+     "contato": "Anna de Moraes (CRECI 338993) · Lesan (13) 99786-4368",
+     "tabela": "09/12/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-canto-do-forte-praia-grande-sp-55m2-id-330"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-316",
+   "nome": "Avenida Rio Branco, 440",
+   "cidade": "Praia Grande",
+   "bairro": "Canto do Forte",
+   "fase": "pronto",
+   "endereco": "Avenida Rio Branco, 440 - Canto do Forte - Praia Grande/SP",
+   "lazer": [],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 316)",
+     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
+     "atualizadoEm": "18/11/2026"
+    },
+    {
+     "fonte": "Site Lesan Imóveis (cód. 123)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    },
+    {
+     "fonte": "Site Lesan Imóveis (cód. 200)",
+     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    },
+    {
+     "fonte": "Site Lesan Imóveis (cód. 179)",
+     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "18",
+     "andar": 1,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 45,
+     "vagas": "1",
+     "valor": 270000,
+     "status": "disponivel",
+     "obs": "Seu Imóvel no Canto do Forte: 45 m² Próximos ao Mar",
+     "fonte": "Site Lesan Imóveis (cód. 316)",
+     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
+     "tabela": "18/11/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-canto-do-forte-praia-grande-sp-45m2-id-316"
+    },
+    {
+     "unidade": "44",
+     "andar": 2,
+     "tipologia": "2 dorms",
+     "dorm": 2,
+     "area": 48,
+     "vagas": "1",
+     "valor": 299000,
+     "cond": 413,
+     "iptu": 153,
+     "status": "disponivel",
+     "obs": "More no Canto do Forte | Apartamento com Vaga por R$ 299 Mil. Lavanderia",
+     "fonte": "Site Lesan Imóveis (cód. 123)",
+     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-canto-do-forte-praia-grande-sp-48m2-id-123"
+    },
+    {
+     "unidade": "29",
+     "andar": 1,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 38,
+     "vagas": "1",
+     "valor": 270000,
+     "iptu": 150,
+     "status": "disponivel",
+     "obs": "Apartamento Compacto e Bem Localizado no Canto do Forte",
+     "fonte": "Site Lesan Imóveis (cód. 200)",
+     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-canto-do-forte-praia-grande-sp-38m2-id-200"
+    },
+    {
+     "unidade": "41",
+     "andar": 2,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 44,
+     "vagas": "1",
+     "valor": 270000,
+     "cond": 378,
+     "iptu": 147,
+     "status": "disponivel",
+     "obs": "More no Canto do Forte por Apenas R$ 270 Mil",
+     "fonte": "Site Lesan Imóveis (cód. 179)",
+     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-canto-do-forte-praia-grande-sp-44m2-id-179"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-147",
+   "nome": "Rua Brigadeiro Faria Lima, 147",
+   "cidade": "Praia Grande",
+   "bairro": "Canto do Forte",
+   "fase": "pronto",
+   "endereco": "Rua Brigadeiro Faria Lima, 147 - Canto do Forte - Praia Grande/SP",
+   "lazer": [
+    "Academia",
+    "Aceita Pet",
+    "Beauty Care",
+    "Brinquedoteca",
+    "Centro de Estética",
+    "Churrasqueira à Carvão",
+    "Cinema",
+    "Deck Molhado",
+    "Espaço Fitness",
+    "Espaço Gourmet",
+    "Espaço Pet",
+    "Mini Quadra",
+    "Piscina",
+    "Piscina Climatizada",
+    "Piscina Infantil",
+    "Piscina para Adulto",
+    "Playground",
+    "Quadra Poliesportiva",
+    "Quadra de Futebol",
+    "Salão de Festas",
+    "Salão de Jogos",
+    "Sauna",
+    "Área de Lazer",
+    "Churrasqueira Ecológica",
+    "Espaço Zen",
+    "Churrasqueira",
+    "Deck"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 147)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "atualizadoEm": "09/12/2026"
+    },
+    {
+     "fonte": "Site Lesan Imóveis (cód. 15)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "atualizadoEm": "06/11/2026"
+    },
+    {
+     "fonte": "Site Lesan Imóveis (cód. 101)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "atualizadoEm": "09/12/2026"
+    },
+    {
+     "fonte": "Site Lesan Imóveis (cód. 84)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "221",
+     "andar": 22,
+     "tipologia": "3 dorms (3 suítes)",
+     "dorm": 3,
+     "suites": 3,
+     "area": 152,
+     "vagas": "3",
+     "valor": 2500000,
+     "cond": 1300,
+     "iptu": 780,
+     "acesso": "elevador",
+     "vista": "Vista para o mar",
+     "status": "disponivel",
+     "obs": "Alto Padrão no Canto do Forte: 3 Suítes e Lazer Completo. Ar condicionado, Armário Embutido, Armário de Cozinha, Armário no Banheiro, Box Blindex, Churrasqueira na Sacada, Churrasqueira na Varanda, Cozinha Gourmet, Cozinha Grande, Lavabo, Lavanderia, Mobiliado, Móveis Planejados, Sacada, Sacada Fechada com Vidro, Sacada Gourmet, Sala Grande, Sala de jantar, Varanda, Varanda Fechada com Vidro, Varanda Gourmet, Vista para a Montanha, Vista para o Mar. Mesmo apartamento do anúncio cód. 101",
+     "fonte": "Site Lesan Imóveis (cód. 147)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "tabela": "09/12/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-3-quartos-canto-do-forte-praia-grande-sp-152m2-id-147"
+    },
+    {
+     "unidade": "61",
+     "andar": 6,
+     "tipologia": "3 dorms (3 suítes)",
+     "dorm": 3,
+     "suites": 3,
+     "area": 152,
+     "vagas": "3",
+     "valor": 1950000,
+     "cond": 1260,
+     "iptu": 850,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "Viva no Melhor do Canto do Forte: Luxo, Espaço e Excelente localização. Área total 220 m². Ar condicionado, Armário de Cozinha, Armário no Banheiro, Box Blindex, Churrasqueira na Sacada, Churrasqueira na Varanda, Cozinha Gourmet, Cozinha Grande, Fechadura Digital, Lavabo, Lavanderia, Mobiliado, Móveis Planejados, Sacada, Sacada Fechada com Vidro, Sacada Gourmet, Sala Grande, Sala de jantar, Varanda Fechada com Vidro, Varanda Gourmet, Vista para a Montanha",
+     "fonte": "Site Lesan Imóveis (cód. 15)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "tabela": "06/11/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-3-quartos-canto-do-forte-praia-grande-sp-152m2-id-15"
+    },
+    {
+     "unidade": "221",
+     "andar": 22,
+     "tipologia": "3 dorms (3 suítes)",
+     "dorm": 3,
+     "suites": 3,
+     "area": 182,
+     "vagas": "3",
+     "valor": 2300000,
+     "cond": 1300,
+     "iptu": 780,
+     "acesso": "elevador",
+     "vista": "Vista para o mar",
+     "status": "disponivel",
+     "obs": "Apartamento no Canto do Forte com Vista Mar e Montanhas | Andar alto. Ar condicionado, Armário Embutido, Armário de Cozinha, Armário no Banheiro, Box Blindex, Churrasqueira na Sacada, Churrasqueira na Varanda, Copa, Cozinha Gourmet, Cozinha Grande, Janela Panorâmica, Lavabo, Lavanderia, Mobiliado, Móveis Planejados, Sacada, Sacada Fechada com Vidro, Sacada Gourmet, Sala Grande, Sala de jantar, Varanda, Varanda Fechada com Vidro, Varanda Gourmet, Vista Panorâmica, Vista para a Montanha, Vista para o Mar. Mesmo apartamento do anúncio cód. 147",
+     "fonte": "Site Lesan Imóveis (cód. 101)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "tabela": "09/12/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-3-quartos-canto-do-forte-praia-grande-sp-182m2-id-101"
+    },
+    {
+     "unidade": "222",
+     "andar": 22,
+     "tipologia": "3 dorms (3 suítes)",
+     "dorm": 3,
+     "suites": 3,
+     "area": 195,
+     "vagas": "3",
+     "valor": 3300000,
+     "cond": 1400,
+     "iptu": 900,
+     "acesso": "elevador",
+     "vista": "Vista para o mar",
+     "status": "disponivel",
+     "obs": "Apartamento Porteira Fechada no Canto do Forte | 3 Suítes e Vista Mar. Área total 274,67 m². Ambientes Integrados, Ar condicionado, Armário Embutido, Armário de Cozinha, Armário no Banheiro, Box Blindex, Closet, Cozinha Gourmet, Cozinha Grande, Escritório, Fechadura Digital, Janela Panorâmica, Lavabo, Lavanderia, Mobiliado, Móveis Planejados, Sacada, Sacada Fechada com Vidro, Sala Grande, Sala de jantar, Varanda, Varanda Fechada com Vidro, Vista Panorâmica, Vista para a Montanha, Vista para o Mar",
+     "fonte": "Site Lesan Imóveis (cód. 84)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-3-quartos-canto-do-forte-praia-grande-sp-195m2-id-84"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-332",
+   "nome": "Avenida Presidente Castelo Branco, 4388",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "fase": "pronto",
+   "endereco": "Avenida Presidente Castelo Branco, 4388 - Aviação - Praia Grande/SP",
+   "lazer": [
+    "Salão de Jogos"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 332)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "atualizadoEm": "09/12/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "76",
+     "andar": 7,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 79,
+     "vagas": "1",
+     "valor": 550000,
+     "cond": 1781,
+     "iptu": 347,
+     "acesso": "elevador",
+     "vista": "Frente para o mar",
+     "status": "disponivel",
+     "obs": "Apartamento à venda na Aviação: porteira fechada de frente para o mar. Armário de Cozinha, Box Blindex, Cozinha Grande, Frente para o mar, Mobiliado, Móveis Planejados, Sacada, Sala Grande, Sala de jantar, Varanda, Vista para o Mar",
+     "fonte": "Site Lesan Imóveis (cód. 332)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "tabela": "09/12/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-aviacao-praia-grande-sp-79m2-id-332"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-331",
+   "nome": "Rua Tupinambás, 326",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Tupi",
+   "fase": "pronto",
+   "endereco": "Rua Tupinambás, 326 - Vila Tupi - Praia Grande/SP",
+   "lazer": [
+    "Academia",
+    "Aceita Pet",
+    "Brinquedoteca",
+    "Churrasqueira à Carvão",
+    "Cinema",
+    "Espaço Fitness",
+    "Espaço Gourmet",
+    "Mini Quadra",
+    "Minimercado",
+    "Piscina",
+    "Piscina para Adulto",
+    "Playground",
+    "Quadra Poliesportiva",
+    "Quadra de Futebol",
+    "Salão de Festas",
+    "Salão de Jogos",
+    "Área de Lazer"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 331)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "atualizadoEm": "09/12/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "Cód. 331",
+     "andar": 7,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 83,
+     "vagas": "2",
+     "valor": 630000,
+     "cond": 715,
+     "iptu": 473,
+     "acesso": "elevador",
+     "vista": "Vista para o mar",
+     "status": "disponivel",
+     "obs": "Apartamento à venda na Vila Tupi: porteira fechada e 2 vagas. Ambientes Integrados, Armário de Cozinha, Armário no Banheiro, Box Blindex, Churrasqueira na Sacada, Churrasqueira na Varanda, Cozinha Gourmet, Cozinha Grande, Janela Panorâmica, Lavanderia, Mobiliado, Móveis Planejados, Sacada, Sacada Fechada com Vidro, Sacada Gourmet, Sala Grande, Sala de jantar, Varanda, Varanda Fechada com Vidro, Varanda Gourmet, Vista Panorâmica, Vista para a Montanha, Vista para o Mar",
+     "fonte": "Site Lesan Imóveis (cód. 331)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "tabela": "09/12/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-tupi-praia-grande-sp-83m2-id-331"
+    }
+   ]
+  },
   {
    "id": "lesan-site-122",
    "nome": "Rua Professora Maria José Barone Fernandes da Silva, 45",
@@ -820,105 +1204,6 @@
      "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
      "tabela": "29/10/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/casa-de-condominio-a-venda-2-quartos-sitio-do-campo-praia-grande-sp-id-115"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-123",
-   "nome": "Avenida Rio Branco, 440",
-   "cidade": "Praia Grande",
-   "bairro": "Canto do Forte",
-   "fase": "pronto",
-   "endereco": "Avenida Rio Branco, 440 - Canto do Forte - Praia Grande/SP",
-   "lazer": [],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 123)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    },
-    {
-     "fonte": "Site Lesan Imóveis (cód. 316)",
-     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
-     "atualizadoEm": "18/11/2026"
-    },
-    {
-     "fonte": "Site Lesan Imóveis (cód. 200)",
-     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    },
-    {
-     "fonte": "Site Lesan Imóveis (cód. 179)",
-     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "44",
-     "andar": 2,
-     "tipologia": "2 dorms",
-     "dorm": 2,
-     "area": 48,
-     "vagas": "1",
-     "valor": 299000,
-     "cond": 413,
-     "iptu": 153,
-     "status": "disponivel",
-     "obs": "More no Canto do Forte | Apartamento com Vaga por R$ 299 Mil. Lavanderia",
-     "fonte": "Site Lesan Imóveis (cód. 123)",
-     "contato": "Palloma Campos (CRECI 270026) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-canto-do-forte-praia-grande-sp-48m2-id-123"
-    },
-    {
-     "unidade": "18",
-     "andar": 1,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 45,
-     "vagas": "1",
-     "valor": 270000,
-     "status": "disponivel",
-     "obs": "Seu Imóvel no Canto do Forte: 45 m² Próximos ao Mar",
-     "fonte": "Site Lesan Imóveis (cód. 316)",
-     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
-     "tabela": "18/11/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-canto-do-forte-praia-grande-sp-45m2-id-316"
-    },
-    {
-     "unidade": "29",
-     "andar": 1,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 38,
-     "vagas": "1",
-     "valor": 270000,
-     "iptu": 150,
-     "status": "disponivel",
-     "obs": "Apartamento Compacto e Bem Localizado no Canto do Forte",
-     "fonte": "Site Lesan Imóveis (cód. 200)",
-     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-canto-do-forte-praia-grande-sp-38m2-id-200"
-    },
-    {
-     "unidade": "41",
-     "andar": 2,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 44,
-     "vagas": "1",
-     "valor": 270000,
-     "cond": 378,
-     "iptu": 147,
-     "status": "disponivel",
-     "obs": "More no Canto do Forte por Apenas R$ 270 Mil",
-     "fonte": "Site Lesan Imóveis (cód. 179)",
-     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-canto-do-forte-praia-grande-sp-44m2-id-179"
     }
    ]
   },
@@ -2511,11 +2796,6 @@
      "fonte": "Site Lesan Imóveis (cód. 319)",
      "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
      "atualizadoEm": "18/11/2026"
-    },
-    {
-     "fonte": "Site Lesan Imóveis (cód. 318)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "atualizadoEm": "18/11/2026"
     }
    ],
    "notas": [],
@@ -2538,25 +2818,6 @@
      "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
      "tabela": "18/11/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-vila-caicara-praia-grande-sp-45m2-id-319"
-    },
-    {
-     "unidade": "36",
-     "andar": 3,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 45,
-     "vagas": "1",
-     "valor": 330000,
-     "cond": 397,
-     "iptu": 270,
-     "acesso": "elevador",
-     "vista": "Frente ao mar",
-     "status": "disponivel",
-     "obs": "Apartamento à Venda na Vila Caiçara Frente Mar | 45 m². Armário de Cozinha, Armário no Banheiro, Cozinha Americana, Cozinha Grande, Frente para o mar, Mobiliado, Sacada, Sacada Fechada com Vidro, Sala Grande, Sala de jantar, Varanda, Vista para o Mar",
-     "fonte": "Site Lesan Imóveis (cód. 318)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "tabela": "18/11/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-vila-caicara-praia-grande-sp-45m2-id-318"
     }
    ]
   },
@@ -4274,72 +4535,6 @@
    ]
   },
   {
-   "id": "lesan-site-106",
-   "nome": "Rua Rui Barbosa, 773",
-   "cidade": "Praia Grande",
-   "bairro": "Canto do Forte",
-   "fase": "pronto",
-   "endereco": "Rua Rui Barbosa, 773 - Canto do Forte - Praia Grande/SP",
-   "lazer": [
-    "Academia",
-    "Aceita Pet",
-    "Churrasqueira",
-    "Salão de Jogos",
-    "Espaço Fitness"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 106)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    },
-    {
-     "fonte": "Site Lesan Imóveis (cód. 105)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "atualizadoEm": "06/11/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "94",
-     "andar": 9,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 48,
-     "vagas": "1",
-     "valor": 355000,
-     "cond": 601,
-     "iptu": 269,
-     "acesso": "elevador",
-     "status": "disponivel",
-     "obs": "Oportunidade no Canto do Forte: ao lado da Av. Mallet e Dona Manuela. Ar condicionado, Armário de Cozinha, Armário no Banheiro, Box Blindex, Lavanderia, Móveis Planejados, Sacada, Semimobiliado, Varanda, Vista para a Montanha",
-     "fonte": "Site Lesan Imóveis (cód. 106)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-canto-do-forte-praia-grande-sp-48m2-id-106"
-    },
-    {
-     "unidade": "31",
-     "andar": 3,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 52,
-     "vagas": "1",
-     "valor": 375000,
-     "cond": 601,
-     "iptu": 269,
-     "acesso": "elevador",
-     "status": "disponivel",
-     "obs": "Apartamento à Venda no Canto do Forte | Ao Lado da Av. Marechal Mallet. Armário no Banheiro, Sacada, Semimobiliado, Varanda, Vista para a Montanha",
-     "fonte": "Site Lesan Imóveis (cód. 105)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "tabela": "06/11/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-canto-do-forte-praia-grande-sp-52m2-id-105"
-    }
-   ]
-  },
-  {
    "id": "lesan-site-156",
    "nome": "Rua Copacabana, 651",
    "cidade": "Praia Grande",
@@ -4378,6 +4573,49 @@
      "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
      "tabela": "06/11/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-guilhermina-praia-grande-sp-63m2-id-156"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-105",
+   "nome": "Rua Rui Barbosa, 773",
+   "cidade": "Praia Grande",
+   "bairro": "Canto do Forte",
+   "fase": "pronto",
+   "endereco": "Rua Rui Barbosa, 773 - Canto do Forte - Praia Grande/SP",
+   "lazer": [
+    "Academia",
+    "Aceita Pet",
+    "Churrasqueira",
+    "Espaço Fitness",
+    "Salão de Jogos"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 105)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "atualizadoEm": "06/11/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "31",
+     "andar": 3,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 52,
+     "vagas": "1",
+     "valor": 375000,
+     "cond": 601,
+     "iptu": 269,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "Apartamento à Venda no Canto do Forte | Ao Lado da Av. Marechal Mallet. Armário no Banheiro, Sacada, Semimobiliado, Varanda, Vista para a Montanha",
+     "fonte": "Site Lesan Imóveis (cód. 105)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "tabela": "06/11/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-canto-do-forte-praia-grande-sp-52m2-id-105"
     }
    ]
   },
@@ -4448,122 +4686,6 @@
      "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
      "tabela": "29/10/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-balneario-florida-praia-grande-sp-68m2-id-58"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-15",
-   "nome": "Rua Brigadeiro Faria Lima, 147",
-   "cidade": "Praia Grande",
-   "bairro": "Canto do Forte",
-   "fase": "pronto",
-   "endereco": "Rua Brigadeiro Faria Lima, 147 - Canto do Forte - Praia Grande/SP",
-   "lazer": [
-    "Academia",
-    "Aceita Pet",
-    "Brinquedoteca",
-    "Centro de Estética",
-    "Churrasqueira Ecológica",
-    "Cinema",
-    "Deck Molhado",
-    "Espaço Gourmet",
-    "Espaço Pet",
-    "Piscina",
-    "Piscina Climatizada",
-    "Piscina Infantil",
-    "Piscina para Adulto",
-    "Playground",
-    "Quadra Poliesportiva",
-    "Salão de Festas",
-    "Salão de Jogos",
-    "Sauna",
-    "Área de Lazer",
-    "Beauty Care",
-    "Churrasqueira à Carvão",
-    "Espaço Fitness",
-    "Espaço Zen",
-    "Quadra de Futebol",
-    "Churrasqueira",
-    "Deck",
-    "Mini Quadra"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 15)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "atualizadoEm": "06/11/2026"
-    },
-    {
-     "fonte": "Site Lesan Imóveis (cód. 101)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "atualizadoEm": "06/11/2026"
-    },
-    {
-     "fonte": "Site Lesan Imóveis (cód. 84)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "61",
-     "andar": 6,
-     "tipologia": "3 dorms (3 suítes)",
-     "dorm": 3,
-     "suites": 3,
-     "area": 152,
-     "vagas": "3",
-     "valor": 1950000,
-     "cond": 1260,
-     "iptu": 850,
-     "acesso": "elevador",
-     "status": "disponivel",
-     "obs": "Viva no Melhor do Canto do Forte: Luxo, Espaço e Excelente localização. Área total 220 m². Ar condicionado, Armário de Cozinha, Armário no Banheiro, Box Blindex, Churrasqueira na Sacada, Churrasqueira na Varanda, Cozinha Gourmet, Cozinha Grande, Fechadura Digital, Lavabo, Lavanderia, Mobiliado, Móveis Planejados, Sacada, Sacada Fechada com Vidro, Sacada Gourmet, Sala Grande, Sala de jantar, Varanda Fechada com Vidro, Varanda Gourmet, Vista para a Montanha",
-     "fonte": "Site Lesan Imóveis (cód. 15)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "tabela": "06/11/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-3-quartos-canto-do-forte-praia-grande-sp-152m2-id-15"
-    },
-    {
-     "unidade": "221",
-     "andar": 22,
-     "tipologia": "3 dorms (3 suítes)",
-     "dorm": 3,
-     "suites": 3,
-     "area": 182,
-     "vagas": "3",
-     "valor": 2300000,
-     "cond": 1300,
-     "iptu": 780,
-     "acesso": "elevador",
-     "vista": "Vista para o mar",
-     "status": "disponivel",
-     "obs": "Apartamento no Canto do Forte com Vista Mar e Montanhas | Andar alto. Ar condicionado, Armário Embutido, Armário de Cozinha, Armário no Banheiro, Box Blindex, Churrasqueira na Sacada, Churrasqueira na Varanda, Copa, Cozinha Gourmet, Cozinha Grande, Janela Panorâmica, Lavabo, Lavanderia, Mobiliado, Móveis Planejados, Sacada, Sacada Fechada com Vidro, Sacada Gourmet, Sala Grande, Sala de jantar, Varanda, Varanda Fechada com Vidro, Varanda Gourmet, Vista Panorâmica, Vista para a Montanha, Vista para o Mar",
-     "fonte": "Site Lesan Imóveis (cód. 101)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "tabela": "06/11/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-3-quartos-canto-do-forte-praia-grande-sp-182m2-id-101"
-    },
-    {
-     "unidade": "222",
-     "andar": 22,
-     "tipologia": "3 dorms (3 suítes)",
-     "dorm": 3,
-     "suites": 3,
-     "area": 195,
-     "vagas": "3",
-     "valor": 3300000,
-     "cond": 1400,
-     "iptu": 900,
-     "acesso": "elevador",
-     "vista": "Vista para o mar",
-     "status": "disponivel",
-     "obs": "Apartamento Porteira Fechada no Canto do Forte | 3 Suítes e Vista Mar. Área total 274,67 m². Ambientes Integrados, Ar condicionado, Armário Embutido, Armário de Cozinha, Armário no Banheiro, Box Blindex, Closet, Cozinha Gourmet, Cozinha Grande, Escritório, Fechadura Digital, Janela Panorâmica, Lavabo, Lavanderia, Mobiliado, Móveis Planejados, Sacada, Sacada Fechada com Vidro, Sala Grande, Sala de jantar, Varanda, Varanda Fechada com Vidro, Vista Panorâmica, Vista para a Montanha, Vista para o Mar",
-     "fonte": "Site Lesan Imóveis (cód. 84)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-3-quartos-canto-do-forte-praia-grande-sp-195m2-id-84"
     }
    ]
   },
@@ -4758,50 +4880,6 @@
      "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
      "tabela": "06/11/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-3-quartos-vila-guilhermina-praia-grande-sp-123m2-id-178"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-306",
-   "nome": "Avenida Duque de Caxias, 61",
-   "cidade": "Praia Grande",
-   "bairro": "Boqueirão",
-   "fase": "pronto",
-   "endereco": "Avenida Duque de Caxias, 61 - Boqueirão - Praia Grande/SP",
-   "lazer": [
-    "Piscina",
-    "Piscina para Adulto",
-    "Salão de Festas",
-    "Salão de Jogos"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 306)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "atualizadoEm": "04/11/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "68",
-     "andar": 6,
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 71,
-     "vagas": "1",
-     "valor": 848000,
-     "cond": 789,
-     "iptu": 389,
-     "acesso": "elevador",
-     "vista": "Vista para o mar",
-     "status": "disponivel",
-     "obs": "Seu Novo Apartamento no Boqueirão: Mobiliado e com Vista para o Mar. Ambientes Integrados, Ar condicionado, Armário de Cozinha, Armário no Banheiro, Box Blindex, Cozinha Grande, Mobiliado, Móveis Planejados, Sacada, Sala Grande, Sala de jantar, Varanda, Varanda Fechada com Vidro, Vista para o Mar",
-     "fonte": "Site Lesan Imóveis (cód. 306)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "tabela": "04/11/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-boqueirao-praia-grande-sp-71m2-id-306"
     }
    ]
   },
@@ -6132,101 +6210,6 @@
    ]
   },
   {
-   "id": "lesan-site-260",
-   "nome": "Avenida Marechal Mallet, 1767",
-   "cidade": "Praia Grande",
-   "bairro": "Boqueirão",
-   "fase": "pronto",
-   "endereco": "Avenida Marechal Mallet, 1767 - Boqueirão - Praia Grande/SP",
-   "lazer": [
-    "Academia",
-    "Aceita Pet",
-    "Brinquedoteca",
-    "Churrasqueira",
-    "Espaço Gourmet",
-    "Piscina",
-    "Piscina para Adulto",
-    "Salão de Festas",
-    "Salão de Jogos",
-    "Churrasqueira à Carvão",
-    "Espaço Fitness"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 260)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    },
-    {
-     "fonte": "Site Lesan Imóveis (cód. 258)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    },
-    {
-     "fonte": "Site Lesan Imóveis (cód. 120)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "61",
-     "andar": 6,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 59,
-     "vagas": "1",
-     "valor": 400000,
-     "cond": 560,
-     "iptu": 286,
-     "acesso": "elevador",
-     "status": "disponivel",
-     "obs": "More no Boqueirão: Apartamento Mobiliado com Vista para a Montanha. Área total 89 m². Ambientes Integrados, Ar condicionado, Armário de Cozinha, Armário no Banheiro, Box Blindex, Cozinha Grande, Janela Panorâmica, Mobiliado, Móveis Planejados, Sacada, Sacada Fechada com Vidro, Sala Grande, Varanda, Varanda Fechada com Vidro, Vista Panorâmica, Vista para a Montanha",
-     "fonte": "Site Lesan Imóveis (cód. 260)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-boqueirao-praia-grande-sp-59m2-id-260"
-    },
-    {
-     "unidade": "41",
-     "andar": 4,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 59,
-     "vagas": "1",
-     "valor": 360000,
-     "cond": 560,
-     "iptu": 286,
-     "acesso": "elevador",
-     "status": "disponivel",
-     "obs": "Apartamento à Venda no Boqueirão: Mobiliado, 1 Quarto. Armário de Cozinha, Armário no Banheiro, Mobiliado, Sacada, Sala de jantar, Varanda",
-     "fonte": "Site Lesan Imóveis (cód. 258)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-boqueirao-praia-grande-sp-59m2-id-258"
-    },
-    {
-     "unidade": "93",
-     "andar": 9,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 55,
-     "vagas": "1",
-     "valor": 380000,
-     "cond": 500,
-     "iptu": 230,
-     "acesso": "elevador",
-     "status": "disponivel",
-     "obs": "Apartamento à Venda no Boqueirão na Avenida Marechal Mallet. Ar condicionado, Armário de Cozinha, Armário no Banheiro, Box Blindex, Cozinha Grande, Lavanderia, Mobiliado, Sacada, Sala de jantar, Vista para a Montanha",
-     "fonte": "Site Lesan Imóveis (cód. 120)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-boqueirao-praia-grande-sp-55m2-id-120"
-    }
-   ]
-  },
-  {
    "id": "lesan-site-259",
    "nome": "Avenida Luzia Encarnação Vidal, 69",
    "cidade": "Praia Grande",
@@ -6278,6 +6261,78 @@
      "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
      "tabela": "29/10/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-aviacao-praia-grande-sp-110m2-id-259"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-258",
+   "nome": "Avenida Marechal Mallet, 1767",
+   "cidade": "Praia Grande",
+   "bairro": "Boqueirão",
+   "fase": "pronto",
+   "endereco": "Avenida Marechal Mallet, 1767 - Boqueirão - Praia Grande/SP",
+   "lazer": [
+    "Academia",
+    "Aceita Pet",
+    "Churrasqueira",
+    "Churrasqueira à Carvão",
+    "Espaço Fitness",
+    "Espaço Gourmet",
+    "Piscina",
+    "Piscina para Adulto",
+    "Salão de Festas",
+    "Salão de Jogos",
+    "Brinquedoteca"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 258)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    },
+    {
+     "fonte": "Site Lesan Imóveis (cód. 120)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "41",
+     "andar": 4,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 59,
+     "vagas": "1",
+     "valor": 360000,
+     "cond": 560,
+     "iptu": 286,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "Apartamento à Venda no Boqueirão: Mobiliado, 1 Quarto. Armário de Cozinha, Armário no Banheiro, Mobiliado, Sacada, Sala de jantar, Varanda",
+     "fonte": "Site Lesan Imóveis (cód. 258)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-boqueirao-praia-grande-sp-59m2-id-258"
+    },
+    {
+     "unidade": "93",
+     "andar": 9,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 55,
+     "vagas": "1",
+     "valor": 380000,
+     "cond": 500,
+     "iptu": 230,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "Apartamento à Venda no Boqueirão na Avenida Marechal Mallet. Ar condicionado, Armário de Cozinha, Armário no Banheiro, Box Blindex, Cozinha Grande, Lavanderia, Mobiliado, Sacada, Sala de jantar, Vista para a Montanha",
+     "fonte": "Site Lesan Imóveis (cód. 120)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-boqueirao-praia-grande-sp-55m2-id-120"
     }
    ]
   },
@@ -8813,7 +8868,7 @@
    ]
   },
   {
-   "id": "lesan-site-72",
+   "id": "lesan-site-71",
    "nome": "Rua Jornalista Assis Chateaubriand, 74",
    "cidade": "Praia Grande",
    "bairro": "Vila Caiçara",
@@ -8821,24 +8876,18 @@
    "endereco": "Rua Jornalista Assis Chateaubriand, 74 - Vila Caiçara - Praia Grande/SP",
    "lazer": [
     "Academia",
-    "Aceita Pet",
     "Brinquedoteca",
     "Churrasqueira",
     "Cinema",
+    "Espaço Fitness",
     "Espaço Gourmet",
     "Piscina",
     "Piscina para Adulto",
     "Salão de Festas",
     "Salão de Jogos",
-    "Área de Lazer",
-    "Espaço Fitness"
+    "Área de Lazer"
    ],
    "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 72)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    },
     {
      "fonte": "Site Lesan Imóveis (cód. 71)",
      "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
@@ -8847,24 +8896,6 @@
    ],
    "notas": [],
    "unidades": [
-    {
-     "unidade": "84",
-     "andar": 8,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 52,
-     "vagas": "1",
-     "valor": 360000,
-     "cond": 700,
-     "iptu": 300,
-     "acesso": "elevador",
-     "status": "disponivel",
-     "obs": "Apartamento Novo na Vila Caiçara com Lazer Completo por R$ 360 Mil. Ambientes Integrados, Cozinha Americana, Sacada, Sacada Gourmet, Sala de jantar, Varanda",
-     "fonte": "Site Lesan Imóveis (cód. 72)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-vila-caicara-praia-grande-sp-52m2-id-72"
-    },
     {
      "unidade": "44",
      "andar": 4,
