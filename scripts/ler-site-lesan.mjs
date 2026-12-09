@@ -295,6 +295,7 @@ const VENDIDOS = {
   278: 'Porto Marina apto 54 — reservado na tabela Plascom de 06/11/2026',
   280: 'Porto Marina apto 51 — vendido na tabela Plascom de 06/11/2026',
   281: 'Porto Marina apto 72 — vendido na tabela Plascom de 06/11/2026',
+  279: 'Porto Marina apto 55 — vendido na tabela Plascom de 05/12/2026',
 };
 for (const c of unicos) {
   if (VENDIDOS[c.codigo]) continue;
