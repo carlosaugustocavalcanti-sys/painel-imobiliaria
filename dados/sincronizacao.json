@@ -1,6 +1,6 @@
 {
   "sobre": "Estado da sincronização com o Google Drive. A rotina diária lê só os PDFs modificados depois de ultimaVarredura, dentro da pasta do mês vigente. Ver dados/SINCRONIZACAO.md.",
-  "ultimaVarredura": "2026-12-02T10:12:00Z",
+  "ultimaVarredura": "2026-12-09T09:00:00Z",
   "pastaDoMes": {
     "padraoDoNome": "<Mês por extenso> - Tabelas (ex.: \"Outubro - Tabelas\", \"Novembro - Tabelas\")",
     "idConhecido": "1OEsQ3PXPmAd18fbatoAqfIhNetObWtZr",
@@ -725,6 +725,20 @@
         "Site da Lesan (www.lesanimoveis.com.br)"
       ],
       "resumo": "Site da Lesan: 3 novos (cód. 327 Canto do Forte, Av. Rio Branco 207, R$ 380.000; cód. 328 Edificio Mirai, Aviação, R$ 285.000; cód. 329 Tierra Blanca, Santos, R$ 750.000), 1 retirado (cód. 158, Av. Presidente Castelo Branco 10656, apto 33), 0 com valor alterado. Pendência: não consegui conferir o cód. 158 na aba Inativos da Praedium (conferido só que anunciados no site = 257, igual ao site)."
+    },
+    {
+      "data": "2026-12-09",
+      "arquivosLidos": [
+        "5. FRENTE MAR: Kalyl (07/12), Costa Real, Leandro Cabelo, Saga (03/12), PGI, Jean Diegues, Metro Quadrado (01/12), Nova Home (02/12), Ariani, Guayi, Vista Atlântico, Gomes e Ferreira, Pôr do Sol (08/12), Erick Pereira, Coliseum (sem texto)"
+      ],
+      "resumo": "Frente Mar: saiu o Res. Rei Salomão 104 (M², sumiu da tabela de 01/12 = vendido) e o Solarium 127 (Eduardo Stefano, marcado VENDIDO); entraram Solarium 158 (R$ 610 mil), Res. Imperium 12A (Pôr do Sol, Av. Castelo Branco 8942, R$ 1.199.000) e Jean Diegues ref. 740 (kitnet frente mar, R$ 260 mil); Jean ref. 729 de R$ 398 mil para R$ 402 mil; datas de Kalyl, M² e Nova Home atualizadas. Pasta 7 (Lançamentos) sem PDF alterado. Demais tabelas da pasta 5 sem mudança de valor.",
+      "pendentesDeConferencia": [
+        "COLISEUM (pasta 5, alterado 02/12): PDF agora sem camada de texto; não foi relido, painel mantém os valores de 25/11.",
+        "KF (67 MB, sem texto) e KAMILA AMANCIO (169 MB): continuam ilegíveis/acima do limite.",
+        "Solarium 127 segue na planilha Vista Mar (vista-mar.json) do Carlos; a tabela do Stefano marca o apto como VENDIDO.",
+        "Pôr do Sol: Capri (Mongaguá), Res. Francisco Camargo (Canto do Forte, em obras) e Maurício Vedovatti (Aviação) dizem 'frente mar' mas não ficam na Av. Castelo Branco; não entraram.",
+        "PDFs alterados nas demais pastas (revendas, casas em condomínio, investidores etc.) sem origem mapeada ou fora do escopo desta rotina: não lidos."
+      ]
     }
   ],
   "pendentes": {

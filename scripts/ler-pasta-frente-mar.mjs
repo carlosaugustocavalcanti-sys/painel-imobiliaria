@@ -12,10 +12,10 @@ const FONTES = {
   terral: { fonte: 'Terral (Guayi, tabela de agosto/2026)', contato: 'Mario Sérgio (13) 99670-5456 · Terral (13) 99115-5075', data: '08/2026', arquivo: 'Guayi - Aptos 2 e 3 dorm (Aviação).pdf' },
   costaReal: { fonte: 'Costa Real Imóveis', contato: 'Samir (13) 97405-3825', data: '28/11/2026', arquivo: 'COSTA REAL - Apto 1 dorm (Aviação_) .pdf' },
   grandlar: { fonte: 'GrandLar Imóveis (tabela de 08/10/2026)', contato: 'Angelica Klein (13) 97405-5450', data: '08/10/2026', arquivo: 'GRANDLAR - Apto 2 dorm (Mirim).pdf' },
-  m2: { fonte: 'M² Imóveis (tabela de 30/11/2026)', contato: 'Gustavo (13) 99727-7776 · M² Imóveis (13) 3596-1322', data: '30/11/2026', arquivo: 'METRO QUADRADO - Apto 2 dorm (Caiçara) + Locação - Apto 3 dorm (Aviação).pdf' },
-  m2vinicius: { fonte: 'M² Imóveis (tabela de 30/11/2026)', contato: 'Vinicius (13) 99102-7652 · M² Imóveis (13) 3596-1322', data: '30/11/2026', arquivo: 'METRO QUADRADO - Apto 2 dorm (Caiçara) + Locação - Apto 3 dorm (Aviação).pdf' },
+  m2: { fonte: 'M² Imóveis (tabela de 01/12/2026)', contato: 'Gustavo (13) 99727-7776 · M² Imóveis (13) 3596-1322', data: '01/12/2026', arquivo: 'METRO QUADRADO - Apto 2 dorm (Caiçara) + Locação - Apto 3 dorm (Aviação).pdf' },
+  m2vinicius: { fonte: 'M² Imóveis (tabela de 01/12/2026)', contato: 'Vinicius (13) 99102-7652 · M² Imóveis (13) 3596-1322', data: '01/12/2026', arquivo: 'METRO QUADRADO - Apto 2 dorm (Caiçara) + Locação - Apto 3 dorm (Aviação).pdf' },
   vistaAtlantico: { fonte: 'Vista Atlântico Imóveis (tabela de 17/11/2026)', contato: 'Vista Atlântico (13) 3494-5840', data: '17/11/2026', arquivo: 'VISTA ATLÂNTICO - Aptos 2 dorm (Guilhermina).pdf' },
-  kalyl: { fonte: 'Kalyl Imóveis (tabela de 01/12/2026)', contato: 'Kalyl Imóveis (13) 98850-1016', data: '01/12/2026', arquivo: 'KALYL - Apto 1 dorm (Boqueirão) + Apto 2 dorm (Maracanã) + Aptos 3 dorm (Guilhermina-Aviação).pdf' },
+  kalyl: { fonte: 'Kalyl Imóveis (tabela de 07/12/2026)', contato: 'Kalyl Imóveis (13) 98850-1016', data: '07/12/2026', arquivo: 'KALYL - Apto 1 dorm (Boqueirão) + Apto 2 dorm (Maracanã) + Aptos 3 dorm (Guilhermina-Aviação).pdf' },
   lucato: { fonte: 'Lucato Imóveis (tabela de 27/10/2026)', contato: 'Lucato (13) 98835-4051 · (13) 99161-8893', data: '27/10/2026', arquivo: 'LUCATO - Apto 1 dorm (Guilhermina).pdf' },
   veraneio: { fonte: 'Veraneio Imóveis (tabela de 23/11/2026)', contato: 'Veraneio (13) 97405-5688 (gerente de vendas)', data: '23/11/2026', arquivo: 'VERANEIO - Apto 2 dorm (Jd. Real).pdf' },
   leandro: { fonte: 'Imóveis Leandro Carvalho (Cabelo), tabela Black Friday', contato: 'Leandro Carvalho (Cabelo)', data: '11/2026 (Black Friday)', arquivo: 'LEANDRO CABELO - Apto 2 dorm (Forte).pdf' },
@@ -23,7 +23,7 @@ const FONTES = {
   pgi: { fonte: 'PGI (tabela de 19/11/2026)', contato: 'Luis Moraes (13) 97600-2278', data: '19/11/2026', arquivo: 'PGI - Aptos 1 dorm (Tupi-Maracanã).pdf' },
   mariBiffi: { fonte: 'Mari Biffi (arquivo de 24/11/2026)', contato: 'Mari Biffi (corretora) (11) 95116-8141', data: 'sem data (arquivo de 24/11/2026)', arquivo: 'MARI BIFFI - Kit (Aviação).pdf' },
   c2x: { fonte: 'C2X Investimentos (tabela de 03/11/2026)', contato: 'Júlio (13) 99733-7800', data: '03/11/2026', arquivo: 'C2X - Apto 3 dorm (Maracanã).pdf' },
-  novaHome: { fonte: 'Nova Home (tabela de 23/11/2026)', contato: 'Daniela (13) 97409-3105', data: '23/11/2026', arquivo: 'NOVA HOME - Aptos 3 dorm (Caiçara-Jd Real).pdf' },
+  novaHome: { fonte: 'Nova Home (tabela de 02/12/2026)', contato: 'Daniela (13) 97409-3105', data: '02/12/2026', arquivo: 'NOVA HOME - Aptos 3 dorm (Caiçara-Jd Real).pdf' },
   marcio: { fonte: 'Márcio Masumoto Jr (tabela de 22/09/2026)', contato: 'Márcio Masumoto Jr (Instagram @marciomasumotojr)', data: '22/09/2026', arquivo: 'MÁRCIO MASUMOTO JR - Apto 3 dorm (Flórida).pdf' },
   ariani: { fonte: 'Ariani Galeano Imóveis', contato: 'Wellington (13) 99631-9271', data: '20/10/2026', arquivo: 'ARIANI GALEANO - Apto 2 dorm (Boqueirão).pdf' },
   jean: { fonte: 'Jean Diegues Imóveis (arquivo de 24/11/2026)', contato: '(13) 99807-8987 · (13) 98156-9018', data: 'sem data (arquivo de 24/11/2026)', arquivo: 'JEAN DIEGUES - Apto 3 dorm (Tupi).pdf' },
@@ -32,6 +32,7 @@ const FONTES = {
   coliseum: { fonte: 'Coliseum Imóveis (tabela de 25/11/2026)', contato: 'Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049', data: '25/11/2026', arquivo: 'COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf' },
   gomes: { fonte: 'Gomes e Ferreira (tabela de revendas de novembro/2026)', contato: '(13) 99149-9526 · Reinaldo (13) 99183-0576', data: '11/2026', arquivo: 'GOMES E FERREIRA - Aptos 2 e 3 dorm (Caiçara).pdf' },
   stefano: { fonte: 'Eduardo Stefano Negócios Imobiliários (arquivo de 20/11/2026)', contato: 'Eduardo Stefano (meuzap.in/stefano)', data: 'sem data (arquivo de 20/11/2026)', arquivo: 'EDUARDO STEFANO - Apto 2 dorm (Mongaguá-SP).pdf' },
+  porDoSol: { fonte: 'Pôr do Sol Imóveis (tabela de 08/12/2026)', contato: 'Victor Nascimento (13) 98866-1840', data: '08/12/2026', arquivo: 'POR DO SOL - Apto 1 dorm (Caiçara) + Apto 3 dorm (Mirim).pdf' },
   rj: { fonte: 'RJ Investimentos (tabela de vendas, arquivo de 27/10/2026)', contato: 'Diego Xavier (13) 98854-7879', data: 'sem data (arquivo de 27/10/2026)', arquivo: 'RJ INVESTIMENTOS - Aptos 2 dorm (Ocian-Imperador) + Aptos 3 dorm (Caiçara).pdf' },
   eliana: { fonte: 'Eliana Nemeth (tabela de 24/11/2026)', contato: 'Eliana Nemeth (13) 99633-1220', data: '24/11/2026', arquivo: 'ELIANA NEMETH - Apto 2 dorm (Mongaguá-SP).pdf' },
   william: { fonte: 'William Buongiovanni (tabela de 11/11/2026)', contato: 'Raquel Correia (13) 99735-2597 · William (13) 99770-0999', data: '11/11/2026', arquivo: 'WILLIAM BUONGIOVANNI - Aptos 1 dorm (Mongaguá-SP) + Apto 2 dorm (Imperador) + Apto 3 dorm (Mongaguá).pdf' },
@@ -113,9 +114,6 @@ const predios = [
   predio('res-rei-david-frente-mar', 'Res. Rei David', 'Aviação', CB('4304'), ['m2'], [
     un('m2', { unidade: '704 A', dorm: 2, area: 76, vagas: '1', valor: 360000, iptu: 262, cond: 871, vista: 'Vista mar · Av. Pres. Castelo Branco', det: 'sala, cozinha, mobiliado; salão de jogos e de festas, elevador, portaria 24h', obs: 'Visitas de segunda a sexta, das 9h às 17h, e sábado até 12h. À vista ou financiamento bancário; aceita carro sob avaliação. Comissão 5%.' }),
   ]),
-  predio('res-rei-salomao-frente-mar', 'Res. Rei Salomão', 'Aviação', CB('4284'), ['m2'], [
-    un('m2', { unidade: '104', dorm: 2, area: 72, vagas: '1', valor: 380000, iptu: 180, cond: 1080, vista: 'Av. Pres. Castelo Branco', det: 'sala, cozinha, área de serviço, semi mobiliado; elevador, lazer, portaria 24h', obs: 'À vista ou financiamento bancário; aceita carro sob avaliação. Comissão 5%.' }),
-  ]),
   predio('res-angela-frente-mar', 'Res. Angela', 'Aviação', CB('4424'), ['m2vinicius'], [
     un('m2vinicius', { unidade: '1102', dorm: 2, suites: 1, area: 100, vagas: '1', valor: 670000, iptu: 400, cond: 1200, vista: 'Vista mar · Av. Pres. Castelo Branco', det: 'sacada, mobiliado; portaria 24h, lazer completo', obs: 'À vista ou financiamento bancário. Comissão 5%.' }),
   ]),
@@ -178,6 +176,11 @@ const predios = [
   ]),
 
 
+  /* ---------- Pôr do Sol Imóveis ---------- */
+  predio('res-imperium-frente-mar', 'Res. Imperium', 'Mirim', CB('8942'), ['porDoSol'], [
+    un('porDoSol', { unidade: '12A', dorm: 3, suites: 1, area: 106, vagas: '2', valor: 1199000, iptu: 840, cond: 810, det: 'mobiliado, sacada gourmet envidraçada, lazer completo', obs: 'Novo na tabela de 08/12/2026. Aceita financiamento bancário. Agendar com Victor Nascimento. Comissão 5%.' }),
+  ]),
+
   /* ---------- Márcio Masumoto ---------- */
   predio('res-lucas-frente-mar', 'Res. Lucas', 'Flórida', 'Rua Íris, 28', ['marcio'], [
     un('marcio', { unidade: '11', dorm: 3, suites: 1, area: 115, vagas: '2', valor: 990000, iptu: 712, cond: 1050, det: 'lazer: piscina adulto e infantil, academia, brinquedoteca, espaço de descanso e spa', obs: 'Lançamento. Comissão de 4% sobre o valor da tabela.' }),
@@ -196,7 +199,7 @@ const predios = [
 
   /* ---------- Eduardo Stefano ---------- */
   predio('res-solarium-frente-mar', 'Res. Solarium', 'Flórida', CB('18.358'), ['stefano'], [
-    un('stefano', { unidade: '127', dorm: 2, suites: 1, area: 72, vagas: '1', valor: 565000, iptu: 412.75, cond: 511.52, vista: 'Vista mar · Av. Pres. Castelo Branco', det: 'mobiliado, cozinha planejada, varanda gourmet, vaga coletiva', obs: 'Aceita financiamento bancário. Visitas aos sábados só até as 14h. Comissão 5%.' }),
+    un('stefano', { unidade: '158', dorm: 2, suites: 1, area: 68, vagas: '1', valor: 610000, iptu: 448, cond: 570, vista: 'Vista mar · Av. Pres. Castelo Branco', det: 'mobiliado, cozinha planejada, varanda gourmet, vaga coletiva', obs: 'Novo na tabela de dezembro/2026 (o apto 127 saiu: vendido). Aceita financiamento bancário. Visitas aos sábados só até as 14h. Comissão 5%.' }),
   ]),
   predio('res-matteo-frente-mar', 'Res. Matteo', 'Vila Dinápolis', 'Av. Gov. Mario Covas Júnior, 4778 - Mongaguá/SP', ['stefano'], [
     un('stefano', { unidade: '73', dorm: 2, suites: 1, area: 74, vagas: '1', valor: 430000, iptu: 366, cond: 730, vista: 'Edifício frente mar · vista mar definitiva', det: 'varanda gourmet, lazer completo', obs: 'Comissão 5%.' }),
@@ -219,7 +222,8 @@ const predios = [
   semNome('jean', 'Ref. 716', 'Guilhermina', null, un('jean', { dorm: 1, area: 37, vagas: '1', valor: 350000, iptu: 105, cond: 440, andar: 11, vista: 'Frente praia', det: 'mobiliado, bicicletário', obs: 'Tabela diz "frente praia". 11º andar. À vista ou financiamento. Comissão 5%.' })),
   semNome('jean', 'Ref. 712', 'Guilhermina', null, un('jean', { dorm: 1, area: 38, vagas: '1', valor: 315000, iptu: 150, cond: 500, andar: 5, vista: 'Frente praia', det: 'mobiliado, bicicletário', obs: 'Tabela diz "frente praia". 5º andar. À vista ou financiamento. Comissão fifty.' })),
   semNome('jean', 'Ref. 728', 'Caiçara', null, un('jean', { dorm: 1, area: 55, vagas: '1', valor: 345000, iptu: 271, cond: 493, andar: 2, vista: 'Prédio frente mar · vista mar', det: 'mobiliado; portaria 24h, elevador, piscina, churrasqueira, salão de festas, solário', obs: 'Novo na tabela de 17/11/2026. 2º andar. À vista ou financiamento. Comissão 5%. A tabela não nomeia o prédio.' })),
-  semNome('jean', 'Ref. 729', 'Guilhermina', null, un('jean', { dorm: 1, area: 70, vagas: '1', valor: 398000, iptu: 168, cond: 654, andar: 2, vista: 'Frente mar · 2 sacadas com vista mar definitiva', det: 'sala, cozinha, área de serviço individual; portaria 24h, elevador', obs: 'Novo na tabela de 17/11/2026. 2º andar. À vista ou financiamento. Comissão 5%. A tabela não nomeia o prédio.' })),
+  semNome('jean', 'Ref. 740', 'Guilhermina', null, un('jean', { prefixo: 'Kitnet · ', dorm: 1, area: 32, vagas: '1', valor: 260000, iptu: 94, cond: 422, vista: 'Frente mar · vista mar lateral', det: 'andar alto, portaria 24h', obs: 'Novo na tabela de dezembro/2026. Kit com vista mar lateral. À vista ou financiamento. Comissão 5%.' })),
+  semNome('jean', 'Ref. 729', 'Guilhermina', null, un('jean', { dorm: 1, area: 70, vagas: '1', valor: 402000, iptu: 168, cond: 654, andar: 2, vista: 'Frente mar · 2 sacadas com vista mar definitiva', det: 'sala, cozinha, área de serviço individual; portaria 24h, elevador', obs: 'Novo na tabela de 17/11/2026. 2º andar. À vista ou financiamento. Comissão 5%. A tabela não nomeia o prédio.' })),
 
   /* ---------- Kátia Tavares e Flávio Belchior ---------- */
   semNome('kfFlavio', 'KF050', 'Caiçara', null, un('kfFlavio', { unidade: 'KF050', dorm: 1, area: 57, vagas: '1', valor: 250000, iptu: 208, cond: 300, andar: 2, acesso: 'escada', vista: 'Prédio frente mar · varanda frente mar', det: 'mobiliado', obs: '2º andar sem elevador. ' + COMISSAO_FIFTY })),
@@ -275,7 +279,7 @@ for (const p of predios) {
 predios.forEach((p) => (p.notas = p.notas ?? []));
 const saida = {
   arquivo: 'Google Drive/5. FRENTE MAR',
-  lidoEm: '2026-11-25',
+  lidoEm: '2026-12-09',
   sobre: `Apartamentos escritos "frente mar" ou na Av. Pres. Castelo Branco, tirados das tabelas em PDF da pasta "5. FRENTE MAR" do Drive (${predios.length} prédios, ${n} unidades). Casas, locações e unidades só com "vista mar" fora da Av. Castelo Branco ficaram de fora. Quando o prédio não tem nome na tabela, o código do anúncio vira o nome.`,
   predios,
 };
