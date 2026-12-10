@@ -2605,6 +2605,12 @@
      "contato": "Manccini (13) 97410-5109 · Morais (15) 98106-0706",
      "atualizadoEm": "dezembro/2026",
      "arquivo": "9. REVENDAS/MORAIS - Aptos 2 dorm (Forte-Mirim) + Aptos 3 dorm (Guilhermina-Aviação).pdf"
+    },
+    {
+     "fonte": "RA Gomes Pacheco Construtora (tabela de revendas de 10/12/2026)",
+     "contato": "(13) 99796-2772 · (13) 3472-5291",
+     "atualizadoEm": "10/12/2026",
+     "arquivo": "9. REVENDAS/RA Gomes - Aptos 2 dorm (Guilhermina-Caiçara) + Aptos 3 dorm (Forte).pdf"
     }
    ],
    "unidades": [
@@ -2635,6 +2641,48 @@
      "fonte": "Morais Investimento (tabela de dezembro/2026)",
      "contato": "Manccini (13) 97410-5109 · Morais (15) 98106-0706",
      "tabela": "dezembro/2026"
+    },
+    {
+     "unidade": "15",
+     "tipologia": "3 dorms (3 suítes)",
+     "dorm": 3,
+     "suites": 3,
+     "area": 127.62,
+     "vagas": "3",
+     "valor": 1550000,
+     "status": "disponivel",
+     "obs": "Construtora RA Gomes Pacheco: entrada R$ 400.000 + 18x R$ 4.500 + R$ 1.069.000 de financiamento bancário no habite-se. Desconto de 10% à vista. Comissão 5%.",
+     "fonte": "RA Gomes Pacheco Construtora (tabela de revendas de 10/12/2026)",
+     "contato": "(13) 99796-2772 · (13) 3472-5291",
+     "tabela": "10/12/2026"
+    },
+    {
+     "unidade": "121",
+     "tipologia": "3 dorms (3 suítes)",
+     "dorm": 3,
+     "suites": 3,
+     "area": 123.28,
+     "vagas": "3",
+     "valor": 1500000,
+     "status": "disponivel",
+     "obs": "Construtora RA Gomes Pacheco: entrada R$ 400.000 + 18x R$ 4.000 + R$ 1.028.000 de financiamento bancário no habite-se. Comissão 5%.",
+     "fonte": "RA Gomes Pacheco Construtora (tabela de revendas de 10/12/2026)",
+     "contato": "(13) 99796-2772 · (13) 3472-5291",
+     "tabela": "10/12/2026"
+    },
+    {
+     "unidade": "86",
+     "tipologia": "3 dorms (3 suítes)",
+     "dorm": 3,
+     "suites": 3,
+     "area": 124.7,
+     "vagas": "3",
+     "valor": 1300000,
+     "status": "disponivel",
+     "obs": "Construtora RA Gomes Pacheco: R$ 1.300.000 à vista. A tabela também cita chaves e 10 anuais (1ª em dez/2026) de R$ 33.000; confirmar a condição. Comissão 5%.",
+     "fonte": "RA Gomes Pacheco Construtora (tabela de revendas de 10/12/2026)",
+     "contato": "(13) 99796-2772 · (13) 3472-5291",
+     "tabela": "10/12/2026"
     }
    ],
    "notas": [],
@@ -5212,6 +5260,1429 @@
      "mercado": "revenda"
     }
    ]
+  },
+  {
+   "id": "ed-renata-carolina-guilhermina",
+   "nome": "Ed. Renata Carolina",
+   "cidade": "Praia Grande",
+   "bairro": "Guilhermina",
+   "endereco": "Rua Copacabana, 462 - Guilhermina - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "EJS7 Imóveis (tabela de 08/12/2026)",
+     "contato": "Edivaldo (13) 97420-0311",
+     "atualizadoEm": "08/12/2026",
+     "arquivo": "9. REVENDAS/EJS7 IMÓVEIS - Apto 1 dorm (Guilhermina) + Aptos 2 dorm (Guilhermina-Aviação-Tupi) + Casa Comercial 2 dorm (Aviação) + Casa Comercial (Aviação) + Loja (Guilhermina).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "24",
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 28,
+     "vagas": "0",
+     "valor": 245000,
+     "cond": 354.44,
+     "iptu": 88.51,
+     "status": "disponivel",
+     "obs": "2º andar de escada, reformado, sem vaga. Financiamento bancário; estuda permuta e veículo. Bônus de um iPhone para venda no valor da tabela. Chaves: G.Santos Imóveis (R. Emancipador Paulo Fefin, 245, Boqueirão). Comissão 5% paga após 100% do processo.",
+     "fonte": "EJS7 Imóveis (tabela de 08/12/2026)",
+     "contato": "Edivaldo (13) 97420-0311",
+     "tabela": "08/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "ed-serena-guilhermina",
+   "nome": "Ed. Serena",
+   "cidade": "Praia Grande",
+   "bairro": "Guilhermina",
+   "endereco": "Rua Argentina, 775 - Guilhermina - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "EJS7 Imóveis (tabela de 08/12/2026)",
+     "contato": "Edivaldo (13) 97420-0311",
+     "atualizadoEm": "08/12/2026",
+     "arquivo": "9. REVENDAS/EJS7 IMÓVEIS - Apto 1 dorm (Guilhermina) + Aptos 2 dorm (Guilhermina-Aviação-Tupi) + Casa Comercial 2 dorm (Aviação) + Casa Comercial (Aviação) + Loja (Guilhermina).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "103",
+     "tipologia": "2 dorms",
+     "dorm": 2,
+     "area": 41.87,
+     "vagas": "1",
+     "valor": 320000,
+     "cond": 477.76,
+     "iptu": 134.88,
+     "status": "disponivel",
+     "obs": "Laudo aprovado de R$ 330.000. 1º andar de escada, portaria 24h, 1 quadra da praia, IPTU 2026 pago. Financiamento bancário; estuda permuta e veículo. Bônus de um iPhone na venda pela tabela. Chaves: G.Santos Imóveis. Comissão 5%.",
+     "fonte": "EJS7 Imóveis (tabela de 08/12/2026)",
+     "contato": "Edivaldo (13) 97420-0311",
+     "tabela": "08/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "ed-fabricio-henrique-guilhermina",
+   "nome": "Ed. Fabrício Henrique",
+   "cidade": "Praia Grande",
+   "bairro": "Guilhermina",
+   "endereco": "Rua Panamá, 484 - Guilhermina - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "EJS7 Imóveis (tabela de 08/12/2026)",
+     "contato": "Edivaldo (13) 97420-0311",
+     "atualizadoEm": "08/12/2026",
+     "arquivo": "9. REVENDAS/EJS7 IMÓVEIS - Apto 1 dorm (Guilhermina) + Aptos 2 dorm (Guilhermina-Aviação-Tupi) + Casa Comercial 2 dorm (Aviação) + Casa Comercial (Aviação) + Loja (Guilhermina).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "16",
+     "tipologia": "2 dorms",
+     "dorm": 2,
+     "area": 57,
+     "vagas": "1",
+     "valor": 339000,
+     "cond": 416,
+     "iptu": 356.14,
+     "status": "disponivel",
+     "obs": "Laudo aprovado de R$ 350.000. 1º andar de escada, portão automático. Financiamento bancário; estuda permuta e veículo. Bônus de um iPhone na venda pela tabela. Chaves: G.Santos Imóveis. Comissão 5%.",
+     "fonte": "EJS7 Imóveis (tabela de 08/12/2026)",
+     "contato": "Edivaldo (13) 97420-0311",
+     "tabela": "08/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "ed-lagos-guilhermina",
+   "nome": "Ed. Lagos",
+   "cidade": "Praia Grande",
+   "bairro": "Guilhermina",
+   "endereco": "Rua Nicarágua, 486 - Guilhermina - Praia Grande/SP",
+   "fase": "obra",
+   "entrega": "Mar/2027",
+   "tabelas": [
+    {
+     "fonte": "EJS7 Imóveis (tabela de 08/12/2026)",
+     "contato": "Edivaldo (13) 97420-0311",
+     "atualizadoEm": "08/12/2026",
+     "arquivo": "9. REVENDAS/EJS7 IMÓVEIS - Apto 1 dorm (Guilhermina) + Aptos 2 dorm (Guilhermina-Aviação-Tupi) + Casa Comercial 2 dorm (Aviação) + Casa Comercial (Aviação) + Loja (Guilhermina).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "45",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 79,
+     "vagas": "1",
+     "valor": 565000,
+     "status": "disponivel",
+     "obs": "Entrega em mar/2027, em obras. Lazer completo. Estuda veículo e permuta. Bônus de um iPhone ou R$ 5.000 na venda pela tabela. Comissão 5%.",
+     "fonte": "EJS7 Imóveis (tabela de 08/12/2026)",
+     "contato": "Edivaldo (13) 97420-0311",
+     "tabela": "08/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "ed-raimundo-gomes-aviacao",
+   "nome": "Ed. Raimundo Gomes",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "endereco": "Rua Alberto Santos Dumont, 90 - Aviação - Praia Grande/SP",
+   "fase": "obra",
+   "tabelas": [
+    {
+     "fonte": "EJS7 Imóveis (tabela de 08/12/2026)",
+     "contato": "Edivaldo (13) 97420-0311",
+     "atualizadoEm": "08/12/2026",
+     "arquivo": "9. REVENDAS/EJS7 IMÓVEIS - Apto 1 dorm (Guilhermina) + Aptos 2 dorm (Guilhermina-Aviação-Tupi) + Casa Comercial 2 dorm (Aviação) + Casa Comercial (Aviação) + Loja (Guilhermina).pdf"
+    },
+    {
+     "fonte": "RA Gomes Pacheco Construtora (tabela de revendas de 10/12/2026)",
+     "contato": "(13) 99796-2772 · (13) 3472-5291",
+     "atualizadoEm": "10/12/2026",
+     "arquivo": "9. REVENDAS/RA Gomes - Aptos 2 dorm (Guilhermina-Caiçara) + Aptos 3 dorm (Forte).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "185",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 70,
+     "vagas": "2",
+     "valor": 599000,
+     "status": "disponivel",
+     "obs": "Tabela EJS7 de 08/12/2026: entrega dez/2025 com chaves \"em obras\" (confirmar). Lazer completo. Estuda permuta e veículo. Bônus de R$ 5 mil para o corretor. Comissão 5%.",
+     "fonte": "EJS7 Imóveis (tabela de 08/12/2026)",
+     "contato": "Edivaldo (13) 97420-0311",
+     "tabela": "08/12/2026"
+    },
+    {
+     "unidade": "175",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 70.01,
+     "vagas": "2",
+     "valor": 700000,
+     "status": "disponivel",
+     "obs": "Direto com a construtora RA Gomes Pacheco: entrada R$ 140.000 (R$ 99 mil em ato/30/60) + parcela de R$ 20.000 + 130x de R$ 2.007,69. Desconto de 10% à vista. Comissão 5%.",
+     "fonte": "RA Gomes Pacheco Construtora (tabela de revendas de 10/12/2026)",
+     "contato": "(13) 99796-2772 · (13) 3472-5291",
+     "tabela": "10/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "res-juscelino-v-tupi",
+   "nome": "Res. Juscelino V",
+   "cidade": "Praia Grande",
+   "bairro": "Tupi",
+   "endereco": "Rua Tamoios, 799 - Vila Tupi - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "EJS7 Imóveis (tabela de 08/12/2026)",
+     "contato": "Edivaldo (13) 97420-0311",
+     "atualizadoEm": "08/12/2026",
+     "arquivo": "9. REVENDAS/EJS7 IMÓVEIS - Apto 1 dorm (Guilhermina) + Aptos 2 dorm (Guilhermina-Aviação-Tupi) + Casa Comercial 2 dorm (Aviação) + Casa Comercial (Aviação) + Loja (Guilhermina).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "62",
+     "tipologia": "2 dorms",
+     "dorm": 2,
+     "area": 74,
+     "vagas": "2",
+     "valor": 580000,
+     "cond": 685.67,
+     "iptu": 424.6,
+     "status": "disponivel",
+     "obs": "Mobiliado. Financiamento bancário; estuda permuta e veículo. Bônus de um iPhone na venda pela tabela. Chaves: G.Santos Imóveis. Comissão 5%.",
+     "fonte": "EJS7 Imóveis (tabela de 08/12/2026)",
+     "contato": "Edivaldo (13) 97420-0311",
+     "tabela": "08/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "res-andressa-tupi",
+   "nome": "Res. Andressa",
+   "cidade": "Praia Grande",
+   "bairro": "Tupi",
+   "endereco": "Rua Tapuias, 86 - Vila Tupi - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "EJS7 Imóveis (tabela de 08/12/2026)",
+     "contato": "Edivaldo (13) 97420-0311",
+     "atualizadoEm": "08/12/2026",
+     "arquivo": "9. REVENDAS/EJS7 IMÓVEIS - Apto 1 dorm (Guilhermina) + Aptos 2 dorm (Guilhermina-Aviação-Tupi) + Casa Comercial 2 dorm (Aviação) + Casa Comercial (Aviação) + Loja (Guilhermina).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "35",
+     "tipologia": "2 dorms (2 suítes)",
+     "dorm": 2,
+     "suites": 2,
+     "area": 104,
+     "vagas": "1",
+     "valor": 950000,
+     "cond": 816.45,
+     "iptu": 521.13,
+     "status": "disponivel",
+     "obs": "R$ 950 mil à vista; R$ 1.050.000 na permuta. Aceita financiamento bancário e veículo. Completamente mobiliado, lavabo. Chaves: enviar CRECI para liberar na portaria. Comissão 5%.",
+     "fonte": "EJS7 Imóveis (tabela de 08/12/2026)",
+     "contato": "Edivaldo (13) 97420-0311",
+     "tabela": "08/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "casa-duarte-da-costa-322",
+   "nome": "Casa Rua Duarte da Costa, 322",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "endereco": "Rua Duarte da Costa, 322 - Aviação - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "EJS7 Imóveis (tabela de 08/12/2026)",
+     "contato": "Edivaldo (13) 97420-0311",
+     "atualizadoEm": "08/12/2026",
+     "arquivo": "9. REVENDAS/EJS7 IMÓVEIS - Apto 1 dorm (Guilhermina) + Aptos 2 dorm (Guilhermina-Aviação-Tupi) + Casa Comercial 2 dorm (Aviação) + Casa Comercial (Aviação) + Loja (Guilhermina).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Casa",
+     "tipologia": "Casa 2 dorms (1 suíte)",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 1,
+     "area": 210,
+     "vagas": "2",
+     "valor": 560000,
+     "status": "disponivel",
+     "obs": "Anunciada como casa para fins comerciais. Terreno de 210 m² (5x42), quintal amplo. Condição especial: entrada de R$ 280.000 e saldo em até 12 meses. Financiamento bancário; estuda permuta e veículo. Agendar visita com antecedência. Comissão 5%.",
+     "fonte": "EJS7 Imóveis (tabela de 08/12/2026)",
+     "contato": "Edivaldo (13) 97420-0311",
+     "tabela": "08/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "res-iris-jd-imperador",
+   "nome": "Res. Iris",
+   "cidade": "Praia Grande",
+   "bairro": "Jardim Imperador",
+   "endereco": "Rua Barão de Cotegipe, 539 - Jardim Imperador - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "William Buongiovanni (tabela de casas em condomínio)",
+     "contato": "William (13) 99770-0999 · Alberto Lipe (13) 99678-5042",
+     "atualizadoEm": "07/12/2026",
+     "arquivo": "9. REVENDAS/IRIS - Casas em Cond 2 e 3 dorm (Imperador) + Casa em Cond 2 dorm (Jd Real) + Sobrado em Cond 3 dorm (Caiçara).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Casa 1",
+     "tipologia": "Casa em condomínio 2 dorms (1 suíte)",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 1,
+     "area": 56.99,
+     "vagas": "1",
+     "valor": 360000,
+     "status": "disponivel",
+     "obs": "Sacada com suíte. Laudo R$ 467.000; crédito aprovado com 100% de financiamento. Porcelanato, teto rebaixado. Alberto Lipe (13) 99678-5042. Comissão 5%.",
+     "fonte": "William Buongiovanni (tabela de casas em condomínio)",
+     "contato": "William (13) 99770-0999 · Alberto Lipe (13) 99678-5042",
+     "tabela": "07/12/2026"
+    },
+    {
+     "unidade": "Casa 2",
+     "tipologia": "Sobrado em condomínio 3 dorms (1 suíte)",
+     "categoria": "casa",
+     "dorm": 3,
+     "suites": 1,
+     "area": 67.7,
+     "vagas": "1",
+     "valor": 390000,
+     "status": "disponivel",
+     "obs": "Quintal exclusivo. Laudo R$ 529.800. Alberto Lipe (13) 99678-5042. Comissão 5%.",
+     "fonte": "William Buongiovanni (tabela de casas em condomínio)",
+     "contato": "William (13) 99770-0999 · Alberto Lipe (13) 99678-5042",
+     "tabela": "07/12/2026"
+    },
+    {
+     "unidade": "Casa 4",
+     "tipologia": "Sobrado em condomínio 2 dorms",
+     "categoria": "casa",
+     "dorm": 2,
+     "area": 50.6,
+     "vagas": "1",
+     "valor": 350000,
+     "status": "disponivel",
+     "obs": "Quintal exclusivo. Laudo ainda não saiu. Alberto Lipe (13) 99678-5042. Comissão 5%.",
+     "fonte": "William Buongiovanni (tabela de casas em condomínio)",
+     "contato": "William (13) 99770-0999 · Alberto Lipe (13) 99678-5042",
+     "tabela": "07/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "casa-cond-jardim-real-wbc",
+   "nome": "Casa em condomínio (Jardim Real)",
+   "cidade": "Praia Grande",
+   "bairro": "Jardim Real",
+   "endereco": "Jardim Real - Praia Grande/SP (endereço com o corretor)",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "William Buongiovanni (tabela de casas em condomínio)",
+     "contato": "William (13) 99770-0999 · Alberto Lipe (13) 99678-5042",
+     "atualizadoEm": "07/12/2026",
+     "arquivo": "9. REVENDAS/IRIS - Casas em Cond 2 e 3 dorm (Imperador) + Casa em Cond 2 dorm (Jd Real) + Sobrado em Cond 3 dorm (Caiçara).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Casa",
+     "tipologia": "Casa em condomínio 2 dorms",
+     "categoria": "casa",
+     "dorm": 2,
+     "area": 60,
+     "vagas": "1",
+     "valor": 365000,
+     "cond": 150,
+     "iptu": 230,
+     "status": "disponivel",
+     "obs": "65 m do mar. Quintal com churrasqueira, cozinha com planejados, fino acabamento. À vista ou bancário. Alberto Lipe (13) 99678-5042. Comissão 5%.",
+     "fonte": "William Buongiovanni (tabela de casas em condomínio)",
+     "contato": "William (13) 99770-0999 · Alberto Lipe (13) 99678-5042",
+     "tabela": "07/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "triplex-caicara-wbc",
+   "nome": "Sobrado triplex (Vila Caiçara)",
+   "cidade": "Praia Grande",
+   "bairro": "Caiçara",
+   "endereco": "Vila Caiçara - Praia Grande/SP (endereço com o corretor)",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "William Buongiovanni (tabela de casas em condomínio)",
+     "contato": "William (13) 99770-0999 · Alberto Lipe (13) 99678-5042",
+     "atualizadoEm": "07/12/2026",
+     "arquivo": "9. REVENDAS/IRIS - Casas em Cond 2 e 3 dorm (Imperador) + Casa em Cond 2 dorm (Jd Real) + Sobrado em Cond 3 dorm (Caiçara).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Casa 2 (meio)",
+     "tipologia": "Sobrado triplex 3 dorms (1 suíte)",
+     "categoria": "casa",
+     "dorm": 3,
+     "suites": 1,
+     "vagas": "1",
+     "valor": 595000,
+     "status": "disponivel",
+     "obs": "Casa do meio em condomínio. Cozinha planejada, garagem individual coberta, área gourmet fechada. À vista ou bancário. William Buongiovanni (13) 99770-0999. Comissão 5%.",
+     "fonte": "William Buongiovanni (tabela de casas em condomínio)",
+     "contato": "William (13) 99770-0999 · Alberto Lipe (13) 99678-5042",
+     "tabela": "07/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "casa-leonardo-vilas-boas-278",
+   "nome": "Casa Rua Sert. Leonardo Vilas Boas, 278",
+   "cidade": "Praia Grande",
+   "bairro": "Tupi",
+   "endereco": "Rua Sertanista Leonardo Vilas Boas, 278 - Vila Tupi - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Apê & Casa Imóveis (catálogo de novembro/2026)",
+     "contato": "Marcel (13) 99170-8500",
+     "atualizadoEm": "novembro/2026",
+     "arquivo": "9. REVENDAS/APÊ E CASA - Casas 3 dorm (Ocian-Caiçara) + Casa em Cond 2 dorm (Tupi).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Casa",
+     "tipologia": "Casa 2 dorms (1 suíte)",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 1,
+     "area": 110,
+     "vagas": "2",
+     "valor": 565000,
+     "iptu": 266.99,
+     "status": "disponivel",
+     "obs": "Reformada. 110 m² construídos, terreno de 125 m². Área gourmet com churrasqueira. Aceita financiamento bancário (tem financiamento ativo no Bradesco). Comissão 5%.",
+     "fonte": "Apê & Casa Imóveis (catálogo de novembro/2026)",
+     "contato": "Marcel (13) 99170-8500",
+     "tabela": "novembro/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "casa-cond-gilberto-francisco-costa-519",
+   "nome": "Casa em condomínio Rua Sert. Gilberto P. Francisco Costa, 519",
+   "cidade": "Praia Grande",
+   "bairro": "Tupi",
+   "endereco": "Rua Sertanista Gilberto P. Francisco Costa, 519 - Vila Tupi - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Apê & Casa Imóveis (catálogo de novembro/2026)",
+     "contato": "Marcel (13) 99170-8500",
+     "atualizadoEm": "novembro/2026",
+     "arquivo": "9. REVENDAS/APÊ E CASA - Casas 3 dorm (Ocian-Caiçara) + Casa em Cond 2 dorm (Tupi).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Casa 01",
+     "tipologia": "Casa em condomínio 2 dorms",
+     "categoria": "casa",
+     "dorm": 2,
+     "area": 55.3,
+     "vagas": "1",
+     "valor": 360000,
+     "cond": 100,
+     "iptu": 243.01,
+     "status": "disponivel",
+     "obs": "Laudo da Caixa R$ 449.000 (20% abaixo da avaliação). Sacada. 61,95 m² construídos. Aceita financiamento bancário. Comissão 5%.",
+     "fonte": "Apê & Casa Imóveis (catálogo de novembro/2026)",
+     "contato": "Marcel (13) 99170-8500",
+     "tabela": "novembro/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "casa-antonio-manuel-carvalho-572",
+   "nome": "Casa Rua Dr. Antônio Manuel de Carvalho, 572",
+   "cidade": "Praia Grande",
+   "bairro": "Caiçara",
+   "endereco": "Rua Dr. Antônio Manuel de Carvalho, 572 - Vila Caiçara - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Apê & Casa Imóveis (catálogo de novembro/2026)",
+     "contato": "Marcel (13) 99170-8500",
+     "atualizadoEm": "novembro/2026",
+     "arquivo": "9. REVENDAS/APÊ E CASA - Casas 3 dorm (Ocian-Caiçara) + Casa em Cond 2 dorm (Tupi).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Casa",
+     "tipologia": "Casa 3 dorms",
+     "categoria": "casa",
+     "dorm": 3,
+     "area": 110,
+     "vagas": "2",
+     "valor": 790000,
+     "iptu": 248.84,
+     "status": "disponivel",
+     "obs": "Reformada. 110 m² construídos, terreno de 180 m². Área gourmet com churrasqueira e espaço para piscina. Aceita financiamento bancário. Comissão 5%.",
+     "fonte": "Apê & Casa Imóveis (catálogo de novembro/2026)",
+     "contato": "Marcel (13) 99170-8500",
+     "tabela": "novembro/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "casa-eufrazina-maria-conceicao-117",
+   "nome": "Casa Rua Eufrazina Maria da Conceição, 117",
+   "cidade": "Praia Grande",
+   "bairro": "Ocian",
+   "endereco": "Rua Eufrazina Maria da Conceição, 117 - Ocian - Praia Grande/SP",
+   "fase": "obra",
+   "tabelas": [
+    {
+     "fonte": "Apê & Casa Imóveis (catálogo de novembro/2026)",
+     "contato": "Marcel (13) 99170-8500",
+     "atualizadoEm": "novembro/2026",
+     "arquivo": "9. REVENDAS/APÊ E CASA - Casas 3 dorm (Ocian-Caiçara) + Casa em Cond 2 dorm (Tupi).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Casa",
+     "tipologia": "Casa 3 dorms (1 suíte)",
+     "categoria": "casa",
+     "dorm": 3,
+     "suites": 1,
+     "valor": 560000,
+     "status": "disponivel",
+     "obs": "Em obras, fotos em breve. Comissão 5%.",
+     "fonte": "Apê & Casa Imóveis (catálogo de novembro/2026)",
+     "contato": "Marcel (13) 99170-8500",
+     "tabela": "novembro/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "res-athenas-tupiry",
+   "nome": "Res. Athenas",
+   "cidade": "Praia Grande",
+   "bairro": "Tupiry",
+   "endereco": "Rua Carlos José Angelo Berti, 227 - Tupiry - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "SC Fort Construtora (Res. Athenas)",
+     "contato": "Rodrigo (13) 99667-4888",
+     "atualizadoEm": "sem data (arquivo de 10/12/2026)",
+     "arquivo": "9. REVENDAS/Athenas - Casas em Cond 2 e 3 dorm (Tupiry).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Casa 03",
+     "tipologia": "Sobrado do meio 2 dorms",
+     "categoria": "casa",
+     "dorm": 2,
+     "vagas": "1",
+     "valor": 340000,
+     "status": "disponivel",
+     "obs": "Últimas 2 unidades. Lavabo, box de vidro e churrasqueira. Aceita financiamento; laudo acima de R$ 400 mil (em breve).",
+     "fonte": "SC Fort Construtora (Res. Athenas)",
+     "contato": "Rodrigo (13) 99667-4888",
+     "tabela": "sem data (arquivo de 10/12/2026)"
+    },
+    {
+     "unidade": "Casa 04",
+     "tipologia": "Sobrado do meio 2 dorms",
+     "categoria": "casa",
+     "dorm": 2,
+     "vagas": "1",
+     "valor": 340000,
+     "status": "disponivel",
+     "obs": "Últimas 2 unidades. Lavabo, box de vidro e churrasqueira. Aceita financiamento; laudo de R$ 375.000 (vence em maio/2027).",
+     "fonte": "SC Fort Construtora (Res. Athenas)",
+     "contato": "Rodrigo (13) 99667-4888",
+     "tabela": "sem data (arquivo de 10/12/2026)"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "res-araujo-iv-caicara",
+   "nome": "Res. Araújo IV",
+   "cidade": "Praia Grande",
+   "bairro": "Caiçara",
+   "endereco": "Rua Maximina Ildefonso Ventura, 161 - Vila Caiçara - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Res. Araújo IV (catálogo de vendas)",
+     "contato": "",
+     "atualizadoEm": "sem data (arquivo de 10/12/2026)",
+     "arquivo": "9. REVENDAS/Araújo IV - Triplex 3 doem (Caiçara).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Casa",
+     "tipologia": "Casa triplex 3 dorms (1 suíte)",
+     "categoria": "casa",
+     "dorm": 3,
+     "suites": 1,
+     "area": 110,
+     "vagas": "1",
+     "valor": 650000,
+     "status": "disponivel",
+     "obs": "Entrada independente, varanda com guarda-corpo de vidro, espaço gourmet com churrasqueira, lavabo, garagem coberta. O catálogo não traz contato nem data.",
+     "fonte": "Res. Araújo IV (catálogo de vendas)",
+     "contato": "",
+     "tabela": "sem data (arquivo de 10/12/2026)"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "res-roberto-caicara",
+   "nome": "Res. Roberto",
+   "cidade": "Praia Grande",
+   "bairro": "Caiçara",
+   "endereco": "Rua Jurubaíba, 90 - Vila Caiçara - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Beval Construtora (Res. Roberto)",
+     "contato": "Beto (13) 97413-1429",
+     "atualizadoEm": "sem data (arquivo de 10/12/2026)",
+     "arquivo": "9. REVENDAS/Roberto - Triplex 2 suítes (Caiçara).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Casa 01 (morro)",
+     "tipologia": "Triplex 2 suítes",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 2,
+     "area": 108.78,
+     "vagas": "1",
+     "valor": 790000,
+     "status": "disponivel",
+     "obs": "Piscina privativa, sacada frontal com vista para o mar, corredor lateral. Uma quadra do mar. Documentação pronta.",
+     "fonte": "Beval Construtora (Res. Roberto)",
+     "contato": "Beto (13) 97413-1429",
+     "tabela": "sem data (arquivo de 10/12/2026)",
+     "vistaMar": true
+    },
+    {
+     "unidade": "Casa 02 (meio)",
+     "tipologia": "Triplex 2 suítes",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 2,
+     "area": 152.52,
+     "vagas": "1",
+     "valor": 1090000,
+     "status": "disponivel",
+     "obs": "Suíte com closet e sacada frontal, piscina privativa. Uma quadra do mar.",
+     "fonte": "Beval Construtora (Res. Roberto)",
+     "contato": "Beto (13) 97413-1429",
+     "tabela": "sem data (arquivo de 10/12/2026)",
+     "vistaMar": true
+    },
+    {
+     "unidade": "Casa 03 (praia)",
+     "tipologia": "Triplex 2 suítes",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 2,
+     "area": 108.78,
+     "vagas": "1",
+     "valor": 850000,
+     "status": "disponivel",
+     "obs": "Piscina privativa, sacada frontal com vista para o mar. Uma quadra do mar.",
+     "fonte": "Beval Construtora (Res. Roberto)",
+     "contato": "Beto (13) 97413-1429",
+     "tabela": "sem data (arquivo de 10/12/2026)",
+     "vistaMar": true
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "res-marbella-maracana",
+   "nome": "Res. Marbella",
+   "cidade": "Praia Grande",
+   "bairro": "Maracanã",
+   "endereco": "Rua Israel Grimaldi Millani, 82 - Maracanã - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Res. Marbella (tabela de 30/11/2026)",
+     "contato": "Pablo Balboa (13) 99646-0500",
+     "atualizadoEm": "30/11/2026",
+     "arquivo": "9. REVENDAS/Marbella - Casas em Cond 2 dorm (Maracanã).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Casa 1",
+     "tipologia": "Sobrado 2 dorms (2 suítes)",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 2,
+     "area": 78.47,
+     "valor": 440000,
+     "status": "disponivel",
+     "obs": "Laudo R$ 548.000. A tabela tem legenda de \"Reservado\" por cor, que não aparece no texto: confirmar disponibilidade. Chaves: Av. Marechal Hermes, 900 (Canto do Forte) ou Imobiliária Hope (R. Tereza de Jesus Monteiro Corralo, 579).",
+     "fonte": "Res. Marbella (tabela de 30/11/2026)",
+     "contato": "Pablo Balboa (13) 99646-0500",
+     "tabela": "30/11/2026"
+    },
+    {
+     "unidade": "Casa 2",
+     "tipologia": "Sobrado 3 dorms (1 suíte)",
+     "categoria": "casa",
+     "dorm": 3,
+     "suites": 1,
+     "area": 72.48,
+     "valor": 440000,
+     "status": "disponivel",
+     "obs": "Laudo R$ 590.000. A tabela tem legenda de \"Reservado\" por cor, que não aparece no texto: confirmar disponibilidade. Chaves: Av. Marechal Hermes, 900 (Canto do Forte) ou Imobiliária Hope (R. Tereza de Jesus Monteiro Corralo, 579).",
+     "fonte": "Res. Marbella (tabela de 30/11/2026)",
+     "contato": "Pablo Balboa (13) 99646-0500",
+     "tabela": "30/11/2026"
+    },
+    {
+     "unidade": "Casa 3",
+     "tipologia": "Sobrado 2 dorms",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": null,
+     "area": 46.66,
+     "valor": 360000,
+     "status": "disponivel",
+     "obs": "Laudo R$ 395.000. A tabela tem legenda de \"Reservado\" por cor, que não aparece no texto: confirmar disponibilidade. Chaves: Av. Marechal Hermes, 900 (Canto do Forte) ou Imobiliária Hope (R. Tereza de Jesus Monteiro Corralo, 579).",
+     "fonte": "Res. Marbella (tabela de 30/11/2026)",
+     "contato": "Pablo Balboa (13) 99646-0500",
+     "tabela": "30/11/2026"
+    },
+    {
+     "unidade": "Casa 4",
+     "tipologia": "Sobrado 2 dorms",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": null,
+     "area": 49,
+     "valor": 360000,
+     "status": "disponivel",
+     "obs": "Laudo R$ 405.000. A tabela tem legenda de \"Reservado\" por cor, que não aparece no texto: confirmar disponibilidade. Chaves: Av. Marechal Hermes, 900 (Canto do Forte) ou Imobiliária Hope (R. Tereza de Jesus Monteiro Corralo, 579).",
+     "fonte": "Res. Marbella (tabela de 30/11/2026)",
+     "contato": "Pablo Balboa (13) 99646-0500",
+     "tabela": "30/11/2026"
+    },
+    {
+     "unidade": "Casa 5",
+     "tipologia": "Sobrado 2 dorms",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": null,
+     "area": 58.02,
+     "valor": 370000,
+     "status": "disponivel",
+     "obs": "Laudo R$ 440.000. A tabela tem legenda de \"Reservado\" por cor, que não aparece no texto: confirmar disponibilidade. Chaves: Av. Marechal Hermes, 900 (Canto do Forte) ou Imobiliária Hope (R. Tereza de Jesus Monteiro Corralo, 579).",
+     "fonte": "Res. Marbella (tabela de 30/11/2026)",
+     "contato": "Pablo Balboa (13) 99646-0500",
+     "tabela": "30/11/2026"
+    },
+    {
+     "unidade": "Casa 6",
+     "tipologia": "Sobrado 2 dorms",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": null,
+     "area": 58.02,
+     "valor": 380000,
+     "status": "disponivel",
+     "obs": "Laudo R$ 485.000. A tabela tem legenda de \"Reservado\" por cor, que não aparece no texto: confirmar disponibilidade. Chaves: Av. Marechal Hermes, 900 (Canto do Forte) ou Imobiliária Hope (R. Tereza de Jesus Monteiro Corralo, 579).",
+     "fonte": "Res. Marbella (tabela de 30/11/2026)",
+     "contato": "Pablo Balboa (13) 99646-0500",
+     "tabela": "30/11/2026"
+    },
+    {
+     "unidade": "Casa 7",
+     "tipologia": "Sobrado 2 dorms",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": null,
+     "area": 49,
+     "valor": 380000,
+     "status": "disponivel",
+     "obs": "Laudo R$ 405.000. A tabela tem legenda de \"Reservado\" por cor, que não aparece no texto: confirmar disponibilidade. Chaves: Av. Marechal Hermes, 900 (Canto do Forte) ou Imobiliária Hope (R. Tereza de Jesus Monteiro Corralo, 579).",
+     "fonte": "Res. Marbella (tabela de 30/11/2026)",
+     "contato": "Pablo Balboa (13) 99646-0500",
+     "tabela": "30/11/2026"
+    },
+    {
+     "unidade": "Casa 8",
+     "tipologia": "Casa térrea 2 dorms (2 suítes)",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 2,
+     "area": 55.5,
+     "valor": 390000,
+     "status": "disponivel",
+     "obs": "Laudo R$ 440.000. A tabela tem legenda de \"Reservado\" por cor, que não aparece no texto: confirmar disponibilidade. Chaves: Av. Marechal Hermes, 900 (Canto do Forte) ou Imobiliária Hope (R. Tereza de Jesus Monteiro Corralo, 579).",
+     "fonte": "Res. Marbella (tabela de 30/11/2026)",
+     "contato": "Pablo Balboa (13) 99646-0500",
+     "tabela": "30/11/2026"
+    },
+    {
+     "unidade": "Casa 9",
+     "tipologia": "Sobrado 2 dorms (2 suítes)",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 2,
+     "area": 80.45,
+     "valor": 440000,
+     "status": "disponivel",
+     "obs": "Laudo R$ 551.000. A tabela tem legenda de \"Reservado\" por cor, que não aparece no texto: confirmar disponibilidade. Chaves: Av. Marechal Hermes, 900 (Canto do Forte) ou Imobiliária Hope (R. Tereza de Jesus Monteiro Corralo, 579).",
+     "fonte": "Res. Marbella (tabela de 30/11/2026)",
+     "contato": "Pablo Balboa (13) 99646-0500",
+     "tabela": "30/11/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "casa-lorenzo-fernandes-31",
+   "nome": "Sobrado Rua Lorenzo Fernandes, 31",
+   "cidade": "Praia Grande",
+   "bairro": "Parque das Américas",
+   "endereco": "Rua Lorenzo Fernandes, 31 - Parque das Américas - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Masotti Empreendimentos (tabela de 03/12/2026)",
+     "contato": "Kelli ou Eloá (13) 99644-9957",
+     "atualizadoEm": "03/12/2026",
+     "arquivo": "9. REVENDAS/MASOTTI - Casa 2 dorm (Melvi).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Casa 4",
+     "tipologia": "Sobrado 3 dorms",
+     "categoria": "casa",
+     "dorm": 3,
+     "area": 56,
+     "vagas": "1",
+     "valor": 279000,
+     "iptu": 164.2,
+     "status": "reservado",
+     "obs": "COM PROPOSTA na tabela de 03/12/2026. Avaliação R$ 320.000. Lavabo. Financiamento bancário ou direto (50% de entrada e saldo em 30 meses). Chaves na Masotti (Av. Paris, 964, Boqueirão). Comissão 5%.",
+     "fonte": "Masotti Empreendimentos (tabela de 03/12/2026)",
+     "contato": "Kelli ou Eloá (13) 99644-9957",
+     "tabela": "03/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "casa-milton-de-oliveira-250",
+   "nome": "Casa Av. Milton de Oliveira, 250",
+   "cidade": "Praia Grande",
+   "bairro": "Melvi",
+   "endereco": "Av. Milton de Oliveira, 250 - Jardim Melvi - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Masotti Empreendimentos (tabela de 03/12/2026)",
+     "contato": "Kelli ou Eloá (13) 99644-9957",
+     "atualizadoEm": "03/12/2026",
+     "arquivo": "9. REVENDAS/MASOTTI - Casa 2 dorm (Melvi).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Casa",
+     "tipologia": "Casa individual 2 dorms (1 suíte)",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 1,
+     "area": 72.12,
+     "vagas": "2",
+     "valor": 360000,
+     "iptu": 150.4,
+     "status": "disponivel",
+     "obs": "Área total 132,31 m². Cozinha americana, área de serviço nos fundos. Financiamento bancário ou direto (50% de entrada e saldo em 30 meses). Chaves: escritório da Masotti no bar do Ceará (Av. Milton, 262). Comissão 5%.",
+     "fonte": "Masotti Empreendimentos (tabela de 03/12/2026)",
+     "contato": "Kelli ou Eloá (13) 99644-9957",
+     "tabela": "03/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "nicolas-savini-tupi",
+   "nome": "Imóveis Nicolas Savini (Vila Tupi)",
+   "cidade": "Praia Grande",
+   "bairro": "Tupi",
+   "endereco": "Vila Tupi - Praia Grande/SP (endereços com o corretor)",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Nicolas Savini (tabela de parceria, novembro/2026)",
+     "contato": "Nicolas (13) 99686-9502",
+     "atualizadoEm": "novembro/2026",
+     "arquivo": "9. REVENDAS/NICOLAS SAVINI - Casa 2 dorm (Tupi).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Kitnet A",
+     "tipologia": "Kitnet",
+     "dorm": 0,
+     "area": 33,
+     "vagas": "1",
+     "valor": 215000,
+     "cond": 464,
+     "iptu": 126,
+     "status": "disponivel",
+     "obs": "Térrea, pé na areia, portaria 24h. Condomínio + fundos e 13º de R$ 135. Comissão R$ 10 mil livre na venda pela tabela.",
+     "fonte": "Nicolas Savini (tabela de parceria, novembro/2026)",
+     "contato": "Nicolas (13) 99686-9502",
+     "tabela": "novembro/2026"
+    },
+    {
+     "unidade": "Kitnet B",
+     "tipologia": "Kitnet",
+     "dorm": 0,
+     "area": 34,
+     "vagas": "1",
+     "valor": 220000,
+     "cond": 464,
+     "iptu": 126,
+     "status": "disponivel",
+     "obs": "Térrea, pé na areia, portaria 24h. IPTU 2026 quitado. Condomínio + fundos e 13º de R$ 133. Comissão R$ 10 mil livre.",
+     "fonte": "Nicolas Savini (tabela de parceria, novembro/2026)",
+     "contato": "Nicolas (13) 99686-9502",
+     "tabela": "novembro/2026"
+    },
+    {
+     "unidade": "Apto 1 dorm",
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 56,
+     "vagas": "1",
+     "valor": 330000,
+     "cond": 735,
+     "iptu": 320,
+     "status": "disponivel",
+     "obs": "Duas sacadas, mobiliado, portaria e piscina. Comissão R$ 10 mil livre.",
+     "fonte": "Nicolas Savini (tabela de parceria, novembro/2026)",
+     "contato": "Nicolas (13) 99686-9502",
+     "tabela": "novembro/2026"
+    },
+    {
+     "unidade": "Apto 2 dorms (126 m²)",
+     "tipologia": "2 dorms",
+     "dorm": 2,
+     "area": 126,
+     "vagas": "1",
+     "valor": 425000,
+     "cond": 797,
+     "iptu": 429,
+     "status": "disponivel",
+     "obs": "126 m² de área construída, andar alto, 1 quadra do mar, portaria 24h e lazer. Condomínio + fundos e 13º de R$ 110. Comissão R$ 12 mil livre.",
+     "fonte": "Nicolas Savini (tabela de parceria, novembro/2026)",
+     "contato": "Nicolas (13) 99686-9502",
+     "tabela": "novembro/2026"
+    },
+    {
+     "unidade": "Apto 2 dorms (71 m²)",
+     "tipologia": "2 dorms",
+     "dorm": 2,
+     "area": 71,
+     "vagas": "1",
+     "valor": 450000,
+     "cond": 790,
+     "iptu": 369,
+     "status": "disponivel",
+     "obs": "Padrão elevado, andar alto, portaria 24h e lazer. Comissão R$ 13 mil livre.",
+     "fonte": "Nicolas Savini (tabela de parceria, novembro/2026)",
+     "contato": "Nicolas (13) 99686-9502",
+     "tabela": "novembro/2026"
+    },
+    {
+     "unidade": "Casa",
+     "tipologia": "Casa térrea 2 dorms (1 suíte)",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 1,
+     "area": 165,
+     "vagas": "2",
+     "valor": 350000,
+     "iptu": 418.3,
+     "status": "disponivel",
+     "obs": "R$ 350 mil + pendências: assumir 56 parcelas de R$ 1.455,39 + IPTU 2026 + R$ 5.020. 100 m do mar, terreno 5,5x30 (165 m²). Comissão R$ 15 mil livre.",
+     "fonte": "Nicolas Savini (tabela de parceria, novembro/2026)",
+     "contato": "Nicolas (13) 99686-9502",
+     "tabela": "novembro/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "nicolas-savini-aviacao",
+   "nome": "Apto 2 dorms com sacada gourmet (Aviação)",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "endereco": "Aviação - Praia Grande/SP (endereço com o corretor)",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Nicolas Savini (tabela de parceria, novembro/2026)",
+     "contato": "Nicolas (13) 99686-9502",
+     "atualizadoEm": "novembro/2026",
+     "arquivo": "9. REVENDAS/NICOLAS SAVINI - Casa 2 dorm (Tupi).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Apto",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 92,
+     "vagas": "1",
+     "valor": 540000,
+     "cond": 896.49,
+     "iptu": 438,
+     "status": "disponivel",
+     "obs": "Mobiliado, sacada gourmet, 120 m do mar, piscina e salões. Aceita apartamento de 1 dorm até R$ 270 mil. Comissão R$ 20 mil livre.",
+     "fonte": "Nicolas Savini (tabela de parceria, novembro/2026)",
+     "contato": "Nicolas (13) 99686-9502",
+     "tabela": "novembro/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "nicolas-savini-ribeiropolis",
+   "nome": "Casa em condomínio (Ribeirópolis)",
+   "cidade": "Praia Grande",
+   "bairro": "Ribeirópolis",
+   "endereco": "Ribeirópolis - Praia Grande/SP (endereço com o corretor)",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Nicolas Savini (tabela de parceria, novembro/2026)",
+     "contato": "Nicolas (13) 99686-9502",
+     "atualizadoEm": "novembro/2026",
+     "arquivo": "9. REVENDAS/NICOLAS SAVINI - Casa 2 dorm (Tupi).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Casa",
+     "tipologia": "Casa térrea em condomínio 1 dorm",
+     "categoria": "casa",
+     "dorm": 1,
+     "area": 35,
+     "valor": 189000,
+     "iptu": 85,
+     "status": "disponivel",
+     "obs": "Reformada, quintal privativo com área para churrasco. Comissão R$ 10 mil livre.",
+     "fonte": "Nicolas Savini (tabela de parceria, novembro/2026)",
+     "contato": "Nicolas (13) 99686-9502",
+     "tabela": "novembro/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "casa-cond-heleny-rosa-melvi",
+   "nome": "Casa em condomínio Av. Prof. Heleny Rosa",
+   "cidade": "Praia Grande",
+   "bairro": "Melvi",
+   "endereco": "Av. Prof. Heleny Rosa - Melvi - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Parisi Imóveis (tabela de 07/12/2026)",
+     "contato": "Parisi (13) 98834-5807",
+     "atualizadoEm": "07/12/2026",
+     "arquivo": "9. REVENDAS/Aptos 2 dorm (Aviação-Tupi-Ocian) + Casas 2 dorm (Maracanã-Melvi) + Prédio Comercial (Santos-SP) + Locação - Apto 1 dorm (Tupi) + Apto 2 dorm (Tupi-Ocian).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "PL07",
+     "tipologia": "Casa em condomínio 2 dorms",
+     "categoria": "casa",
+     "dorm": 2,
+     "vagas": "1",
+     "valor": 280000,
+     "status": "disponivel",
+     "obs": "Churrasqueira. Aceita financiamento bancário. Também para locação (R$ 2.000). Chaves na Parisi (agendar). Comissão Fifty.",
+     "fonte": "Parisi Imóveis (tabela de 07/12/2026)",
+     "contato": "Parisi (13) 98834-5807",
+     "tabela": "07/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "apto-afonso-bovero-ocian",
+   "nome": "Apto Rua Afonso Bovero",
+   "cidade": "Praia Grande",
+   "bairro": "Ocian",
+   "endereco": "Rua Afonso Bovero - Cidade Ocian - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Parisi Imóveis (tabela de 07/12/2026)",
+     "contato": "Parisi (13) 98834-5807",
+     "atualizadoEm": "07/12/2026",
+     "arquivo": "9. REVENDAS/Aptos 2 dorm (Aviação-Tupi-Ocian) + Casas 2 dorm (Maracanã-Melvi) + Prédio Comercial (Santos-SP) + Locação - Apto 1 dorm (Tupi) + Apto 2 dorm (Tupi-Ocian).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "PL08",
+     "tipologia": "2 dorms",
+     "dorm": 2,
+     "area": 77.82,
+     "vagas": "1",
+     "valor": 360000,
+     "status": "disponivel",
+     "obs": "350 m da praia, elevador, salão de festas, portaria 24h. Chaves na Parisi (agendar). Comissão Fifty.",
+     "fonte": "Parisi Imóveis (tabela de 07/12/2026)",
+     "contato": "Parisi (13) 98834-5807",
+     "tabela": "07/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "apto-javaes-tupi",
+   "nome": "Apto Rua Javaés",
+   "cidade": "Praia Grande",
+   "bairro": "Tupi",
+   "endereco": "Rua Javaés - Vila Tupi - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Parisi Imóveis (tabela de 07/12/2026)",
+     "contato": "Parisi (13) 98834-5807",
+     "atualizadoEm": "07/12/2026",
+     "arquivo": "9. REVENDAS/Aptos 2 dorm (Aviação-Tupi-Ocian) + Casas 2 dorm (Maracanã-Melvi) + Prédio Comercial (Santos-SP) + Locação - Apto 1 dorm (Tupi) + Apto 2 dorm (Tupi-Ocian).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "PL09",
+     "tipologia": "2 dorms",
+     "dorm": 2,
+     "area": 73,
+     "vagas": "1",
+     "valor": 395000,
+     "status": "disponivel",
+     "obs": "Sala 2 ambientes, varanda, elevador, lazer completo, portaria 24h. 350 m da praia. Chaves na Parisi (agendar). Comissão Fifty.",
+     "fonte": "Parisi Imóveis (tabela de 07/12/2026)",
+     "contato": "Parisi (13) 98834-5807",
+     "tabela": "07/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "apto-libero-badaro-ocian",
+   "nome": "Apto Rua Líbero Badaró",
+   "cidade": "Praia Grande",
+   "bairro": "Ocian",
+   "endereco": "Rua Líbero Badaró - Cidade Ocian - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Parisi Imóveis (tabela de 07/12/2026)",
+     "contato": "Parisi (13) 98834-5807",
+     "atualizadoEm": "07/12/2026",
+     "arquivo": "9. REVENDAS/Aptos 2 dorm (Aviação-Tupi-Ocian) + Casas 2 dorm (Maracanã-Melvi) + Prédio Comercial (Santos-SP) + Locação - Apto 1 dorm (Tupi) + Apto 2 dorm (Tupi-Ocian).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "PL10",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "vagas": "1",
+     "valor": 450000,
+     "status": "disponivel",
+     "obs": "Elevador, piscina, portaria 24h. 350 m da praia. Chaves na Parisi (agendar). Comissão Fifty.",
+     "fonte": "Parisi Imóveis (tabela de 07/12/2026)",
+     "contato": "Parisi (13) 98834-5807",
+     "tabela": "07/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "apto-julio-mesquita-aviacao",
+   "nome": "Apto Rua Dr. Júlio Mesquita",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "endereco": "Rua Dr. Júlio Mesquita - Aviação - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Parisi Imóveis (tabela de 07/12/2026)",
+     "contato": "Parisi (13) 98834-5807",
+     "atualizadoEm": "07/12/2026",
+     "arquivo": "9. REVENDAS/Aptos 2 dorm (Aviação-Tupi-Ocian) + Casas 2 dorm (Maracanã-Melvi) + Prédio Comercial (Santos-SP) + Locação - Apto 1 dorm (Tupi) + Apto 2 dorm (Tupi-Ocian).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "PL11",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 78,
+     "vagas": "2",
+     "valor": 550000,
+     "status": "disponivel",
+     "obs": "300 m da praia. Piscina, academia, salões de festas e jogos. Comissão Fifty.",
+     "fonte": "Parisi Imóveis (tabela de 07/12/2026)",
+     "contato": "Parisi (13) 98834-5807",
+     "tabela": "07/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "apto-santos-dumont-aviacao-parisi",
+   "nome": "Apto Rua Santos Dumont",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "endereco": "Rua Santos Dumont - Aviação - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Parisi Imóveis (tabela de 07/12/2026)",
+     "contato": "Parisi (13) 98834-5807",
+     "atualizadoEm": "07/12/2026",
+     "arquivo": "9. REVENDAS/Aptos 2 dorm (Aviação-Tupi-Ocian) + Casas 2 dorm (Maracanã-Melvi) + Prédio Comercial (Santos-SP) + Locação - Apto 1 dorm (Tupi) + Apto 2 dorm (Tupi-Ocian).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "PL12",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "vagas": "1",
+     "valor": 550000,
+     "status": "disponivel",
+     "obs": "Terraço gourmet, 150 m da praia. Piscina, academia, salões de festas e jogos. Comissão Fifty.",
+     "fonte": "Parisi Imóveis (tabela de 07/12/2026)",
+     "contato": "Parisi (13) 98834-5807",
+     "tabela": "07/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "casa-geraldina-hatz-roder-parisi",
+   "nome": "Casa isolada Rua Geraldina Hatz Roder",
+   "cidade": "Praia Grande",
+   "bairro": "Maracanã",
+   "endereco": "Rua Geraldina Hatz Roder - Maracanã - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Parisi Imóveis (tabela de 07/12/2026)",
+     "contato": "Parisi (13) 98834-5807",
+     "atualizadoEm": "07/12/2026",
+     "arquivo": "9. REVENDAS/Aptos 2 dorm (Aviação-Tupi-Ocian) + Casas 2 dorm (Maracanã-Melvi) + Prédio Comercial (Santos-SP) + Locação - Apto 1 dorm (Tupi) + Apto 2 dorm (Tupi-Ocian).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "PL13",
+     "tipologia": "Casa isolada 2 dorms (1 suíte)",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 1,
+     "vagas": "2",
+     "valor": 600000,
+     "status": "disponivel",
+     "obs": "Piscina e churrasqueira, 3 banheiros. Aceita permuta em imóveis. Chaves na Parisi (agendar). Comissão Fifty.",
+     "fonte": "Parisi Imóveis (tabela de 07/12/2026)",
+     "contato": "Parisi (13) 98834-5807",
+     "tabela": "07/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "sobrado-morada-na-praia-950",
+   "nome": "Sobrado #950 (Canto do Forte)",
+   "cidade": "Praia Grande",
+   "bairro": "Canto do Forte",
+   "endereco": "Canto do Forte - Praia Grande/SP (endereço com a imobiliária)",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Morada na Praia (Market Imóvel)",
+     "contato": "contato@moradanapraia.com.br",
+     "atualizadoEm": "sem data (arquivo de 10/12/2026)",
+     "arquivo": "9. REVENDAS/MORADA NA PRAIA - Sobrado 3 dorm (Forte).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "#950",
+     "tipologia": "Sobrado geminado 3 dorms",
+     "categoria": "casa",
+     "dorm": 3,
+     "area": 177,
+     "valor": 840000,
+     "status": "disponivel",
+     "obs": "À vista. 3 banheiros. A tabela é uma tela do Market Imóvel, sem mais detalhes.",
+     "fonte": "Morada na Praia (Market Imóvel)",
+     "contato": "contato@moradanapraia.com.br",
+     "tabela": "sem data (arquivo de 10/12/2026)"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "res-portal-do-sol-caicara",
+   "nome": "Res. Portal do Sol",
+   "cidade": "Praia Grande",
+   "bairro": "Caiçara",
+   "endereco": "Rua Santo Agostinho, 38 - Vila Caiçara - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "RA Gomes Pacheco Construtora (tabela de revendas de 10/12/2026)",
+     "contato": "(13) 99796-2772 · (13) 3472-5291",
+     "atualizadoEm": "10/12/2026",
+     "arquivo": "9. REVENDAS/RA Gomes - Aptos 2 dorm (Guilhermina-Caiçara) + Aptos 3 dorm (Forte).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "142B",
+     "tipologia": "2 dorms",
+     "dorm": 2,
+     "area": 99.91,
+     "vagas": "2",
+     "valor": 800000,
+     "cond": 851.08,
+     "iptu": 310.16,
+     "status": "disponivel",
+     "obs": "Área total 99,91 m². Entrada R$ 100.000 + R$ 700.000 de financiamento bancário. Piscina e churrasqueira na cobertura. Chaves na portaria. Desconto de 10% à vista. Comissão 5%.",
+     "fonte": "RA Gomes Pacheco Construtora (tabela de revendas de 10/12/2026)",
+     "contato": "(13) 99796-2772 · (13) 3472-5291",
+     "tabela": "10/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "ed-sao-geraldo-tupi",
+   "nome": "Ed. São Geraldo",
+   "cidade": "Praia Grande",
+   "bairro": "Tupi",
+   "endereco": "Rua Potiguares, 248 - Vila Tupi - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "RA Gomes Pacheco Construtora (tabela de revendas de 10/12/2026)",
+     "contato": "(13) 99796-2772 · (13) 3472-5291",
+     "atualizadoEm": "10/12/2026",
+     "arquivo": "9. REVENDAS/RA Gomes - Aptos 2 dorm (Guilhermina-Caiçara) + Aptos 3 dorm (Forte).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Cobertura 1001",
+     "tipologia": "Cobertura 3 dorms",
+     "dorm": 3,
+     "area": 185.26,
+     "vagas": "2",
+     "valor": 1000000,
+     "cond": 1626.86,
+     "iptu": 870.01,
+     "status": "disponivel",
+     "obs": "Direto com a construtora RA Gomes Pacheco: entrada R$ 250.000 + 10 anuais de R$ 20.000 + 130x de R$ 4.230,76; aceita financiamento bancário. Desconto de 10% à vista. Chaves com os gerentes de vendas. Comissão 5%.",
+     "fonte": "RA Gomes Pacheco Construtora (tabela de revendas de 10/12/2026)",
+     "contato": "(13) 99796-2772 · (13) 3472-5291",
+     "tabela": "10/12/2026"
+    }
+   ],
+   "notas": []
   }
  ]
 }
