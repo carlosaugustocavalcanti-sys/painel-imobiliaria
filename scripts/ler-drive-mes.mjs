@@ -99,6 +99,10 @@ const PARISI = { fonte: 'Parisi Imóveis (tabela de 07/12/2026)', contato: 'Pari
 const PARISI_ARQ = 'Aptos 2 dorm (Aviação-Tupi-Ocian) + Casas 2 dorm (Maracanã-Melvi) + Prédio Comercial (Santos-SP) + Locação - Apto 1 dorm (Tupi) + Apto 2 dorm (Tupi-Ocian).pdf';
 const MORADA = { fonte: 'Morada na Praia (Market Imóvel)', contato: 'contato@moradanapraia.com.br', data: 'sem data (arquivo de 10/12/2026)' };
 const RAG = { fonte: 'RA Gomes Pacheco Construtora (tabela de revendas de 10/12/2026)', contato: '(13) 99796-2772 · (13) 3472-5291', data: '10/12/2026' };
+const TURIM = { fonte: 'Res. Turim (tabela de vendas da construtora)', contato: '', data: 'sem data (arquivo de 09/12/2026)' };
+const FLORENCA = { fonte: 'Res. Florença (tabela de vendas da construtora)', contato: '', data: 'sem data (arquivo de 09/12/2026)' };
+const KALYL_T = { fonte: 'Kalyl Imóveis (tabela de 09/12/2026)', contato: 'Kalyl Imóveis (13) 98850-1016', data: '09/12/2026' };
+const LEC_T = { fonte: 'LEC (tabela de 10/12/2026)', contato: 'Letícia (13) 99647-9966 · Luccas (13) 99756-9051', data: '10/12/2026' };
 const RAG_ARQ = 'RA Gomes - Aptos 2 dorm (Guilhermina-Caiçara) + Aptos 3 dorm (Forte).pdf';
 
 
@@ -1849,6 +1853,53 @@ const predios = [
     fase: 'pronto',
     tabelas: tab(RAG, PREFIXO + RAG_ARQ),
     unidades: [rv(RAG, { un: 'Cobertura 1001', tipologia: 'Cobertura 3 dorms', dorm: 3, area: 185.26, vagas: '2', valor: 1000000, cond: 1626.86, iptu: 870.01, obs: 'Direto com a construtora RA Gomes Pacheco: entrada R$ 250.000 + 10 anuais de R$ 20.000 + 130x de R$ 4.230,76; aceita financiamento bancário. Desconto de 10% à vista. Chaves com os gerentes de vendas. Comissão 5%.' })],
+  },
+  {
+    id: 'res-turim-construtora',
+    nome: 'Res. Turim',
+    cidade: 'Praia Grande',
+    bairro: 'Caiçara',
+    endereco: 'Rua José Alexandre Có, 213 - Vila Caiçara - Praia Grande/SP',
+    fase: 'obra',
+    entrega: 'Dez/2026',
+    diferenciais: ['Torre única de 16 andares, 112 apartamentos, 2 elevadores', 'Lazer: piscinas, prainha, fitness, sauna, beauty spa, cinema, coworking, pet place'],
+    tabelas: tab(TURIM, '7. LANÇAMENTOS/Turim - Aptos 2 e 3 dorm (Caiçara).pdf'),
+    unidades: [
+      rv(TURIM, { suites: 2, un: '27', dorm: 3, area: 102.48, vagas: '2', valor: 1206739.92, fluxo: { entrada: 482695.97, anualQtd: 5, anualVal: 24134.8, parcQtd: 60, parcVal: 10056.17 }, obs: 'Direto com a construtora: ato R$ 482.695,97 + 60 mensais de R$ 10.056,17 + 5 anuais de R$ 24.134,80. Valores corrigidos pelo INCC-DI até as chaves e depois por IPCA + 0,7% a.m. Taxa de decoração das áreas comuns: R$ 6.000.' }),
+      rv(TURIM, { suites: 2, un: '31', dorm: 3, area: 99.34, vagas: '2', valor: 1118909.14, fluxo: { entrada: 447563.65, anualQtd: 5, anualVal: 22378.18, parcQtd: 60, parcVal: 9324.24 }, obs: 'Direto com a construtora: ato R$ 447.563,65 + 60 mensais de R$ 9.324,24 + 5 anuais de R$ 22.378,18. Valores corrigidos pelo INCC-DI até as chaves e depois por IPCA + 0,7% a.m. Taxa de decoração das áreas comuns: R$ 6.000.' }),
+      rv(TURIM, { suites: 2, un: '37', dorm: 3, area: 102.48, vagas: '2', valor: 1216987.92, fluxo: { entrada: 486795.17, anualQtd: 5, anualVal: 24339.76, parcQtd: 60, parcVal: 10141.57 }, obs: 'Direto com a construtora: ato R$ 486.795,17 + 60 mensais de R$ 10.141,57 + 5 anuais de R$ 24.339,76. Valores corrigidos pelo INCC-DI até as chaves e depois por IPCA + 0,7% a.m. Taxa de decoração das áreas comuns: R$ 6.000.' }),
+      rv(TURIM, { suites: 2, un: '71', dorm: 3, area: 99.34, vagas: '2', valor: 1138777.14, fluxo: { entrada: 455510.85, anualQtd: 5, anualVal: 22775.54, parcQtd: 60, parcVal: 9489.81 }, obs: 'Direto com a construtora: ato R$ 455.510,85 + 60 mensais de R$ 9.489,81 + 5 anuais de R$ 22.775,54. Valores corrigidos pelo INCC-DI até as chaves e depois por IPCA + 0,7% a.m. Taxa de decoração das áreas comuns: R$ 6.000.' }),
+      rv(TURIM, { suites: 2, un: '91', dorm: 3, area: 99.34, vagas: '2', valor: 1148711.14, fluxo: { entrada: 459484.45, anualQtd: 5, anualVal: 22974.22, parcQtd: 60, parcVal: 9572.59 }, obs: 'Direto com a construtora: ato R$ 459.484,45 + 60 mensais de R$ 9.572,59 + 5 anuais de R$ 22.974,22. Valores corrigidos pelo INCC-DI até as chaves e depois por IPCA + 0,7% a.m. Taxa de decoração das áreas comuns: R$ 6.000.' }),
+      rv(TURIM, { suites: 2, un: '96', dorm: 3, area: 111.53, vagas: '2', valor: 1413215.59, fluxo: { entrada: 565286.24, anualQtd: 5, anualVal: 28264.31, parcQtd: 60, parcVal: 11776.8 }, obs: 'Direto com a construtora: ato R$ 565.286,24 + 60 mensais de R$ 11.776,80 + 5 anuais de R$ 28.264,31. Valores corrigidos pelo INCC-DI até as chaves e depois por IPCA + 0,7% a.m. Taxa de decoração das áreas comuns: R$ 6.000.' }),
+    ],
+  },
+  {
+    id: 'res-florenca-construtora',
+    nome: 'Res. Florença',
+    cidade: 'Praia Grande',
+    bairro: 'Aviação',
+    endereco: 'Av. Luzia Encarnação Vidal, 316 - Aviação - Praia Grande/SP',
+    fase: 'obra',
+    entrega: 'Jul/2027',
+    diferenciais: ['Torre única de 17 andares, 85 apartamentos, 2 elevadores', 'Lazer: piscinas, prainha, fitness, crossfit, spa, cinema, quadra, coworking, espaço gourmet'],
+    tabelas: tab(FLORENCA, '7. LANÇAMENTOS/Florença - Aptos 3 dorm (Aviação).pdf'),
+    unidades: [
+      rv(FLORENCA, { un: '112', dorm: 3, area: 104.33, vagas: '2', valor: 1164283.15, fluxo: { entrada: 349284.95, anualQtd: 6, anualVal: 19404.72, parcQtd: 80, parcVal: 7276.77, unica: 116428.32 }, obs: 'Direto com a construtora: ato R$ 349.284,95 + 80 mensais de R$ 7.276,77 + 6 anuais de R$ 19.404,72 + parcela única de R$ 116.428,32. Valores corrigidos pelo INCC-DI até as chaves e depois por IPCA + 0,7% a.m. Taxa de decoração das áreas comuns: R$ 5.900.' }),
+      rv(FLORENCA, { un: '113', dorm: 3, area: 104.38, vagas: '2', valor: 1099424.1, fluxo: { entrada: 329827.23, anualQtd: 6, anualVal: 18323.74, parcQtd: 80, parcVal: 6871.4, unica: 109942.41 }, obs: 'Direto com a construtora: ato R$ 329.827,23 + 80 mensais de R$ 6.871,40 + 6 anuais de R$ 18.323,74 + parcela única de R$ 109.942,41. Valores corrigidos pelo INCC-DI até as chaves e depois por IPCA + 0,7% a.m. Taxa de decoração das áreas comuns: R$ 5.900.' }),
+    ],
+  },
+  {
+    id: 'res-turim-revendas',
+    nome: 'Res. Turim',
+    cidade: 'Praia Grande',
+    bairro: 'Caiçara',
+    endereco: 'Rua José Alexandre Có, 213 - Vila Caiçara - Praia Grande/SP',
+    fase: 'obra',
+    tabelas: [...tab(KALYL_T, '9. REVENDAS/KALYL - Aptos 2 dorm (Guilhermina-Ocian-Mirim-Aviação-Caiçara) + Apto 3 dorm (Caiçara-Jd Real).pdf'), ...tab(LEC_T, '9. REVENDAS/LEC - Aptos 1 dorm + Apto 2 dorm + Apto 3 dorm (Caiçara) + Sobrado em cond 2 dorm (Tude Bastos).pdf')],
+    unidades: [
+      rv(KALYL_T, { un: '161', dorm: 3, suites: 1, area: 99.34, vagas: '2', valor: 850000, obs: 'Revenda Kalyl, cód. 11114. R$ 850 mil à vista; aceita permuta. A tabela mostra um preço anterior que saiu ilegível na leitura (parece R$ 900 mil). Andar alto, sacada gourmet com vista livre, lavabo. Pronto para morar; chaves na portaria. Comissão 5%.' }),
+      rv(LEC_T, { un: '81', dorm: 3, suites: 1, area: 100, vagas: '2', valor: 790000, cond: 906.84, obs: 'Revenda LEC. 100 m² úteis, 184 m² de área total. Sacada gourmet com vista livre, lavabo, área técnica. IPTU só a partir de 2027. Chaves na portaria. Estuda proposta, permuta e carro. Comissão 5%.' }),
+    ],
   },
 ];
 

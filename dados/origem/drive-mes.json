@@ -27,6 +27,24 @@
      "contato": "Marcelus (13) 97420-8586",
      "atualizadoEm": "29/08/2026",
      "arquivo": "4. FINANCIAMENTO DIRETO/MARCELUS CONDE - Aptos 2 e 3 dorm (Caiçara).pdf"
+    },
+    {
+     "fonte": "Res. Turim (tabela de vendas da construtora)",
+     "contato": "",
+     "atualizadoEm": "sem data (arquivo de 09/12/2026)",
+     "arquivo": "7. LANÇAMENTOS/Turim - Aptos 2 e 3 dorm (Caiçara).pdf"
+    },
+    {
+     "fonte": "Kalyl Imóveis (tabela de 09/12/2026)",
+     "contato": "Kalyl Imóveis (13) 98850-1016",
+     "atualizadoEm": "09/12/2026",
+     "arquivo": "9. REVENDAS/KALYL - Aptos 2 dorm (Guilhermina-Ocian-Mirim-Aviação-Caiçara) + Apto 3 dorm (Caiçara-Jd Real).pdf"
+    },
+    {
+     "fonte": "LEC (tabela de 10/12/2026)",
+     "contato": "Letícia (13) 99647-9966 · Luccas (13) 99756-9051",
+     "atualizadoEm": "10/12/2026",
+     "arquivo": "9. REVENDAS/LEC - Aptos 1 dorm + Apto 2 dorm + Apto 3 dorm (Caiçara) + Sobrado em cond 2 dorm (Tude Bastos).pdf"
     }
    ],
    "unidades": [
@@ -218,6 +236,167 @@
      "contato": "Marcelus (13) 97420-8586",
      "tabela": "29/08/2026",
      "vistaMar": true
+    },
+    {
+     "unidade": "27",
+     "tipologia": "3 dorms (2 suítes)",
+     "dorm": 3,
+     "suites": 2,
+     "area": 102.48,
+     "vagas": "2",
+     "valor": 1206739.92,
+     "status": "disponivel",
+     "obs": "Direto com a construtora: ato R$ 482.695,97 + 60 mensais de R$ 10.056,17 + 5 anuais de R$ 24.134,80. Valores corrigidos pelo INCC-DI até as chaves e depois por IPCA + 0,7% a.m. Taxa de decoração das áreas comuns: R$ 6.000.",
+     "fonte": "Res. Turim (tabela de vendas da construtora)",
+     "contato": "",
+     "tabela": "sem data (arquivo de 09/12/2026)",
+     "entrada": 482695.97,
+     "fluxo": {
+      "entrada": 482695.97,
+      "anualQtd": 5,
+      "anualVal": 24134.8,
+      "parcQtd": 60,
+      "parcVal": 10056.17
+     }
+    },
+    {
+     "unidade": "31",
+     "tipologia": "3 dorms (2 suítes)",
+     "dorm": 3,
+     "suites": 2,
+     "area": 99.34,
+     "vagas": "2",
+     "valor": 1118909.14,
+     "status": "disponivel",
+     "obs": "Direto com a construtora: ato R$ 447.563,65 + 60 mensais de R$ 9.324,24 + 5 anuais de R$ 22.378,18. Valores corrigidos pelo INCC-DI até as chaves e depois por IPCA + 0,7% a.m. Taxa de decoração das áreas comuns: R$ 6.000.",
+     "fonte": "Res. Turim (tabela de vendas da construtora)",
+     "contato": "",
+     "tabela": "sem data (arquivo de 09/12/2026)",
+     "entrada": 447563.65,
+     "fluxo": {
+      "entrada": 447563.65,
+      "anualQtd": 5,
+      "anualVal": 22378.18,
+      "parcQtd": 60,
+      "parcVal": 9324.24
+     }
+    },
+    {
+     "unidade": "37",
+     "tipologia": "3 dorms (2 suítes)",
+     "dorm": 3,
+     "suites": 2,
+     "area": 102.48,
+     "vagas": "2",
+     "valor": 1216987.92,
+     "status": "disponivel",
+     "obs": "Direto com a construtora: ato R$ 486.795,17 + 60 mensais de R$ 10.141,57 + 5 anuais de R$ 24.339,76. Valores corrigidos pelo INCC-DI até as chaves e depois por IPCA + 0,7% a.m. Taxa de decoração das áreas comuns: R$ 6.000.",
+     "fonte": "Res. Turim (tabela de vendas da construtora)",
+     "contato": "",
+     "tabela": "sem data (arquivo de 09/12/2026)",
+     "entrada": 486795.17,
+     "fluxo": {
+      "entrada": 486795.17,
+      "anualQtd": 5,
+      "anualVal": 24339.76,
+      "parcQtd": 60,
+      "parcVal": 10141.57
+     }
+    },
+    {
+     "unidade": "71",
+     "tipologia": "3 dorms (2 suítes)",
+     "dorm": 3,
+     "suites": 2,
+     "area": 99.34,
+     "vagas": "2",
+     "valor": 1138777.14,
+     "status": "disponivel",
+     "obs": "Direto com a construtora: ato R$ 455.510,85 + 60 mensais de R$ 9.489,81 + 5 anuais de R$ 22.775,54. Valores corrigidos pelo INCC-DI até as chaves e depois por IPCA + 0,7% a.m. Taxa de decoração das áreas comuns: R$ 6.000.",
+     "fonte": "Res. Turim (tabela de vendas da construtora)",
+     "contato": "",
+     "tabela": "sem data (arquivo de 09/12/2026)",
+     "entrada": 455510.85,
+     "fluxo": {
+      "entrada": 455510.85,
+      "anualQtd": 5,
+      "anualVal": 22775.54,
+      "parcQtd": 60,
+      "parcVal": 9489.81
+     }
+    },
+    {
+     "unidade": "91",
+     "tipologia": "3 dorms (2 suítes)",
+     "dorm": 3,
+     "suites": 2,
+     "area": 99.34,
+     "vagas": "2",
+     "valor": 1148711.14,
+     "status": "disponivel",
+     "obs": "Direto com a construtora: ato R$ 459.484,45 + 60 mensais de R$ 9.572,59 + 5 anuais de R$ 22.974,22. Valores corrigidos pelo INCC-DI até as chaves e depois por IPCA + 0,7% a.m. Taxa de decoração das áreas comuns: R$ 6.000.",
+     "fonte": "Res. Turim (tabela de vendas da construtora)",
+     "contato": "",
+     "tabela": "sem data (arquivo de 09/12/2026)",
+     "entrada": 459484.45,
+     "fluxo": {
+      "entrada": 459484.45,
+      "anualQtd": 5,
+      "anualVal": 22974.22,
+      "parcQtd": 60,
+      "parcVal": 9572.59
+     }
+    },
+    {
+     "unidade": "96",
+     "tipologia": "3 dorms (2 suítes)",
+     "dorm": 3,
+     "suites": 2,
+     "area": 111.53,
+     "vagas": "2",
+     "valor": 1413215.59,
+     "status": "disponivel",
+     "obs": "Direto com a construtora: ato R$ 565.286,24 + 60 mensais de R$ 11.776,80 + 5 anuais de R$ 28.264,31. Valores corrigidos pelo INCC-DI até as chaves e depois por IPCA + 0,7% a.m. Taxa de decoração das áreas comuns: R$ 6.000.",
+     "fonte": "Res. Turim (tabela de vendas da construtora)",
+     "contato": "",
+     "tabela": "sem data (arquivo de 09/12/2026)",
+     "entrada": 565286.24,
+     "fluxo": {
+      "entrada": 565286.24,
+      "anualQtd": 5,
+      "anualVal": 28264.31,
+      "parcQtd": 60,
+      "parcVal": 11776.8
+     }
+    },
+    {
+     "unidade": "161",
+     "tipologia": "3 dorms (1 suíte)",
+     "dorm": 3,
+     "suites": 1,
+     "area": 99.34,
+     "vagas": "2",
+     "valor": 850000,
+     "status": "disponivel",
+     "obs": "Revenda Kalyl, cód. 11114. R$ 850 mil à vista; aceita permuta. A tabela mostra um preço anterior que saiu ilegível na leitura (parece R$ 900 mil). Andar alto, sacada gourmet com vista livre, lavabo. Pronto para morar; chaves na portaria. Comissão 5%.",
+     "fonte": "Kalyl Imóveis (tabela de 09/12/2026)",
+     "contato": "Kalyl Imóveis (13) 98850-1016",
+     "tabela": "09/12/2026"
+    },
+    {
+     "unidade": "81",
+     "tipologia": "3 dorms (1 suíte)",
+     "dorm": 3,
+     "suites": 1,
+     "area": 100,
+     "vagas": "2",
+     "valor": 790000,
+     "cond": 906.84,
+     "status": "disponivel",
+     "obs": "Revenda LEC. 100 m² úteis, 184 m² de área total. Sacada gourmet com vista livre, lavabo, área técnica. IPTU só a partir de 2027. Chaves na portaria. Estuda proposta, permuta e carro. Comissão 5%.",
+     "fonte": "LEC (tabela de 10/12/2026)",
+     "contato": "Letícia (13) 99647-9966 · Luccas (13) 99756-9051",
+     "tabela": "10/12/2026"
     }
    ]
   },
@@ -6680,6 +6859,74 @@
      "fonte": "RA Gomes Pacheco Construtora (tabela de revendas de 10/12/2026)",
      "contato": "(13) 99796-2772 · (13) 3472-5291",
      "tabela": "10/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "res-florenca-construtora",
+   "nome": "Res. Florença",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "endereco": "Av. Luzia Encarnação Vidal, 316 - Aviação - Praia Grande/SP",
+   "fase": "obra",
+   "entrega": "Jul/2027",
+   "diferenciais": [
+    "Torre única de 17 andares, 85 apartamentos, 2 elevadores",
+    "Lazer: piscinas, prainha, fitness, crossfit, spa, cinema, quadra, coworking, espaço gourmet"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Res. Florença (tabela de vendas da construtora)",
+     "contato": "",
+     "atualizadoEm": "sem data (arquivo de 09/12/2026)",
+     "arquivo": "7. LANÇAMENTOS/Florença - Aptos 3 dorm (Aviação).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "112",
+     "tipologia": "3 dorms",
+     "dorm": 3,
+     "area": 104.33,
+     "vagas": "2",
+     "valor": 1164283.15,
+     "status": "disponivel",
+     "obs": "Direto com a construtora: ato R$ 349.284,95 + 80 mensais de R$ 7.276,77 + 6 anuais de R$ 19.404,72 + parcela única de R$ 116.428,32. Valores corrigidos pelo INCC-DI até as chaves e depois por IPCA + 0,7% a.m. Taxa de decoração das áreas comuns: R$ 5.900.",
+     "fonte": "Res. Florença (tabela de vendas da construtora)",
+     "contato": "",
+     "tabela": "sem data (arquivo de 09/12/2026)",
+     "entrada": 349284.95,
+     "fluxo": {
+      "entrada": 349284.95,
+      "anualQtd": 6,
+      "anualVal": 19404.72,
+      "parcQtd": 80,
+      "parcVal": 7276.77,
+      "unica": 116428.32
+     }
+    },
+    {
+     "unidade": "113",
+     "tipologia": "3 dorms",
+     "dorm": 3,
+     "area": 104.38,
+     "vagas": "2",
+     "valor": 1099424.1,
+     "status": "disponivel",
+     "obs": "Direto com a construtora: ato R$ 329.827,23 + 80 mensais de R$ 6.871,40 + 6 anuais de R$ 18.323,74 + parcela única de R$ 109.942,41. Valores corrigidos pelo INCC-DI até as chaves e depois por IPCA + 0,7% a.m. Taxa de decoração das áreas comuns: R$ 5.900.",
+     "fonte": "Res. Florença (tabela de vendas da construtora)",
+     "contato": "",
+     "tabela": "sem data (arquivo de 09/12/2026)",
+     "entrada": 329827.23,
+     "fluxo": {
+      "entrada": 329827.23,
+      "anualQtd": 6,
+      "anualVal": 18323.74,
+      "parcQtd": 80,
+      "parcVal": 6871.4,
+      "unica": 109942.41
+     }
     }
    ],
    "notas": []

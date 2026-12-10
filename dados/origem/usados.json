@@ -1439,16 +1439,6 @@
    ]
   },
   {
-   "id": "turim-jose-alexandre-co-caicara",
-   "nome": "Turim",
-   "bairro": "Caiçara",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Kalyl Imóveis"
-   ]
-  },
-  {
    "id": "kalyl-xx-tupi",
    "nome": "Residencial Kalyl XX",
    "bairro": "Tupi",
@@ -1522,16 +1512,6 @@
    "id": "eloy-mendes-tude-bastos",
    "nome": "Cond. Eloy Mendes",
    "bairro": "Tude Bastos",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "LEC"
-   ]
-  },
-  {
-   "id": "turim-lec-caicara",
-   "nome": "Ed. Turim (LEC)",
-   "bairro": "Caiçara",
    "cat": "pronto",
    "entrega": "Entregue",
    "fontes": [
@@ -5433,31 +5413,6 @@
    "fonte": "Kalyl Imóveis (Comissão 5%)",
    "atualizadoEm": "09/12/2026"
   },
-  "turim-jose-alexandre-co-caicara": {
-   "itens": [
-    {
-     "unidade": "161",
-     "tipologia": "3 dorms",
-     "det": "1 suíte, andar alto",
-     "area": 99.34,
-     "valor": 850000,
-     "vfin": null,
-     "cond": null,
-     "iptu": null,
-     "vg": "2",
-     "fonte": "Kalyl Imóveis",
-     "status": "disponivel",
-     "obs": "Cód. 11114. R$ 850 mil à vista; aceita permuta. A tabela mostra um preço anterior que saiu ilegível na leitura (parece R$ 900 mil). 200 m da praia, sacada gourmet com vista livre, lavabo, lazer completo. Pronto para morar; chaves na portaria.",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Rua José Alexandre Có, 213 · Caiçara",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Jos%C3%A9+Alexandre+C%C3%B3%2C+213%2C+Cai%C3%A7ara+Praia+Grande%2C+SP",
-   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
-   "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "09/12/2026"
-  },
   "kalyl-xx-tupi": {
    "itens": [
     {
@@ -5727,31 +5682,6 @@
    ],
    "endereco": "Rua Dona Olga Villanova, 27 · Tude Bastos",
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Dona+Olga+Villanova%2C+27%2C+Tude+Bastos+Praia+Grande%2C+SP",
-   "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
-   "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "10/12/2026"
-  },
-  "turim-lec-caicara": {
-   "itens": [
-    {
-     "unidade": "81",
-     "tipologia": "3 dorms",
-     "det": "1 suíte, sacada gourmet",
-     "area": 100,
-     "valor": 790000,
-     "vfin": null,
-     "cond": 906.84,
-     "iptu": null,
-     "vg": "2",
-     "fonte": "LEC",
-     "status": "disponivel",
-     "obs": "100 m² úteis, 184 m² de área total. Sacada com vista livre, lavabo, área técnica. Lazer completo (piscina, cinema, sauna, academia, coworking, spa). 200 m da praia. IPTU só a partir de 2027. Chaves na portaria. Estuda proposta, permuta e carro. Mesmo prédio do Turim 161 da Kalyl.",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Rua José Alexandre Có, 213 · Caiçara",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Jos%C3%A9+Alexandre+C%C3%B3%2C+213%2C+Cai%C3%A7ara+Praia+Grande%2C+SP",
    "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
    "fonte": "LEC (Comissão 5%)",
    "atualizadoEm": "10/12/2026"
