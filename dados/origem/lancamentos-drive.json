@@ -49172,6 +49172,53 @@
     }
    ],
    "unidades": []
+  },
+  {
+   "id": "bela-vista-caicara-litoral",
+   "nome": "Edifício Bela Vista",
+   "cidade": "Praia Grande",
+   "bairro": "Caiçara",
+   "endereco": "Rua Maria Tognini, 450 - Caiçara - Praia Grande/SP",
+   "fase": "pronto",
+   "entrega": null,
+   "diferenciais": [
+    "2 elevadores, 2 churrasqueiras, sauna, piscinas adulto e infantil, salão de festas e salão de jogos"
+   ],
+   "notas": [
+    "Unidade da construtora, chave na construtora. IPTU R$ 449,29; condomínio R$ 648,80. À vista R$ 430.000 ou R$ 440.000 com financiamento bancário."
+   ],
+   "lanc": {
+    "gravacao": "a_gravar",
+    "modalidade": "bancario",
+    "tabelaRecebida": true
+   },
+   "tabelas": [
+    {
+     "fonte": "Litoral Incorporadora (imóveis para venda, tabela de 03/12/2026)",
+     "contato": "Litoral Construtora (13) 3471-4580",
+     "atualizadoEm": "03/12/2026",
+     "arquivo": "arcoli 4.pdf (WhatsApp)"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "65",
+     "andar": 6,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 61.49,
+     "vagas": "1",
+     "valor": 430000,
+     "status": "disponivel",
+     "obs": "Pronto, chave na construtora. R$ 430.000 à vista ou R$ 440.000 com financiamento bancário. Sala com terraço, 1 banheiro, área de serviço. IPTU R$ 449,29; condomínio R$ 648,80.",
+     "cond": 648.8,
+     "iptu": 449.29,
+     "fonte": "Litoral Incorporadora (imóveis para venda, tabela de 03/12/2026)",
+     "tabela": "03/12/2026",
+     "vistaMar": false
+    }
+   ]
   }
  ]
 }

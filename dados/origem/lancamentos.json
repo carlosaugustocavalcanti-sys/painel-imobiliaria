@@ -880,8 +880,8 @@
    "nome": "Paolo Veronese",
    "bairro": "Aviação",
    "padrao": "",
-   "entrega": "Abr/2028",
-   "entregaSort": "2028-04",
+   "entrega": "Jun/2028",
+   "entregaSort": "2028-06",
    "status": "a_gravar",
    "ordem": 65,
    "diferenciais": [
@@ -890,7 +890,7 @@
    ],
    "pendencias": [],
    "confirmar": true,
-   "notas": "Está na pasta de Entregues, mas a obra ainda não terminou (previsão de término 30/04/2028) • Tabela traz só valor total; fluxo calculado pela regra informada pelo Carlos em 05/12/2026: 6% de entrada em 3 vezes (ato, 30 e 60), 12% nas chaves e o restante em 80 mensais • Tipologia deduzida pela área (58,14 m² = 2 dorms; demais 1 dorm) e pela descrição do prédio • Contato não consta na tabela • Site da Murray Lançamentos (conferido em 04/12/2026): 50 m do mar, incorporação R.28/213.190, entrega prevista Abr/2028, valores da ficha de 30/10/2026. • Book da Credlar (recebido em 04/12/2026) importado: 13 fotos. A tabela que veio junto é de 04/09/2026, mais antiga que a de 30/11 já usada no painel; os preços não foram trocados.",
+   "notas": "Obra em andamento; a tabela de disponibilidade de 09/12/2026 prevê a entrega para junho/2028 (antes: término previsto em 30/04/2028) • Tabela traz só valor total; fluxo calculado pela regra informada pelo Carlos em 05/12/2026: 6% de entrada em 3 vezes (ato, 30 e 60), 12% nas chaves e o restante em 80 mensais • Tipologia deduzida pela área (58,14 m² = 2 dorms; demais 1 dorm) e pela descrição do prédio • Contato não consta na tabela • Site da Murray Lançamentos (conferido em 04/12/2026): 50 m do mar, incorporação R.28/213.190, entrega prevista Abr/2028, valores da ficha de 30/10/2026. • Book da Credlar (recebido em 04/12/2026) importado: 13 fotos. A tabela que veio junto é de 04/09/2026, mais antiga que a de 30/11 já usada no painel; os preços não foram trocados. • Tabela de 09/12/2026 (Credlar, recebida pelo WhatsApp): só 6 unidades à venda; saíram 110, 307, 310, 403, 410, 510, 1310, 1406, 1509, 1510, 1604, 1606, 1610; o 1705 voltou a disponível.",
    "site": false,
    "cat": "obra"
   },
@@ -1507,7 +1507,7 @@
    ],
    "pendencias": [],
    "confirmar": true,
-   "notas": "Entrega: empreendimento \"pronto para morar\" (sem data); entregaSort estimado como mês da tabela • Tipologia de suítes dos finais 3 a 6 não detalhada (2 dorm) • Site da Murray Lançamentos (conferido em 04/12/2026): 200 m do mar, incorporação R.01/233.145, entrega prevista Ago/2026, valores da ficha de 30/10/2026. O site ainda mostra o Arcoli 4 em obras, com entrega prevista para agosto/2026; mantido como entregue, conforme a tabela de novembro.",
+   "notas": "Entrega: empreendimento \"pronto para morar\" (sem data); entregaSort estimado como mês da tabela • Tipologia de suítes dos finais 3 a 6 não detalhada (2 dorm) • Site da Murray Lançamentos (conferido em 04/12/2026): 200 m do mar, incorporação R.01/233.145, entrega prevista Ago/2026, valores da ficha de 30/10/2026. O site ainda mostra o Arcoli 4 em obras, com entrega prevista para agosto/2026; mantido como entregue, conforme a tabela de novembro. • Tabela da Litoral de 03/12/2026 (recebida pelo WhatsApp): só aptos do 9º ao 11º andar à venda; saíram os que estavam no painel pela tabela de 23/11 (61, 22, 23, 24, 34, 44, 26).",
    "site": false,
    "cat": "pronto"
   },
@@ -1529,7 +1529,7 @@
    ],
    "pendencias": [],
    "confirmar": true,
-   "notas": "Entrega: empreendimento \"pronto para morar\" (sem data); entregaSort estimado como mês da tabela • Tipologia de suítes dos finais 3 a 6 não detalhada (2 dorm) • Site da Murray Lançamentos (conferido em 04/12/2026): 200 m do mar, incorporação R.01/233.145, entrega prevista Ago/2026, valores da ficha de 30/10/2026. O site ainda mostra o Arcoli 4 em obras, com entrega prevista para agosto/2026; mantido como entregue, conforme a tabela de novembro.",
+   "notas": "Entrega: empreendimento \"pronto para morar\" (sem data); entregaSort estimado como mês da tabela • Tipologia de suítes dos finais 3 a 6 não detalhada (2 dorm) • Site da Murray Lançamentos (conferido em 04/12/2026): 200 m do mar, incorporação R.01/233.145, entrega prevista Ago/2026, valores da ficha de 30/10/2026. O site ainda mostra o Arcoli 4 em obras, com entrega prevista para agosto/2026; mantido como entregue, conforme a tabela de novembro. • Tabela da Litoral de 03/12/2026 (recebida pelo WhatsApp): só aptos do 9º ao 11º andar à venda; saíram os que estavam no painel pela tabela de 23/11 (23, 24, 25, 26, 34, 35, 45, 54, 55, 65, 66, 71, 74, 75, 76, 86).",
    "site": false,
    "cat": "pronto"
   },
@@ -13418,256 +13418,9 @@
   "paolo-veronese": {
    "itens": [
     {
-     "unidade": "110",
-     "andar": 1,
-     "final": 10,
-     "tipologia": "1 dorm",
-     "area": 38.74,
-     "valor": 385000,
-     "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
-     "entrada": 23100.0,
-     "fluxo": {
-      "entrada": 23100.0,
-      "entradaQtd": 3,
-      "entradaPrazos": "ato, 30 e 60 dias",
-      "chaves": 46200.0,
-      "parcQtd": 80,
-      "parcVal": 3946.25
-     }
-    },
-    {
-     "unidade": "307",
-     "andar": 3,
-     "final": 7,
-     "tipologia": "2 dorms",
-     "area": 58.14,
-     "valor": 547000,
-     "status": "reservado",
-     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
-     "entrada": 32820.0,
-     "fluxo": {
-      "entrada": 32820.0,
-      "entradaQtd": 3,
-      "entradaPrazos": "ato, 30 e 60 dias",
-      "chaves": 65640.0,
-      "parcQtd": 80,
-      "parcVal": 5606.75
-     }
-    },
-    {
-     "unidade": "310",
-     "andar": 3,
-     "final": 10,
-     "tipologia": "1 dorm",
-     "area": 38.74,
-     "valor": 391500,
-     "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
-     "entrada": 23490.0,
-     "fluxo": {
-      "entrada": 23490.0,
-      "entradaQtd": 3,
-      "entradaPrazos": "ato, 30 e 60 dias",
-      "chaves": 46980.0,
-      "parcQtd": 80,
-      "parcVal": 4012.88
-     }
-    },
-    {
-     "unidade": "403",
-     "andar": 4,
-     "final": 3,
-     "tipologia": "1 dorm",
-     "area": 38.54,
-     "valor": 384100,
-     "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
-     "entrada": 23046.0,
-     "fluxo": {
-      "entrada": 23046.0,
-      "entradaQtd": 3,
-      "entradaPrazos": "ato, 30 e 60 dias",
-      "chaves": 46092.0,
-      "parcQtd": 80,
-      "parcVal": 3937.03
-     }
-    },
-    {
-     "unidade": "410",
-     "andar": 4,
-     "final": 10,
-     "tipologia": "1 dorm",
-     "area": 38.74,
-     "valor": 394900,
-     "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
-     "entrada": 23694.0,
-     "fluxo": {
-      "entrada": 23694.0,
-      "entradaQtd": 3,
-      "entradaPrazos": "ato, 30 e 60 dias",
-      "chaves": 47388.0,
-      "parcQtd": 80,
-      "parcVal": 4047.73
-     }
-    },
-    {
-     "unidade": "510",
-     "andar": 5,
-     "final": 10,
-     "tipologia": "1 dorm",
-     "area": 38.74,
-     "valor": 397600,
-     "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
-     "entrada": 23856.0,
-     "fluxo": {
-      "entrada": 23856.0,
-      "entradaQtd": 3,
-      "entradaPrazos": "ato, 30 e 60 dias",
-      "chaves": 47712.0,
-      "parcQtd": 80,
-      "parcVal": 4075.4
-     }
-    },
-    {
-     "unidade": "1310",
-     "andar": 13,
-     "final": 10,
-     "tipologia": "1 dorm",
-     "area": 38.74,
-     "valor": 424200,
-     "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
-     "entrada": 25452.0,
-     "fluxo": {
-      "entrada": 25452.0,
-      "entradaQtd": 3,
-      "entradaPrazos": "ato, 30 e 60 dias",
-      "chaves": 50904.0,
-      "parcQtd": 80,
-      "parcVal": 4348.05
-     }
-    },
-    {
-     "unidade": "1406",
-     "andar": 14,
-     "final": 6,
-     "tipologia": "1 dorm",
-     "area": 38.54,
-     "valor": 415800,
-     "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
-     "entrada": 24948.0,
-     "fluxo": {
-      "entrada": 24948.0,
-      "entradaQtd": 3,
-      "entradaPrazos": "ato, 30 e 60 dias",
-      "chaves": 49896.0,
-      "parcQtd": 80,
-      "parcVal": 4261.95
-     }
-    },
-    {
-     "unidade": "1509",
-     "andar": 15,
-     "final": 9,
-     "tipologia": "1 dorm",
-     "area": 38.74,
-     "valor": 430900,
-     "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
-     "entrada": 25854.0,
-     "fluxo": {
-      "entrada": 25854.0,
-      "entradaQtd": 3,
-      "entradaPrazos": "ato, 30 e 60 dias",
-      "chaves": 51708.0,
-      "parcQtd": 80,
-      "parcVal": 4416.73
-     }
-    },
-    {
-     "unidade": "1510",
-     "andar": 15,
-     "final": 10,
-     "tipologia": "1 dorm",
-     "area": 38.74,
-     "valor": 430900,
-     "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
-     "entrada": 25854.0,
-     "fluxo": {
-      "entrada": 25854.0,
-      "entradaQtd": 3,
-      "entradaPrazos": "ato, 30 e 60 dias",
-      "chaves": 51708.0,
-      "parcQtd": 80,
-      "parcVal": 4416.73
-     }
-    },
-    {
-     "unidade": "1604",
-     "andar": 16,
-     "final": 4,
-     "tipologia": "1 dorm",
-     "area": 37,
-     "valor": 399400,
-     "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
-     "entrada": 23964.0,
-     "fluxo": {
-      "entrada": 23964.0,
-      "entradaQtd": 3,
-      "entradaPrazos": "ato, 30 e 60 dias",
-      "chaves": 47928.0,
-      "parcQtd": 80,
-      "parcVal": 4093.85
-     }
-    },
-    {
-     "unidade": "1606",
-     "andar": 16,
-     "final": 6,
-     "tipologia": "1 dorm",
-     "area": 38.54,
-     "valor": 422100,
-     "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
-     "entrada": 25326.0,
-     "fluxo": {
-      "entrada": 25326.0,
-      "entradaQtd": 3,
-      "entradaPrazos": "ato, 30 e 60 dias",
-      "chaves": 50652.0,
-      "parcQtd": 80,
-      "parcVal": 4326.53
-     }
-    },
-    {
      "unidade": "1609",
      "andar": 16,
      "final": 9,
-     "tipologia": "1 dorm",
-     "area": 38.74,
-     "valor": 434100,
-     "status": "disponivel",
-     "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
-     "entrada": 26046.0,
-     "fluxo": {
-      "entrada": 26046.0,
-      "entradaQtd": 3,
-      "entradaPrazos": "ato, 30 e 60 dias",
-      "chaves": 52092.0,
-      "parcQtd": 80,
-      "parcVal": 4449.53
-     }
-    },
-    {
-     "unidade": "1610",
-     "andar": 16,
-     "final": 10,
      "tipologia": "1 dorm",
      "area": 38.74,
      "valor": 434100,
@@ -13709,7 +13462,7 @@
      "tipologia": "1 dorm",
      "area": 37,
      "valor": 403000,
-     "status": "reservado",
+     "status": "disponivel",
      "obs": "1 vaga · Obra em andamento; fluxo calculado: 6% de entrada (ato, 30 e 60), 12% nas chaves e saldo em 80 mensais",
      "entrada": 24180.0,
      "fluxo": {
@@ -13779,10 +13532,10 @@
      }
     }
    ],
-   "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "30/11/2026",
+   "fonte": "Credlar Construtora (disponibilidade de 09/12/2026)",
+   "atualizadoEm": "09/12/2026",
    "modalidade": "direto",
-   "entrega": "Abr/2028",
+   "entrega": "Jun/2028",
    "endereco": "Rua Doutor Júlio de Mesquita Filho, 176, Quadra C - Lote 10 - Aviação - Praia Grande/SP",
    "notaValor": "Sinal 6% (ato, 30 e 60) + chaves 12% + saldo em até 80 meses (direto com a construtora)",
    "fluxoInfo": [
@@ -18521,171 +18274,187 @@
   "arcoli-4-torre-1": {
    "itens": [
     {
-     "unidade": "61",
-     "andar": 6,
+     "unidade": "91",
+     "andar": 9,
      "final": 1,
      "tipologia": "2 dorm (2 suítes)",
      "area": 81.99,
-     "valor": 650100,
-     "entrada": 40000,
-     "financ": 587600,
+     "valor": 650000,
      "status": "disponivel",
-     "obs": "1 coletiva · saldo financiado corrigido por INCC-DI",
-     "fluxo": {
-      "entrada": 40000,
-      "chaves": null,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 7500
-     },
-     "parcela": 6950.45,
-     "renda": 23200
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
     },
     {
-     "unidade": "22",
-     "andar": 2,
+     "unidade": "92",
+     "andar": 9,
      "final": 2,
      "tipologia": "2 dorm (2 suítes)",
      "area": 81.63,
-     "valor": 750000,
-     "entrada": 95000,
-     "financ": 640000,
+     "valor": 650000,
      "status": "disponivel",
-     "obs": "1 coletiva · decorada completa; saldo financiado corrigido por INCC-DI",
-     "fluxo": {
-      "entrada": 95000,
-      "chaves": null,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 5000
-     },
-     "parcela": 7568.04,
-     "renda": 25300
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
     },
     {
-     "unidade": "23",
-     "andar": 2,
+     "unidade": "93",
+     "andar": 9,
      "final": 3,
      "tipologia": "2 dorm",
      "area": 76.37,
-     "valor": 517500,
-     "entrada": 30000,
-     "financ": 460500,
+     "valor": 510000,
      "status": "disponivel",
-     "obs": "1 coletiva · garden; saldo financiado corrigido por INCC-DI",
-     "fluxo": {
-      "entrada": 30000,
-      "chaves": null,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 9000
-     },
-     "parcela": 5452.45,
-     "renda": 18200
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
     },
     {
-     "unidade": "24",
-     "andar": 2,
-     "final": 4,
+     "unidade": "95",
+     "andar": 9,
+     "final": 5,
      "tipologia": "2 dorm",
      "area": 77.88,
-     "valor": 539900,
-     "entrada": 35000,
-     "financ": 478500,
+     "valor": 540000,
      "status": "disponivel",
-     "obs": "1 coletiva · garden; saldo financiado corrigido por INCC-DI",
-     "fluxo": {
-      "entrada": 35000,
-      "chaves": null,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 8800
-     },
-     "parcela": 5664.6,
-     "renda": 18900
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
     },
     {
-     "unidade": "34",
-     "andar": 3,
-     "final": 4,
-     "tipologia": "2 dorm",
-     "area": 77.88,
-     "valor": 500200,
-     "entrada": 30000,
-     "financ": 449800,
-     "status": "disponivel",
-     "obs": "1 coletiva · saldo financiado corrigido por INCC-DI",
-     "fluxo": {
-      "entrada": 30000,
-      "chaves": null,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 6800
-     },
-     "parcela": 5326.34,
-     "renda": 17800
-    },
-    {
-     "unidade": "44",
-     "andar": 4,
-     "final": 4,
-     "tipologia": "2 dorm",
-     "area": 77.88,
-     "valor": 505600,
-     "entrada": 31000,
-     "financ": 453900,
-     "status": "disponivel",
-     "obs": "1 coletiva · saldo financiado corrigido por INCC-DI",
-     "fluxo": {
-      "entrada": 31000,
-      "chaves": null,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 6900
-     },
-     "parcela": 5374.67,
-     "renda": 18000
-    },
-    {
-     "unidade": "26",
-     "andar": 2,
+     "unidade": "96",
+     "andar": 9,
      "final": 6,
      "tipologia": "2 dorm",
      "area": 67.45,
-     "valor": 528800,
-     "entrada": 35000,
-     "financ": 467400,
+     "valor": 540000,
      "status": "disponivel",
-     "obs": "1 coletiva · garden; saldo financiado corrigido por INCC-DI",
-     "fluxo": {
-      "entrada": 35000,
-      "chaves": null,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 8800
-     },
-     "parcela": 5533.78,
-     "renda": 18500
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
+    },
+    {
+     "unidade": "101",
+     "andar": 10,
+     "final": 1,
+     "tipologia": "2 dorm (2 suítes)",
+     "area": 81.99,
+     "valor": 650000,
+     "status": "disponivel",
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
+    },
+    {
+     "unidade": "102",
+     "andar": 10,
+     "final": 2,
+     "tipologia": "2 dorm (2 suítes)",
+     "area": 81.63,
+     "valor": 650000,
+     "status": "disponivel",
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
+    },
+    {
+     "unidade": "103",
+     "andar": 10,
+     "final": 3,
+     "tipologia": "2 dorm",
+     "area": 76.37,
+     "valor": 510000,
+     "status": "disponivel",
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
+    },
+    {
+     "unidade": "104",
+     "andar": 10,
+     "final": 4,
+     "tipologia": "2 dorm",
+     "area": 77.88,
+     "valor": 515000,
+     "status": "disponivel",
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
+    },
+    {
+     "unidade": "105",
+     "andar": 10,
+     "final": 5,
+     "tipologia": "2 dorm",
+     "area": 77.88,
+     "valor": 540000,
+     "status": "disponivel",
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
+    },
+    {
+     "unidade": "106",
+     "andar": 10,
+     "final": 6,
+     "tipologia": "2 dorm",
+     "area": 67.45,
+     "valor": 540000,
+     "status": "disponivel",
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
+    },
+    {
+     "unidade": "111",
+     "andar": 11,
+     "final": 1,
+     "tipologia": "2 dorm (2 suítes)",
+     "area": 81.99,
+     "valor": 640000,
+     "status": "reservado",
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário · tabela marca PROPOSTA em andamento"
+    },
+    {
+     "unidade": "112",
+     "andar": 11,
+     "final": 2,
+     "tipologia": "2 dorm (2 suítes)",
+     "area": 81.63,
+     "valor": 640000,
+     "status": "disponivel",
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
+    },
+    {
+     "unidade": "113",
+     "andar": 11,
+     "final": 3,
+     "tipologia": "2 dorm",
+     "area": 76.37,
+     "valor": 510000,
+     "status": "disponivel",
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
+    },
+    {
+     "unidade": "114",
+     "andar": 11,
+     "final": 4,
+     "tipologia": "2 dorm",
+     "area": 77.88,
+     "valor": 515000,
+     "status": "reservado",
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário · tabela marca PROPOSTA em andamento"
+    },
+    {
+     "unidade": "115",
+     "andar": 11,
+     "final": 5,
+     "tipologia": "2 dorm",
+     "area": 77.88,
+     "valor": 540000,
+     "status": "disponivel",
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
+    },
+    {
+     "unidade": "116",
+     "andar": 11,
+     "final": 6,
+     "tipologia": "2 dorm",
+     "area": 67.45,
+     "valor": 540000,
+     "status": "disponivel",
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
     }
    ],
-   "fonte": "Tabela de vendas da construtora (Google Drive do corretor, pasta 2026)",
-   "atualizadoEm": "23/11/2026",
+   "fonte": "Litoral Incorporadora (imóveis para venda, tabela de 03/12/2026)",
+   "atualizadoEm": "03/12/2026",
    "modalidade": "bancario",
    "entrega": "Entregue",
    "endereco": "Rua Vinte e Três de Maio, nº 376 - Vila Mirim, Praia Grande/SP",
-   "contato": "Luana: (13) 3034-1191 / (13) 99182-8025; smartcon@bol.com.br; perspectivas: https://alcstudio.com.br/clientes/Arcoli4/",
-   "notaValor": "Entrada + 3 mensais fixas + saldo para financiamento bancário (sujeito a análise de crédito)",
+   "contato": "Litoral Construtora (13) 3471-4580 · contato@litoralconstrutora.com.br",
+   "notaValor": "À vista ou financiamento bancário (pronto, chaves na construtora)",
    "fluxoInfo": [
-    "Tabela sujeita a alteração sem aviso prévio; consultar disponibilidade",
-    "Sujeito a avaliação de crédito do comprador",
-    "Mensais: 3x fixas"
+    "À vista ou financiamento bancário",
+    "Pronto para morar: chaves na construtora",
+    "1 vaga de garagem; 2 elevadores, sauna, salão de jogos, piscinas adulto e infantil, salão de festas e portaria 24 horas"
    ],
    "book": {
     "resumo": [
@@ -18716,367 +18485,127 @@
   "arcoli-4-torre-2": {
    "itens": [
     {
-     "unidade": "23",
-     "andar": 2,
-     "final": 3,
-     "tipologia": "2 dorm",
-     "area": 76.37,
-     "valor": 517600,
-     "entrada": 30000,
-     "financ": 460600,
-     "status": "disponivel",
-     "obs": "1 coletiva · garden; saldo financiado corrigido por INCC-DI",
-     "fluxo": {
-      "entrada": 30000,
-      "chaves": null,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 9000
-     },
-     "parcela": 5453.63,
-     "renda": 18200
-    },
-    {
-     "unidade": "24",
-     "andar": 2,
-     "final": 4,
-     "tipologia": "2 dorm",
-     "area": 77.88,
-     "valor": 539900,
-     "entrada": 35000,
-     "financ": 478500,
-     "status": "disponivel",
-     "obs": "1 coletiva · garden; saldo financiado corrigido por INCC-DI",
-     "fluxo": {
-      "entrada": 35000,
-      "chaves": null,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 8800
-     },
-     "parcela": 5664.6,
-     "renda": 18900
-    },
-    {
-     "unidade": "25",
-     "andar": 2,
-     "final": 5,
-     "tipologia": "2 dorm",
-     "area": 77.88,
-     "valor": 539900,
-     "entrada": 35000,
-     "financ": 478500,
-     "status": "disponivel",
-     "obs": "1 coletiva · garden; saldo financiado corrigido por INCC-DI",
-     "fluxo": {
-      "entrada": 35000,
-      "chaves": null,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 8800
-     },
-     "parcela": 5664.6,
-     "renda": 18900
-    },
-    {
-     "unidade": "26",
-     "andar": 2,
-     "final": 6,
-     "tipologia": "2 dorm",
-     "area": 67.45,
-     "valor": 528800,
-     "entrada": 35000,
-     "financ": 467400,
-     "status": "disponivel",
-     "obs": "1 coletiva · garden; saldo financiado corrigido por INCC-DI",
-     "fluxo": {
-      "entrada": 35000,
-      "chaves": null,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 8800
-     },
-     "parcela": 5533.78,
-     "renda": 18500
-    },
-    {
-     "unidade": "34",
-     "andar": 3,
-     "final": 4,
-     "tipologia": "2 dorm",
-     "area": 77.88,
-     "valor": 500200,
-     "entrada": 30000,
-     "financ": 449800,
-     "status": "disponivel",
-     "obs": "1 coletiva · saldo financiado corrigido por INCC-DI",
-     "fluxo": {
-      "entrada": 30000,
-      "chaves": null,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 6800
-     },
-     "parcela": 5326.34,
-     "renda": 17800
-    },
-    {
-     "unidade": "35",
-     "andar": 3,
-     "final": 5,
-     "tipologia": "2 dorm",
-     "area": 77.88,
-     "valor": 525000,
-     "entrada": 31000,
-     "financ": 472400,
-     "status": "disponivel",
-     "obs": "1 coletiva · saldo financiado corrigido por INCC-DI",
-     "fluxo": {
-      "entrada": 31000,
-      "chaves": null,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 7200
-     },
-     "parcela": 5592.71,
-     "renda": 18700
-    },
-    {
-     "unidade": "45",
-     "andar": 4,
-     "final": 5,
-     "tipologia": "2 dorm",
-     "area": 77.88,
-     "valor": 530500,
-     "entrada": 32000,
-     "financ": 476000,
-     "status": "reservado",
-     "obs": "1 coletiva · saldo financiado corrigido por INCC-DI",
-     "fluxo": {
-      "entrada": 32000,
-      "chaves": null,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 7500
-     },
-     "parcela": 5635.14,
-     "renda": 18800
-    },
-    {
-     "unidade": "54",
-     "andar": 5,
-     "final": 4,
-     "tipologia": "2 dorm",
-     "area": 77.88,
-     "valor": 510200,
-     "entrada": 32000,
-     "financ": 457200,
-     "status": "disponivel",
-     "obs": "1 coletiva · saldo financiado corrigido por INCC-DI",
-     "fluxo": {
-      "entrada": 32000,
-      "chaves": null,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 7000
-     },
-     "parcela": 5413.56,
-     "renda": 18100
-    },
-    {
-     "unidade": "55",
-     "andar": 5,
-     "final": 5,
-     "tipologia": "2 dorm",
-     "area": 77.88,
-     "valor": 535800,
-     "entrada": 32000,
-     "financ": 480400,
-     "status": "disponivel",
-     "obs": "1 coletiva · saldo financiado corrigido por INCC-DI",
-     "fluxo": {
-      "entrada": 32000,
-      "chaves": null,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 7800
-     },
-     "parcela": 5686.99,
-     "renda": 19000
-    },
-    {
-     "unidade": "65",
-     "andar": 6,
-     "final": 5,
-     "tipologia": "2 dorm",
-     "area": 77.88,
-     "valor": 540900,
-     "entrada": 33000,
-     "financ": 484200,
-     "status": "reservado",
-     "obs": "1 coletiva · saldo financiado corrigido por INCC-DI",
-     "fluxo": {
-      "entrada": 33000,
-      "chaves": null,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 7900
-     },
-     "parcela": 5731.78,
-     "renda": 19200
-    },
-    {
-     "unidade": "66",
-     "andar": 6,
-     "final": 6,
-     "tipologia": "2 dorm",
-     "area": 67.45,
-     "valor": 520600,
-     "entrada": 33000,
-     "financ": 466600,
-     "status": "disponivel",
-     "obs": "1 coletiva · saldo financiado corrigido por INCC-DI",
-     "fluxo": {
-      "entrada": 33000,
-      "chaves": null,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 7000
-     },
-     "parcela": 5524.35,
-     "renda": 18500
-    },
-    {
-     "unidade": "71",
-     "andar": 7,
+     "unidade": "101",
+     "andar": 10,
      "final": 1,
      "tipologia": "2 dorm (2 suítes)",
      "area": 81.99,
-     "valor": 650100,
-     "entrada": 40000,
-     "financ": 587600,
+     "valor": 650000,
      "status": "disponivel",
-     "obs": "1 coletiva · saldo financiado corrigido por INCC-DI",
-     "fluxo": {
-      "entrada": 40000,
-      "chaves": null,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 7500
-     },
-     "parcela": 6950.45,
-     "renda": 23200
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
     },
     {
-     "unidade": "74",
-     "andar": 7,
+     "unidade": "102",
+     "andar": 10,
+     "final": 2,
+     "tipologia": "2 dorm (2 suítes)",
+     "area": 81.63,
+     "valor": 650000,
+     "status": "disponivel",
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
+    },
+    {
+     "unidade": "103",
+     "andar": 10,
+     "final": 3,
+     "tipologia": "2 dorm",
+     "area": 76.37,
+     "valor": 510000,
+     "status": "disponivel",
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
+    },
+    {
+     "unidade": "104",
+     "andar": 10,
      "final": 4,
      "tipologia": "2 dorm",
      "area": 77.88,
+     "valor": 515000,
      "status": "disponivel",
-     "obs": "1 coletiva · saldo financiado corrigido por INCC-DI",
-     "valor": 524600,
-     "entrada": 35000,
-     "financ": 465600,
-     "fluxo": {
-      "entrada": 35000,
-      "chaves": null,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 8000
-     }
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
     },
     {
-     "unidade": "75",
-     "andar": 7,
+     "unidade": "105",
+     "andar": 10,
      "final": 5,
      "tipologia": "2 dorm",
      "area": 77.88,
-     "valor": 545500,
-     "entrada": 34000,
-     "financ": 487500,
-     "status": "reservado",
-     "obs": "1 coletiva · saldo financiado corrigido por INCC-DI",
-     "fluxo": {
-      "entrada": 34000,
-      "chaves": null,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 8000
-     },
-     "parcela": 5770.68,
-     "renda": 19300
+     "valor": 540000,
+     "status": "disponivel",
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
     },
     {
-     "unidade": "76",
-     "andar": 7,
+     "unidade": "106",
+     "andar": 10,
      "final": 6,
      "tipologia": "2 dorm",
      "area": 67.45,
-     "valor": 530800,
-     "entrada": 34000,
-     "financ": 474000,
+     "valor": 540000,
      "status": "disponivel",
-     "obs": "1 coletiva · saldo financiado corrigido por INCC-DI",
-     "fluxo": {
-      "entrada": 34000,
-      "chaves": null,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 7600
-     },
-     "parcela": 5611.56,
-     "renda": 18800
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
     },
     {
-     "unidade": "86",
-     "andar": 8,
+     "unidade": "111",
+     "andar": 11,
+     "final": 1,
+     "tipologia": "2 dorm (2 suítes)",
+     "area": 81.99,
+     "valor": 650000,
+     "status": "disponivel",
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
+    },
+    {
+     "unidade": "113",
+     "andar": 11,
+     "final": 3,
+     "tipologia": "2 dorm",
+     "area": 76.37,
+     "valor": 510000,
+     "status": "disponivel",
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
+    },
+    {
+     "unidade": "114",
+     "andar": 11,
+     "final": 4,
+     "tipologia": "2 dorm",
+     "area": 77.88,
+     "valor": 515000,
+     "status": "disponivel",
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
+    },
+    {
+     "unidade": "115",
+     "andar": 11,
+     "final": 5,
+     "tipologia": "2 dorm",
+     "area": 77.88,
+     "valor": 540000,
+     "status": "disponivel",
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
+    },
+    {
+     "unidade": "116",
+     "andar": 11,
      "final": 6,
      "tipologia": "2 dorm",
      "area": 67.45,
-     "valor": 540900,
-     "entrada": 35000,
-     "financ": 482200,
+     "valor": 540000,
      "status": "disponivel",
-     "obs": "1 coletiva · saldo financiado corrigido por INCC-DI",
-     "fluxo": {
-      "entrada": 35000,
-      "chaves": null,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 3,
-      "parcVal": 7900
-     },
-     "parcela": 5708.21,
-     "renda": 19100
+     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
     }
    ],
-   "fonte": "Tabela de vendas da construtora (Google Drive do corretor, pasta 2026)",
-   "atualizadoEm": "23/11/2026",
+   "fonte": "Litoral Incorporadora (imóveis para venda, tabela de 03/12/2026)",
+   "atualizadoEm": "03/12/2026",
    "modalidade": "bancario",
    "entrega": "Entregue",
    "endereco": "Rua Vinte e Três de Maio, nº 376 - Vila Mirim, Praia Grande/SP",
-   "contato": "Luana: (13) 3034-1191 / (13) 99182-8025; smartcon@bol.com.br; perspectivas: https://alcstudio.com.br/clientes/Arcoli4/",
-   "notaValor": "Entrada + 3 mensais fixas + saldo para financiamento bancário (sujeito a análise de crédito)",
+   "contato": "Litoral Construtora (13) 3471-4580 · contato@litoralconstrutora.com.br",
+   "notaValor": "À vista ou financiamento bancário (pronto, chaves na construtora)",
    "fluxoInfo": [
-    "Tabela sujeita a alteração sem aviso prévio; consultar disponibilidade",
-    "Sujeito a avaliação de crédito do comprador",
-    "Mensais: 3x fixas"
+    "À vista ou financiamento bancário",
+    "Pronto para morar: chaves na construtora",
+    "1 vaga de garagem; 2 elevadores, sauna, salão de jogos, piscinas adulto e infantil, salão de festas e portaria 24 horas"
    ],
    "book": {
     "resumo": [
