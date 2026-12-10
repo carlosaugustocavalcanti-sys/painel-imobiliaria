@@ -33,16 +33,6 @@
    ]
   },
   {
-   "id": "anderlech-tupi",
-   "nome": "Ed. Anderlech",
-   "bairro": "Tupi",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "LEC"
-   ]
-  },
-  {
    "id": "anna-carolina-guilhermina",
    "nome": "Ed. Anna Carolina",
    "bairro": "Guilhermina",
@@ -73,16 +63,6 @@
    ]
   },
   {
-   "id": "bela-vista-caicara",
-   "nome": "Ed. Bela Vista",
-   "bairro": "Caiçara",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "LEC"
-   ]
-  },
-  {
    "id": "camburiu-boqueirao",
    "nome": "Ed. Camburiú",
    "bairro": "Boqueirão",
@@ -100,16 +80,6 @@
    "entrega": "Entregue",
    "fontes": [
     "Leon Gurgel"
-   ]
-  },
-  {
-   "id": "caribe-ocian",
-   "nome": "Ed. Caribe",
-   "bairro": "Ocian",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "LEC"
    ]
   },
   {
@@ -293,16 +263,6 @@
    ]
   },
   {
-   "id": "jose-g-marques-guilhermina",
-   "nome": "Ed. José G. Marques",
-   "bairro": "Guilhermina",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "LEC"
-   ]
-  },
-  {
    "id": "larissa-ocian",
    "nome": "Ed. Larissa",
    "bairro": "Ocian",
@@ -363,26 +323,6 @@
    ]
   },
   {
-   "id": "marcelino-guilhermina",
-   "nome": "Ed. Marcelino",
-   "bairro": "Guilhermina",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "LEC"
-   ]
-  },
-  {
-   "id": "marfim-boqueirao",
-   "nome": "Ed. Marfim",
-   "bairro": "Boqueirão",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "LEC"
-   ]
-  },
-  {
    "id": "maria-hozana-aviacao",
    "nome": "Ed. Maria Hozana",
    "bairro": "Aviação",
@@ -390,16 +330,6 @@
    "entrega": "Entregue",
    "fontes": [
     "Nova Casarão"
-   ]
-  },
-  {
-   "id": "martinica-ocian",
-   "nome": "Ed. Martinica",
-   "bairro": "Ocian",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "LEC"
    ]
   },
   {
@@ -440,16 +370,6 @@
    "entrega": "Entregue",
    "fontes": [
     "Nova Casarão"
-   ]
-  },
-  {
-   "id": "nossolar-vi-canto-do-forte",
-   "nome": "Ed. Nossolar VI",
-   "bairro": "Canto do Forte",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "LEC"
    ]
   },
   {
@@ -514,26 +434,6 @@
    ]
   },
   {
-   "id": "praia-de-copacabana-boqueirao",
-   "nome": "Ed. Praia de Copacabana",
-   "bairro": "Boqueirão",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "LEC"
-   ]
-  },
-  {
-   "id": "primavera-real",
-   "nome": "Ed. Primavera",
-   "bairro": "Real",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "LEC"
-   ]
-  },
-  {
    "id": "primor-canto-do-forte",
    "nome": "Ed. Primor (Antonela)",
    "bairro": "Canto do Forte",
@@ -571,16 +471,6 @@
    "entrega": "Entregue",
    "fontes": [
     "Nova Casarão"
-   ]
-  },
-  {
-   "id": "santo-expedito-ix-tupi",
-   "nome": "Ed. Santo Expedito IX",
-   "bairro": "Tupi",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "LEC"
    ]
   },
   {
@@ -631,16 +521,6 @@
    "entrega": "Entregue",
    "fontes": [
     "Nova Casarão"
-   ]
-  },
-  {
-   "id": "sao-paulo-guilhermina",
-   "nome": "Ed. São Paulo",
-   "bairro": "Guilhermina",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "LEC"
    ]
   },
   {
@@ -1576,23 +1456,6 @@
   "texas-guilhermina": {
    "itens": [
     {
-     "unidade": "116",
-     "tipologia": "1 dorm",
-     "det": "vista mar, andar alto",
-     "area": 42,
-     "valor": 360000,
-     "vfin": 365000,
-     "cond": 674,
-     "iptu": 249.51,
-     "vg": "1",
-     "fonte": "Leon Gurgel",
-     "status": "disponivel",
-     "obs": "À vista R$ 360 mil; banco, permuta ou carro R$ 365 mil. 150 m da praia, sacada ampla. Piscina, churrasqueira, salões de festas e jogos. Condomínio com internet. Entregue pintado padrão Gurgel. Chaves: fechadura eletrônica (enviar CRECI). Visitas de segunda a sexta das 8h às 17h e sábado das 10h às 15h.",
-     "conf": false,
-     "acesso": "",
-     "fotos": "https://drive.google.com/drive/folders/1GWHc81vlm_pbRUhLvWFOsdeYe_8v1Jlh"
-    },
-    {
      "unidade": "76",
      "tipologia": "1 dorm",
      "det": "vista mar",
@@ -1613,7 +1476,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Bol%C3%ADvia%2C+51%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas) | Leon Gurgel (13) 99789-7529",
    "fonte": "LEC, Leon Gurgel (Comissão 5%)",
-   "atualizadoEm": "27/11/2026"
+   "atualizadoEm": "10/12/2026"
   },
   "marbelle-ii-canto-do-forte": {
    "itens": [
@@ -1670,23 +1533,6 @@
   "the-one-guilhermina": {
    "itens": [
     {
-     "unidade": "53",
-     "tipologia": "2 dorms",
-     "det": "1 suíte, 9º andar",
-     "area": 69.2,
-     "valor": 580000,
-     "vfin": null,
-     "cond": 778.12,
-     "iptu": 460.93,
-     "vg": "1 (nº 43)",
-     "fonte": "Leon Gurgel",
-     "status": "disponivel",
-     "obs": "R$ 580 mil (à vista, permuta, banco ou carro). Sacada gourmet com churrasqueira a carvão. 550 m da praia. Lazer completo (piscina, jacuzzi, sauna, cinema, academia, espaços game, pet e kids). Porta aberta (enviar CRECI).",
-     "conf": false,
-     "acesso": "",
-     "fotos": "https://drive.google.com/drive/folders/15j2eLjJnVmSD5P5msWyp3uL5cQysHiXa"
-    },
-    {
      "unidade": "54",
      "tipologia": "2 dorms",
      "det": "1 suíte, 9º andar",
@@ -1707,7 +1553,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Fumio+Miyazi%2C+1202%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas) | Leon Gurgel (13) 99789-7529",
    "fonte": "LEC, Leon Gurgel (Comissão 5%)",
-   "atualizadoEm": "27/11/2026"
+   "atualizadoEm": "10/12/2026"
   },
   "joia-boqueirao": {
    "itens": [
@@ -1884,81 +1730,6 @@
    "fonte": "Kalyl Imóveis (Comissão 5%)",
    "atualizadoEm": "09/12/2026"
   },
-  "sao-paulo-guilhermina": {
-   "itens": [
-    {
-     "unidade": "39",
-     "tipologia": "Kitnet",
-     "det": "3º andar",
-     "area": 32,
-     "valor": 190000,
-     "vfin": null,
-     "cond": 366,
-     "iptu": 109.63,
-     "vg": "1 coletiva",
-     "fonte": "LEC",
-     "status": "disponivel",
-     "obs": "Será entregue padrão LEC. Sala dividida em 1 dormitório, gás encanado (220V), permite Airbnb. 600 m da praia. Chaves: Nova CPI Imóveis (Av. Brasil, 933) ou Deck Imóveis (R. Itararé, 174). Estuda proposta, banco, permuta e carro.",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Rua Leme, 53 · Guilhermina",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Leme%2C+53%2C+Guilhermina+Praia+Grande%2C+SP",
-   "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
-   "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "sem data"
-  },
-  "marfim-boqueirao": {
-   "itens": [
-    {
-     "unidade": "313",
-     "tipologia": "Kitnet",
-     "det": "3º andar",
-     "area": 30,
-     "valor": 210000,
-     "vfin": null,
-     "cond": 311.77,
-     "iptu": 110.54,
-     "vg": "1 coletiva",
-     "fonte": "LEC",
-     "status": "reservado",
-     "obs": "RESERVADO na tabela. Será entregue padrão LEC. 200 m da praia, ao lado da Av. Costa e Silva. Chaves: Nova Casarão (Av. Pres. Castelo Branco, 1626) ou Nova CPI. Estuda proposta, banco, permuta e carro.",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Rua Roberto Shoji, 148 · Boqueirão",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Roberto+Shoji%2C+148%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
-   "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
-   "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "sem data"
-  },
-  "jose-g-marques-guilhermina": {
-   "itens": [
-    {
-     "unidade": "35",
-     "tipologia": "1 dorm",
-     "det": "",
-     "area": 42,
-     "valor": 240000,
-     "vfin": null,
-     "cond": 469.4,
-     "iptu": 200.88,
-     "vg": "1",
-     "fonte": "LEC",
-     "status": "reservado",
-     "obs": "RESERVADO na tabela. Sala 2 ambientes, permite Airbnb. 100 m da praia, perto da feirinha da Guilhermina. Chaves: Royal House (R. Honduras, 56) ou Kalyl (Av. Pres. Castelo Branco, 2532). Estuda proposta, banco, permuta e carro.",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Rua Paraguai, 48 · Guilhermina",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Paraguai%2C+48%2C+Guilhermina+Praia+Grande%2C+SP",
-   "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
-   "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "sem data"
-  },
   "praia-grande-residencial-aviacao": {
    "itens": [
     {
@@ -1982,57 +1753,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+General+Marcondes+Salgado%2C+292%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
    "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "sem data"
-  },
-  "anderlech-tupi": {
-   "itens": [
-    {
-     "unidade": "74",
-     "tipologia": "1 dorm",
-     "det": "vista mar",
-     "area": 54,
-     "valor": 335000,
-     "vfin": null,
-     "cond": 505.86,
-     "iptu": 243.07,
-     "vg": "1",
-     "fonte": "LEC",
-     "status": "disponivel",
-     "obs": "Sala 2 ambientes com sacada, gás encanado, piscina e salão de jogos. 100 m da praia, centro da Tupi. Chaves: Nova Geração (R. Caiapós, 737) ou Agência da Praia (Av. Pres. Castelo Branco, 6046). Estuda proposta, banco, permuta e carro.",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Rua Caiapós, 380 · Tupi",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Caiap%C3%B3s%2C+380%2C+Tupi+Praia+Grande%2C+SP",
-   "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
-   "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "sem data"
-  },
-  "bela-vista-caicara": {
-   "itens": [
-    {
-     "unidade": "174",
-     "tipologia": "1 dorm",
-     "det": "suíte",
-     "area": 43,
-     "valor": 350000,
-     "vfin": null,
-     "cond": 478.66,
-     "iptu": 309.59,
-     "vg": "1",
-     "fonte": "LEC",
-     "status": "disponivel",
-     "obs": "Sala 2 ambientes com sacada fechada em vidro e vista livre, cozinha americana, lavabo. Piscina, jogos, festas, sauna, lavanderia e minimercado. 300 m da praia. Permite Airbnb. Chaves na portaria (seg a sex 9h–17h, sáb 9h–14h).",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Rua Maria Tognini, 450 · Caiçara",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Maria+Tognini%2C+450%2C+Cai%C3%A7ara+Praia+Grande%2C+SP",
-   "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
-   "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "sem data"
+   "atualizadoEm": "10/12/2026"
   },
   "pettra-iv-boqueirao": {
    "itens": [
@@ -2073,7 +1794,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Oswaldo+de+Oliveira%2C+213%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
    "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "sem data"
+   "atualizadoEm": "10/12/2026"
   },
   "itajai-guilhermina": {
    "itens": [
@@ -2082,14 +1803,14 @@
      "tipologia": "2 dorms",
      "det": "",
      "area": 55,
-     "valor": 310000,
+     "valor": 300000,
      "vfin": null,
      "cond": 432.93,
      "iptu": 339.74,
      "vg": "1",
      "fonte": "LEC",
      "status": "disponivel",
-     "obs": "Será entregue padrão LEC. Piso laminado e vinílico. 400 m da praia, perto do Extra da Guilhermina. Chaves: Nova CPI ou Deck Imóveis. Estuda proposta, banco, permuta e carro.",
+     "obs": "Era R$ 310.000. Será entregue padrão LEC. Piso laminado e vinílico. 400 m da praia, perto do Extra da Guilhermina. Chaves: Nova CPI ou Deck Imóveis. Estuda proposta, banco, permuta e carro.",
      "conf": false,
      "acesso": ""
     }
@@ -2098,82 +1819,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Leblon%2C+531%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
    "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "sem data"
-  },
-  "marcelino-guilhermina": {
-   "itens": [
-    {
-     "unidade": "32",
-     "tipologia": "2 dorms",
-     "det": "armário individual",
-     "area": 62,
-     "valor": 320000,
-     "vfin": null,
-     "cond": 421.07,
-     "iptu": 313.65,
-     "vg": "1",
-     "fonte": "LEC",
-     "status": "disponivel",
-     "obs": "Será entregue padrão LEC. Não permite Airbnb. 300 m da praia. Piso laminado e vinílico. Enviar CRECI com antecedência; entrada pela garagem. Estuda proposta, banco, permuta e carro.",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Av. Guilhermina, 519 · Guilhermina",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Guilhermina%2C+519%2C+Guilhermina+Praia+Grande%2C+SP",
-   "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
-   "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "sem data"
-  },
-  "primavera-real": {
-   "itens": [
-    {
-     "unidade": "25",
-     "tipologia": "2 dorms",
-     "det": "vista mar, sem suíte",
-     "area": 64,
-     "valor": 330000,
-     "vfin": null,
-     "cond": 785.19,
-     "iptu": 337.66,
-     "vg": "1",
-     "fonte": "LEC",
-     "status": "reservado",
-     "obs": "RESERVADO na tabela. Frente mar, gás encanado, churrasqueira na cobertura, salões de jogos e festas, portaria 24h. Permite Airbnb. Chaves na portaria (todos os dias 8h–17h30). Estuda proposta, banco, permuta e carro.",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Av. Pres. Castelo Branco, 16964 · Real",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Pres.+Castelo+Branco%2C+16964%2C+Real+Praia+Grande%2C+SP",
-   "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
-   "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "sem data"
-  },
-  "praia-de-copacabana-boqueirao": {
-   "itens": [
-    {
-     "unidade": "103",
-     "tipologia": "2 dorms",
-     "det": "1 suíte, 10º andar",
-     "area": 51,
-     "valor": 365000,
-     "vfin": null,
-     "cond": 612.55,
-     "iptu": 315.93,
-     "vg": "1",
-     "fonte": "LEC",
-     "status": "disponivel",
-     "obs": "Será entregue padrão LEC. Apartamento 220V. Não permite Airbnb (só locação definitiva). 200 m da praia. Condomínio + reforço de caixa R$ 50,26. Chaves: Nova CPI, Topo Imóveis ou Deck Imóveis. Estuda proposta, banco, permuta e carro.",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Av. Brasil, 610 · Boqueirão",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Brasil%2C+610%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
-   "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
-   "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "sem data"
+   "atualizadoEm": "10/12/2026"
   },
   "libera-ocian": {
    "itens": [
@@ -2182,14 +1828,14 @@
      "tipologia": "2 dorms",
      "det": "1 suíte, vista livre",
      "area": 72,
-     "valor": 395000,
+     "valor": 385000,
      "vfin": null,
      "cond": 462.97,
      "iptu": 182.43,
      "vg": "1",
      "fonte": "LEC",
-     "status": "disponivel",
-     "obs": "Sala 2 ambientes com sacada, salões de jogos e festas. Permite Airbnb. 100 m da praia. Condomínio + 10x R$ 100 (gás encanado). Chaves: Mérito Imóveis, Nova Geração ou Agência da Praia. Estuda proposta, banco, permuta e carro.",
+     "status": "reservado",
+     "obs": "Reservado na tabela de 10/12/2026; era R$ 395.000. Sala 2 ambientes com sacada, salões de jogos e festas. Permite Airbnb. 100 m da praia. Condomínio + 10x R$ 100 (gás encanado). Chaves: Mérito Imóveis, Nova Geração ou Agência da Praia. Estuda proposta, banco, permuta e carro.",
      "conf": false,
      "acesso": ""
     }
@@ -2198,7 +1844,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Gilberto+Amado%2C+251%2C+Ocian+Praia+Grande%2C+SP",
    "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
    "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "sem data"
+   "atualizadoEm": "10/12/2026"
   },
   "mourelos-ii-tupi": {
    "itens": [
@@ -2207,14 +1853,14 @@
      "tipologia": "2 dorms",
      "det": "1 suíte",
      "area": 70,
-     "valor": 395000,
+     "valor": 385000,
      "vfin": null,
      "cond": 664,
      "iptu": 336.72,
      "vg": "1",
      "fonte": "LEC",
      "status": "disponivel",
-     "obs": "Sala 2 ambientes com sacada e pequena vista mar. Permite Airbnb. 50 m da praia, perto da fonte interativa da Tupi. Chaves: Nova Geração ou Agência da Praia. Estuda proposta, banco, permuta e carro.",
+     "obs": "Era R$ 395.000. Sala 2 ambientes com sacada e pequena vista mar. Permite Airbnb. 50 m da praia, perto da fonte interativa da Tupi. Chaves: Nova Geração ou Agência da Praia. Estuda proposta, banco, permuta e carro.",
      "conf": false,
      "acesso": ""
     }
@@ -2223,107 +1869,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Doutor+Ernesto+Vergara%2C+63%2C+Tupi+Praia+Grande%2C+SP",
    "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
    "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "sem data"
-  },
-  "caribe-ocian": {
-   "itens": [
-    {
-     "unidade": "24",
-     "tipologia": "2 dorms",
-     "det": "1 suíte",
-     "area": 68,
-     "valor": 395000,
-     "vfin": null,
-     "cond": 676.12,
-     "iptu": 338.3,
-     "vg": "1",
-     "fonte": "LEC",
-     "status": "disponivel",
-     "obs": "Piscina, jogos, festas, academia, brinquedoteca. Permite Airbnb. 300 m da praia. Condomínio + fundo de manutenção e seguro R$ 145,60. Fechadura eletrônica e tag de acesso (Nova Geração ou Agência da Praia). Estuda proposta, banco, permuta e carro.",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Rua Guimarães Rosa, 370 · Ocian",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Guimar%C3%A3es+Rosa%2C+370%2C+Ocian+Praia+Grande%2C+SP",
-   "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
-   "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "sem data"
-  },
-  "martinica-ocian": {
-   "itens": [
-    {
-     "unidade": "41",
-     "tipologia": "2 dorms",
-     "det": "1 suíte, vista mar",
-     "area": 87,
-     "valor": 440000,
-     "vfin": null,
-     "cond": 788.1,
-     "iptu": 421.01,
-     "vg": "1",
-     "fonte": "LEC",
-     "status": "disponivel",
-     "obs": "Sala 2 ambientes com sacada, salões de jogos e festas. Permite Airbnb. 100 m da praia. Chaves: Nova Geração ou Agência da Praia. Estuda proposta, banco, permuta e carro.",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Rua Monteiro Lobato, 261 · Ocian",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Monteiro+Lobato%2C+261%2C+Ocian+Praia+Grande%2C+SP",
-   "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
-   "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "sem data"
-  },
-  "nossolar-vi-canto-do-forte": {
-   "itens": [
-    {
-     "unidade": "43",
-     "tipologia": "2 dorms",
-     "det": "1 suíte, sacada gourmet",
-     "area": 71,
-     "valor": 530000,
-     "vfin": null,
-     "cond": 720.03,
-     "iptu": 392.78,
-     "vg": "1",
-     "fonte": "LEC",
-     "status": "reservado",
-     "obs": "RESERVADO na tabela. Piscina, sauna, jogos, festas, churrasqueira, academia e minimercado. Permite Airbnb. 500 m da praia, ao lado da Av. Mallet. Chaves na portaria (todos os dias 8h–17h). Estuda proposta, banco, permuta e carro.",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Av. Marechal Hermes, 639 · Canto do Forte",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Marechal+Hermes%2C+639%2C+Canto+do+Forte+Praia+Grande%2C+SP",
-   "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
-   "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "sem data"
-  },
-  "santo-expedito-ix-tupi": {
-   "itens": [
-    {
-     "unidade": "102",
-     "tipologia": "2 dorms",
-     "det": "1 suíte, sacada gourmet",
-     "area": 85,
-     "valor": 530000,
-     "vfin": null,
-     "cond": 830.45,
-     "iptu": 568.05,
-     "vg": "1",
-     "fonte": "LEC",
-     "status": "disponivel",
-     "obs": "Cozinha americana, armário individual. Piscina, jogos, festas, espaço gourmet, academia, quadra. Permite Airbnb. 250 m da praia. Chaves na portaria (seg a sáb 8h–17h). Estuda proposta, banco, permuta e carro.",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Rua Guaranis, 315 · Tupi",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Guaranis%2C+315%2C+Tupi+Praia+Grande%2C+SP",
-   "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
-   "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "sem data"
+   "atualizadoEm": "10/12/2026"
   },
   "terrace-square-tupi": {
    "itens": [
@@ -2348,7 +1894,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Potiguares%2C+175%2C+Tupi+Praia+Grande%2C+SP",
    "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
    "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "sem data"
+   "atualizadoEm": "10/12/2026"
   },
   "primor-canto-do-forte": {
    "itens": [
@@ -2373,7 +1919,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Costa+Machado%2C+440%2C+Canto+do+Forte+Praia+Grande%2C+SP",
    "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
    "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "sem data"
+   "atualizadoEm": "10/12/2026"
   },
   "village-aviacao": {
    "itens": [
