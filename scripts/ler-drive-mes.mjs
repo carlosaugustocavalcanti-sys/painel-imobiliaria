@@ -40,36 +40,36 @@ const JSANTOS = { fonte: 'J Santos Construtora (revenda de 09/10/2026)', contato
 const GRAFFIT = { fonte: 'Graffit (Cicero)', contato: 'Cicero (13) 99156-9953', data: 'sem data (arquivo de 23/10/2026)' };
 const RGON = { fonte: 'R Gonçalves Construtora (portal de revendas, out/2026)', contato: '(13) 99661-0903', data: 'Portal de revendas (out/2026)' };
 const FORTALEZA = { fonte: 'Fortaleza Incorporações (tabela de revendas)', contato: 'Diego (13) 98146-4275 · escritório (13) 99636-2004', data: '25/09/2026' };
-const PUDDO = { fonte: 'Puddo Construtora (revenda)', contato: 'Leandro (13) 99612-7171 · escritório (13) 3474-1919', data: 'sem data (arquivo de 21/10/2026)' };
+const PUDDO = { fonte: 'Puddo Construtora (revenda)', contato: 'Leandro (13) 99612-7171 · escritório (13) 3474-1919', data: 'sem data (arquivo de 09/12/2026)' };
 const MEC = { fonte: 'MEC Empreendimentos (tabela de revenda)', contato: '(13) 97414-3059 · (13) 99677-3493', data: 'sem data (arquivo de 21/10/2026)' };
 const JM = { fonte: 'JM Incorporadora (tabela de imóveis diversos)', contato: '(13) 3477-6021 · agendar (13) 99123-0704', data: '21/07/2026' };
 const RE = { fonte: 'R.E. Empreendimentos (tabela de vendas)', contato: '', data: '01/07/2026' };
-const ARCO = { fonte: 'Construtora Arco-Íris Mar (revendas, atualizada 08/10/2026)', contato: 'Zelador Lucas (13) 99638-1869 (visitas); material para corretores credenciados', data: '08/10/2026' };
+const ARCO = { fonte: 'Construtora Arco-Íris Mar (revendas, gerada em 09/12/2026)', contato: 'Arco-Íris-Mar Comercial (13) 97418-5096', data: '09/12/2026' };
 const NASCIMAR = { fonte: 'Nascimar Construtora (tabela atualizada em 03/09/2026)', contato: '(13) 99797-1007 · (13) 3471-1897', data: '03/09/2026' };
 const SHOPHOUSE = { fonte: 'Shop House (tabela Últimas Unidades, outubro/2026)', contato: '', data: 'outubro/2026' };
 const SALES = { fonte: 'Sales Construtora (tabela de revendas atualizada em 09/10/2026)', contato: 'Gustavo (13) 99682-6115', data: '09/10/2026' };
-const CORALON = { fonte: 'Coralon (revenda)', contato: 'Claudio (13) 99639-2663', data: 'sem data (arquivo de 23/10/2026)' };
+const CORALON = { fonte: 'Coralon (revenda)', contato: 'Claudio (13) 99639-2663', data: 'sem data (arquivo de 09/12/2026)' };
 const JR = { fonte: 'Junior Ramos Investimentos (tabela atualizada em 10/10/2026)', contato: '(13) 99643-4540', data: '10/10/2026' };
 const KI = { fonte: 'K. Iannelli Imóveis (tabela de 12/09/2026)', contato: '(13) 99721-2868 · (13) 97407-2868', data: '12/09/2026' };
 const GBM = { fonte: 'GB Menezes Imóveis (tabela atualizada em 19/10/2026)', contato: 'Guga Menezes (13) 97404-6043', data: '19/10/2026' };
 const CONSTRULIBERA = { fonte: 'Construlibera', contato: '(13) 99610-9657', data: 'sem data (arquivo de 26/10/2026)' };
 const M2 = { fonte: 'M² Imóveis (tabela de 23/10/2026)', contato: 'Gustavo (13) 99727-7776 · M² Imóveis (13) 3596-1322', data: '23/10/2026' };
 const M2V = { ...M2, contato: 'Vinicius (13) 99102-7652 · M² Imóveis (13) 3596-1322' };
-const BL = { fonte: 'Bom Lugar Imóveis (tabela de 26/10/2026)', contato: 'Edmilson (13) 97405-1465', data: '26/10/2026' };
+const BL = { fonte: 'Bom Lugar Imóveis (tabela de 02/12/2026)', contato: 'Edmilson (13) 97405-1465', data: '02/12/2026' };
 const TW = { fonte: 'Tio William Imóveis (tabela atualizada em 10/09/2026)', contato: 'William e Thais (agendar chaves)', data: '10/09/2026' };
 const IMIG = { fonte: 'Imigrantes Imóveis (tabela atualizada em 24/10/2026)', contato: 'Tonon ou Erick (13) 99721-5859', data: '24/10/2026' };
 const IMOP = { fonte: 'Imoplanos (tabela de agosto/2026)', contato: 'João (13) 97405-0002 · (13) 97418-8080', data: 'agosto/2026' };
 const FAZIO = { fonte: 'Fazio Empreendimentos (tabela atualizada até 22/09/2026)', contato: 'Silvio (11) 99985-0421', data: '22/09/2026' };
 const LATORRACA = { fonte: 'La Torraca Imóveis (carteira exclusiva, atualização 15/09/2026)', contato: 'Thiago (13) 97411-4622', data: '15/09/2026' };
-const MORAIS = { fonte: 'Morais Investimento (tabela de setembro/2026)', contato: 'Manccini (13) 97410-5109 · Morais (15) 98106-0706', data: 'setembro/2026' };
+const MORAIS = { fonte: 'Morais Investimento (tabela de dezembro/2026)', contato: 'Manccini (13) 97410-5109 · Morais (15) 98106-0706', data: 'dezembro/2026' };
 const CL = { fonte: 'Construlibera (tabela válida até 31/10/2026)', contato: '(13) 99607-2296 · (13) 99610-9657', data: '31/10/2026 (validade)' };
 const JMART = { fonte: 'J Martins Construtora', contato: 'Gabriel (13) 99633-4328', data: 'sem data (arquivo de 26/10/2026)' };
-const GUIOMAR = { fonte: 'Guiomar Imóveis & Assessoria Jurídica', contato: 'Alexandre (13) 99752-1747 · Guiomar (13) 99704-4479', data: 'sem data (arquivo de 23/10/2026)' };
-const JEFF = { fonte: 'Jefferson Eduardo (tabela de setembro/2026)', contato: '(13) 97403-4056', data: 'setembro/2026' };
+const GUIOMAR = { fonte: 'Guiomar Imóveis & Assessoria Jurídica', contato: 'Alexandre (13) 99752-1747 · Guiomar (13) 99704-4479', data: '10/12/2026' };
+const JEFF = { fonte: 'Jefferson Eduardo (tabela de dezembro/2026)', contato: '(13) 97403-4056', data: 'dezembro/2026' };
 const PAPITO = { fonte: 'Papito Imóveis (tabela atualizada em 21/10/2026)', contato: '(13) 97416-2396', data: '21/10/2026' };
 const COMPANHIA = { fonte: 'Companhia Imóveis', contato: 'www.imoveiscompanhia.com.br', data: 'sem data (arquivo de 21/10/2026)' };
 const MAIORANO = { fonte: 'Maiorano Imóveis (tabela de setembro/2026)', contato: 'Daniel Maiorano (13) 98226-6837 · Marcelo (13) 99164-6148', data: 'setembro/2026' };
-const MMORAES = { fonte: 'Marcelo Moraes (exclusividade, comissão 6% Fifty)', contato: '(13) 98119-9327', data: 'sem data (arquivo de 20/10/2026)' };
+const MMORAES = { fonte: 'Marcelo Moraes (exclusividade, comissão 6% Fifty)', contato: '(13) 98119-9327', data: 'sem data (arquivo de 09/12/2026)' };
 const NSH = { fonte: 'New Start Home Construtora (tabela 2026)', contato: 'New Start Home', data: '2026' };
 const JMATILDE = { fonte: 'Sobrados Jardim Matilde (tabela de valores)', contato: 'sem contato na tabela', data: 'sem data (arquivo de 19/10/2026)' };
 const MAFRAN = { fonte: 'Mafran Junior', contato: '(13) 98847-1616', data: 'sem data (arquivo de 12/10/2026)' };
@@ -288,16 +288,6 @@ const predios = [
     unidades: [rv(FORTALEZA, { un: '171', dorm: 3, suites: 3, area: 119.77, vagas: '2 privativas', valor: 1250000, fluxo: { entrada: 375000, anualQtd: 5, anualVal: 40000, parcQtd: 60, parcVal: 9166.67 }, obs: 'Em construção. Entrada R$ 375.000; 60 mensais de R$ 9.166,67; 5 anuais de R$ 40.000. Correção: poupança acumulativa + 0,5%.' })],
   },
   {
-    id: 'res-eduardo-alciati',
-    nome: 'Res. Eduardo Alciati',
-    cidade: 'Praia Grande',
-    bairro: 'Canto do Forte',
-    endereco: 'Av. Marechal Hermes, 126 - Canto do Forte - Praia Grande/SP',
-    fase: 'pronto',
-    tabelas: tab(PUDDO, PREFIXO + 'PUDDO - Apto 1 dorm (Tupi) + Apto 2 dorm (Forte).pdf'),
-    unidades: [rv(PUDDO, { un: '20º andar', dorm: 2, suites: 0, area: 99, vagas: '1 privativa', valor: 950000, cond: 677.69, iptu: 553.21, obs: 'Apartamento no 20º andar, 50 m da praia, 3 banheiros, móveis planejados. Ligar para agendar visita. A tabela não informa o número do apartamento.' })],
-  },
-  {
     id: 'res-lusa-telles',
     nome: 'Res. Lusa Telles',
     cidade: 'Praia Grande',
@@ -362,16 +352,44 @@ const predios = [
     unidades: [rv(RE, { un: '171', dorm: 2, suites: 2, area: 84.34, vagas: '2', valor: 620000, cond: 663.26, obs: 'Edifício Saraiva. Tabela de 01/07/2026 (confirmar valor).', conf: true })],
   },
   {
-    id: 'res-ipe',
-    nome: 'Residencial Ipê',
+    id: 'waldemar-crevatin-303',
+    nome: 'Ed. Waldemar Crevatin',
     cidade: 'Praia Grande',
-    bairro: 'Guilhermina',
-    endereco: 'Rua Colômbia, 665 - Guilhermina - Praia Grande/SP',
+    bairro: 'Tupi',
+    endereco: 'Rua Caiapós, 184 - Vila Noêmia - Praia Grande/SP',
     fase: 'pronto',
-    lazer: ['Espaço churrasqueira (5)', 'Espaço fitness', 'Salão de jogos', 'Brinquedoteca', 'Salão de festas', 'Piscina adulto/infantil', 'Sauna'],
-    tabelas: tab(ARCO, PREFIXO + 'ARCO IRIS - Apto 2 dorm (Guilhermina) + Apto 3 dorm (Caiçara).pdf'),
-    notas: ['Visitas seg-sáb, 9h às 17h, apresentando CRECI; pedir autorização ao zelador. Proibido Airbnb.'],
-    unidades: [rv(ARCO, { un: '1104', andar: 11, dorm: 2, suites: 1, area: 94.6, vagas: '2', valor: 800000, cond: 713.05, iptu: 612.08, fluxo: { entrada: 320000, parcQtd: 100, parcVal: 4800 }, obs: 'Pronto para morar, móveis planejados. Entrada R$ 320.000 + 100x de R$ 4.800 (poupança + 0,3% a.m.). Aceita financiamento bancário.' })],
+    tabelas: tab(ARCO, PREFIXO + 'ARCO ÍRIS - Apto 2 dorm (Tupi) + Apto 3 dorm (Caiçara) + Sobrados 2 dorm (Maracanã).pdf'),
+    unidades: [rv(ARCO, { un: '303', andar: 3, dorm: 2, suites: 0, area: 44.16, vagas: '1', valor: 320000, cond: 813.57, iptu: 201, fluxo: { entrada: 150000, parcQtd: 100, parcVal: 1700 }, obs: 'Prédio sem elevador. IPTU 2026 quitado; condomínio inclui fundo de reserva e rateio de gás. Entrada R$ 150.000 + 100x de R$ 1.700. Aceita financiamento bancário. Recebido em permuta pela Arco-Íris-Mar. Parcelas corrigidas pela poupança + 0,3% a.m.' })],
+  },
+  {
+    id: 'sobrado-geraldina-hatz-roder-234',
+    nome: 'Sobrado geminado Rua Geraldina Hatz Roder, 234 (Casa 2)',
+    cidade: 'Praia Grande',
+    bairro: 'Maracanã',
+    endereco: 'Rua Geraldina Hatz Roder, 234 - Balneário Maracanã - Praia Grande/SP',
+    fase: 'pronto',
+    tabelas: tab(ARCO, PREFIXO + 'ARCO ÍRIS - Apto 2 dorm (Tupi) + Apto 3 dorm (Caiçara) + Sobrados 2 dorm (Maracanã).pdf'),
+    unidades: [rv(ARCO, { un: 'Casa 2', categoria: 'casa', tipologia: 'Sobrado geminado 2 dorms (2 suítes)', dorm: 2, suites: 2, area: 83.21, vagas: '1', valor: 500000, fluxo: { entrada: 200000, parcQtd: 100, parcVal: 3000 }, obs: 'Lavabo. Perto do novo shopping, cartório, Hospital Casa de Saúde, mercado, novo parque e prefeitura. Entrada R$ 200.000 + 100x de R$ 3.000. Recebido em permuta pela Arco-Íris-Mar. Parcelas corrigidas pela poupança + 0,3% a.m.' })],
+  },
+  {
+    id: 'sobrado-geraldina-hatz-roder-240',
+    nome: 'Sobrado geminado Rua Geraldina Hatz Roder, 240 (Casa 1)',
+    cidade: 'Praia Grande',
+    bairro: 'Maracanã',
+    endereco: 'Rua Geraldina Hatz Roder, 240 - Balneário Maracanã - Praia Grande/SP',
+    fase: 'pronto',
+    tabelas: tab(ARCO, PREFIXO + 'ARCO ÍRIS - Apto 2 dorm (Tupi) + Apto 3 dorm (Caiçara) + Sobrados 2 dorm (Maracanã).pdf'),
+    unidades: [rv(ARCO, { un: 'Casa 1', categoria: 'casa', tipologia: 'Sobrado geminado 2 dorms (1 suíte)', dorm: 2, suites: 1, area: 76.09, vagas: '1', valor: 530000, fluxo: { entrada: 220000, parcQtd: 100, parcVal: 3100 }, obs: 'Lavabo. Perto do novo shopping, cartório, Hospital Casa de Saúde, mercado, novo parque e prefeitura. Entrada R$ 220.000 + 100x de R$ 3.100. Recebido em permuta pela Arco-Íris-Mar. Parcelas corrigidas pela poupança + 0,3% a.m.' })],
+  },
+  {
+    id: 'sobrado-geraldina-hatz-roder-230',
+    nome: 'Sobrado geminado Rua Geraldina Hatz Roder, 230 (Casa 3)',
+    cidade: 'Praia Grande',
+    bairro: 'Maracanã',
+    endereco: 'Rua Geraldina Hatz Roder, 230 - Balneário Maracanã - Praia Grande/SP',
+    fase: 'pronto',
+    tabelas: tab(ARCO, PREFIXO + 'ARCO ÍRIS - Apto 2 dorm (Tupi) + Apto 3 dorm (Caiçara) + Sobrados 2 dorm (Maracanã).pdf'),
+    unidades: [rv(ARCO, { un: 'Casa 3', categoria: 'casa', tipologia: 'Sobrado geminado 2 dorms (1 suíte)', dorm: 2, suites: 1, area: 96.93, vagas: '1', valor: 580000, fluxo: { entrada: 230000, parcQtd: 100, parcVal: 3500 }, obs: 'Lavabo. Perto do novo shopping, cartório, Hospital Casa de Saúde, mercado, novo parque e prefeitura. Entrada R$ 230.000 + 100x de R$ 3.500. Recebido em permuta pela Arco-Íris-Mar. Parcelas corrigidas pela poupança + 0,3% a.m.' })],
   },
   {
     id: 'jardim-das-tulipas',
@@ -380,8 +398,8 @@ const predios = [
     bairro: 'Caiçara',
     endereco: 'Av. Nossa Senhora de Fátima, 171 - Caiçara - Praia Grande/SP',
     fase: 'pronto',
-    tabelas: tab(ARCO, PREFIXO + 'ARCO IRIS - Apto 2 dorm (Guilhermina) + Apto 3 dorm (Caiçara).pdf'),
-    unidades: [rv(ARCO, { un: '101', andar: 1, dorm: 3, suites: 2, area: 107.73, vagas: '3 (nº 29 no subsolo)', valor: 1250000, cond: 859.1, iptu: 826.96, fluxo: { entrada: 500000, parcQtd: 100, parcVal: 7500 }, obs: 'Pronto para morar, sacada gourmet, móveis planejados. Entrada R$ 500.000 + 100x de R$ 7.500 (poupança + 0,3% a.m.). Aceita financiamento bancário.' })],
+    tabelas: tab(ARCO, PREFIXO + 'ARCO ÍRIS - Apto 2 dorm (Tupi) + Apto 3 dorm (Caiçara) + Sobrados 2 dorm (Maracanã).pdf'),
+    unidades: [rv(ARCO, { un: '101', andar: 1, dorm: 3, suites: 2, area: 107.73, vagas: '3 (nº 29 no subsolo)', valor: 1250000, cond: 859.1, iptu: 826.96, fluxo: { entrada: 500000, parcQtd: 100, parcVal: 7500 }, obs: 'Pronto para morar, mobiliado, sacada gourmet. Entrada R$ 500.000 + 100x de R$ 7.500 (poupança + 0,3% a.m.). Aceita financiamento bancário.' })],
   },
   {
     id: 'ed-caratinga',
@@ -487,7 +505,7 @@ const predios = [
     fase: 'pronto',
     lazer: ['Piscinas adulto e infantil', 'Academia e sauna', 'Espaço zen', 'Quadra poliesportiva', 'Salão de jogos e cinema', 'Salão de festas e espaço gourmet', 'Playground e brinquedoteca', 'Churrasqueiras', 'Armários de praia'],
     tabelas: tab(CORALON, PREFIXO + 'CORALON - Apto 2 dorm (Tupi).pdf'),
-    unidades: [rv(CORALON, { un: '184', andar: 18, dorm: 2, suites: 2, area: 97, vagas: '2', valor: 1180000, cond: 765, iptu: 618, vistaMar: true, obs: 'Totalmente mobiliado e decorado, marcenaria planejada, automação via Alexa, ar-condicionado, som embutido, varanda gourmet com churrasqueira e cervejeira. Vista panorâmica, inclusive para o mar; cerca de 200 m da praia. Porteira fechada. À vista ou banco. Comissão de 6%. Visitas com aviso prévio e CRECI por WhatsApp.' })],
+    unidades: [rv(CORALON, { un: '184', andar: 18, dorm: 2, suites: 2, area: 97, vagas: '2', valor: 1050000, cond: 765, iptu: 618, vistaMar: true, obs: 'Era R$ 1.180.000; na tabela atual tem R$ 130 mil de desconto. Totalmente mobiliado e decorado, marcenaria planejada, automação via Alexa, ar-condicionado, som embutido, varanda gourmet com churrasqueira e cervejeira. Vista panorâmica, inclusive para o mar; cerca de 200 m da praia. Porteira fechada. À vista ou banco. Comissão de 6%. Visitas com aviso prévio e CRECI por WhatsApp.' })],
   },
   {
     id: 'res-triumph',
@@ -746,18 +764,6 @@ const predios = [
     ],
   },
   {
-    id: 'ed-vasco-da-gama',
-    nome: 'Ed. Vasco da Gama',
-    cidade: 'Praia Grande',
-    bairro: 'Aviação',
-    endereco: 'Rua Vasco da Gama, 80 - Aviação - Praia Grande/SP',
-    fase: 'pronto',
-    tabelas: tab(BL, PREFIXO + 'BOM LUGAR - Apto 2 dorm (Tupi) + Apto 3 dorm (Aviação-Caiçara).pdf'),
-    unidades: [
-      rv(BL, { un: '144', dorm: 3, suites: 3, area: 134, vagas: '2', valor: 1200000, cond: 882.05, iptu: 738.84, vistaMar: true, obs: 'Voltou ao mercado e baixou de R$ 1.250.000 para R$ 1.200.000. Varanda gourmet vista mar, 80 m da praia, andar alto, lavabo, gás encanado. Ref. 1917.' }),
-    ],
-  },
-  {
     id: 'ed-praia-grande-marcondes',
     nome: 'Ed. Praia Grande',
     cidade: 'Praia Grande',
@@ -767,7 +773,6 @@ const predios = [
     tabelas: tab(BL, PREFIXO + 'BOM LUGAR - Apto 2 dorm (Tupi) + Apto 3 dorm (Aviação-Caiçara).pdf'),
     unidades: [
       rv(BL, { un: '92 JR', dorm: 1, suites: 0, area: 48.74, vagas: '1', valor: 340000, cond: 562, iptu: 265.07, obs: 'Totalmente reformado, sacada frente rua, 290 m da praia, portaria 24h. Valor baixou. Ref. 12681.' }),
-      rv(BL, { un: '45 MG', dorm: 1, suites: 0, area: 48.74, vagas: '1', valor: 330000, status: 'reservado', cond: 562, iptu: 265.07, obs: 'Reservado. Ref. 12351.' }),
     ],
   },
   {
@@ -795,18 +800,14 @@ const predios = [
     ],
   },
   {
-    id: 'ed-henrique-magno-i',
-    nome: 'Ed. Henrique Magno I',
+    id: 'ed-talisma-guilhermina',
+    nome: 'Ed. Talismã',
     cidade: 'Praia Grande',
-    bairro: 'Aviação',
-    endereco: 'Rua José Calixto do Carmo, 295 - Aviação - Praia Grande/SP',
+    bairro: 'Guilhermina',
+    endereco: 'Rua Embaré, 47 - Guilhermina - Praia Grande/SP',
     fase: 'pronto',
     tabelas: tab(BL, PREFIXO + 'BOM LUGAR - Apto 2 dorm (Tupi) + Apto 3 dorm (Aviação-Caiçara).pdf'),
-    unidades: [
-      rv(BL, { un: '105', dorm: 1, suites: 0, area: 52, vagas: '1', valor: 350000, status: 'reservado', cond: 549, iptu: 294.11, obs: 'Reservado. Semimobiliado, varanda gourmet. Ref. 13325.' }),
-      rv(BL, { un: '85', dorm: 1, suites: 0, area: 52, vagas: '1', valor: 360000, status: 'reservado', cond: 549, iptu: 294.11, obs: 'Reservado. Mobiliado, varanda gourmet. Ref. 13338.' }),
-      rv(BL, { un: '34', dorm: 1, suites: 0, area: 54, vagas: '1', valor: 360000, status: 'reservado', cond: 527, iptu: 304, obs: 'Reservado. Mobiliado, varanda gourmet. Ref. 13290.' }),
-    ],
+    unidades: [rv(BL, { un: 'Cobertura 1004', dorm: 3, suites: 1, area: 114.48, vagas: '2 demarcadas', valor: 1200000, cond: 1155.59, iptu: 547.82, vistaMar: true, obs: 'Cobertura com piscina e espaço gourmet, sala 3 ambientes; ficam os planejados. Prédio com salão de festas e portaria 24h. Aceita financiamento bancário (feito pela Bom Lugar), permuta em PG de menor valor e carro como parte. Ref. 10134. Comissão 5%.' })],
   },
   {
     id: 'ed-saint-louis',
@@ -817,7 +818,7 @@ const predios = [
     fase: 'pronto',
     tabelas: tab(BL, PREFIXO + 'BOM LUGAR - Apto 2 dorm (Tupi) + Apto 3 dorm (Aviação-Caiçara).pdf'),
     unidades: [
-      rv(BL, { un: '72', dorm: 2, suites: 1, area: 76, vagas: '1', valor: 460000, status: 'suspenso', cond: 713.44, iptu: 355.86, obs: 'Suspenso, em reforma. Sacada, 2 elevadores. Ref. 11337.' }),
+      rv(BL, { un: '72', dorm: 2, suites: 1, area: 76, vagas: '1', valor: 460000, status: 'reservado', cond: 713.44, iptu: 355.86, obs: 'Com proposta na tabela de 02/12/2026. Vista mar, sacada, 2 elevadores. Aceita financiamento bancário. Ref. 11337.' }),
     ],
   },
   {
@@ -963,6 +964,16 @@ const predios = [
     unidades: [rv(LATORRACA, { un: '108', andar: 1, dorm: 1, suites: 0, area: 40, vagas: '1', valor: 250000, cond: 349, iptu: 190, obs: 'À vista; financiamento R$ 255 mil. Mobiliado, churrasqueira, 65 m² totais, pertinho da praia. Chaves na Impacto Imóveis (em frente à Feirinha do Caiçara).' })],
   },
   {
+    id: 'ed-orypaba-forte',
+    nome: 'Ed. Orypaba',
+    cidade: 'Praia Grande',
+    bairro: 'Canto do Forte',
+    endereco: 'Av. Marechal Mallet, 208 - Canto do Forte - Praia Grande/SP',
+    fase: 'pronto',
+    tabelas: tab(MORAIS, PREFIXO + 'MORAIS - Aptos 2 dorm (Forte-Mirim) + Aptos 3 dorm (Guilhermina-Aviação).pdf'),
+    unidades: [rv(MORAIS, { un: '95', dorm: 2, suites: 1, area: 96, vagas: '1', valor: 599000, obs: 'Semimobiliado, varanda, 2 elevadores, academia, salão de festas, portaria virtual. Visita só com pré-agendamento e, por enquanto, só com cliente final; desocupa em jan/fev de 2027. Estuda imóvel e automóvel de menor valor. Comissão 5%.' })],
+  },
+  {
     id: 'ed-francisco-camargo-morais',
     nome: 'Ed. Francisco Camargo',
     cidade: 'Praia Grande',
@@ -970,8 +981,8 @@ const predios = [
     endereco: 'Rua General Osório, 57 - Canto do Forte - Praia Grande/SP',
     fase: 'obra',
     entrega: 'Jun/2026 (previsão da tabela)',
-    tabelas: tab(MORAIS, PREFIXO + 'Morais (investidor) - Aptos 2 dorm (Mirim) + Aptos 3 dorm (Forte-Guilhermina-Aviação).pdf'),
-    unidades: [rv(MORAIS, { un: '122', dorm: 3, suites: 3, area: 105.96, vagas: '3', valor: 1197000, obs: 'Previsão de entrega jun/2026 (conferir). No dinheiro; aceita apartamento como parte do pagamento. Comissão 5%.' })],
+    tabelas: tab(MORAIS, PREFIXO + 'MORAIS - Aptos 2 dorm (Forte-Mirim) + Aptos 3 dorm (Guilhermina-Aviação).pdf'),
+    unidades: [rv(MORAIS, { un: '122', dorm: 3, suites: 3, area: 105.96, vagas: '3', valor: 1200000, obs: 'Era R$ 1.197.000. Previsão de entrega jun/2026 (conferir). No dinheiro; aceita apartamento como parte do pagamento. Comissão 5%.' })],
   },
   {
     id: 'legacy-residence-morais',
@@ -980,12 +991,12 @@ const predios = [
     bairro: 'Aviação',
     endereco: 'Rua Dr. Júlio de Mesquita Filho, 110 - Aviação - Praia Grande/SP',
     fase: 'obra',
-    entrega: 'Dez/2027',
-    tabelas: tab(MORAIS, PREFIXO + 'Morais (investidor) - Aptos 2 dorm (Mirim) + Aptos 3 dorm (Forte-Guilhermina-Aviação).pdf'),
+    entrega: 'Dez/2028',
+    tabelas: tab(MORAIS, PREFIXO + 'MORAIS - Aptos 2 dorm (Forte-Mirim) + Aptos 3 dorm (Guilhermina-Aviação).pdf'),
     notas: ['Unidades do investidor Morais, mais baratas que as da construtora na tabela de 20/10/2026.'],
     unidades: [
-      rv(MORAIS, { un: '82', dorm: 3, suites: 3, area: 137.83, vagas: '3', valor: 999000, obs: 'À vista; estuda imóvel de menor valor e automóvel. Entrega dez/2027.' }),
-      rv(MORAIS, { un: '86', dorm: 3, suites: 3, area: 152.53, vagas: '3', valor: 1049000, obs: 'À vista; estuda imóvel de menor valor e automóvel. Entrega dez/2027.' }),
+      rv(MORAIS, { un: '82', dorm: 3, suites: 3, area: 137.83, vagas: '3', valor: 999000, obs: 'À vista; estuda imóvel de menor valor e automóvel. Preço para investidor R$ 6.200/m². Entrega prevista dez/2028.' }),
+      rv(MORAIS, { un: '86', dorm: 3, suites: 3, area: 152.53, vagas: '3', valor: 1049000, obs: 'À vista; estuda imóvel de menor valor e automóvel. Preço para investidor R$ 6.200/m². Entrega prevista dez/2028.' }),
     ],
   },
   {
@@ -995,12 +1006,12 @@ const predios = [
     bairro: 'Mirim',
     endereco: 'Rua 23 de Maio, 80 - Mirim - Praia Grande/SP',
     fase: 'obra',
-    entrega: 'Mai/2027',
-    tabelas: tab(MORAIS, PREFIXO + 'Morais (investidor) - Aptos 2 dorm (Mirim) + Aptos 3 dorm (Forte-Guilhermina-Aviação).pdf'),
-    notas: ['A tabela AEJ de 13/10/2026 dá entrega fev/2027; a do Morais, maio/2027.'],
+    entrega: 'Dez/2027',
+    tabelas: tab(MORAIS, PREFIXO + 'MORAIS - Aptos 2 dorm (Forte-Mirim) + Aptos 3 dorm (Guilhermina-Aviação).pdf'),
+    notas: ['A tabela AEJ de 13/10/2026 dá entrega fev/2027; a do Morais (dez/2026), dez/2027.'],
     unidades: [
-      rv(MORAIS, { un: '61', dorm: 2, suites: 1, area: 79, vagas: '2', valor: 477000, obs: 'À vista; estuda imóvel de menor valor e automóvel. Entrega maio/2027.' }),
-      rv(MORAIS, { un: '31', dorm: 2, suites: 1, area: 79, vagas: '2', valor: 457000, obs: 'De R$ 467.000 por R$ 457.000, à vista; estuda imóvel de menor valor e automóvel. Entrega maio/2027.' }),
+      rv(MORAIS, { un: '61', dorm: 2, suites: 1, area: 79, vagas: '2', valor: 429000, obs: 'De R$ 477.000 por R$ 429.000, à vista; estuda imóvel de menor valor e automóvel. Entrega prevista dez/2027.' }),
+      rv(MORAIS, { un: '31', dorm: 2, suites: 1, area: 79, vagas: '2', valor: 409000, obs: 'De R$ 467.000 por R$ 409.000, à vista; estuda imóvel de menor valor e automóvel. Entrega prevista dez/2027.' }),
     ],
   },
   {
@@ -1011,8 +1022,8 @@ const predios = [
     endereco: 'Rua João Sampaio, 532 - Guilhermina - Praia Grande/SP',
     fase: 'obra',
     entrega: 'Dez/2027',
-    tabelas: tab(MORAIS, PREFIXO + 'Morais (investidor) - Aptos 2 dorm (Mirim) + Aptos 3 dorm (Forte-Guilhermina-Aviação).pdf'),
-    unidades: ['42:779000', '142:809000', '141:839000'].map((x) => { const [un, valor] = x.split(':'); return rv(MORAIS, { un, dorm: 3, suites: 1, area: 104.42, vagas: '3 privativas', valor: Number(valor), obs: 'À vista; estuda imóvel de menor valor e automóvel. Entrega dez/2027.' }); }),
+    tabelas: tab(MORAIS, PREFIXO + 'MORAIS - Aptos 2 dorm (Forte-Mirim) + Aptos 3 dorm (Guilhermina-Aviação).pdf'),
+    unidades: ['42:819000', '142:869000', '141:899000'].map((x) => { const [un, valor] = x.split(':'); return rv(MORAIS, { un, dorm: 3, suites: 1, area: 104.42, vagas: '3 privativas', valor: Number(valor), obs: 'À vista; estuda imóvel de menor valor e automóvel. Entrega dez/2027.' }); }),
   },
   {
     id: 'sobrados-tupa-193',
@@ -1042,7 +1053,7 @@ const predios = [
     endereco: 'Rua Abdias Pedrosa, 633 (esquina com Av. Pres. Kennedy) - Vila Caiçara - Praia Grande/SP',
     fase: 'pronto',
     tabelas: tab(GUIOMAR, PREFIXO + '2. CASAS/GUIOMAR - Casa 2 dorm (Caiçara).pdf'),
-    unidades: [rv(GUIOMAR, { un: 'Casa', categoria: 'casa', tipologia: 'Casa isolada 2 dorms (1 suíte)', dorm: 2, suites: 1, area: 136, vagas: '2', valor: 750000, iptu: 242.8, obs: 'Residencial e comercial, zona 1, terreno de 170 m², lavanderia e despensa. Aceita financiamento, imóvel de menor valor e veículo como parte do pagamento.' })],
+    unidades: [rv(GUIOMAR, { un: 'Casa', categoria: 'casa', tipologia: 'Casa isolada 2 dorms (1 suíte)', dorm: 2, suites: 1, area: 136, vagas: '2', valor: 850000, iptu: 242.8, obs: 'Era R$ 750.000; a tabela de 10/12/2026 pede R$ 850.000. Residencial e comercial, esquina com a Av. Pres. Kennedy, terreno de 170 m², churrasqueira, lavanderia e despensa. À vista ou financiamento bancário. Comissão 5%. Chaves com a Guiomar (ligar antes).' })],
   },
   {
     id: 'casa-parque-das-americas',
@@ -1055,16 +1066,6 @@ const predios = [
     unidades: [rv(JEFF, { un: 'Casa 2', categoria: 'casa', tipologia: 'Casa de condomínio sobreposta 2 dorms', dorm: 2, suites: 0, area: 48, vagas: '1', valor: 215000, iptu: 164, obs: 'Apenas 3 casas no condomínio. Aceita financiamento bancário.' })],
   },
   {
-    id: 'casa-jose-demar-peres-509',
-    nome: 'Casa Rua José Demar Peres, 509',
-    cidade: 'Praia Grande',
-    bairro: 'Maracanã',
-    endereco: 'Rua José Demar Peres, 509 - Maracanã - Praia Grande/SP',
-    fase: 'pronto',
-    tabelas: tab(JEFF, PREFIXO + '2. CASAS/JEFFERSON EDUARDO - Casa 2 dorm (Maracanã).pdf'),
-    unidades: [rv(JEFF, { un: 'Casa', categoria: 'casa', tipologia: 'Casa 2 dorms (1 suíte)', dorm: 2, suites: 1, area: 74, vagas: '2 cobertas', valor: 430000, iptu: 280, obs: '450 m da praia, churrasqueira nos fundos. Financiamento somente por banco privado.' })],
-  },
-  {
     id: 'ed-santa-clara-ocian',
     nome: 'Ed. Santa Clara',
     cidade: 'Praia Grande',
@@ -1072,7 +1073,7 @@ const predios = [
     endereco: 'Rua Kikusaburo Tanaka, 188 - Ocian - Praia Grande/SP',
     fase: 'pronto',
     tabelas: tab(JEFF, PREFIXO + '2. CASAS/JEFFERSON EDUARDO - Casa 2 dorm (Maracanã).pdf'),
-    unidades: [rv(JEFF, { un: '107', tipologia: 'Kitnet', dorm: 0, suites: 0, vagas: '', valor: 140000, cond: 341, iptu: 68, obs: 'Primeiro andar, última do corredor, porteira fechada. À vista ou financiamento bancário com 50% de entrada.' })],
+    unidades: [rv(JEFF, { un: '107', tipologia: 'Kitnet', dorm: 0, suites: 0, vagas: '', valor: 135000, cond: 341, iptu: 68, obs: 'Era R$ 140.000. Primeiro andar, última do corredor, porteira fechada. À vista ou financiamento bancário com 50% de entrada.' })],
   },
   {
     id: 'sobrado-tupi-zona-2',
@@ -1168,17 +1169,6 @@ const predios = [
     notas: ['Código 331 na tabela. Número da casa não informado; mapa por nome.'],
     tabelas: tab(MMORAES, PREFIXO + '2. CASAS/MARCELO MORAES - Casa 2 dorm (Samambaia) + Casa 3 dorm (Imperador).pdf'),
     unidades: [rv(MMORAES, { un: 'Cód. 331', categoria: 'casa', tipologia: 'Casa sobreposta 2 dorms', dorm: 2, suites: 0, vagas: '1', valor: 225000, conf: true, obs: 'Exclusividade, comissão de 6% Fifty. Aceita veículo como parte do pagamento; à vista. Texto da tabela com leitura embaralhada (confirmar).' })],
-  },
-  {
-    id: 'casa-jd-imperador-sao-leopoldo',
-    nome: 'Casa Rua Visconde de São Leopoldo (Imperador)',
-    cidade: 'Praia Grande',
-    bairro: 'Imperador',
-    endereco: 'Rua Visconde de São Leopoldo - Jardim Imperador - Praia Grande/SP',
-    fase: 'pronto',
-    notas: ['Número da casa não informado na tabela.'],
-    tabelas: tab(MMORAES, PREFIXO + '2. CASAS/MARCELO MORAES - Casa 2 dorm (Samambaia) + Casa 3 dorm (Imperador).pdf'),
-    unidades: [rv(MMORAES, { un: 'Cód. (3 dorms)', categoria: 'casa', tipologia: 'Casa isolada 3 dorms (1 suíte) + edícula com suíte', dorm: 3, suites: 2, vagas: '2', valor: 750000, obs: 'Exclusividade, comissão de 6% Fifty. 300 m do mar, sala de 2 ambientes, garagem. À vista ou financiamento bancário.' })],
   },
   {
     id: 'res-backdoor',
@@ -1475,5 +1465,5 @@ for (const p of predios) {
   if (!ja.entrega && p.entrega) ja.entrega = p.entrega;
 }
 const unicos = [...porPredio.values()];
-writeFileSync('dados/origem/drive-mes.json', JSON.stringify({ arquivo: 'Google Drive/Outubro - Tabelas', lidoEm: '2026-10-26', sobre: 'Prédios das tabelas da pasta do mês que ainda não estavam no painel ou estavam incompletos.', predios: unicos }, null, 1) + '\n');
+writeFileSync('dados/origem/drive-mes.json', JSON.stringify({ arquivo: 'Google Drive/Outubro - Tabelas', lidoEm: '2026-12-10', sobre: 'Prédios das tabelas da pasta do mês que ainda não estavam no painel ou estavam incompletos.', predios: unicos }, null, 1) + '\n');
 console.log(unicos.length, 'prédios,', unicos.reduce((n, p) => n + p.unidades.length, 0), 'unidades');

@@ -1,6 +1,6 @@
 {
  "arquivo": "Google Drive/Outubro - Tabelas",
- "lidoEm": "2026-10-26",
+ "lidoEm": "2026-12-10",
  "sobre": "Prédios das tabelas da pasta do mês que ainda não estavam no painel ou estavam incompletos.",
  "predios": [
   {
@@ -403,10 +403,10 @@
      "arquivo": "9. REVENDAS/AEJ - Aptos 2 dorm (Mirim-Mongaguá-SP).pdf"
     },
     {
-     "fonte": "Morais Investimento (tabela de setembro/2026)",
+     "fonte": "Morais Investimento (tabela de dezembro/2026)",
      "contato": "Manccini (13) 97410-5109 · Morais (15) 98106-0706",
-     "atualizadoEm": "setembro/2026",
-     "arquivo": "9. REVENDAS/Morais (investidor) - Aptos 2 dorm (Mirim) + Aptos 3 dorm (Forte-Guilhermina-Aviação).pdf"
+     "atualizadoEm": "dezembro/2026",
+     "arquivo": "9. REVENDAS/MORAIS - Aptos 2 dorm (Forte-Mirim) + Aptos 3 dorm (Guilhermina-Aviação).pdf"
     }
    ],
    "unidades": [
@@ -431,12 +431,12 @@
      "suites": 1,
      "area": 79,
      "vagas": "2",
-     "valor": 477000,
+     "valor": 429000,
      "status": "disponivel",
-     "obs": "À vista; estuda imóvel de menor valor e automóvel. Entrega maio/2027.",
-     "fonte": "Morais Investimento (tabela de setembro/2026)",
+     "obs": "De R$ 477.000 por R$ 429.000, à vista; estuda imóvel de menor valor e automóvel. Entrega prevista dez/2027.",
+     "fonte": "Morais Investimento (tabela de dezembro/2026)",
      "contato": "Manccini (13) 97410-5109 · Morais (15) 98106-0706",
-     "tabela": "setembro/2026"
+     "tabela": "dezembro/2026"
     },
     {
      "unidade": "31",
@@ -445,16 +445,16 @@
      "suites": 1,
      "area": 79,
      "vagas": "2",
-     "valor": 457000,
+     "valor": 409000,
      "status": "disponivel",
-     "obs": "De R$ 467.000 por R$ 457.000, à vista; estuda imóvel de menor valor e automóvel. Entrega maio/2027.",
-     "fonte": "Morais Investimento (tabela de setembro/2026)",
+     "obs": "De R$ 467.000 por R$ 409.000, à vista; estuda imóvel de menor valor e automóvel. Entrega prevista dez/2027.",
+     "fonte": "Morais Investimento (tabela de dezembro/2026)",
      "contato": "Manccini (13) 97410-5109 · Morais (15) 98106-0706",
-     "tabela": "setembro/2026"
+     "tabela": "dezembro/2026"
     }
    ],
    "notas": [
-    "A tabela AEJ de 13/10/2026 dá entrega fev/2027; a do Morais, maio/2027."
+    "A tabela AEJ de 13/10/2026 dá entrega fev/2027; a do Morais (dez/2026), dez/2027."
    ]
   },
   {
@@ -845,41 +845,6 @@
    "notas": []
   },
   {
-   "id": "res-eduardo-alciati",
-   "nome": "Res. Eduardo Alciati",
-   "cidade": "Praia Grande",
-   "bairro": "Canto do Forte",
-   "endereco": "Av. Marechal Hermes, 126 - Canto do Forte - Praia Grande/SP",
-   "fase": "pronto",
-   "tabelas": [
-    {
-     "fonte": "Puddo Construtora (revenda)",
-     "contato": "Leandro (13) 99612-7171 · escritório (13) 3474-1919",
-     "atualizadoEm": "sem data (arquivo de 21/10/2026)",
-     "arquivo": "9. REVENDAS/PUDDO - Apto 1 dorm (Tupi) + Apto 2 dorm (Forte).pdf"
-    }
-   ],
-   "unidades": [
-    {
-     "unidade": "20º andar",
-     "tipologia": "2 dorms",
-     "dorm": 2,
-     "suites": 0,
-     "area": 99,
-     "vagas": "1 privativa",
-     "valor": 950000,
-     "cond": 677.69,
-     "iptu": 553.21,
-     "status": "disponivel",
-     "obs": "Apartamento no 20º andar, 50 m da praia, 3 banheiros, móveis planejados. Ligar para agendar visita. A tabela não informa o número do apartamento.",
-     "fonte": "Puddo Construtora (revenda)",
-     "contato": "Leandro (13) 99612-7171 · escritório (13) 3474-1919",
-     "tabela": "sem data (arquivo de 21/10/2026)"
-    }
-   ],
-   "notas": []
-  },
-  {
    "id": "res-lusa-telles",
    "nome": "Res. Lusa Telles",
    "cidade": "Praia Grande",
@@ -890,7 +855,7 @@
     {
      "fonte": "Puddo Construtora (revenda)",
      "contato": "Leandro (13) 99612-7171 · escritório (13) 3474-1919",
-     "atualizadoEm": "sem data (arquivo de 21/10/2026)",
+     "atualizadoEm": "sem data (arquivo de 09/12/2026)",
      "arquivo": "9. REVENDAS/PUDDO - Apto 1 dorm (Tupi) + Apto 2 dorm (Forte).pdf"
     }
    ],
@@ -909,7 +874,7 @@
      "obs": "Sacada, lazer completo. Ligar para agendar visita.",
      "fonte": "Puddo Construtora (revenda)",
      "contato": "Leandro (13) 99612-7171 · escritório (13) 3474-1919",
-     "tabela": "sem data (arquivo de 21/10/2026)"
+     "tabela": "sem data (arquivo de 09/12/2026)"
     }
    ],
    "notas": []
@@ -1109,57 +1074,166 @@
    ]
   },
   {
-   "id": "res-ipe",
-   "nome": "Residencial Ipê",
+   "id": "waldemar-crevatin-303",
+   "nome": "Ed. Waldemar Crevatin",
    "cidade": "Praia Grande",
-   "bairro": "Guilhermina",
-   "endereco": "Rua Colômbia, 665 - Guilhermina - Praia Grande/SP",
+   "bairro": "Tupi",
+   "endereco": "Rua Caiapós, 184 - Vila Noêmia - Praia Grande/SP",
    "fase": "pronto",
-   "lazer": [
-    "Espaço churrasqueira (5)",
-    "Espaço fitness",
-    "Salão de jogos",
-    "Brinquedoteca",
-    "Salão de festas",
-    "Piscina adulto/infantil",
-    "Sauna"
-   ],
    "tabelas": [
     {
-     "fonte": "Construtora Arco-Íris Mar (revendas, atualizada 08/10/2026)",
-     "contato": "Zelador Lucas (13) 99638-1869 (visitas); material para corretores credenciados",
-     "atualizadoEm": "08/10/2026",
-     "arquivo": "9. REVENDAS/ARCO IRIS - Apto 2 dorm (Guilhermina) + Apto 3 dorm (Caiçara).pdf"
+     "fonte": "Construtora Arco-Íris Mar (revendas, gerada em 09/12/2026)",
+     "contato": "Arco-Íris-Mar Comercial (13) 97418-5096",
+     "atualizadoEm": "09/12/2026",
+     "arquivo": "9. REVENDAS/ARCO ÍRIS - Apto 2 dorm (Tupi) + Apto 3 dorm (Caiçara) + Sobrados 2 dorm (Maracanã).pdf"
     }
-   ],
-   "notas": [
-    "Visitas seg-sáb, 9h às 17h, apresentando CRECI; pedir autorização ao zelador. Proibido Airbnb."
    ],
    "unidades": [
     {
-     "unidade": "1104",
-     "andar": 11,
-     "tipologia": "2 dorms (1 suíte)",
+     "unidade": "303",
+     "andar": 3,
+     "tipologia": "2 dorms",
      "dorm": 2,
-     "suites": 1,
-     "area": 94.6,
-     "vagas": "2",
-     "valor": 800000,
-     "cond": 713.05,
-     "iptu": 612.08,
+     "suites": 0,
+     "area": 44.16,
+     "vagas": "1",
+     "valor": 320000,
+     "cond": 813.57,
+     "iptu": 201,
      "status": "disponivel",
-     "obs": "Pronto para morar, móveis planejados. Entrada R$ 320.000 + 100x de R$ 4.800 (poupança + 0,3% a.m.). Aceita financiamento bancário.",
-     "fonte": "Construtora Arco-Íris Mar (revendas, atualizada 08/10/2026)",
-     "contato": "Zelador Lucas (13) 99638-1869 (visitas); material para corretores credenciados",
-     "tabela": "08/10/2026",
-     "entrada": 320000,
+     "obs": "Prédio sem elevador. IPTU 2026 quitado; condomínio inclui fundo de reserva e rateio de gás. Entrada R$ 150.000 + 100x de R$ 1.700. Aceita financiamento bancário. Recebido em permuta pela Arco-Íris-Mar. Parcelas corrigidas pela poupança + 0,3% a.m.",
+     "fonte": "Construtora Arco-Íris Mar (revendas, gerada em 09/12/2026)",
+     "contato": "Arco-Íris-Mar Comercial (13) 97418-5096",
+     "tabela": "09/12/2026",
+     "entrada": 150000,
      "fluxo": {
-      "entrada": 320000,
+      "entrada": 150000,
       "parcQtd": 100,
-      "parcVal": 4800
+      "parcVal": 1700
      }
     }
-   ]
+   ],
+   "notas": []
+  },
+  {
+   "id": "sobrado-geraldina-hatz-roder-234",
+   "nome": "Sobrado geminado Rua Geraldina Hatz Roder, 234 (Casa 2)",
+   "cidade": "Praia Grande",
+   "bairro": "Maracanã",
+   "endereco": "Rua Geraldina Hatz Roder, 234 - Balneário Maracanã - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Construtora Arco-Íris Mar (revendas, gerada em 09/12/2026)",
+     "contato": "Arco-Íris-Mar Comercial (13) 97418-5096",
+     "atualizadoEm": "09/12/2026",
+     "arquivo": "9. REVENDAS/ARCO ÍRIS - Apto 2 dorm (Tupi) + Apto 3 dorm (Caiçara) + Sobrados 2 dorm (Maracanã).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Casa 2",
+     "tipologia": "Sobrado geminado 2 dorms (2 suítes)",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 2,
+     "area": 83.21,
+     "vagas": "1",
+     "valor": 500000,
+     "status": "disponivel",
+     "obs": "Lavabo. Perto do novo shopping, cartório, Hospital Casa de Saúde, mercado, novo parque e prefeitura. Entrada R$ 200.000 + 100x de R$ 3.000. Recebido em permuta pela Arco-Íris-Mar. Parcelas corrigidas pela poupança + 0,3% a.m.",
+     "fonte": "Construtora Arco-Íris Mar (revendas, gerada em 09/12/2026)",
+     "contato": "Arco-Íris-Mar Comercial (13) 97418-5096",
+     "tabela": "09/12/2026",
+     "entrada": 200000,
+     "fluxo": {
+      "entrada": 200000,
+      "parcQtd": 100,
+      "parcVal": 3000
+     }
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "sobrado-geraldina-hatz-roder-240",
+   "nome": "Sobrado geminado Rua Geraldina Hatz Roder, 240 (Casa 1)",
+   "cidade": "Praia Grande",
+   "bairro": "Maracanã",
+   "endereco": "Rua Geraldina Hatz Roder, 240 - Balneário Maracanã - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Construtora Arco-Íris Mar (revendas, gerada em 09/12/2026)",
+     "contato": "Arco-Íris-Mar Comercial (13) 97418-5096",
+     "atualizadoEm": "09/12/2026",
+     "arquivo": "9. REVENDAS/ARCO ÍRIS - Apto 2 dorm (Tupi) + Apto 3 dorm (Caiçara) + Sobrados 2 dorm (Maracanã).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Casa 1",
+     "tipologia": "Sobrado geminado 2 dorms (1 suíte)",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 1,
+     "area": 76.09,
+     "vagas": "1",
+     "valor": 530000,
+     "status": "disponivel",
+     "obs": "Lavabo. Perto do novo shopping, cartório, Hospital Casa de Saúde, mercado, novo parque e prefeitura. Entrada R$ 220.000 + 100x de R$ 3.100. Recebido em permuta pela Arco-Íris-Mar. Parcelas corrigidas pela poupança + 0,3% a.m.",
+     "fonte": "Construtora Arco-Íris Mar (revendas, gerada em 09/12/2026)",
+     "contato": "Arco-Íris-Mar Comercial (13) 97418-5096",
+     "tabela": "09/12/2026",
+     "entrada": 220000,
+     "fluxo": {
+      "entrada": 220000,
+      "parcQtd": 100,
+      "parcVal": 3100
+     }
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "sobrado-geraldina-hatz-roder-230",
+   "nome": "Sobrado geminado Rua Geraldina Hatz Roder, 230 (Casa 3)",
+   "cidade": "Praia Grande",
+   "bairro": "Maracanã",
+   "endereco": "Rua Geraldina Hatz Roder, 230 - Balneário Maracanã - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Construtora Arco-Íris Mar (revendas, gerada em 09/12/2026)",
+     "contato": "Arco-Íris-Mar Comercial (13) 97418-5096",
+     "atualizadoEm": "09/12/2026",
+     "arquivo": "9. REVENDAS/ARCO ÍRIS - Apto 2 dorm (Tupi) + Apto 3 dorm (Caiçara) + Sobrados 2 dorm (Maracanã).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Casa 3",
+     "tipologia": "Sobrado geminado 2 dorms (1 suíte)",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 1,
+     "area": 96.93,
+     "vagas": "1",
+     "valor": 580000,
+     "status": "disponivel",
+     "obs": "Lavabo. Perto do novo shopping, cartório, Hospital Casa de Saúde, mercado, novo parque e prefeitura. Entrada R$ 230.000 + 100x de R$ 3.500. Recebido em permuta pela Arco-Íris-Mar. Parcelas corrigidas pela poupança + 0,3% a.m.",
+     "fonte": "Construtora Arco-Íris Mar (revendas, gerada em 09/12/2026)",
+     "contato": "Arco-Íris-Mar Comercial (13) 97418-5096",
+     "tabela": "09/12/2026",
+     "entrada": 230000,
+     "fluxo": {
+      "entrada": 230000,
+      "parcQtd": 100,
+      "parcVal": 3500
+     }
+    }
+   ],
+   "notas": []
   },
   {
    "id": "jardim-das-tulipas",
@@ -1170,10 +1244,10 @@
    "fase": "pronto",
    "tabelas": [
     {
-     "fonte": "Construtora Arco-Íris Mar (revendas, atualizada 08/10/2026)",
-     "contato": "Zelador Lucas (13) 99638-1869 (visitas); material para corretores credenciados",
-     "atualizadoEm": "08/10/2026",
-     "arquivo": "9. REVENDAS/ARCO IRIS - Apto 2 dorm (Guilhermina) + Apto 3 dorm (Caiçara).pdf"
+     "fonte": "Construtora Arco-Íris Mar (revendas, gerada em 09/12/2026)",
+     "contato": "Arco-Íris-Mar Comercial (13) 97418-5096",
+     "atualizadoEm": "09/12/2026",
+     "arquivo": "9. REVENDAS/ARCO ÍRIS - Apto 2 dorm (Tupi) + Apto 3 dorm (Caiçara) + Sobrados 2 dorm (Maracanã).pdf"
     }
    ],
    "unidades": [
@@ -1189,10 +1263,10 @@
      "cond": 859.1,
      "iptu": 826.96,
      "status": "disponivel",
-     "obs": "Pronto para morar, sacada gourmet, móveis planejados. Entrada R$ 500.000 + 100x de R$ 7.500 (poupança + 0,3% a.m.). Aceita financiamento bancário.",
-     "fonte": "Construtora Arco-Íris Mar (revendas, atualizada 08/10/2026)",
-     "contato": "Zelador Lucas (13) 99638-1869 (visitas); material para corretores credenciados",
-     "tabela": "08/10/2026",
+     "obs": "Pronto para morar, mobiliado, sacada gourmet. Entrada R$ 500.000 + 100x de R$ 7.500 (poupança + 0,3% a.m.). Aceita financiamento bancário.",
+     "fonte": "Construtora Arco-Íris Mar (revendas, gerada em 09/12/2026)",
+     "contato": "Arco-Íris-Mar Comercial (13) 97418-5096",
+     "tabela": "09/12/2026",
      "entrada": 500000,
      "fluxo": {
       "entrada": 500000,
@@ -1648,7 +1722,7 @@
     {
      "fonte": "Coralon (revenda)",
      "contato": "Claudio (13) 99639-2663",
-     "atualizadoEm": "sem data (arquivo de 23/10/2026)",
+     "atualizadoEm": "sem data (arquivo de 09/12/2026)",
      "arquivo": "9. REVENDAS/CORALON - Apto 2 dorm (Tupi).pdf"
     }
    ],
@@ -1661,14 +1735,14 @@
      "suites": 2,
      "area": 97,
      "vagas": "2",
-     "valor": 1180000,
+     "valor": 1050000,
      "cond": 765,
      "iptu": 618,
      "status": "disponivel",
-     "obs": "Totalmente mobiliado e decorado, marcenaria planejada, automação via Alexa, ar-condicionado, som embutido, varanda gourmet com churrasqueira e cervejeira. Vista panorâmica, inclusive para o mar; cerca de 200 m da praia. Porteira fechada. À vista ou banco. Comissão de 6%. Visitas com aviso prévio e CRECI por WhatsApp.",
+     "obs": "Era R$ 1.180.000; na tabela atual tem R$ 130 mil de desconto. Totalmente mobiliado e decorado, marcenaria planejada, automação via Alexa, ar-condicionado, som embutido, varanda gourmet com churrasqueira e cervejeira. Vista panorâmica, inclusive para o mar; cerca de 200 m da praia. Porteira fechada. À vista ou banco. Comissão de 6%. Visitas com aviso prévio e CRECI por WhatsApp.",
      "fonte": "Coralon (revenda)",
      "contato": "Claudio (13) 99639-2663",
-     "tabela": "sem data (arquivo de 23/10/2026)",
+     "tabela": "sem data (arquivo de 09/12/2026)",
      "vistaMar": true
     }
    ],
@@ -2527,10 +2601,10 @@
      "arquivo": "9. REVENDAS/METRO QUADRADO - Aptos 1 dorm (Aviação-Ocian) + Aptos 2 dorm (Aviação).pdf"
     },
     {
-     "fonte": "Morais Investimento (tabela de setembro/2026)",
+     "fonte": "Morais Investimento (tabela de dezembro/2026)",
      "contato": "Manccini (13) 97410-5109 · Morais (15) 98106-0706",
-     "atualizadoEm": "setembro/2026",
-     "arquivo": "9. REVENDAS/Morais (investidor) - Aptos 2 dorm (Mirim) + Aptos 3 dorm (Forte-Guilhermina-Aviação).pdf"
+     "atualizadoEm": "dezembro/2026",
+     "arquivo": "9. REVENDAS/MORAIS - Aptos 2 dorm (Forte-Mirim) + Aptos 3 dorm (Guilhermina-Aviação).pdf"
     }
    ],
    "unidades": [
@@ -2555,12 +2629,12 @@
      "suites": 3,
      "area": 105.96,
      "vagas": "3",
-     "valor": 1197000,
+     "valor": 1200000,
      "status": "disponivel",
-     "obs": "Previsão de entrega jun/2026 (conferir). No dinheiro; aceita apartamento como parte do pagamento. Comissão 5%.",
-     "fonte": "Morais Investimento (tabela de setembro/2026)",
+     "obs": "Era R$ 1.197.000. Previsão de entrega jun/2026 (conferir). No dinheiro; aceita apartamento como parte do pagamento. Comissão 5%.",
+     "fonte": "Morais Investimento (tabela de dezembro/2026)",
      "contato": "Manccini (13) 97410-5109 · Morais (15) 98106-0706",
-     "tabela": "setembro/2026"
+     "tabela": "dezembro/2026"
     }
    ],
    "notas": [],
@@ -2600,42 +2674,6 @@
    "notas": []
   },
   {
-   "id": "ed-vasco-da-gama",
-   "nome": "Ed. Vasco da Gama",
-   "cidade": "Praia Grande",
-   "bairro": "Aviação",
-   "endereco": "Rua Vasco da Gama, 80 - Aviação - Praia Grande/SP",
-   "fase": "pronto",
-   "tabelas": [
-    {
-     "fonte": "Bom Lugar Imóveis (tabela de 26/10/2026)",
-     "contato": "Edmilson (13) 97405-1465",
-     "atualizadoEm": "26/10/2026",
-     "arquivo": "9. REVENDAS/BOM LUGAR - Apto 2 dorm (Tupi) + Apto 3 dorm (Aviação-Caiçara).pdf"
-    }
-   ],
-   "unidades": [
-    {
-     "unidade": "144",
-     "tipologia": "3 dorms (3 suítes)",
-     "dorm": 3,
-     "suites": 3,
-     "area": 134,
-     "vagas": "2",
-     "valor": 1200000,
-     "cond": 882.05,
-     "iptu": 738.84,
-     "status": "disponivel",
-     "obs": "Voltou ao mercado e baixou de R$ 1.250.000 para R$ 1.200.000. Varanda gourmet vista mar, 80 m da praia, andar alto, lavabo, gás encanado. Ref. 1917.",
-     "fonte": "Bom Lugar Imóveis (tabela de 26/10/2026)",
-     "contato": "Edmilson (13) 97405-1465",
-     "tabela": "26/10/2026",
-     "vistaMar": true
-    }
-   ],
-   "notas": []
-  },
-  {
    "id": "ed-praia-grande-marcondes",
    "nome": "Ed. Praia Grande",
    "cidade": "Praia Grande",
@@ -2644,9 +2682,9 @@
    "fase": "pronto",
    "tabelas": [
     {
-     "fonte": "Bom Lugar Imóveis (tabela de 26/10/2026)",
+     "fonte": "Bom Lugar Imóveis (tabela de 02/12/2026)",
      "contato": "Edmilson (13) 97405-1465",
-     "atualizadoEm": "26/10/2026",
+     "atualizadoEm": "02/12/2026",
      "arquivo": "9. REVENDAS/BOM LUGAR - Apto 2 dorm (Tupi) + Apto 3 dorm (Aviação-Caiçara).pdf"
     }
    ],
@@ -2663,25 +2701,9 @@
      "iptu": 265.07,
      "status": "disponivel",
      "obs": "Totalmente reformado, sacada frente rua, 290 m da praia, portaria 24h. Valor baixou. Ref. 12681.",
-     "fonte": "Bom Lugar Imóveis (tabela de 26/10/2026)",
+     "fonte": "Bom Lugar Imóveis (tabela de 02/12/2026)",
      "contato": "Edmilson (13) 97405-1465",
-     "tabela": "26/10/2026"
-    },
-    {
-     "unidade": "45 MG",
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "suites": 0,
-     "area": 48.74,
-     "vagas": "1",
-     "valor": 330000,
-     "cond": 562,
-     "iptu": 265.07,
-     "status": "reservado",
-     "obs": "Reservado. Ref. 12351.",
-     "fonte": "Bom Lugar Imóveis (tabela de 26/10/2026)",
-     "contato": "Edmilson (13) 97405-1465",
-     "tabela": "26/10/2026"
+     "tabela": "02/12/2026"
     }
    ],
    "notas": []
@@ -2695,9 +2717,9 @@
    "fase": "pronto",
    "tabelas": [
     {
-     "fonte": "Bom Lugar Imóveis (tabela de 26/10/2026)",
+     "fonte": "Bom Lugar Imóveis (tabela de 02/12/2026)",
      "contato": "Edmilson (13) 97405-1465",
-     "atualizadoEm": "26/10/2026",
+     "atualizadoEm": "02/12/2026",
      "arquivo": "9. REVENDAS/BOM LUGAR - Apto 2 dorm (Tupi) + Apto 3 dorm (Aviação-Caiçara).pdf"
     }
    ],
@@ -2714,9 +2736,9 @@
      "iptu": 322.45,
      "status": "disponivel",
      "obs": "Mobiliado (retira TVs, alguns eletrodomésticos e objetos pessoais). Lazer completo, 2 elevadores. Visitas com acompanhamento. Ref. 13204.",
-     "fonte": "Bom Lugar Imóveis (tabela de 26/10/2026)",
+     "fonte": "Bom Lugar Imóveis (tabela de 02/12/2026)",
      "contato": "Edmilson (13) 97405-1465",
-     "tabela": "26/10/2026"
+     "tabela": "02/12/2026"
     }
    ],
    "notas": []
@@ -2730,9 +2752,9 @@
    "fase": "pronto",
    "tabelas": [
     {
-     "fonte": "Bom Lugar Imóveis (tabela de 26/10/2026)",
+     "fonte": "Bom Lugar Imóveis (tabela de 02/12/2026)",
      "contato": "Edmilson (13) 97405-1465",
-     "atualizadoEm": "26/10/2026",
+     "atualizadoEm": "02/12/2026",
      "arquivo": "9. REVENDAS/BOM LUGAR - Apto 2 dorm (Tupi) + Apto 3 dorm (Aviação-Caiçara).pdf"
     }
    ],
@@ -2749,76 +2771,45 @@
      "iptu": 443.16,
      "status": "disponivel",
      "obs": "Sacada gourmet, mobiliado, 300 m da praia, lazer completo, portaria digital, gás encanado. Ref. 11915.",
-     "fonte": "Bom Lugar Imóveis (tabela de 26/10/2026)",
+     "fonte": "Bom Lugar Imóveis (tabela de 02/12/2026)",
      "contato": "Edmilson (13) 97405-1465",
-     "tabela": "26/10/2026"
+     "tabela": "02/12/2026"
     }
    ],
    "notas": []
   },
   {
-   "id": "ed-henrique-magno-i",
-   "nome": "Ed. Henrique Magno I",
+   "id": "ed-talisma-guilhermina",
+   "nome": "Ed. Talismã",
    "cidade": "Praia Grande",
-   "bairro": "Aviação",
-   "endereco": "Rua José Calixto do Carmo, 295 - Aviação - Praia Grande/SP",
+   "bairro": "Guilhermina",
+   "endereco": "Rua Embaré, 47 - Guilhermina - Praia Grande/SP",
    "fase": "pronto",
    "tabelas": [
     {
-     "fonte": "Bom Lugar Imóveis (tabela de 26/10/2026)",
+     "fonte": "Bom Lugar Imóveis (tabela de 02/12/2026)",
      "contato": "Edmilson (13) 97405-1465",
-     "atualizadoEm": "26/10/2026",
+     "atualizadoEm": "02/12/2026",
      "arquivo": "9. REVENDAS/BOM LUGAR - Apto 2 dorm (Tupi) + Apto 3 dorm (Aviação-Caiçara).pdf"
     }
    ],
    "unidades": [
     {
-     "unidade": "105",
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "suites": 0,
-     "area": 52,
-     "vagas": "1",
-     "valor": 350000,
-     "cond": 549,
-     "iptu": 294.11,
-     "status": "reservado",
-     "obs": "Reservado. Semimobiliado, varanda gourmet. Ref. 13325.",
-     "fonte": "Bom Lugar Imóveis (tabela de 26/10/2026)",
+     "unidade": "Cobertura 1004",
+     "tipologia": "3 dorms (1 suíte)",
+     "dorm": 3,
+     "suites": 1,
+     "area": 114.48,
+     "vagas": "2 demarcadas",
+     "valor": 1200000,
+     "cond": 1155.59,
+     "iptu": 547.82,
+     "status": "disponivel",
+     "obs": "Cobertura com piscina e espaço gourmet, sala 3 ambientes; ficam os planejados. Prédio com salão de festas e portaria 24h. Aceita financiamento bancário (feito pela Bom Lugar), permuta em PG de menor valor e carro como parte. Ref. 10134. Comissão 5%.",
+     "fonte": "Bom Lugar Imóveis (tabela de 02/12/2026)",
      "contato": "Edmilson (13) 97405-1465",
-     "tabela": "26/10/2026"
-    },
-    {
-     "unidade": "85",
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "suites": 0,
-     "area": 52,
-     "vagas": "1",
-     "valor": 360000,
-     "cond": 549,
-     "iptu": 294.11,
-     "status": "reservado",
-     "obs": "Reservado. Mobiliado, varanda gourmet. Ref. 13338.",
-     "fonte": "Bom Lugar Imóveis (tabela de 26/10/2026)",
-     "contato": "Edmilson (13) 97405-1465",
-     "tabela": "26/10/2026"
-    },
-    {
-     "unidade": "34",
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "suites": 0,
-     "area": 54,
-     "vagas": "1",
-     "valor": 360000,
-     "cond": 527,
-     "iptu": 304,
-     "status": "reservado",
-     "obs": "Reservado. Mobiliado, varanda gourmet. Ref. 13290.",
-     "fonte": "Bom Lugar Imóveis (tabela de 26/10/2026)",
-     "contato": "Edmilson (13) 97405-1465",
-     "tabela": "26/10/2026"
+     "tabela": "02/12/2026",
+     "vistaMar": true
     }
    ],
    "notas": []
@@ -2832,9 +2823,9 @@
    "fase": "pronto",
    "tabelas": [
     {
-     "fonte": "Bom Lugar Imóveis (tabela de 26/10/2026)",
+     "fonte": "Bom Lugar Imóveis (tabela de 02/12/2026)",
      "contato": "Edmilson (13) 97405-1465",
-     "atualizadoEm": "26/10/2026",
+     "atualizadoEm": "02/12/2026",
      "arquivo": "9. REVENDAS/BOM LUGAR - Apto 2 dorm (Tupi) + Apto 3 dorm (Aviação-Caiçara).pdf"
     }
    ],
@@ -2849,11 +2840,11 @@
      "valor": 460000,
      "cond": 713.44,
      "iptu": 355.86,
-     "status": "suspenso",
-     "obs": "Suspenso, em reforma. Sacada, 2 elevadores. Ref. 11337.",
-     "fonte": "Bom Lugar Imóveis (tabela de 26/10/2026)",
+     "status": "reservado",
+     "obs": "Com proposta na tabela de 02/12/2026. Vista mar, sacada, 2 elevadores. Aceita financiamento bancário. Ref. 11337.",
+     "fonte": "Bom Lugar Imóveis (tabela de 02/12/2026)",
      "contato": "Edmilson (13) 97405-1465",
-     "tabela": "26/10/2026"
+     "tabela": "02/12/2026"
     }
    ],
    "notas": []
@@ -3394,19 +3385,52 @@
    ]
   },
   {
+   "id": "ed-orypaba-forte",
+   "nome": "Ed. Orypaba",
+   "cidade": "Praia Grande",
+   "bairro": "Canto do Forte",
+   "endereco": "Av. Marechal Mallet, 208 - Canto do Forte - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Morais Investimento (tabela de dezembro/2026)",
+     "contato": "Manccini (13) 97410-5109 · Morais (15) 98106-0706",
+     "atualizadoEm": "dezembro/2026",
+     "arquivo": "9. REVENDAS/MORAIS - Aptos 2 dorm (Forte-Mirim) + Aptos 3 dorm (Guilhermina-Aviação).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "95",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 96,
+     "vagas": "1",
+     "valor": 599000,
+     "status": "disponivel",
+     "obs": "Semimobiliado, varanda, 2 elevadores, academia, salão de festas, portaria virtual. Visita só com pré-agendamento e, por enquanto, só com cliente final; desocupa em jan/fev de 2027. Estuda imóvel e automóvel de menor valor. Comissão 5%.",
+     "fonte": "Morais Investimento (tabela de dezembro/2026)",
+     "contato": "Manccini (13) 97410-5109 · Morais (15) 98106-0706",
+     "tabela": "dezembro/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
    "id": "legacy-residence-morais",
    "nome": "Legacy Residence",
    "cidade": "Praia Grande",
    "bairro": "Aviação",
    "endereco": "Rua Dr. Júlio de Mesquita Filho, 110 - Aviação - Praia Grande/SP",
    "fase": "obra",
-   "entrega": "Dez/2027",
+   "entrega": "Dez/2028",
    "tabelas": [
     {
-     "fonte": "Morais Investimento (tabela de setembro/2026)",
+     "fonte": "Morais Investimento (tabela de dezembro/2026)",
      "contato": "Manccini (13) 97410-5109 · Morais (15) 98106-0706",
-     "atualizadoEm": "setembro/2026",
-     "arquivo": "9. REVENDAS/Morais (investidor) - Aptos 2 dorm (Mirim) + Aptos 3 dorm (Forte-Guilhermina-Aviação).pdf"
+     "atualizadoEm": "dezembro/2026",
+     "arquivo": "9. REVENDAS/MORAIS - Aptos 2 dorm (Forte-Mirim) + Aptos 3 dorm (Guilhermina-Aviação).pdf"
     }
    ],
    "notas": [
@@ -3422,10 +3446,10 @@
      "vagas": "3",
      "valor": 999000,
      "status": "disponivel",
-     "obs": "À vista; estuda imóvel de menor valor e automóvel. Entrega dez/2027.",
-     "fonte": "Morais Investimento (tabela de setembro/2026)",
+     "obs": "À vista; estuda imóvel de menor valor e automóvel. Preço para investidor R$ 6.200/m². Entrega prevista dez/2028.",
+     "fonte": "Morais Investimento (tabela de dezembro/2026)",
      "contato": "Manccini (13) 97410-5109 · Morais (15) 98106-0706",
-     "tabela": "setembro/2026"
+     "tabela": "dezembro/2026"
     },
     {
      "unidade": "86",
@@ -3436,10 +3460,10 @@
      "vagas": "3",
      "valor": 1049000,
      "status": "disponivel",
-     "obs": "À vista; estuda imóvel de menor valor e automóvel. Entrega dez/2027.",
-     "fonte": "Morais Investimento (tabela de setembro/2026)",
+     "obs": "À vista; estuda imóvel de menor valor e automóvel. Preço para investidor R$ 6.200/m². Entrega prevista dez/2028.",
+     "fonte": "Morais Investimento (tabela de dezembro/2026)",
      "contato": "Manccini (13) 97410-5109 · Morais (15) 98106-0706",
-     "tabela": "setembro/2026"
+     "tabela": "dezembro/2026"
     }
    ]
   },
@@ -3453,10 +3477,10 @@
    "entrega": "Dez/2027",
    "tabelas": [
     {
-     "fonte": "Morais Investimento (tabela de setembro/2026)",
+     "fonte": "Morais Investimento (tabela de dezembro/2026)",
      "contato": "Manccini (13) 97410-5109 · Morais (15) 98106-0706",
-     "atualizadoEm": "setembro/2026",
-     "arquivo": "9. REVENDAS/Morais (investidor) - Aptos 2 dorm (Mirim) + Aptos 3 dorm (Forte-Guilhermina-Aviação).pdf"
+     "atualizadoEm": "dezembro/2026",
+     "arquivo": "9. REVENDAS/MORAIS - Aptos 2 dorm (Forte-Mirim) + Aptos 3 dorm (Guilhermina-Aviação).pdf"
     }
    ],
    "unidades": [
@@ -3467,12 +3491,12 @@
      "suites": 1,
      "area": 104.42,
      "vagas": "3 privativas",
-     "valor": 779000,
+     "valor": 819000,
      "status": "disponivel",
      "obs": "À vista; estuda imóvel de menor valor e automóvel. Entrega dez/2027.",
-     "fonte": "Morais Investimento (tabela de setembro/2026)",
+     "fonte": "Morais Investimento (tabela de dezembro/2026)",
      "contato": "Manccini (13) 97410-5109 · Morais (15) 98106-0706",
-     "tabela": "setembro/2026"
+     "tabela": "dezembro/2026"
     },
     {
      "unidade": "142",
@@ -3481,12 +3505,12 @@
      "suites": 1,
      "area": 104.42,
      "vagas": "3 privativas",
-     "valor": 809000,
+     "valor": 869000,
      "status": "disponivel",
      "obs": "À vista; estuda imóvel de menor valor e automóvel. Entrega dez/2027.",
-     "fonte": "Morais Investimento (tabela de setembro/2026)",
+     "fonte": "Morais Investimento (tabela de dezembro/2026)",
      "contato": "Manccini (13) 97410-5109 · Morais (15) 98106-0706",
-     "tabela": "setembro/2026"
+     "tabela": "dezembro/2026"
     },
     {
      "unidade": "141",
@@ -3495,12 +3519,12 @@
      "suites": 1,
      "area": 104.42,
      "vagas": "3 privativas",
-     "valor": 839000,
+     "valor": 899000,
      "status": "disponivel",
      "obs": "À vista; estuda imóvel de menor valor e automóvel. Entrega dez/2027.",
-     "fonte": "Morais Investimento (tabela de setembro/2026)",
+     "fonte": "Morais Investimento (tabela de dezembro/2026)",
      "contato": "Manccini (13) 97410-5109 · Morais (15) 98106-0706",
-     "tabela": "setembro/2026"
+     "tabela": "dezembro/2026"
     }
    ],
    "notas": []
@@ -3599,7 +3623,7 @@
     {
      "fonte": "Guiomar Imóveis & Assessoria Jurídica",
      "contato": "Alexandre (13) 99752-1747 · Guiomar (13) 99704-4479",
-     "atualizadoEm": "sem data (arquivo de 23/10/2026)",
+     "atualizadoEm": "10/12/2026",
      "arquivo": "9. REVENDAS/2. CASAS/GUIOMAR - Casa 2 dorm (Caiçara).pdf"
     }
    ],
@@ -3612,13 +3636,13 @@
      "suites": 1,
      "area": 136,
      "vagas": "2",
-     "valor": 750000,
+     "valor": 850000,
      "iptu": 242.8,
      "status": "disponivel",
-     "obs": "Residencial e comercial, zona 1, terreno de 170 m², lavanderia e despensa. Aceita financiamento, imóvel de menor valor e veículo como parte do pagamento.",
+     "obs": "Era R$ 750.000; a tabela de 10/12/2026 pede R$ 850.000. Residencial e comercial, esquina com a Av. Pres. Kennedy, terreno de 170 m², churrasqueira, lavanderia e despensa. À vista ou financiamento bancário. Comissão 5%. Chaves com a Guiomar (ligar antes).",
      "fonte": "Guiomar Imóveis & Assessoria Jurídica",
      "contato": "Alexandre (13) 99752-1747 · Guiomar (13) 99704-4479",
-     "tabela": "sem data (arquivo de 23/10/2026)"
+     "tabela": "10/12/2026"
     }
    ],
    "notas": []
@@ -3632,9 +3656,9 @@
    "fase": "pronto",
    "tabelas": [
     {
-     "fonte": "Jefferson Eduardo (tabela de setembro/2026)",
+     "fonte": "Jefferson Eduardo (tabela de dezembro/2026)",
      "contato": "(13) 97403-4056",
-     "atualizadoEm": "setembro/2026",
+     "atualizadoEm": "dezembro/2026",
      "arquivo": "9. REVENDAS/2. CASAS/JEFFERSON EDUARDO - Casa 2 dorm (Maracanã).pdf"
     }
    ],
@@ -3651,44 +3675,9 @@
      "iptu": 164,
      "status": "disponivel",
      "obs": "Apenas 3 casas no condomínio. Aceita financiamento bancário.",
-     "fonte": "Jefferson Eduardo (tabela de setembro/2026)",
+     "fonte": "Jefferson Eduardo (tabela de dezembro/2026)",
      "contato": "(13) 97403-4056",
-     "tabela": "setembro/2026"
-    }
-   ],
-   "notas": []
-  },
-  {
-   "id": "casa-jose-demar-peres-509",
-   "nome": "Casa Rua José Demar Peres, 509",
-   "cidade": "Praia Grande",
-   "bairro": "Maracanã",
-   "endereco": "Rua José Demar Peres, 509 - Maracanã - Praia Grande/SP",
-   "fase": "pronto",
-   "tabelas": [
-    {
-     "fonte": "Jefferson Eduardo (tabela de setembro/2026)",
-     "contato": "(13) 97403-4056",
-     "atualizadoEm": "setembro/2026",
-     "arquivo": "9. REVENDAS/2. CASAS/JEFFERSON EDUARDO - Casa 2 dorm (Maracanã).pdf"
-    }
-   ],
-   "unidades": [
-    {
-     "unidade": "Casa",
-     "tipologia": "Casa 2 dorms (1 suíte)",
-     "categoria": "casa",
-     "dorm": 2,
-     "suites": 1,
-     "area": 74,
-     "vagas": "2 cobertas",
-     "valor": 430000,
-     "iptu": 280,
-     "status": "disponivel",
-     "obs": "450 m da praia, churrasqueira nos fundos. Financiamento somente por banco privado.",
-     "fonte": "Jefferson Eduardo (tabela de setembro/2026)",
-     "contato": "(13) 97403-4056",
-     "tabela": "setembro/2026"
+     "tabela": "dezembro/2026"
     }
    ],
    "notas": []
@@ -3702,9 +3691,9 @@
    "fase": "pronto",
    "tabelas": [
     {
-     "fonte": "Jefferson Eduardo (tabela de setembro/2026)",
+     "fonte": "Jefferson Eduardo (tabela de dezembro/2026)",
      "contato": "(13) 97403-4056",
-     "atualizadoEm": "setembro/2026",
+     "atualizadoEm": "dezembro/2026",
      "arquivo": "9. REVENDAS/2. CASAS/JEFFERSON EDUARDO - Casa 2 dorm (Maracanã).pdf"
     }
    ],
@@ -3715,14 +3704,14 @@
      "dorm": 0,
      "suites": 0,
      "vagas": "",
-     "valor": 140000,
+     "valor": 135000,
      "cond": 341,
      "iptu": 68,
      "status": "disponivel",
-     "obs": "Primeiro andar, última do corredor, porteira fechada. À vista ou financiamento bancário com 50% de entrada.",
-     "fonte": "Jefferson Eduardo (tabela de setembro/2026)",
+     "obs": "Era R$ 140.000. Primeiro andar, última do corredor, porteira fechada. À vista ou financiamento bancário com 50% de entrada.",
+     "fonte": "Jefferson Eduardo (tabela de dezembro/2026)",
      "contato": "(13) 97403-4056",
-     "tabela": "setembro/2026"
+     "tabela": "dezembro/2026"
     }
    ],
    "notas": []
@@ -4028,7 +4017,7 @@
     {
      "fonte": "Marcelo Moraes (exclusividade, comissão 6% Fifty)",
      "contato": "(13) 98119-9327",
-     "atualizadoEm": "sem data (arquivo de 20/10/2026)",
+     "atualizadoEm": "sem data (arquivo de 09/12/2026)",
      "arquivo": "9. REVENDAS/2. CASAS/MARCELO MORAES - Casa 2 dorm (Samambaia) + Casa 3 dorm (Imperador).pdf"
     }
    ],
@@ -4045,43 +4034,8 @@
      "obs": "Exclusividade, comissão de 6% Fifty. Aceita veículo como parte do pagamento; à vista. Texto da tabela com leitura embaralhada (confirmar).",
      "fonte": "Marcelo Moraes (exclusividade, comissão 6% Fifty)",
      "contato": "(13) 98119-9327",
-     "tabela": "sem data (arquivo de 20/10/2026)",
+     "tabela": "sem data (arquivo de 09/12/2026)",
      "conf": true
-    }
-   ]
-  },
-  {
-   "id": "casa-jd-imperador-sao-leopoldo",
-   "nome": "Casa Rua Visconde de São Leopoldo (Imperador)",
-   "cidade": "Praia Grande",
-   "bairro": "Imperador",
-   "endereco": "Rua Visconde de São Leopoldo - Jardim Imperador - Praia Grande/SP",
-   "fase": "pronto",
-   "notas": [
-    "Número da casa não informado na tabela."
-   ],
-   "tabelas": [
-    {
-     "fonte": "Marcelo Moraes (exclusividade, comissão 6% Fifty)",
-     "contato": "(13) 98119-9327",
-     "atualizadoEm": "sem data (arquivo de 20/10/2026)",
-     "arquivo": "9. REVENDAS/2. CASAS/MARCELO MORAES - Casa 2 dorm (Samambaia) + Casa 3 dorm (Imperador).pdf"
-    }
-   ],
-   "unidades": [
-    {
-     "unidade": "Cód. (3 dorms)",
-     "tipologia": "Casa isolada 3 dorms (1 suíte) + edícula com suíte",
-     "categoria": "casa",
-     "dorm": 3,
-     "suites": 2,
-     "vagas": "2",
-     "valor": 750000,
-     "status": "disponivel",
-     "obs": "Exclusividade, comissão de 6% Fifty. 300 m do mar, sala de 2 ambientes, garagem. À vista ou financiamento bancário.",
-     "fonte": "Marcelo Moraes (exclusividade, comissão 6% Fifty)",
-     "contato": "(13) 98119-9327",
-     "tabela": "sem data (arquivo de 20/10/2026)"
     }
    ]
   },
