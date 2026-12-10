@@ -209,7 +209,8 @@
    "cat": "obra",
    "entrega": "Out/2026",
    "fontes": [
-    "Leon Gurgel"
+    "Leon Gurgel",
+    "LEC"
    ]
   },
   {
@@ -1346,6 +1347,246 @@
    "fontes": [
     "Nova Casarão"
    ]
+  },
+  {
+   "id": "ix-bandeirante-canto-do-forte",
+   "nome": "IX Bandeirante",
+   "bairro": "Canto do Forte",
+   "cat": "pronto",
+   "entrega": "Entregue",
+   "fontes": [
+    "Kalyl Imóveis"
+   ]
+  },
+  {
+   "id": "suely-canto-do-forte",
+   "nome": "Suely",
+   "bairro": "Canto do Forte",
+   "cat": "pronto",
+   "entrega": "Entregue",
+   "fontes": [
+    "Kalyl Imóveis"
+   ]
+  },
+  {
+   "id": "marcia-ocian",
+   "nome": "Márcia",
+   "bairro": "Ocian",
+   "cat": "pronto",
+   "entrega": "Entregue",
+   "fontes": [
+    "Kalyl Imóveis"
+   ]
+  },
+  {
+   "id": "luxor-canto-do-forte",
+   "nome": "De Luxor",
+   "bairro": "Canto do Forte",
+   "cat": "pronto",
+   "entrega": "Entregue",
+   "fontes": [
+    "Kalyl Imóveis"
+   ]
+  },
+  {
+   "id": "casa-raja-atique-maracana",
+   "nome": "Casa (R. Raja Atique)",
+   "bairro": "Maracanã",
+   "cat": "pronto",
+   "entrega": "Entregue",
+   "fontes": [
+    "Kalyl Imóveis"
+   ]
+  },
+  {
+   "id": "raquel-aviacao",
+   "nome": "Raquel",
+   "bairro": "Aviação",
+   "cat": "pronto",
+   "entrega": "Entregue",
+   "fontes": [
+    "Kalyl Imóveis"
+   ]
+  },
+  {
+   "id": "casa-demar-peres-maracana",
+   "nome": "Casa (R. José Demar Peres)",
+   "bairro": "Maracanã",
+   "cat": "pronto",
+   "entrega": "Entregue",
+   "fontes": [
+    "Kalyl Imóveis"
+   ]
+  },
+  {
+   "id": "casa-paris-boqueirao",
+   "nome": "Casa Paris",
+   "bairro": "Boqueirão",
+   "cat": "pronto",
+   "entrega": "Entregue",
+   "fontes": [
+    "Kalyl Imóveis"
+   ]
+  },
+  {
+   "id": "max-9-caicara",
+   "nome": "Max 9",
+   "bairro": "Caiçara",
+   "cat": "pronto",
+   "entrega": "Entregue",
+   "fontes": [
+    "Kalyl Imóveis"
+   ]
+  },
+  {
+   "id": "turim-jose-alexandre-co-caicara",
+   "nome": "Turim",
+   "bairro": "Caiçara",
+   "cat": "pronto",
+   "entrega": "Entregue",
+   "fontes": [
+    "Kalyl Imóveis"
+   ]
+  },
+  {
+   "id": "kalyl-xx-tupi",
+   "nome": "Residencial Kalyl XX",
+   "bairro": "Tupi",
+   "cat": "obra",
+   "entrega": "A confirmar",
+   "fontes": [
+    "Kalyl Imóveis"
+   ]
+  },
+  {
+   "id": "kalyl-x-vila-mirim",
+   "nome": "Kalyl X",
+   "bairro": "Vila Mirim",
+   "cat": "pronto",
+   "entrega": "Entregue",
+   "fontes": [
+    "Kalyl Imóveis"
+   ]
+  },
+  {
+   "id": "enseada-tude-bastos",
+   "nome": "Enseada",
+   "bairro": "Tude Bastos",
+   "cat": "pronto",
+   "entrega": "Entregue",
+   "fontes": [
+    "Kalyl Imóveis"
+   ]
+  },
+  {
+   "id": "grygor-guilhermina",
+   "nome": "Grygor",
+   "bairro": "Guilhermina",
+   "cat": "pronto",
+   "entrega": "Entregue",
+   "fontes": [
+    "Kalyl Imóveis"
+   ]
+  },
+  {
+   "id": "casa-venezuela-guilhermina",
+   "nome": "Casa (R. Venezuela)",
+   "bairro": "Guilhermina",
+   "cat": "pronto",
+   "entrega": "Entregue",
+   "fontes": [
+    "Kalyl Imóveis"
+   ]
+  },
+  {
+   "id": "monaco-castelo-branco-caicara",
+   "nome": "Mônaco (frente mar)",
+   "bairro": "Caiçara",
+   "cat": "pronto",
+   "entrega": "Entregue",
+   "fontes": [
+    "Kalyl Imóveis"
+   ]
+  },
+  {
+   "id": "santiago-aviacao",
+   "nome": "Ed. Santiago",
+   "bairro": "Aviação",
+   "cat": "pronto",
+   "entrega": "Entregue",
+   "fontes": [
+    "LEC"
+   ]
+  },
+  {
+   "id": "eloy-mendes-tude-bastos",
+   "nome": "Cond. Eloy Mendes",
+   "bairro": "Tude Bastos",
+   "cat": "pronto",
+   "entrega": "Entregue",
+   "fontes": [
+    "LEC"
+   ]
+  },
+  {
+   "id": "turim-lec-caicara",
+   "nome": "Ed. Turim (LEC)",
+   "bairro": "Caiçara",
+   "cat": "pronto",
+   "entrega": "Entregue",
+   "fontes": [
+    "LEC"
+   ]
+  },
+  {
+   "id": "petros-mello-i-caicara",
+   "nome": "Ed. Petros Mello I",
+   "bairro": "Caiçara",
+   "cat": "pronto",
+   "entrega": "Entregue",
+   "fontes": [
+    "LEC"
+   ]
+  },
+  {
+   "id": "paris-caicara",
+   "nome": "Ed. Paris",
+   "bairro": "Caiçara",
+   "cat": "pronto",
+   "entrega": "Entregue",
+   "fontes": [
+    "LEC"
+   ]
+  },
+  {
+   "id": "cambury-tupi",
+   "nome": "Ed. Cambury",
+   "bairro": "Tupi",
+   "cat": "pronto",
+   "entrega": "Entregue",
+   "fontes": [
+    "LEC"
+   ]
+  },
+  {
+   "id": "oceanic-house-maracana",
+   "nome": "Ed. Oceanic House",
+   "bairro": "Maracanã",
+   "cat": "pronto",
+   "entrega": "Entregue",
+   "fontes": [
+    "LEC"
+   ]
+  },
+  {
+   "id": "sao-bruno-tupi",
+   "nome": "Ed. São Bruno",
+   "bairro": "Tupi",
+   "cat": "pronto",
+   "entrega": "Entregue",
+   "fontes": [
+    "LEC"
+   ]
   }
  ],
  "units": {
@@ -1522,6 +1763,22 @@
      "conf": false,
      "acesso": "",
      "fotos": "https://drive.google.com/drive/folders/1HKTkxdHEnTigm--ksniMQyq9QhBSLqXu"
+    },
+    {
+     "unidade": "45",
+     "tipologia": "2 dorms",
+     "det": "2 suítes, sacada gourmet, em obra",
+     "area": 83,
+     "valor": 530000,
+     "vfin": null,
+     "cond": null,
+     "iptu": null,
+     "vg": "1",
+     "fonte": "LEC",
+     "status": "disponivel",
+     "obs": "Unidade da LEC (tabela de 10/12/2026): Letícia (13) 99647-9966 · Luccas (13) 99756-9051. 83 m² úteis, 129 m² de área total. Sacada gourmet com vista mar, lavabo, lazer completo na cobertura. Condomínio e IPTU após a entrega. Estuda proposta, permuta e carro.",
+     "conf": false,
+     "acesso": ""
     }
    ],
    "endereco": "Rua Fernão Dias, 33 · Aviação",
@@ -4947,6 +5204,682 @@
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
    "atualizadoEm": "03/12/2026"
+  },
+  "ix-bandeirante-canto-do-forte": {
+   "itens": [
+    {
+     "unidade": "06",
+     "tipologia": "Kitnet",
+     "det": "mobiliada, térreo",
+     "area": 28.05,
+     "valor": 185000,
+     "vfin": 195000,
+     "cond": null,
+     "iptu": 116.93,
+     "vg": null,
+     "fonte": "Kalyl Imóveis",
+     "status": "disponivel",
+     "obs": "Cód. 11245. À vista R$ 185 mil; R$ 195 mil no financiamento bancário ou permuta. 300 m da praia, mobiliada, térreo. Área total 28,05 m². IPTU quitado em 2026. Chaves na Kalyl.",
+     "conf": false,
+     "acesso": ""
+    }
+   ],
+   "endereco": "Rua Jaú, 558 · Canto do Forte",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Ja%C3%BA%2C+558%2C+Canto+do+Forte+Praia+Grande%2C+SP",
+   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
+   "fonte": "Kalyl Imóveis (Comissão 5%)",
+   "atualizadoEm": "09/12/2026"
+  },
+  "suely-canto-do-forte": {
+   "itens": [
+    {
+     "unidade": "307",
+     "tipologia": "Kitnet",
+     "det": "mobiliada, elevador",
+     "area": 30.87,
+     "valor": 249000,
+     "vfin": null,
+     "cond": 302.7,
+     "iptu": 176.57,
+     "vg": "1 coletiva",
+     "fonte": "Kalyl Imóveis",
+     "status": "disponivel",
+     "obs": "Cód. 11288. R$ 249 mil à vista; aceita financiamento bancário e permuta. Perto da Mallet, prédio com elevador. Chaves na Kalyl.",
+     "conf": false,
+     "acesso": ""
+    }
+   ],
+   "endereco": "Av. Marechal Maurício José Cardoso, 718 · Canto do Forte",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Marechal+Maur%C3%ADcio+Jos%C3%A9+Cardoso%2C+718%2C+Canto+do+Forte+Praia+Grande%2C+SP",
+   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
+   "fonte": "Kalyl Imóveis (Comissão 5%)",
+   "atualizadoEm": "09/12/2026"
+  },
+  "marcia-ocian": {
+   "itens": [
+    {
+     "unidade": "16 (Bl 03)",
+     "tipologia": "2 dorms",
+     "det": "1 suíte, mobiliado",
+     "area": 73.49,
+     "valor": 380000,
+     "vfin": 395000,
+     "cond": 698.81,
+     "iptu": 378.63,
+     "vg": "1",
+     "fonte": "Kalyl Imóveis",
+     "status": "disponivel",
+     "obs": "Cód. 11260. À vista R$ 380 mil; R$ 395 mil no financiamento bancário ou permuta. Sacada, cozinha com armários, lazer com piscina. Chaves na Kalyl ou na portaria.",
+     "conf": false,
+     "acesso": ""
+    }
+   ],
+   "endereco": "Rua Monteiro Lobato, 391 · Ocian",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Monteiro+Lobato%2C+391%2C+Ocian+Praia+Grande%2C+SP",
+   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
+   "fonte": "Kalyl Imóveis (Comissão 5%)",
+   "atualizadoEm": "09/12/2026"
+  },
+  "luxor-canto-do-forte": {
+   "itens": [
+    {
+     "unidade": "34",
+     "tipologia": "2 dorms",
+     "det": "sacada, elevador",
+     "area": 56.41,
+     "valor": 390000,
+     "vfin": 400000,
+     "cond": 836.8,
+     "iptu": 289.29,
+     "vg": "1",
+     "fonte": "Kalyl Imóveis",
+     "status": "disponivel",
+     "obs": "Cód. 11117. À vista R$ 390 mil; R$ 400 mil no financiamento bancário ou permuta. Sala com sacada e ar-condicionado, cozinha com armários, prédio com elevador e portaria. Chaves na Kalyl.",
+     "conf": false,
+     "acesso": ""
+    }
+   ],
+   "endereco": "Av. Marechal Hermes, 370 · Canto do Forte",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Marechal+Hermes%2C+370%2C+Canto+do+Forte+Praia+Grande%2C+SP",
+   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
+   "fonte": "Kalyl Imóveis (Comissão 5%)",
+   "atualizadoEm": "09/12/2026"
+  },
+  "casa-raja-atique-maracana": {
+   "itens": [
+    {
+     "unidade": "Casa",
+     "tipologia": "Casa 2 dorms",
+     "det": "1 suíte, quintal",
+     "area": 125,
+     "valor": 395000,
+     "vfin": 420000,
+     "cond": null,
+     "iptu": 231.34,
+     "vg": "2",
+     "fonte": "Kalyl Imóveis",
+     "status": "disponivel",
+     "obs": "Cód. 10929. À vista R$ 395 mil; R$ 420 mil no financiamento bancário ou permuta. 125 m² de área total, terreno 5x25. 500 m do mar, pintura nova. Chaves na Kalyl ou na Imobiliária Cem por Cento (Av. Pres. Kennedy, 10923).",
+     "conf": false,
+     "acesso": "",
+     "categoria": "casa"
+    }
+   ],
+   "endereco": "Rua Raja Atique, 577 · Maracanã",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Raja+Atique%2C+577%2C+Maracan%C3%A3+Praia+Grande%2C+SP",
+   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
+   "fonte": "Kalyl Imóveis (Comissão 5%)",
+   "atualizadoEm": "09/12/2026"
+  },
+  "raquel-aviacao": {
+   "itens": [
+    {
+     "unidade": "103",
+     "tipologia": "2 dorms",
+     "det": "1 suíte, sacada gourmet",
+     "area": 65,
+     "valor": 420000,
+     "vfin": null,
+     "cond": 665,
+     "iptu": 409.21,
+     "vg": "1",
+     "fonte": "Kalyl Imóveis",
+     "status": "disponivel",
+     "obs": "Cód. 11298. R$ 420 mil à vista; aceita financiamento bancário. 300 m da praia, sacada gourmet com vista livre, lazer completo. Chaves na Kalyl.",
+     "conf": false,
+     "acesso": ""
+    }
+   ],
+   "endereco": "Av. São Pedro, 362 · Aviação",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+S%C3%A3o+Pedro%2C+362%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
+   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
+   "fonte": "Kalyl Imóveis (Comissão 5%)",
+   "atualizadoEm": "09/12/2026"
+  },
+  "casa-demar-peres-maracana": {
+   "itens": [
+    {
+     "unidade": "Casa",
+     "tipologia": "Casa 2 dorms",
+     "det": "1 suíte, espaço gourmet",
+     "area": 70.23,
+     "valor": 470000,
+     "vfin": null,
+     "cond": null,
+     "iptu": 239.77,
+     "vg": "3",
+     "fonte": "Kalyl Imóveis",
+     "status": "disponivel",
+     "obs": "Cód. 11263. R$ 470 mil à vista; aceita financiamento bancário e permuta. 70,23 m² úteis, 130,04 m² de área total. 100 m do mar, quintal amplo, 3 vagas (1 coberta). Chaves na Kalyl ou na Imobiliária Cem por Cento.",
+     "conf": false,
+     "acesso": "",
+     "categoria": "casa"
+    }
+   ],
+   "endereco": "Rua José Demar Peres, 139 · Maracanã",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Jos%C3%A9+Demar+Peres%2C+139%2C+Maracan%C3%A3+Praia+Grande%2C+SP",
+   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
+   "fonte": "Kalyl Imóveis (Comissão 5%)",
+   "atualizadoEm": "09/12/2026"
+  },
+  "casa-paris-boqueirao": {
+   "itens": [
+    {
+     "unidade": "Casa",
+     "tipologia": "Casa 3 dorms",
+     "det": "1 suíte, preço reduzido",
+     "area": 91.5,
+     "valor": 630000,
+     "vfin": 650000,
+     "cond": null,
+     "iptu": 277.8,
+     "vg": "2",
+     "fonte": "Kalyl Imóveis",
+     "status": "disponivel",
+     "obs": "Cód. 11077. Preço reduzido: R$ 630 mil à vista; R$ 650 mil no financiamento bancário ou permuta. Terreno 5x32, quintal. Perto da Av. Paris e da Mallet. Chaves na Kalyl ou na Imobiliária Casa Paris (Av. Marechal Mallet, 1683).",
+     "conf": false,
+     "acesso": "",
+     "categoria": "casa"
+    }
+   ],
+   "endereco": "Praça João Brito dos Santos, 29 · Boqueirão",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Jo%C3%A3o+Brito+dos+Santos%2C+29%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
+   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
+   "fonte": "Kalyl Imóveis (Comissão 5%)",
+   "atualizadoEm": "09/12/2026"
+  },
+  "max-9-caicara": {
+   "itens": [
+    {
+     "unidade": "161",
+     "tipologia": "2 dorms",
+     "det": "1 suíte, vista mar, mobiliado",
+     "area": 72.42,
+     "valor": 650000,
+     "vfin": null,
+     "cond": 748.75,
+     "iptu": 587.86,
+     "vg": "2",
+     "fonte": "Kalyl Imóveis",
+     "status": "disponivel",
+     "obs": "Cód. 11270. R$ 650 mil à vista. Direto com a construtora: entrada R$ 444.066,41 + 53 mensais de R$ 2.987,79 + 5 anuais de R$ 9.516,12. 80 m do mar, planejado e mobiliado, sacada gourmet, lazer completo. Chaves na Kalyl (enviar CRECI para autorizar na portaria).",
+     "conf": false,
+     "acesso": ""
+    }
+   ],
+   "endereco": "Av. Juscelino Kubitschek de Oliveira, 715 · Caiçara",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Juscelino+Kubitschek+de+Oliveira%2C+715%2C+Cai%C3%A7ara+Praia+Grande%2C+SP",
+   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
+   "fonte": "Kalyl Imóveis (Comissão 5%)",
+   "atualizadoEm": "09/12/2026"
+  },
+  "turim-jose-alexandre-co-caicara": {
+   "itens": [
+    {
+     "unidade": "161",
+     "tipologia": "3 dorms",
+     "det": "1 suíte, andar alto",
+     "area": 99.34,
+     "valor": 850000,
+     "vfin": null,
+     "cond": null,
+     "iptu": null,
+     "vg": "2",
+     "fonte": "Kalyl Imóveis",
+     "status": "disponivel",
+     "obs": "Cód. 11114. R$ 850 mil à vista; aceita permuta. A tabela mostra um preço anterior que saiu ilegível na leitura (parece R$ 900 mil). 200 m da praia, sacada gourmet com vista livre, lavabo, lazer completo. Pronto para morar; chaves na portaria.",
+     "conf": false,
+     "acesso": ""
+    }
+   ],
+   "endereco": "Rua José Alexandre Có, 213 · Caiçara",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Jos%C3%A9+Alexandre+C%C3%B3%2C+213%2C+Cai%C3%A7ara+Praia+Grande%2C+SP",
+   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
+   "fonte": "Kalyl Imóveis (Comissão 5%)",
+   "atualizadoEm": "09/12/2026"
+  },
+  "kalyl-xx-tupi": {
+   "itens": [
+    {
+     "unidade": "01",
+     "tipologia": "Sobrado 2 suítes",
+     "det": "sobrado individual",
+     "area": 85,
+     "valor": 650000,
+     "vfin": null,
+     "cond": null,
+     "iptu": null,
+     "vg": null,
+     "fonte": "Kalyl Imóveis",
+     "status": "disponivel",
+     "obs": "Sobrados individuais de 2 suítes, fino acabamento. À vista ou permuta; financiamento só após a conclusão da obra.",
+     "conf": false,
+     "acesso": "",
+     "categoria": "casa"
+    },
+    {
+     "unidade": "02",
+     "tipologia": "Sobrado 2 suítes",
+     "det": "sobrado individual",
+     "area": 64,
+     "valor": 620000,
+     "vfin": null,
+     "cond": null,
+     "iptu": null,
+     "vg": null,
+     "fonte": "Kalyl Imóveis",
+     "status": "disponivel",
+     "obs": "Sobrados individuais de 2 suítes, fino acabamento. À vista ou permuta; financiamento só após a conclusão da obra.",
+     "conf": false,
+     "acesso": "",
+     "categoria": "casa"
+    },
+    {
+     "unidade": "03",
+     "tipologia": "Sobrado 2 suítes",
+     "det": "sobrado individual",
+     "area": 64,
+     "valor": 620000,
+     "vfin": null,
+     "cond": null,
+     "iptu": null,
+     "vg": null,
+     "fonte": "Kalyl Imóveis",
+     "status": "disponivel",
+     "obs": "Sobrados individuais de 2 suítes, fino acabamento. À vista ou permuta; financiamento só após a conclusão da obra.",
+     "conf": false,
+     "acesso": "",
+     "categoria": "casa"
+    },
+    {
+     "unidade": "04",
+     "tipologia": "Sobrado 2 suítes",
+     "det": "reservado",
+     "area": null,
+     "valor": null,
+     "vfin": null,
+     "cond": null,
+     "iptu": null,
+     "vg": null,
+     "fonte": "Kalyl Imóveis",
+     "status": "reservado",
+     "obs": "Reservado na tabela de 09/12/2026.",
+     "conf": false,
+     "acesso": "",
+     "categoria": "casa"
+    },
+    {
+     "unidade": "05",
+     "tipologia": "Sobrado 2 suítes",
+     "det": "reservado",
+     "area": null,
+     "valor": null,
+     "vfin": null,
+     "cond": null,
+     "iptu": null,
+     "vg": null,
+     "fonte": "Kalyl Imóveis",
+     "status": "reservado",
+     "obs": "Reservado na tabela de 09/12/2026.",
+     "conf": false,
+     "acesso": "",
+     "categoria": "casa"
+    }
+   ],
+   "endereco": "Av. Caetés, 401 · Tupi",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Caet%C3%A9s%2C+401%2C+Tupi+Praia+Grande%2C+SP",
+   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
+   "fonte": "Kalyl Imóveis (Comissão 5%)",
+   "atualizadoEm": "09/12/2026"
+  },
+  "kalyl-x-vila-mirim": {
+   "itens": [
+    {
+     "unidade": "Casa 05",
+     "tipologia": "Casa 2 dorms",
+     "det": "térrea em condomínio",
+     "area": 60,
+     "valor": 260000,
+     "vfin": null,
+     "cond": null,
+     "iptu": 200,
+     "vg": "1",
+     "fonte": "Kalyl Imóveis",
+     "status": "disponivel",
+     "obs": "Cód. 10970. Exclusividade Edson. R$ 260 mil à vista; aceita financiamento bancário. Não tem condomínio. Chaves na Kalyl.",
+     "conf": false,
+     "acesso": "",
+     "categoria": "casa"
+    }
+   ],
+   "endereco": "Rua Martiniano José das Neves, 165 · Vila Mirim",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Martiniano+Jos%C3%A9+das+Neves%2C+165%2C+Vila+Mirim+Praia+Grande%2C+SP",
+   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
+   "fonte": "Kalyl Imóveis (Comissão 5%)",
+   "atualizadoEm": "09/12/2026"
+  },
+  "enseada-tude-bastos": {
+   "itens": [
+    {
+     "unidade": "Casa 02",
+     "tipologia": "Casa sobreposta 2 dorms",
+     "det": "em condomínio, sacada",
+     "area": 49.41,
+     "valor": 310000,
+     "vfin": null,
+     "cond": null,
+     "iptu": 148,
+     "vg": "1",
+     "fonte": "Kalyl Imóveis",
+     "status": "disponivel",
+     "obs": "Cód. 11193. Exclusividade Roberto (13) 99711-1983. R$ 310 mil à vista; aceita financiamento bancário e permuta. Perto do kartódromo. Chaves na Kalyl.",
+     "conf": false,
+     "acesso": "",
+     "categoria": "casa"
+    }
+   ],
+   "endereco": "Rua Dep. Emílio Justo, 64 · Tude Bastos",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Dep.+Em%C3%ADlio+Justo%2C+64%2C+Tude+Bastos+Praia+Grande%2C+SP",
+   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
+   "fonte": "Kalyl Imóveis (Comissão 5%)",
+   "atualizadoEm": "09/12/2026"
+  },
+  "grygor-guilhermina": {
+   "itens": [
+    {
+     "unidade": "83",
+     "tipologia": "1 dorm",
+     "det": "suíte, mobiliado",
+     "area": 58,
+     "valor": 390000,
+     "vfin": null,
+     "cond": 690,
+     "iptu": 367,
+     "vg": "1",
+     "fonte": "Kalyl Imóveis",
+     "status": "disponivel",
+     "obs": "Cód. 8743. Exclusividade Edson. R$ 390 mil à vista; aceita financiamento bancário. A tabela traz \"2 dormitórios\" no título, mas a descrição diz 1 dormitório suíte: confirmar. Mobiliado (saem máquina de lavar, mesa da sacada, TV da sala, airfryer e objetos pessoais). 200 m da praia, lazer na cobertura. Visitas com acompanhamento do Edson.",
+     "conf": false,
+     "acesso": ""
+    }
+   ],
+   "endereco": "Rua Peru, 240 · Guilhermina",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Peru%2C+240%2C+Guilhermina+Praia+Grande%2C+SP",
+   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
+   "fonte": "Kalyl Imóveis (Comissão 5%)",
+   "atualizadoEm": "09/12/2026"
+  },
+  "casa-venezuela-guilhermina": {
+   "itens": [
+    {
+     "unidade": "Casa",
+     "tipologia": "Casa 2 dorms",
+     "det": "1 suíte, mobiliada",
+     "area": 118,
+     "valor": 550000,
+     "vfin": null,
+     "cond": 282.63,
+     "iptu": null,
+     "vg": "3",
+     "fonte": "Kalyl Imóveis",
+     "status": "disponivel",
+     "obs": "Cód. 9364. Exclusividade Francisco (13) 98207-3688. Somente à vista. Espaço gourmet com forno a lenha, lavabo, quintal.",
+     "conf": false,
+     "acesso": "",
+     "categoria": "casa"
+    }
+   ],
+   "endereco": "Rua Venezuela, 417 · Guilhermina",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Venezuela%2C+417%2C+Guilhermina+Praia+Grande%2C+SP",
+   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
+   "fonte": "Kalyl Imóveis (Comissão 5%)",
+   "atualizadoEm": "09/12/2026"
+  },
+  "monaco-castelo-branco-caicara": {
+   "itens": [
+    {
+     "unidade": "78",
+     "tipologia": "2 dorms",
+     "det": "2 suítes, prédio frente mar, mobiliado",
+     "area": 86,
+     "valor": 690000,
+     "vfin": null,
+     "cond": 490,
+     "iptu": 432,
+     "vg": "1",
+     "fonte": "Kalyl Imóveis",
+     "status": "disponivel",
+     "obs": "Cód. 1624. Exclusividade Roberto (13) 99711-1983. R$ 690 mil à vista; aceita financiamento bancário e estuda permuta. Prédio frente mar, sacada gourmet envidraçada com vista para o mar, lazer completo. O card traz \"Fifty 6%\": confirmar a comissão. Mesma área, condomínio e IPTU do Res. Mônaco 128 (D&S, R. Maria Beltrame Borloni, 77): pode ser o mesmo prédio.",
+     "conf": false,
+     "acesso": ""
+    }
+   ],
+   "endereco": "Av. Pres. Castelo Branco, 14450 · Caiçara",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Pres.+Castelo+Branco%2C+14450%2C+Cai%C3%A7ara+Praia+Grande%2C+SP",
+   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
+   "fonte": "Kalyl Imóveis (Comissão 5%)",
+   "atualizadoEm": "09/12/2026"
+  },
+  "santiago-aviacao": {
+   "itens": [
+    {
+     "unidade": "24",
+     "tipologia": "1 dorm",
+     "det": "sacada",
+     "area": 59,
+     "valor": 330000,
+     "vfin": null,
+     "cond": 487.65,
+     "iptu": 294.46,
+     "vg": "1",
+     "fonte": "LEC",
+     "status": "disponivel",
+     "obs": "59 m² úteis, 88 m² de área total. Sala 2 ambientes com sacada, cozinha ampla. 200 m da praia, perto da Padaria Boa Praça. Chaves: Agência da Praia ou Bom Lugar Imóveis. Estuda proposta, banco, permuta e carro.",
+     "conf": false,
+     "acesso": ""
+    }
+   ],
+   "endereco": "Av. Dona Ophelia Caccetari Reis, 197 · Aviação",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Dona+Ophelia+Caccetari+Reis%2C+197%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
+   "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
+   "fonte": "LEC (Comissão 5%)",
+   "atualizadoEm": "10/12/2026"
+  },
+  "eloy-mendes-tude-bastos": {
+   "itens": [
+    {
+     "unidade": "Casa 05",
+     "tipologia": "Sobrado 2 dorms",
+     "det": "lavabo",
+     "area": 54,
+     "valor": 315000,
+     "vfin": null,
+     "cond": null,
+     "iptu": null,
+     "vg": "1",
+     "fonte": "LEC",
+     "status": "disponivel",
+     "obs": "54 m² úteis, 60 m² de área total. Laudo aprovado em R$ 380.000. IPTU só a partir de 2027. Perto do Kartódromo e do Parque da Cidade. Chaves: Nova CPI ou Deck Imóveis.",
+     "conf": false,
+     "acesso": "",
+     "categoria": "casa"
+    }
+   ],
+   "endereco": "Rua Dona Olga Villanova, 27 · Tude Bastos",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Dona+Olga+Villanova%2C+27%2C+Tude+Bastos+Praia+Grande%2C+SP",
+   "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
+   "fonte": "LEC (Comissão 5%)",
+   "atualizadoEm": "10/12/2026"
+  },
+  "turim-lec-caicara": {
+   "itens": [
+    {
+     "unidade": "81",
+     "tipologia": "3 dorms",
+     "det": "1 suíte, sacada gourmet",
+     "area": 100,
+     "valor": 790000,
+     "vfin": null,
+     "cond": 906.84,
+     "iptu": null,
+     "vg": "2",
+     "fonte": "LEC",
+     "status": "disponivel",
+     "obs": "100 m² úteis, 184 m² de área total. Sacada com vista livre, lavabo, área técnica. Lazer completo (piscina, cinema, sauna, academia, coworking, spa). 200 m da praia. IPTU só a partir de 2027. Chaves na portaria. Estuda proposta, permuta e carro. Mesmo prédio do Turim 161 da Kalyl.",
+     "conf": false,
+     "acesso": ""
+    }
+   ],
+   "endereco": "Rua José Alexandre Có, 213 · Caiçara",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Jos%C3%A9+Alexandre+C%C3%B3%2C+213%2C+Cai%C3%A7ara+Praia+Grande%2C+SP",
+   "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
+   "fonte": "LEC (Comissão 5%)",
+   "atualizadoEm": "10/12/2026"
+  },
+  "petros-mello-i-caicara": {
+   "itens": [
+    {
+     "unidade": "101",
+     "tipologia": "1 dorm",
+     "det": "reservado",
+     "area": 56,
+     "valor": null,
+     "vfin": null,
+     "cond": 345.55,
+     "iptu": 261.26,
+     "vg": "1",
+     "fonte": "LEC",
+     "status": "reservado",
+     "obs": "1º andar, sala 2 ambientes com sacada. 200 m da praia. Reservado na tabela LEC de 10/12/2026; o valor não ficou legível na leitura da tabela.",
+     "conf": false,
+     "acesso": ""
+    }
+   ],
+   "endereco": "Rua João Piedade Gomes, 344 · Caiçara",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Jo%C3%A3o+Piedade+Gomes%2C+344%2C+Cai%C3%A7ara+Praia+Grande%2C+SP",
+   "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
+   "fonte": "LEC (Comissão 5%)",
+   "atualizadoEm": "10/12/2026"
+  },
+  "paris-caicara": {
+   "itens": [
+    {
+     "unidade": "13",
+     "tipologia": "1 dorm",
+     "det": "frente mar, reservado",
+     "area": 35,
+     "valor": null,
+     "vfin": null,
+     "cond": 306.84,
+     "iptu": 201.44,
+     "vg": "1",
+     "fonte": "LEC",
+     "status": "reservado",
+     "obs": "Prédio frente mar, vista mar. Reservado na tabela LEC de 10/12/2026; o valor não ficou legível na leitura da tabela.",
+     "conf": false,
+     "acesso": ""
+    }
+   ],
+   "endereco": "Av. Pres. Castelo Branco, 11790 · Caiçara",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Pres.+Castelo+Branco%2C+11790%2C+Cai%C3%A7ara+Praia+Grande%2C+SP",
+   "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
+   "fonte": "LEC (Comissão 5%)",
+   "atualizadoEm": "10/12/2026"
+  },
+  "cambury-tupi": {
+   "itens": [
+    {
+     "unidade": "114",
+     "tipologia": "1 dorm",
+     "det": "vista mar, reservado",
+     "area": 54,
+     "valor": null,
+     "vfin": null,
+     "cond": 465.26,
+     "iptu": 238.62,
+     "vg": "1",
+     "fonte": "LEC",
+     "status": "reservado",
+     "obs": "50 m da praia. Não permite locação. Reservado na tabela LEC de 10/12/2026; o valor não ficou legível na leitura da tabela.",
+     "conf": false,
+     "acesso": ""
+    }
+   ],
+   "endereco": "Rua Martins Fontes, 150 · Tupi",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Martins+Fontes%2C+150%2C+Tupi+Praia+Grande%2C+SP",
+   "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
+   "fonte": "LEC (Comissão 5%)",
+   "atualizadoEm": "10/12/2026"
+  },
+  "oceanic-house-maracana": {
+   "itens": [
+    {
+     "unidade": "23",
+     "tipologia": "1 dorm",
+     "det": "frente mar, mobiliado, reservado",
+     "area": 42,
+     "valor": null,
+     "vfin": null,
+     "cond": 571.57,
+     "iptu": 297.53,
+     "vg": "1",
+     "fonte": "LEC",
+     "status": "reservado",
+     "obs": "Prédio frente mar, porteira fechada, portaria 24h, piscina. Reservado na tabela LEC de 10/12/2026; o valor não ficou legível na leitura da tabela.",
+     "conf": false,
+     "acesso": ""
+    }
+   ],
+   "endereco": "Av. Pres. Castelo Branco, 11322 · Maracanã",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Pres.+Castelo+Branco%2C+11322%2C+Maracan%C3%A3+Praia+Grande%2C+SP",
+   "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
+   "fonte": "LEC (Comissão 5%)",
+   "atualizadoEm": "10/12/2026"
+  },
+  "sao-bruno-tupi": {
+   "itens": [
+    {
+     "unidade": "42",
+     "tipologia": "3 dorms",
+     "det": "1 suíte, vista mar, reservado",
+     "area": 87,
+     "valor": null,
+     "vfin": null,
+     "cond": 684.97,
+     "iptu": 438.06,
+     "vg": "1",
+     "fonte": "LEC",
+     "status": "reservado",
+     "obs": "100 m da praia, piscina. IPTU 2026 quitado. Reservado na tabela LEC de 10/12/2026; o valor não ficou legível na leitura da tabela.",
+     "conf": false,
+     "acesso": ""
+    }
+   ],
+   "endereco": "Rua Caiapós, 410 · Tupi",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Caiap%C3%B3s%2C+410%2C+Tupi+Praia+Grande%2C+SP",
+   "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
+   "fonte": "LEC (Comissão 5%)",
+   "atualizadoEm": "10/12/2026"
   }
  }
 }
