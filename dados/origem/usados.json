@@ -213,16 +213,6 @@
    ]
   },
   {
-   "id": "florida-boqueirao",
-   "nome": "Ed. Florida",
-   "bairro": "Boqueirão",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Nova Casarão"
-   ]
-  },
-  {
    "id": "francisco-pires-guilhermina",
    "nome": "Ed. Francisco Pires",
    "bairro": "Guilhermina",
@@ -1511,6 +1501,26 @@
    "id": "casa-peru-guilhermina",
    "nome": "Casa (R. Peru)",
    "bairro": "Guilhermina",
+   "cat": "pronto",
+   "entrega": "Entregue",
+   "fontes": [
+    "Nova Casarão"
+   ]
+  },
+  {
+   "id": "natalia-canto-do-forte",
+   "nome": "Ed. Natalia",
+   "bairro": "Canto do Forte",
+   "cat": "pronto",
+   "entrega": "Entregue",
+   "fontes": [
+    "Nova Casarão"
+   ]
+  },
+  {
+   "id": "cgm-tupi",
+   "nome": "Ed. CGM",
+   "bairro": "Tupi",
    "cat": "pronto",
    "entrega": "Entregue",
    "fontes": [
@@ -3141,7 +3151,7 @@
      "vg": "2",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP34453. Prédio novo, lazer completo na cobertura. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP34453. Prédio novo, lazer completo na cobertura. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -3150,7 +3160,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Duque+de+Caxias%2C+93%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Alexandre (13) 98102-3336 · Maurício (13) 97407-0700 | Corretor indicado em cada imóvel",
    "fonte": "D&S Investimentos, Nova Casarão (Comissão 5%; Comissão paga após 100% do processo concluído)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "italia-boqueirao": {
    "itens": [
@@ -3176,7 +3186,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Bahia%2C+650%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Alexandre (13) 98102-3336 · Maurício (13) 97407-0700 | Corretor indicado em cada imóvel",
    "fonte": "D&S Investimentos, Nova Casarão (Comissão 5%; Comissão paga após 100% do processo concluído)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "volpi-e-monet-caicara": {
    "itens": [
@@ -3342,31 +3352,6 @@
    "fonte": "D&S Investimentos (Comissão paga após 100% do processo concluído)",
    "atualizadoEm": "03/11/2026"
   },
-  "florida-boqueirao": {
-   "itens": [
-    {
-     "unidade": "420",
-     "tipologia": "Kitnet",
-     "det": "mobiliada",
-     "area": 36,
-     "valor": 249500,
-     "vfin": null,
-     "cond": 350,
-     "iptu": 112,
-     "vg": "1 coletiva",
-     "fonte": "Nova Casarão",
-     "status": "reservado",
-     "obs": "REF KN2301. Tabela marca \"Com Proposta\". Totalmente mobiliada, 230 m da praia, portaria 24h, zeladoria, câmeras e elevadores. Aceita financiamento. Chaves com Marcos Bernardo (11) 99260-9608, WhatsApp (13) 99119143. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
-     "conf": false,
-     "acesso": "elevador"
-    }
-   ],
-   "endereco": "Rua Pernambuco, 244 · Boqueirão",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Pernambuco%2C+244%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
-   "contato": "Corretor indicado em cada imóvel",
-   "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
-  },
   "santo-antonio-tupi": {
    "itens": [
     {
@@ -3381,7 +3366,7 @@
      "vg": "—",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF KN0315. Portão eletrônico e interfone. Chaves com Franklin Camacho (13) 99739-0221. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF KN0315. Portão eletrônico e interfone. Chaves com Franklin Camacho (13) 99739-0221. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -3390,7 +3375,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Guaranis%2C+205%2C+Tupi+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "camburiu-boqueirao": {
    "itens": [
@@ -3406,7 +3391,7 @@
      "vg": "—",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP32979. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP32979. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -3415,7 +3400,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Brasil%2C+758%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "mourao-xvii-vila-assuncao": {
    "itens": [
@@ -3431,7 +3416,7 @@
      "vg": "—",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP14751. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP14751. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -3440,7 +3425,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Gon%C3%A7alves+Dias%2C+579%2C+Vila+Assun%C3%A7%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "saint-regis-guilhermina": {
    "itens": [
@@ -3456,7 +3441,7 @@
      "vg": "1 rotativa",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP34496. Entrar e morar ou alugar. Chaves com Jane Batista (13) 99103-4655. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP34496. Entrar e morar ou alugar. Chaves com Jane Batista (13) 99103-4655. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -3465,7 +3450,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Nicar%C3%A1gua%2C+54%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "gabriel-masotti-boqueirao": {
    "itens": [
@@ -3481,7 +3466,7 @@
      "vg": "1",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP29551. Sala com sacada, cozinha ampla, 100 m da praia. Aceita financiamento bancário. Chaves com Marcos Bernardo (11) 99260-9608, WhatsApp (13) 99119143. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP29551. Sala com sacada, cozinha ampla, 100 m da praia. Aceita financiamento bancário. Chaves com Marcos Bernardo (11) 99260-9608, WhatsApp (13) 99119143. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -3490,7 +3475,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Bahia%2C+618%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "santo-expedito-viii-aviacao": {
    "itens": [
@@ -3506,7 +3491,7 @@
      "vg": "1",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP34447. Lazer: academia, piscina, salões de festas e jogos, brinquedoteca. Chaves com Frederico Arbex (13) 97408-2327. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP34447. Lazer: academia, piscina, salões de festas e jogos, brinquedoteca. Chaves com Frederico Arbex (13) 97408-2327. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -3515,7 +3500,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Henrique+Dias%2C+119%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "pettra-iii-guilhermina": {
    "itens": [
@@ -3531,7 +3516,7 @@
      "vg": "1 coletiva",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP23865. Sala com varanda gourmet fechada em vidro, lavabo, totalmente mobiliado. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP23865. Sala com varanda gourmet fechada em vidro, lavabo, totalmente mobiliado. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": "elevador"
     },
@@ -3557,7 +3542,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Itarar%C3%A9%2C+598%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Alexandre (13) 98102-3336 · Maurício (13) 97407-0700 | Corretor indicado em cada imóvel",
    "fonte": "D&S Investimentos, Nova Casarão (Comissão 5%; Comissão paga após 100% do processo concluído)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "abc-boqueirao": {
    "itens": [
@@ -3573,7 +3558,7 @@
      "vg": "1",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP34618. Chaves com Darcson Ferreira (13) 99792-2235. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP34618. Chaves com Darcson Ferreira (13) 99792-2235. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -3582,7 +3567,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Duque+de+Caxias%2C+92%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "dra-maria-lucia-canto-do-forte": {
    "itens": [
@@ -3598,7 +3583,7 @@
      "vg": "1",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP34824. Próximo ao roteiro gastronômico. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP34824. Próximo ao roteiro gastronômico. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -3607,7 +3592,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Rui+Barbosa%2C+399%2C+Canto+do+Forte+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "larissa-ocian": {
    "itens": [
@@ -3623,7 +3608,7 @@
      "vg": "—",
      "fonte": "Nova Casarão",
      "status": "reservado",
-     "obs": "REF AP0682. Tabela marca \"Com Proposta\". 7º andar, de frente, 2 quadras da praia. Aceita financiamento bancário. Chaves com Franklin Camacho (13) 99739-0221. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP0682. Tabela marca \"Com Proposta\". 7º andar, de frente, 2 quadras da praia. Aceita financiamento bancário. Chaves com Franklin Camacho (13) 99739-0221. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": "elevador"
     }
@@ -3632,7 +3617,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Gon%C3%A7alves+Dias%2C+544%2C+Ocian+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "hugo-strelow-boqueirao": {
    "itens": [
@@ -3648,7 +3633,7 @@
      "vg": "1",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP34671. Prédio frente mar, portaria. Chaves com Auricélia (13) 98188-0870. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP34671. Prédio frente mar, portaria. Chaves com Auricélia (13) 98188-0870. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -3657,7 +3642,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Londrina%2C+49%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "anna-carolina-guilhermina": {
    "itens": [
@@ -3673,7 +3658,7 @@
      "vg": "1",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP20208. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP20208. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     },
@@ -3689,7 +3674,7 @@
      "vg": "1",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP34953. 60 m do mar. Aceita financiamento bancário. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP34953. 60 m do mar. Aceita financiamento bancário. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -3698,7 +3683,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Ipanema%2C+84%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "suzana-masotti-canto-do-forte": {
    "itens": [
@@ -3714,7 +3699,7 @@
      "vg": "1",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP33023. 350 m da praia, armário de praia, elevador, salões de jogos e festas. Aceita financiamento bancário. Chaves com Franklin Camacho (13) 99739-0221. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP33023. 350 m da praia, armário de praia, elevador, salões de jogos e festas. Aceita financiamento bancário. Chaves com Franklin Camacho (13) 99739-0221. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": "elevador"
     }
@@ -3723,7 +3708,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Rio+Branco%2C+399%2C+Canto+do+Forte+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "itaici-iii-ocian": {
    "itens": [
@@ -3739,7 +3724,7 @@
      "vg": "1",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP34273. Salão de festas, elevadores, portaria 24h. Aceita financiamento bancário. Chaves com Solange Borges (11) 99101-1619. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP34273. Salão de festas, elevadores, portaria 24h. Aceita financiamento bancário. Chaves com Solange Borges (11) 99101-1619. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": "elevador"
     }
@@ -3748,7 +3733,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Dr.+Vicente+de+Carvalho%2C+473%2C+Ocian+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "francisco-de-goya-guilhermina": {
    "itens": [
@@ -3764,7 +3749,7 @@
      "vg": "1",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP34307. Em obras, previsão de entrega em fevereiro de 2027. Prédio terá salão de festas, jogos, piscina, guarita. Aceita financiamento. Chaves com Dijane Batista (13) 99103-4655. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP34307. Em obras, previsão de entrega em fevereiro de 2027. Prédio terá salão de festas, jogos, piscina, guarita. Aceita financiamento. Chaves com Dijane Batista (13) 99103-4655. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": "elevador"
     }
@@ -3773,7 +3758,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Dr.+Jo%C3%A3o+Sampaio%2C+569%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "praia-da-gavea-guilhermina": {
    "itens": [
@@ -3789,7 +3774,7 @@
      "vg": "1",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP28305. Cozinha planejada; salão de festas, academia, espaço kids, bicicletário. Aceita financiamento bancário. Chaves com Kátia Regina Rubio (13) 99755-0439. Na tabela o valor anterior de R$ 445.000 aparece riscado. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP28305. Cozinha planejada; salão de festas, academia, espaço kids, bicicletário. Aceita financiamento bancário. Chaves com Kátia Regina Rubio (13) 99755-0439. Na tabela o valor anterior de R$ 445.000 aparece riscado. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": true,
      "acesso": "elevador"
     }
@@ -3798,7 +3783,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+G%C3%A1vea%2C+57%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "francisco-pires-guilhermina": {
    "itens": [
@@ -3814,7 +3799,7 @@
      "vg": "1",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP22278. Apartamento novo. Salão de festas e jogos, piscina adulto, bicicletário. Aceita financiamento. Chaves: unidade Guilhermina (Av. Pres. Castelo Branco, 3464). Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP22278. Apartamento novo. Salão de festas e jogos, piscina adulto, bicicletário. Aceita financiamento. Chaves: unidade Guilhermina (Av. Pres. Castelo Branco, 3464). Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -3823,7 +3808,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+das+Antilhas%2C+1080%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "paysage-tupi": {
    "itens": [
@@ -3839,7 +3824,7 @@
      "vg": "1",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP18562. NÃO aceita financiamento bancário. Chaves com Cleber Leandro (13) 97402-3934. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP18562. NÃO aceita financiamento bancário. Chaves com Cleber Leandro (13) 97402-3934. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": "elevador"
     }
@@ -3848,7 +3833,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Botocudo%2C+155%2C+Tupi+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "chopin-boqueirao": {
    "itens": [
@@ -3864,7 +3849,7 @@
      "vg": "1",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP31877. Salão de jogos e festas, ginástica, sauna, espaço kids, piscina. Chaves: unidade Boqueirão 1 (Av. Pres. Castelo Branco, 1330). Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP31877. Salão de jogos e festas, ginástica, sauna, espaço kids, piscina. Chaves: unidade Boqueirão 1 (Av. Pres. Castelo Branco, 1330). Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": "elevador"
     }
@@ -3873,7 +3858,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Corn%C3%A9lio+Proc%C3%B3pio%2C+202%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "patrick-samuel-tupi": {
    "itens": [
@@ -3889,7 +3874,7 @@
      "vg": "1",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP33403. Sala 2 ambientes com sacada frente mar; 3 elevadores e portaria 24h. Aceita financiamento bancário. Chaves com Carlos Frederico Arbex (13) 97408-2327. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP33403. Sala 2 ambientes com sacada frente mar; 3 elevadores e portaria 24h. Aceita financiamento bancário. Chaves com Carlos Frederico Arbex (13) 97408-2327. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": "elevador"
     }
@@ -3898,7 +3883,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Presidente+Sarmiento%2C+38%2C+Tupi+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "antoni-gaudi-canto-do-forte": {
    "itens": [
@@ -3914,7 +3899,7 @@
      "vg": "1",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP33572. Piscina, academia, salões de festas e jogos, portaria. Chaves com Gabrielly (13) 99630-4815. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP33572. Piscina, academia, salões de festas e jogos, portaria. Chaves com Gabrielly (13) 99630-4815. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": "elevador"
     }
@@ -3923,7 +3908,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Marechal+Hermes%2C+984%2C+Canto+do+Forte+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "das-sereias-guilhermina": {
    "itens": [
@@ -3939,7 +3924,7 @@
      "vg": "2",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP33030. Salão de festas, piscina, portão eletrônico, elevador. Chaves com Kátia Rubio (13) 99755-0439. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP33030. Salão de festas, piscina, portão eletrônico, elevador. Chaves com Kátia Rubio (13) 99755-0439. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": "elevador"
     }
@@ -3948,7 +3933,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+das+Sereias%2C+73%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "maria-hozana-aviacao": {
    "itens": [
@@ -3964,7 +3949,7 @@
      "vg": "2",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP32768. Tabela traz também R$ 780.000 como valor de destaque. Aceita permuta; financiamento direto com 60% de entrada + semestrais e mensais. Chaves com Fabiano Evaristo (13) 99650-9923. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP32768. Tabela traz também R$ 780.000 como valor de destaque. Aceita permuta; financiamento direto com 60% de entrada + semestrais e mensais. Chaves com Fabiano Evaristo (13) 99650-9923. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -3973,7 +3958,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Pero+Vaz+de+Caminha%2C+200%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "monica-tupi": {
    "itens": [
@@ -3989,7 +3974,7 @@
      "vg": "1",
      "fonte": "Nova Casarão",
      "status": "reservado",
-     "obs": "REF AP14776. Tabela marca \"Com Proposta\". Aceita financiamento. Chaves com Marcos Bernardo (11) 99260-9608, WhatsApp (13) 99119143. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP14776. Tabela marca \"Com Proposta\". Aceita financiamento. Chaves com Marcos Bernardo (11) 99260-9608, WhatsApp (13) 99119143. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -3998,7 +3983,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Caiap%C3%B3s%2C+1073%2C+Tupi+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "vila-de-arouca-ii-guilhermina": {
    "itens": [
@@ -4014,7 +3999,7 @@
      "vg": "—",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP24679. 60 m do mar; salão de festas com churrasqueira, salão de jogos, academia. Aceita financiamento. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP24679. 60 m do mar; salão de festas com churrasqueira, salão de jogos, academia. Aceita financiamento. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -4023,7 +4008,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Nicar%C3%A1gua%2C+84%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "guarama-guilhermina": {
    "itens": [
@@ -4039,7 +4024,7 @@
      "vg": "1",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP33684. 2º andar de escada. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP33684. 2º andar de escada. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": "escada"
     }
@@ -4048,7 +4033,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Ipanema%2C+65%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "estocolmo-boqueirao": {
    "itens": [
@@ -4064,7 +4049,7 @@
      "vg": "—",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP33283. 200 m da praia. Aceita financiamento bancário. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP33283. 200 m da praia. Aceita financiamento bancário. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -4073,7 +4058,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Londrina%2C+201%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "sao-bento-tupi": {
    "itens": [
@@ -4089,7 +4074,7 @@
      "vg": "2",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP32301. R$ 980 mil à vista; R$ 1.000.000 no financiamento. Chaves com Janaina Margenta (11) 99692-7711. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP32301. R$ 980 mil à vista; R$ 1.000.000 no financiamento. Chaves com Janaina Margenta (11) 99692-7711. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": "elevador"
     }
@@ -4098,7 +4083,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Pres.+Castelo+Branco%2C+5746%2C+Tupi+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "santo-expedito-v-aviacao": {
    "itens": [
@@ -4114,7 +4099,7 @@
      "vg": "2",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP30279. 200 m da praia, vista mar. Aceita financiamento. Chaves com Kátia Regina Rubio (13) 99755-0439. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP30279. 200 m da praia, vista mar. Aceita financiamento. Chaves com Kátia Regina Rubio (13) 99755-0439. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": "elevador"
     }
@@ -4123,7 +4108,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Pero+Vaz+de+Caminha%2C+205%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "elegance-guilhermina": {
    "itens": [
@@ -4139,7 +4124,7 @@
      "vg": "2",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP17843. Aceita financiamento. Chaves com Vanessa Soares (11) 94238-2887. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP17843. Aceita financiamento. Chaves com Vanessa Soares (11) 94238-2887. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": "elevador"
     }
@@ -4148,7 +4133,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Alberto+Santos+Dumont%2C+148%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "manaca-aviacao": {
    "itens": [
@@ -4164,7 +4149,7 @@
      "vg": "4",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF CO0379. Somente à vista. Salão de festas com espaço gourmet, academia, 2 elevadores, portaria 24h. Chaves com Donisete Matos (13) 99691-9513. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF CO0379. Somente à vista. Salão de festas com espaço gourmet, academia, 2 elevadores, portaria 24h. Chaves com Donisete Matos (13) 99691-9513. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": "elevador"
     }
@@ -4173,7 +4158,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Pres.+Castelo+Branco%2C+4656%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "iv-centenario-guilhermina": {
    "itens": [
@@ -5261,7 +5246,7 @@
      "vg": "1 coletiva",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF KN2281. 200 m da praia. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF KN2281. 200 m da praia. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -5270,7 +5255,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Marechal+Mallet%2C+407%2C+Canto+do+Forte+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "roma-maracana": {
    "itens": [
@@ -5286,7 +5271,7 @@
      "vg": "1",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP34124. Cozinha planejada. Aceita financiamento bancário. Chaves com Gabrielly Silva Nogueira (13) 99630-4815. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP34124. Cozinha planejada. Aceita financiamento bancário. Chaves com Gabrielly Silva Nogueira (13) 99630-4815. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -5295,7 +5280,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Pres.+Castelo+Branco%2C+11000%2C+Maracan%C3%A3+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "miraguaia-ocian": {
    "itens": [
@@ -5311,7 +5296,7 @@
      "vg": "1",
      "fonte": "Nova Casarão",
      "status": "reservado",
-     "obs": "REF AP2520. Tabela marca \"Com Proposta\". 50 m da praia. Chaves com Regina Silva (13) 99607-7150. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP2520. Tabela marca \"Com Proposta\". 50 m da praia. Chaves com Regina Silva (13) 99607-7150. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -5320,7 +5305,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Jos%C3%A9+de+Alencar%2C+79%2C+Ocian+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "zarzuela-boqueirao": {
    "itens": [
@@ -5336,7 +5321,7 @@
      "vg": "1",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP31731. Aceita financiamento bancário. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP31731. Aceita financiamento bancário. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -5345,7 +5330,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+S%C3%A3o+Paulo%2C+100%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "anita-malfatti-guilhermina": {
    "itens": [
@@ -5361,7 +5346,7 @@
      "vg": "1",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP34848. Piscina com borda infinita, salão de festas, academia, espaço gourmet, portaria eletrônica 24h. NÃO aceita financiamento. Chaves com Marcos Bernardo (11) 99260-9608, WhatsApp (13) 99119143. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP34848. Piscina com borda infinita, salão de festas, academia, espaço gourmet, portaria eletrônica 24h. NÃO aceita financiamento. Chaves com Marcos Bernardo (11) 99260-9608, WhatsApp (13) 99119143. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -5370,7 +5355,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Nicar%C3%A1gua%2C+719%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "eduardo-macedo-ocian": {
    "itens": [
@@ -5386,7 +5371,7 @@
      "vg": "2",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP23065. 150 m da praia. Aceita financiamento bancário. Chaves com Diego Chaves (13) 99126-5272. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP23065. 150 m da praia. Aceita financiamento bancário. Chaves com Diego Chaves (13) 99126-5272. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -5395,7 +5380,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Guimar%C3%A3es+Rosa%2C+205%2C+Ocian+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "sao-luiz-guilhermina": {
    "itens": [
@@ -5411,7 +5396,7 @@
      "vg": "",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP35079. Vaga não informada. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP35079. Vaga não informada. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -5420,7 +5405,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+M%C3%A9xico%2C+105%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "evoque-tupi": {
    "itens": [
@@ -5436,7 +5421,7 @@
      "vg": "1",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF AP34929. Condomínio ainda sem valor definido. Lazer: piscina, sauna, espaço gourmet com churrasqueira a carvão, salões de jogos e festas, espaço kids. Chaves com Carlos Frederico (13) 97408-2327. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF AP34929. Condomínio ainda sem valor definido. Lazer: piscina, sauna, espaço gourmet com churrasqueira a carvão, salões de jogos e festas, espaço kids. Chaves com Carlos Frederico (13) 97408-2327. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -5445,7 +5430,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Suias%2C+74%2C+Tupi+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "casa-catarina-bandeira-caicara": {
    "itens": [
@@ -5462,7 +5447,7 @@
      "vg": "2",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF CA4111. Área construída de 97 m². Aceita financiamento bancário. Chaves com Vanessa Soares (11) 94238-2887. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF CA4111. Área construída de 97 m². Aceita financiamento bancário. Chaves com Vanessa Soares (11) 94238-2887. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -5471,7 +5456,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Catarina+Bandeira%2C+739%2C+Cai%C3%A7ara+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "horus-mirim": {
    "itens": [
@@ -5488,7 +5473,7 @@
      "vg": "1",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF CA5178. Perto do novo shopping de Praia Grande. Chaves com Solange Borges (11) 99101-1619. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF CA5178. Perto do novo shopping de Praia Grande. Chaves com Solange Borges (11) 99101-1619. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -5497,7 +5482,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Michel+Alca%2C+410%2C+Mirim+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "milano-boqueirao": {
    "itens": [
@@ -5507,14 +5492,14 @@
      "categoria": "casa",
      "det": "1 suíte com sacada, 2 banheiros, cozinha planejada",
      "area": 99.75,
-     "valor": 460000,
+     "valor": 435000,
      "vfin": null,
      "cond": 250,
      "iptu": 420,
      "vg": "1",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF CA5306. Churrasqueira na área comum; perto da Av. Costa e Silva. Chaves com Gabrielly Silva (13) 99630-4815. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF CA5306. Era R$ 460.000; na tabela de 03/12/2026 está R$ 435.000. Churrasqueira na área comum; perto da Av. Costa e Silva. Chaves com Gabrielly Silva (13) 99630-4815. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -5523,7 +5508,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Limeira%2C+52%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "casa-caxambu-real": {
    "itens": [
@@ -5540,7 +5525,7 @@
      "vg": "2",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF CA5330. Área construída de 89 m². Aceita financiamento bancário. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF CA5330. Área construída de 89 m². Aceita financiamento bancário. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -5549,7 +5534,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Caxambu%2C+544%2C+Real+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
   },
   "casa-peru-guilhermina": {
    "itens": [
@@ -5566,7 +5551,7 @@
      "vg": "3",
      "fonte": "Nova Casarão",
      "status": "disponivel",
-     "obs": "REF CA4176. Chaves com Kátia Regina (13) 99755-0439. Confirmar disponibilidade e valores (tabela Nova Casarão 26/11/2026). ",
+     "obs": "REF CA4176. Chaves com Kátia Regina (13) 99755-0439. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
      "conf": false,
      "acesso": ""
     }
@@ -5575,7 +5560,57 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Peru%2C+440%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "26/11/2026"
+   "atualizadoEm": "03/12/2026"
+  },
+  "natalia-canto-do-forte": {
+   "itens": [
+    {
+     "unidade": "135",
+     "tipologia": "Kitnet",
+     "det": "mobiliada, convertida em 1 dormitório",
+     "area": 30,
+     "valor": 225000,
+     "vfin": null,
+     "cond": 471,
+     "iptu": 165,
+     "vg": "—",
+     "fonte": "Nova Casarão",
+     "status": "disponivel",
+     "obs": "REF KN2452. Portaria 24h, CFTV, interfone, vagas de motos, bicicletário, espaço zen e biblioteca. Aceita financiamento bancário. Chaves com Marcos Bernardo (11) 99260-9608, WhatsApp (13) 99119-1433. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
+     "conf": false,
+     "acesso": ""
+    }
+   ],
+   "endereco": "Av. Marechal Maurício José Cardoso, 902 · Canto do Forte",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Marechal+Maur%C3%ADcio+Jos%C3%A9+Cardoso%2C+902%2C+Canto+do+Forte+Praia+Grande%2C+SP",
+   "contato": "Corretor indicado em cada imóvel",
+   "fonte": "Nova Casarão (Comissão 5%)",
+   "atualizadoEm": "03/12/2026"
+  },
+  "cgm-tupi": {
+   "itens": [
+    {
+     "unidade": "43",
+     "tipologia": "1 dorm",
+     "det": "sala para dois ambientes, sacada",
+     "area": 43,
+     "valor": 297000,
+     "vfin": null,
+     "cond": 466.21,
+     "iptu": 265.03,
+     "vg": "1 rotativa",
+     "fonte": "Nova Casarão",
+     "status": "disponivel",
+     "obs": "REF AP27664. Aceita financiamento bancário. Chaves com Ana Patricia Alves (13) 99711-6556. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
+     "conf": false,
+     "acesso": ""
+    }
+   ],
+   "endereco": "Rua Apinajés, 259 · Tupi",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Apinaj%C3%A9s%2C+259%2C+Tupi+Praia+Grande%2C+SP",
+   "contato": "Corretor indicado em cada imóvel",
+   "fonte": "Nova Casarão (Comissão 5%)",
+   "atualizadoEm": "03/12/2026"
   }
  }
 }
