@@ -3,36 +3,6 @@
  "painel": "apartamentos-usados/index.html",
  "emps": [
   {
-   "id": "atlantic-house-maracana",
-   "nome": "Atlantic House",
-   "bairro": "Maracanã",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Kalyl Imóveis"
-   ]
-  },
-  {
-   "id": "caraibas-canto-do-forte",
-   "nome": "Caraíbas",
-   "bairro": "Canto do Forte",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Kalyl Imóveis"
-   ]
-  },
-  {
-   "id": "carlos-aurelio-tupi",
-   "nome": "Carlos Aurélio",
-   "bairro": "Tupi",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Kalyl Imóveis"
-   ]
-  },
-  {
    "id": "abc-boqueirao",
    "nome": "Ed. ABC",
    "bairro": "Boqueirão",
@@ -766,16 +736,6 @@
    ]
   },
   {
-   "id": "gabriel-canto-do-forte",
-   "nome": "Gabriel",
-   "bairro": "Canto do Forte",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Kalyl Imóveis"
-   ]
-  },
-  {
    "id": "jardim-das-tulipas-caicara",
    "nome": "Jardim das Tulipas",
    "bairro": "Caiçara",
@@ -1005,26 +965,6 @@
    "entrega": "Dez/2028",
    "fontes": [
     "D&S Investimentos"
-   ]
-  },
-  {
-   "id": "senna-eiffel-boqueirao",
-   "nome": "Senna Eiffel",
-   "bairro": "Boqueirão",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Kalyl Imóveis"
-   ]
-  },
-  {
-   "id": "villagio-di-napoli-maracana",
-   "nome": "Villagio di Napoli",
-   "bairro": "Maracanã",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Kalyl Imóveis"
    ]
   },
   {
@@ -1769,31 +1709,6 @@
    "fonte": "LEC, Leon Gurgel (Comissão 5%)",
    "atualizadoEm": "27/11/2026"
   },
-  "senna-eiffel-boqueirao": {
-   "itens": [
-    {
-     "unidade": "222",
-     "tipologia": "Kitnet",
-     "det": "preço reduzido",
-     "area": 33.11,
-     "valor": 235000,
-     "vfin": null,
-     "cond": 591.6,
-     "iptu": 132.98,
-     "vg": "1 coletiva",
-     "fonte": "Kalyl Imóveis",
-     "status": "disponivel",
-     "obs": "Cód. 10658. À vista R$ 235 mil; aceita financiamento bancário e permuta. 1 quadra da praia. Pintura nova. Chaves na portaria (enviar CRECI).",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Rua Bahia, 848 · Boqueirão",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Bahia%2C+848%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
-   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
-   "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "03/10/2026"
-  },
   "joia-boqueirao": {
    "itens": [
     {
@@ -1801,14 +1716,14 @@
      "tipologia": "Kitnet",
      "det": "preço reduzido",
      "area": 33.19,
-     "valor": 240000,
-     "vfin": null,
+     "valor": 230000,
+     "vfin": 240000,
      "cond": 401,
      "iptu": 116.22,
      "vg": "1 coletiva",
      "fonte": "Kalyl Imóveis",
      "status": "disponivel",
-     "obs": "Cód. 10862. À vista R$ 240 mil; aceita financiamento bancário e permuta. 80 m do mar, portaria 24h, pia e gabinete instalados. IPTU quitado até dezembro. Apartamento aberto, chaves na portaria e na Kalyl.",
+     "obs": "Preço reduzido em 09/12/2026: R$ 230.000 à vista (era R$ 240.000); R$ 240.000 no financiamento ou permuta. Cód. 10862. 80 m do mar, portaria 24h, pia e gabinete instalados. IPTU quitado até dezembro. Apartamento aberto, chaves na portaria e na Kalyl.",
      "conf": false,
      "acesso": ""
     }
@@ -1817,107 +1732,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Pres.+Costa+e+Silva%2C+105%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "03/10/2026"
-  },
-  "caraibas-canto-do-forte": {
-   "itens": [
-    {
-     "unidade": "31",
-     "tipologia": "2 dorms",
-     "det": "mobiliado",
-     "area": 71.6,
-     "valor": 420000,
-     "vfin": 450000,
-     "cond": 781.46,
-     "iptu": 287.08,
-     "vg": "1",
-     "fonte": "Kalyl Imóveis",
-     "status": "disponivel",
-     "obs": "Cód. 10958. À vista R$ 420 mil; R$ 450 mil no financiamento bancário e permuta. Preço reduzido. 1 quadra da praia, sacada, elevador. Condomínio + taxa de fachada R$ 100 (11/24). Chaves: Kalyl ou Tavares & Polati (Av. Rio Branco, 258).",
-     "conf": false,
-     "acesso": "elevador"
-    }
-   ],
-   "endereco": "Av. Marechal Hermes, 207 · Canto do Forte",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Marechal+Hermes%2C+207%2C+Canto+do+Forte+Praia+Grande%2C+SP",
-   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
-   "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "03/10/2026"
-  },
-  "villagio-di-napoli-maracana": {
-   "itens": [
-    {
-     "unidade": "601",
-     "tipologia": "3 dorms",
-     "det": "1 suíte, frente mar",
-     "area": 85.41,
-     "valor": 550000,
-     "vfin": null,
-     "cond": 1180.77,
-     "iptu": 449.73,
-     "vg": "2",
-     "fonte": "Kalyl Imóveis",
-     "status": "disponivel",
-     "obs": "Cód. 10866. À vista R$ 550 mil; aceita financiamento bancário e permuta. Preço reduzido. Sacada envidraçada com vista mar, lazer completo, portaria 24h, pintura nova. Condomínio + rateio do elevador R$ 148,53 (6/10). Apartamento aberto (enviar CRECI).",
-     "conf": false,
-     "acesso": "elevador"
-    }
-   ],
-   "endereco": "Av. Pres. Castelo Branco, 11.590 · Maracanã",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Pres.+Castelo+Branco%2C+11.590%2C+Maracan%C3%A3+Praia+Grande%2C+SP",
-   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
-   "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "03/10/2026"
-  },
-  "gabriel-canto-do-forte": {
-   "itens": [
-    {
-     "unidade": "114",
-     "tipologia": "2 dorms",
-     "det": "1 suíte, sacada",
-     "area": 97.82,
-     "valor": 630000,
-     "vfin": 650000,
-     "cond": 789.27,
-     "iptu": 478.46,
-     "vg": "1",
-     "fonte": "Kalyl Imóveis",
-     "status": "disponivel",
-     "obs": "Cód. 10785. À vista R$ 630 mil; R$ 650 mil no financiamento bancário e permuta. Dependência de serviço, cozinha planejada, piscina. Chaves na portaria (enviar CRECI).",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Av. Rio Branco, 449 · Canto do Forte",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Rio+Branco%2C+449%2C+Canto+do+Forte+Praia+Grande%2C+SP",
-   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
-   "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "03/10/2026"
-  },
-  "atlantic-house-maracana": {
-   "itens": [
-    {
-     "unidade": "701",
-     "tipologia": "2 dorms",
-     "det": "1 suíte, frente mar, mobiliado",
-     "area": 66.25,
-     "valor": 680000,
-     "vfin": null,
-     "cond": 967.1,
-     "iptu": 451.52,
-     "vg": "1",
-     "fonte": "Kalyl Imóveis",
-     "status": "disponivel",
-     "obs": "Cód. 10971. À vista R$ 680 mil; aceita financiamento bancário e permuta. Sacada gourmet envidraçada com vista mar, cozinha planejada, lazer completo. Condomínio + taxa AVCB R$ 92,22 (5/5). Chaves: enviar CRECI para autorizar.",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Av. Pres. Castelo Branco, 11.030 · Maracanã",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Pres.+Castelo+Branco%2C+11.030%2C+Maracan%C3%A3+Praia+Grande%2C+SP",
-   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
-   "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "03/10/2026"
+   "atualizadoEm": "09/12/2026"
   },
   "monaco-canto-do-forte": {
    "itens": [
@@ -1926,14 +1741,14 @@
      "tipologia": "2 dorms",
      "det": "2 suítes, andar alto",
      "area": 78.09,
-     "valor": 750000,
-     "vfin": null,
+     "valor": 700000,
+     "vfin": 780000,
      "cond": 511.34,
      "iptu": 603.55,
      "vg": "2",
      "fonte": "Kalyl Imóveis",
      "status": "disponivel",
-     "obs": "Cód. 10930. R$ 750 mil, aceita financiamento bancário e permuta. 300 m da praia, sacada gourmet com vista livre e mar, lavabo, piscina. Chaves: enviar CRECI para autorizar.",
+     "obs": "De R$ 750.000 por R$ 700.000 à vista; R$ 780.000 no financiamento ou permuta (tabela de 09/12/2026). Cód. 10930. 300 m da praia, sacada gourmet com vista livre e mar, lavabo, piscina. Chaves: enviar CRECI para autorizar.",
      "conf": false,
      "acesso": ""
     }
@@ -1942,7 +1757,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Tiradentes%2C+345%2C+Canto+do+Forte+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "03/10/2026"
+   "atualizadoEm": "09/12/2026"
   },
   "florenca-aviacao": {
    "itens": [
@@ -1967,7 +1782,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Luzia+Encarna%C3%A7%C3%A3o+Vidal%2C+316%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "03/10/2026"
+   "atualizadoEm": "09/12/2026"
   },
   "jardim-das-tulipas-caicara": {
    "itens": [
@@ -1992,32 +1807,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Nossa+Senhora+de+F%C3%A1tima%2C+171%2C+Cai%C3%A7ara+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "03/10/2026"
-  },
-  "carlos-aurelio-tupi": {
-   "itens": [
-    {
-     "unidade": "103",
-     "tipologia": "1 dorm",
-     "det": "1º andar",
-     "area": 58,
-     "valor": 305000,
-     "vfin": 315000,
-     "cond": 483,
-     "iptu": 257,
-     "vg": "1",
-     "fonte": "Kalyl Imóveis",
-     "status": "disponivel",
-     "obs": "Cód. 10047. Exclusividade Francisco (13) 98207-3688. À vista R$ 305 mil; R$ 315 mil no financiamento bancário. Estuda permuta por imóvel de menor valor na cidade. Elevador, piscina, pintura nova, pronto para morar. Chaves na Kalyl.",
-     "conf": false,
-     "acesso": "elevador"
-    }
-   ],
-   "endereco": "Rua Tamoios, 401 · Tupi",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Tamoios%2C+401%2C+Tupi+Praia+Grande%2C+SP",
-   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
-   "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "03/10/2026"
+   "atualizadoEm": "09/12/2026"
   },
   "ocean-park-ocian": {
    "itens": [
@@ -2042,7 +1832,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Comendador+Otto+Carlos+Golanda%2C+200%2C+Ocian+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "03/10/2026"
+   "atualizadoEm": "09/12/2026"
   },
   "epic-canto-do-forte": {
    "itens": [
@@ -2067,7 +1857,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+General+Os%C3%B3rio%2C+403%2C+Canto+do+Forte+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "03/10/2026"
+   "atualizadoEm": "09/12/2026"
   },
   "parque-xixova-canto-do-forte": {
    "itens": [
@@ -2092,7 +1882,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Xixov%C3%A1%2C+600%2C+Canto+do+Forte+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "03/10/2026"
+   "atualizadoEm": "09/12/2026"
   },
   "sao-paulo-guilhermina": {
    "itens": [
