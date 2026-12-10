@@ -1,6 +1,6 @@
 {
   "sobre": "Estado da sincronização com o Google Drive. A rotina diária lê só os PDFs modificados depois de ultimaVarredura, dentro da pasta do mês vigente. Ver dados/SINCRONIZACAO.md.",
-  "ultimaVarredura": "2026-12-09T09:00:00Z",
+  "ultimaVarredura": "2026-12-10T14:00:00Z",
   "pastaDoMes": {
     "padraoDoNome": "<Mês por extenso> - Tabelas (ex.: \"Outubro - Tabelas\", \"Novembro - Tabelas\")",
     "idConhecido": "1OEsQ3PXPmAd18fbatoAqfIhNetObWtZr",
@@ -746,6 +746,15 @@
         "Site da Lesan (www.lesanimoveis.com.br)"
       ],
       "resumo": "Site da Lesan: 4 novos (cód. 147 Brigadeiro Faria Lima 147, apto 221, Canto do Forte, R$ 2.500.000; cód. 330 Av. Costa Machado 291, Canto do Forte, R$ 460.000; cód. 331 Rua Tupinambás 326, Vila Tupi, R$ 630.000; cód. 332 Av. Presidente Castelo Branco 4388, Aviação, R$ 550.000), 5 retirados (cód. 318 Av. Presidente Castelo Branco 12100 apto 36; cód. 106 Rua Rui Barbosa 773 apto 94; cód. 306 Av. Duque de Caxias 61 apto 68; cód. 260 Av. Marechal Mallet 1767 apto 61; cód. 72 Rua Jornalista Assis Chateaubriand 74 apto 84; todos conferidos como Inativos na Praedium), 0 com valor alterado. Sem pendências."
+    },
+    {
+      "data": "2026-12-10",
+      "arquivosLidos": [
+        "7. LANÇAMENTOS: Platinus, Unique, Xixová 987, Dunas (direto e banco), Copenhagen (direto e banco), Plácido Carvalho, Oásis Camboriú, Murillo Antonio, Alabama, Palermo, Portugal A/B, Évora A/B, Maria Fernandes, Romero, Azure (direto), Paradise, Smart, Acauã, Guayi, Merlot, Arcoli 4 Torre I/II, Le Jardin, Andaraguá, Turim, Florença, Maresias Beach (Veraneio)",
+        "5. FRENTE MAR: SAGA, William Buongiovanni, Kalyl, Nova Home, Coliseum, Guayi"
+      ],
+      "resumo": "Lote 1 (Lançamentos e Frente Mar). Dunas: tabelas de 03/12 (direto) e 04/12 (banco); 121, 32 e 102 voltam a disponíveis; entradas/financiamento do bancário mudaram. Azure: tabela de dez/2026, valores ~0,7% maiores; 31 e 22 saem. Portugal: saem A-73, A-83, A-185, B-42, B-52, B-71, B-83. Évora: saem B-34, B-44, B-48, B-54, B-127. Romero (02/12): saem 61, 91 e 64. Merlot: 75 sai (vendido). Arcoli 4 Torre II (23/11): 45, 65 e 75 reservadas. Saga: cobertura 71/72 Nelson Crevatin de R$ 1.390.000 para R$ 1.290.000. Só data nova: Platinus (01/12), Xixová (25/11), Copenhagen (11/2026), Arcoli 4 Torre I (23/11), Kalyl (09/12), Nova Home (09/12), Coliseum (08/12), William (07/12). Iguais: Unique, Plácido Carvalho, Oásis, Murillo, Alabama, Maria Fernandes, Paradise, Smart, Acauã, Guayi, Le Jardin, Andaraguá.",
+      "pendentes": "Pettra Itararé (PDF de 43 MB só em imagem, não lido); Palermo (tabela de 14/09 sem status por unidade); Azure bancário de dez/2026 não lançado (painel só tem o direto); tabelas de construtora de Turim, Florença e Maresias Beach/Veraneio e o Black Friday 2 dorm (Forte) ficam para o lote de novos."
     }
   ],
   "pendentes": {

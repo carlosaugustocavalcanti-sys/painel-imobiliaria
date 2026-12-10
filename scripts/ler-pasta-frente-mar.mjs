@@ -15,27 +15,27 @@ const FONTES = {
   m2: { fonte: 'M² Imóveis (tabela de 01/12/2026)', contato: 'Gustavo (13) 99727-7776 · M² Imóveis (13) 3596-1322', data: '01/12/2026', arquivo: 'METRO QUADRADO - Apto 2 dorm (Caiçara) + Locação - Apto 3 dorm (Aviação).pdf' },
   m2vinicius: { fonte: 'M² Imóveis (tabela de 01/12/2026)', contato: 'Vinicius (13) 99102-7652 · M² Imóveis (13) 3596-1322', data: '01/12/2026', arquivo: 'METRO QUADRADO - Apto 2 dorm (Caiçara) + Locação - Apto 3 dorm (Aviação).pdf' },
   vistaAtlantico: { fonte: 'Vista Atlântico Imóveis (tabela de 17/11/2026)', contato: 'Vista Atlântico (13) 3494-5840', data: '17/11/2026', arquivo: 'VISTA ATLÂNTICO - Aptos 2 dorm (Guilhermina).pdf' },
-  kalyl: { fonte: 'Kalyl Imóveis (tabela de 07/12/2026)', contato: 'Kalyl Imóveis (13) 98850-1016', data: '07/12/2026', arquivo: 'KALYL - Apto 1 dorm (Boqueirão) + Apto 2 dorm (Maracanã) + Aptos 3 dorm (Guilhermina-Aviação).pdf' },
+  kalyl: { fonte: 'Kalyl Imóveis (tabela de 09/12/2026)', contato: 'Kalyl Imóveis (13) 98850-1016', data: '09/12/2026', arquivo: 'KALYL - Apto 1 dorm (Boqueirão) + Apto 2 dorm (Maracanã) + Aptos 3 dorm (Guilhermina-Aviação).pdf' },
   lucato: { fonte: 'Lucato Imóveis (tabela de 27/10/2026)', contato: 'Lucato (13) 98835-4051 · (13) 99161-8893', data: '27/10/2026', arquivo: 'LUCATO - Apto 1 dorm (Guilhermina).pdf' },
   veraneio: { fonte: 'Veraneio Imóveis (tabela de 23/11/2026)', contato: 'Veraneio (13) 97405-5688 (gerente de vendas)', data: '23/11/2026', arquivo: 'VERANEIO - Apto 2 dorm (Jd. Real).pdf' },
   leandro: { fonte: 'Imóveis Leandro Carvalho (Cabelo), tabela Black Friday', contato: 'Leandro Carvalho (Cabelo)', data: '11/2026 (Black Friday)', arquivo: 'LEANDRO CABELO - Apto 2 dorm (Forte).pdf' },
-  saga: { fonte: 'Saga Imóveis (tabela de 18/11/2026)', contato: 'Saga (13) 97411-3677 · (13) 97405-8119', data: '18/11/2026', arquivo: 'SAGA - Cobertura 6 dorm (Tupi).pdf' },
+  saga: { fonte: 'Saga Imóveis (tabela de 10/12/2026)', contato: 'Saga (13) 97411-3677 · (13) 97405-8119', data: '10/12/2026', arquivo: 'SAGA - Cobertura 6 dorm (Tupi).pdf' },
   pgi: { fonte: 'PGI (tabela de 19/11/2026)', contato: 'Luis Moraes (13) 97600-2278', data: '19/11/2026', arquivo: 'PGI - Aptos 1 dorm (Tupi-Maracanã).pdf' },
   mariBiffi: { fonte: 'Mari Biffi (arquivo de 24/11/2026)', contato: 'Mari Biffi (corretora) (11) 95116-8141', data: 'sem data (arquivo de 24/11/2026)', arquivo: 'MARI BIFFI - Kit (Aviação).pdf' },
   c2x: { fonte: 'C2X Investimentos (tabela de 03/11/2026)', contato: 'Júlio (13) 99733-7800', data: '03/11/2026', arquivo: 'C2X - Apto 3 dorm (Maracanã).pdf' },
-  novaHome: { fonte: 'Nova Home (tabela de 02/12/2026)', contato: 'Daniela (13) 97409-3105', data: '02/12/2026', arquivo: 'NOVA HOME - Aptos 3 dorm (Caiçara-Jd Real).pdf' },
+  novaHome: { fonte: 'Nova Home (tabela de 09/12/2026)', contato: 'Daniela (13) 97409-3105', data: '09/12/2026', arquivo: 'NOVA HOME - Aptos 3 dorm (Caiçara-Jd Real).pdf' },
   marcio: { fonte: 'Márcio Masumoto Jr (tabela de 22/09/2026)', contato: 'Márcio Masumoto Jr (Instagram @marciomasumotojr)', data: '22/09/2026', arquivo: 'MÁRCIO MASUMOTO JR - Apto 3 dorm (Flórida).pdf' },
   ariani: { fonte: 'Ariani Galeano Imóveis', contato: 'Wellington (13) 99631-9271', data: '20/10/2026', arquivo: 'ARIANI GALEANO - Apto 2 dorm (Boqueirão).pdf' },
   jean: { fonte: 'Jean Diegues Imóveis (arquivo de 24/11/2026)', contato: '(13) 99807-8987 · (13) 98156-9018', data: 'sem data (arquivo de 24/11/2026)', arquivo: 'JEAN DIEGUES - Apto 3 dorm (Tupi).pdf' },
   kfKatia: { fonte: 'Kátia Tavares e Flávio Belchior (tabela de 15/10/2026)', contato: 'Kátia (13) 99679-4782', data: '15/10/2026', arquivo: 'KF - Kit (Guilhermina) + Aptos 1 dorm (Tupi-Caiçara) + Aptos 2 dorm (Flórida-Jd.Real) + Aptos 3 dorm (Caiçara-Jd.Real).pdf' },
   kfFlavio: { fonte: 'Kátia Tavares e Flávio Belchior (tabela de 15/10/2026)', contato: 'Flávio (13) 99782-6694', data: '15/10/2026', arquivo: 'KF - Kit (Guilhermina) + Aptos 1 dorm (Tupi-Caiçara) + Aptos 2 dorm (Flórida-Jd.Real) + Aptos 3 dorm (Caiçara-Jd.Real).pdf' },
-  coliseum: { fonte: 'Coliseum Imóveis (tabela de 25/11/2026)', contato: 'Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049', data: '25/11/2026', arquivo: 'COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf' },
+  coliseum: { fonte: 'Coliseum Imóveis (tabela de 08/12/2026)', contato: 'Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049', data: '08/12/2026', arquivo: 'COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf' },
   gomes: { fonte: 'Gomes e Ferreira (tabela de revendas de novembro/2026)', contato: '(13) 99149-9526 · Reinaldo (13) 99183-0576', data: '11/2026', arquivo: 'GOMES E FERREIRA - Aptos 2 e 3 dorm (Caiçara).pdf' },
   stefano: { fonte: 'Eduardo Stefano Negócios Imobiliários (arquivo de 20/11/2026)', contato: 'Eduardo Stefano (meuzap.in/stefano)', data: 'sem data (arquivo de 20/11/2026)', arquivo: 'EDUARDO STEFANO - Apto 2 dorm (Mongaguá-SP).pdf' },
   porDoSol: { fonte: 'Pôr do Sol Imóveis (tabela de 08/12/2026)', contato: 'Victor Nascimento (13) 98866-1840', data: '08/12/2026', arquivo: 'POR DO SOL - Apto 1 dorm (Caiçara) + Apto 3 dorm (Mirim).pdf' },
   rj: { fonte: 'RJ Investimentos (tabela de vendas, arquivo de 27/10/2026)', contato: 'Diego Xavier (13) 98854-7879', data: 'sem data (arquivo de 27/10/2026)', arquivo: 'RJ INVESTIMENTOS - Aptos 2 dorm (Ocian-Imperador) + Aptos 3 dorm (Caiçara).pdf' },
   eliana: { fonte: 'Eliana Nemeth (tabela de 24/11/2026)', contato: 'Eliana Nemeth (13) 99633-1220', data: '24/11/2026', arquivo: 'ELIANA NEMETH - Apto 2 dorm (Mongaguá-SP).pdf' },
-  william: { fonte: 'William Buongiovanni (tabela de 11/11/2026)', contato: 'Raquel Correia (13) 99735-2597 · William (13) 99770-0999', data: '11/11/2026', arquivo: 'WILLIAM BUONGIOVANNI - Aptos 1 dorm (Mongaguá-SP) + Apto 2 dorm (Imperador) + Apto 3 dorm (Mongaguá).pdf' },
+  william: { fonte: 'William Buongiovanni (tabela de 07/12/2026)', contato: 'Raquel Correia (13) 99735-2597 · William (13) 99770-0999', data: '07/12/2026', arquivo: 'WILLIAM BUONGIOVANNI - Aptos 1 dorm (Mongaguá-SP) + Apto 2 dorm (Imperador) + Apto 3 dorm (Mongaguá).pdf' },
 };
 
 const plural = (n, s, p) => `${n} ${n === 1 ? s : p}`;
@@ -188,7 +188,7 @@ const predios = [
 
   /* ---------- Saga ---------- */
   predio('res-nelson-crevatin-frente-mar', 'Res. Nelson Crevatin', 'Tupi', 'Rua José da Silva Machado, 21 - Vila Tupi', ['saga'], [
-    un('saga', { unidade: 'Cobertura 71/72', prefixo: 'Cobertura · ', dorm: 6, suites: 1, area: 235, vagas: '2', valor: 1390000, iptu: 771, cond: 1350, det: 'cobertura duplex, espaço gourmet com churrasqueira e forno a lenha, sauna', obs: 'Visitas com agendamento. Comissão 5%.' }),
+    un('saga', { unidade: 'Cobertura 71/72', prefixo: 'Cobertura · ', dorm: 6, suites: 1, area: 235, vagas: '2', valor: 1290000, iptu: 771, cond: 1350, det: 'cobertura duplex, espaço gourmet com churrasqueira e forno a lenha, sauna', obs: 'Era R$ 1.390.000; na tabela de 10/12/2026 baixou para R$ 1.290.000. Visitas com agendamento. Comissão 5%.' }),
   ]),
 
   /* ---------- Gomes e Ferreira: Costa do Mar ---------- */
@@ -279,7 +279,7 @@ for (const p of predios) {
 predios.forEach((p) => (p.notas = p.notas ?? []));
 const saida = {
   arquivo: 'Google Drive/5. FRENTE MAR',
-  lidoEm: '2026-12-09',
+  lidoEm: '2026-12-10',
   sobre: `Apartamentos escritos "frente mar" ou na Av. Pres. Castelo Branco, tirados das tabelas em PDF da pasta "5. FRENTE MAR" do Drive (${predios.length} prédios, ${n} unidades). Casas, locações e unidades só com "vista mar" fora da Av. Castelo Branco ficaram de fora. Quando o prédio não tem nome na tabela, o código do anúncio vira o nome.`,
   predios,
 };
