@@ -14,7 +14,7 @@
 // Uso: node scripts/captacao/montar.mjs
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { paginaCaptacao } from './pagina.mjs';
+import { paginaCaptacao, comFotosLocais } from './pagina.mjs';
 
 const PASTA = 'captacao';
 const BRUTO = join(PASTA, 'bruto');
@@ -110,5 +110,5 @@ const anuncios = lidos
 const lidoEm = new Date().toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo' });
 const lidosTotal = lidos.length;
 writeFileSync(join(PASTA, 'olx-praia-grande.json'), JSON.stringify({ lidoEm, lidosTotal, anuncios }, null, 1));
-writeFileSync(join(PASTA, 'index.html'), paginaCaptacao({ lidoEm, lidosTotal, anuncios }));
+writeFileSync(join(PASTA, 'index.html'), paginaCaptacao({ lidoEm, lidosTotal, anuncios: comFotosLocais(anuncios) }));
 console.log(`${lidosTotal} anúncios de particulares lidos · ${anuncios.filter((a) => a.telefones.length).length} com nome e telefone, ${anuncios.filter((a) => !a.telefones.length).length} só pelo chat → ${PASTA}/index.html`);

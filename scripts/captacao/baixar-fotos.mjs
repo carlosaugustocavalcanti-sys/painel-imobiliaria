@@ -6,9 +6,10 @@
 // Uso: node scripts/captacao/baixar-fotos.mjs [galerias.json]
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { paginaCaptacao, comFotosLocais } from './pagina.mjs';
 
 const PASTA = join('captacao', 'fotos');
-const { anuncios } = JSON.parse(readFileSync(join('captacao', 'olx-praia-grande.json'), 'utf8'));
+const { lidoEm, lidosTotal, anuncios } = JSON.parse(readFileSync(join('captacao', 'olx-praia-grande.json'), 'utf8'));
 const galerias = process.argv[2] ? JSON.parse(readFileSync(process.argv[2], 'utf8')) : {};
 
 const original = (u) => String(u).replace(/img\.olx\.com\.br\/(?:thumbs\d+x\d+|thumbs)\//, 'img.olx.com.br/images/');
@@ -37,3 +38,7 @@ for (const a of anuncios) {
 }
 const pastas = readdirSync(PASTA).length;
 console.log(`${baixadas} fotos baixadas, ${puladas} já existiam, ${falhas} falhas · ${pastas} pastas em ${PASTA}`);
+
+// Refaz a página para ela mostrar as fotos que acabaram de chegar.
+writeFileSync(join('captacao', 'index.html'), paginaCaptacao({ lidoEm, lidosTotal, anuncios: comFotosLocais(anuncios) }));
+console.log('captacao/index.html refeita com as fotos do Mac');

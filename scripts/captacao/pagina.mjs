@@ -1,3 +1,5 @@
+import { readdirSync, existsSync } from 'node:fs';
+import { join } from 'node:path';
 // Página local "Captação": anúncios de particulares da OLX, com contato e andamento da captação.
 // O andamento (status e anotação de cada anúncio) fica no localStorage do navegador, porque a página abre como arquivo.
 
@@ -140,6 +142,7 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '
 const semAcento = (s) => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const foneFmt = (t) => t.length === 11 ? '(' + t.slice(0, 2) + ') ' + t.slice(2, 7) + '-' + t.slice(7) : '(' + t.slice(0, 2) + ') ' + t.slice(2, 6) + '-' + t.slice(6);
 const dataFmt = (iso) => { if (!iso) return ''; const d = new Date(iso); const dias = Math.floor((Date.now() - d) / 864e5); return dias <= 0 ? 'Publicado hoje' : dias === 1 ? 'Publicado ontem' : dias < 30 ? 'Publicado há ' + dias + ' dias' : 'Publicado em ' + d.toLocaleDateString('pt-BR'); };
+const capa = (a) => a.fotosLocais?.[0] || a.fotos[0];
 const celular = (a) => a.telefones.some((t) => t.length === 11);
 const catDe = (a) => /apart/i.test(a.categoria) ? 'apto' : /casa/i.test(a.categoria) ? 'casa' : /terreno|lote/i.test(a.categoria + a.tipo) ? 'terreno' : 'outro';
 const CATS = [['', 'Todos'], ['apto', 'Apartamentos'], ['casa', 'Casas'], ['terreno', 'Terrenos'], ['outro', 'Outros']];
@@ -205,7 +208,7 @@ function cartao(a) {
   ].filter(Boolean);
   const nota = andamento[a.id]?.nota || '';
   return '<li class="anuncio" data-id="' + a.id + '" data-status="' + st + '">' +
-    (a.fotos[0] ? '<img class="foto" loading="lazy" src="' + esc(a.fotos[0]) + '" alt="">' : '<div class="sem-foto"></div>') +
+    (capa(a) ? '<img class="foto" loading="lazy" src="' + esc(capa(a)) + '"' + (a.fotosLocais?.length && a.fotos[0] ? ' data-olx="' + esc(a.fotos[0]) + '"' : '') + ' alt="">' : '<div class="sem-foto"></div>') +
     '<div class="corpo">' +
       '<div class="linha1"><span class="valor">' + brl(a.valor) + (a.valorAntigo && a.valorAntigo > a.valor ? '<s>' + brl(a.valorAntigo) + '</s>' : '') + '</span><span class="data">' + dataFmt(a.publicado) + '</span></div>' +
       '<p class="titulo">' + esc(a.titulo) + '</p>' +
@@ -226,7 +229,7 @@ function cartao(a) {
       (a.itensImovel.length ? '<p class="itens"><b>Imóvel:</b> ' + esc(a.itensImovel.join(', ')) + '</p>' : '') +
       (a.itensCondominio.length ? '<p class="itens"><b>Condomínio:</b> ' + esc(a.itensCondominio.join(', ')) + '</p>' : '') +
       '<p class="itens">Código ' + (iw(a) ? 'Imóvel Web ' : 'OLX ') + a.id + '</p>' +
-      '<div class="galeria" data-fotos="' + esc(JSON.stringify(a.fotos)) + '"></div>' +
+      '<div class="galeria" data-fotos="' + esc(JSON.stringify(a.fotosLocais?.length ? a.fotosLocais : a.fotos)) + '"></div>' +
       '<label class="sr" for="nt' + a.id + '">Anotação</label>' +
       '<textarea class="nota" id="nt' + a.id + '" data-acao="nota" placeholder="Anotação da captação (fica só neste computador)">' + esc(nota) + '</textarea>' +
     '</details>' +
@@ -280,6 +283,11 @@ document.addEventListener('input', (e) => {
   if (el.id === 'vmin' || el.id === 'vmax') return mudar({ [el.id]: el.value.replace(/\D/g, '') });
   if (el.dataset.acao === 'nota') { const id = el.closest('.anuncio').dataset.id; andamento[id] = { ...andamento[id], nota: el.value }; salvar(); }
 });
+// Foto do Mac que não abre (pasta apagada ou movida): cai para a foto da OLX.
+document.addEventListener('error', (e) => {
+  const img = e.target;
+  if (img.tagName === 'IMG' && img.dataset.olx) { img.src = img.dataset.olx; delete img.dataset.olx; }
+}, true);
 document.addEventListener('toggle', (e) => {
   const g = e.target.querySelector?.('.galeria');
   if (e.target.open && g && !g.childElementCount) g.innerHTML = JSON.parse(g.dataset.fotos).map((u) => '<img loading="lazy" src="' + esc(u) + '" alt="">').join('');
@@ -291,6 +299,19 @@ render();
 `;
 
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+
+// Fotos já baixadas em captacao/fotos/ (baixar-fotos.mjs), como caminho relativo à página: a OLX não deixa
+// a página aberta como arquivo carregar as fotos dela, então a página mostra as do Mac e só usa a OLX de reserva.
+export function comFotosLocais(anuncios, pasta = join('captacao', 'fotos')) {
+  const dirs = existsSync(pasta) ? readdirSync(pasta) : [];
+  return anuncios.map((a) => {
+    const dir = dirs.find((d) => d.endsWith(' - ' + a.id));
+    const fotosLocais = dir
+      ? readdirSync(join(pasta, dir)).filter((x) => /\.(jpe?g|png|webp)$/i.test(x)).sort().map((x) => 'fotos/' + encodeURIComponent(dir) + '/' + x)
+      : [];
+    return { ...a, fotosLocais };
+  });
+}
 
 export function paginaCaptacao({ lidoEm, lidosTotal, anuncios }) {
   const dados = JSON.stringify({ lidoEm, lidosTotal, anuncios }).replace(/</g, '\\u003c');
