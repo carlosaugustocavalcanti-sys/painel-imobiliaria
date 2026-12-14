@@ -53,7 +53,7 @@ const JR = { fonte: 'Junior Ramos Investimentos (tabela atualizada em 10/10/2026
 const KI = { fonte: 'K. Iannelli Imóveis (tabela de 11/12/2026)', contato: '(13) 99721-2868 · (13) 97407-2868', data: '11/12/2026' };
 const GBM = { fonte: 'GB Menezes Imóveis (tabela atualizada em 19/10/2026)', contato: 'Guga Menezes (13) 97404-6043', data: '19/10/2026' };
 const CONSTRULIBERA = { fonte: 'Construlibera', contato: '(13) 99610-9657', data: 'sem data (arquivo de 26/10/2026)' };
-const M2 = { fonte: 'M² Imóveis (tabela de 23/10/2026)', contato: 'Gustavo (13) 99727-7776 · M² Imóveis (13) 3596-1322', data: '23/10/2026' };
+const M2 = { fonte: 'M² Imóveis (tabela de 10/12/2026)', contato: 'Gustavo (13) 99727-7776 · M² Imóveis (13) 3596-1322', data: '10/12/2026' };
 const M2V = { ...M2, contato: 'Vinicius (13) 99102-7652 · M² Imóveis (13) 3596-1322' };
 const BL = { fonte: 'Bom Lugar Imóveis (tabela de 02/12/2026)', contato: 'Edmilson (13) 97405-1465', data: '02/12/2026' };
 const TW = { fonte: 'Tio William Imóveis (tabela atualizada em 10/09/2026)', contato: 'William e Thais (agendar chaves)', data: '10/09/2026' };
@@ -106,7 +106,7 @@ const LEC_T = { fonte: 'LEC (tabela de 10/12/2026)', contato: 'Letícia (13) 996
 const RAG_ARQ = 'RA Gomes - Aptos 2 dorm (Guilhermina-Caiçara) + Aptos 3 dorm (Forte).pdf';
 
 
-const turim = (un, andar, area, entradaParc, mensal, chaves, total, dorm, suites) => ({
+const turim = (un, andar, area, entrada, parcQtd, parcVal, anualQtd, anualVal, total, dorm, suites) => ({
   unidade: un,
   andar,
   tipologia: `${dorm} dorms (${suites} ${suites === 1 ? 'suíte' : 'suítes'})`,
@@ -115,16 +115,16 @@ const turim = (un, andar, area, entradaParc, mensal, chaves, total, dorm, suites
   area,
   vagas: '2 (garagem coletiva)',
   valor: total,
-  entrada: Math.round(entradaParc * 6 * 100) / 100,
-  chaves,
-  fluxo: { entrada: Math.round(entradaParc * 6 * 100) / 100, entradaQtd: 6, chaves, anualQtd: 8, anualVal: dorm === 3 ? (area > 100 ? 16250 : 15680) : 12500, parcQtd: 80, parcVal: mensal },
+  entrada,
+  fluxo: { entrada, anualQtd, anualVal, parcQtd, parcVal },
   status: 'disponivel',
-  obs: `Entrada em 6x de R$ ${entradaParc.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}; 80 mensais; 8 anuais; chaves R$ ${chaves.toLocaleString('pt-BR')}. Parcelas corrigidas pela poupança + 0,5. Desconto de 15% à vista ou 10% com 50% de entrada e saldo em até 24x. Garagem coletiva.`,
-  fonte: 'Proprietário Marcelus (tabela atualizada em 29/08/2026)',
+  obs: `Entrada de R$ ${entrada.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}; ${parcQtd} mensais de R$ ${parcVal.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}; ${anualQtd} anuais de R$ ${anualVal.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}. Parcelas corrigidas pela poupança + 0,5. Desconto de 15% à vista ou 10% com 50% de entrada e saldo em até 24x. Garagem coletiva.`,
+  fonte: 'Proprietário Marcelus (tabela atualizada em 01/12/2026)',
   contato: 'Marcelus (13) 97420-8586',
-  tabela: '29/08/2026',
+  tabela: '01/12/2026',
   vistaMar: true,
 });
+
 
 const predios = [
   {
@@ -145,15 +145,14 @@ const predios = [
       'Construmoura. Finais 1, 6 e 7 têm 3 dorms (2 suítes); finais 2, 3, 4 e 5 têm 2 dorms (1 suíte).',
       'Aceita imóvel como parte do pagamento (até 40%) e financiamento bancário para quitação. Prêmio de 0,5% ao corretor. Comissão de 5% inclusa.',
     ],
-    tabelas: [{ fonte: 'Proprietário Marcelus (tabela atualizada em 29/08/2026)', contato: 'Marcelus (13) 97420-8586', atualizadoEm: '29/08/2026', arquivo: '4. FINANCIAMENTO DIRETO/MARCELUS CONDE - Aptos 2 e 3 dorm (Caiçara).pdf' }],
+    tabelas: [{ fonte: 'Proprietário Marcelus (tabela atualizada em 01/12/2026)', contato: 'Marcelus (13) 97420-8586', atualizadoEm: '01/12/2026', arquivo: '4. FINANCIAMENTO DIRETO/MARCELUS CONDE - Aptos 2 e 3 dorm (Caiçara).pdf' }],
     unidades: [
-      turim('142', 18, 79.73, 22058.67, 4102.91, 101175, 661760, 2, 1),
-      turim('144', 18, 79.73, 22083.34, 4107.5, 101400, 662500, 2, 1),
-      turim('146', 18, 111.53, 32343.67, 6015.92, 164975, 970311, 3, 2),
-      turim('151', 19, 99.34, 27152.94, 5050.44, 122188.2, 814588, 3, 2),
-      turim('153', 19, 80.31, 22352.94, 4157.65, 104446.95, 670588, 2, 1),
-      turim('164', 20, 79.73, 22191.5, 4127.62, 102385.8, 665745, 2, 1),
-      turim('165', 20, 79.73, 22138, 4117.68, 101907.6, 664150, 2, 1),
+      turim('142', 18, 79.73, 274271.2, 80, 4375, 6, 10234.5, 685678, 2, 1),
+      turim('144', 18, 79.73, 275080, 80, 4375, 6, 10234.5, 687700, 2, 1),
+      turim('146', 18, 111.53, 428275.2, 100, 5424.2, 8, 12500, 1070688, 3, 2),
+      turim('151', 19, 99.34, 325835.2, 80, 5000, 8, 11094.1, 814588, 3, 2),
+      turim('153', 19, 80.31, 279478.8, 80, 4375, 6, 11537, 698697, 2, 1),
+      turim('165', 20, 79.73, 277460.4, 80, 4375, 6, 11032, 693651, 2, 1),
     ],
   },
   {
@@ -166,41 +165,6 @@ const predios = [
     tabelas: tab(GALCON, PREFIXO + 'GALCON - Cobertura duplex 4 dorm (Forte) + Casa em Cond 2 dorm (Melvi).pdf'),
     notas: ['Cobertura pronta, porteira fechada. Somente financiamento bancário ou à vista. A casa em condomínio da mesma tabela (Balneário Melvi, em construção) entra na etapa de casas.'],
     unidades: [rv(GALCON, { un: '162', tipologia: 'Cobertura duplex 4 dorms (3 suítes)', dorm: 4, suites: 3, area: 166.26, vagas: '3 determinadas', valor: 2850000, obs: 'Cobertura duplex, 166,26 m² + 5,1 m² de armário. Pronto, porteira fechada. Somente financiamento bancário ou à vista.' })],
-  },
-  {
-    id: 'ed-las-vegas-ocian',
-    nome: 'Ed. Las Vegas',
-    cidade: 'Praia Grande',
-    bairro: 'Ocian',
-    endereco: 'Rua Mario de Andrade, 128 - Ocian - Praia Grande/SP',
-    fase: 'pronto',
-    tabelas: tab(LITORAL, PREFIXO + 'LITORAL - Apto 3 dorm (Ocian).pdf'),
-    unidades: [rv(LITORAL, { un: '81', dorm: 3, suites: 2, area: 114.1, vagas: '2', valor: 750000, cond: 1049.39, iptu: 754.51, obs: 'Salão de festas, salão de jogos, piscinas, 2 elevadores, gás encanado. Aceita financiamento bancário. A tabela marca o apto 81 "com proposta" (confirmar disponibilidade).' })],
-  },
-  {
-    id: 'ed-italia-canto-do-forte',
-    nome: 'Ed. Itália',
-    cidade: 'Praia Grande',
-    bairro: 'Canto do Forte',
-    endereco: 'Avenida Mauricio José Cardoso, 574 - Canto do Forte - Praia Grande/SP',
-    fase: 'pronto',
-    lazer: ['Piscina na cobertura', 'Salão de jogos', 'Academia', 'Brinquedoteca', 'Espaço gourmet', 'Sauna', 'Cinema'],
-    tabelas: tab(PG, PREFIXO + 'P&G - Aptos 1 dorm (Forte).pdf'),
-    notas: ['A sala comercial 713 do Wave Offices (Santos) da mesma tabela entra na etapa de comerciais.'],
-    unidades: [
-      rv(PG, { un: '82', dorm: 2, suites: 1, area: 87.27, vagas: '2 (coletivas)', valor: 690000, cond: 954.03, iptu: 524.89, obs: 'Sacada com churrasqueira. Aceita financiamento bancário. Chaves na Av. Paris, 245, Boqueirão.' }),
-      rv(PG, { un: '84', dorm: 1, suites: 0, area: 59.37, vagas: '1 (coletiva)', valor: 450000, cond: 696.78, iptu: 346.41, obs: 'Semimobiliado, com os planejados. Sacada com churrasqueira. Aceita financiamento bancário. Agendar visita.' }),
-    ],
-  },
-  {
-    id: 'personnalite-aej',
-    nome: 'Personnalité',
-    cidade: 'Praia Grande',
-    bairro: 'Aviação',
-    endereco: 'Rua João Ramalho, nº 486 - Aviação - Praia Grande/SP',
-    fase: 'obra',
-    tabelas: tab(AEJ, PREFIXO + 'AEJ - Aptos 2 dorm (Mirim-Mongaguá-SP).pdf'),
-    unidades: [rv(AEJ, { un: '93', dorm: 2, suites: 1, area: 81.54, vagas: '2 livres', valor: 495000, cond: 582, obs: 'Revenda. Varanda gourmet com churrasqueira. Somente à vista ou banco. Bonificação de R$ 10 mil ao corretor. Chaves no local da obra.' })],
   },
   {
     id: 'mr-seas-palace',
@@ -225,7 +189,6 @@ const predios = [
     notas: ['Prédio frente mar entregue em dez/2025, 144 apartamentos. Bônus de R$ 5 mil ao corretor. Aceita financiamento bancário.'],
     unidades: [
       rv(AEJ, { un: '35', dorm: 2, suites: 1, area: 68.21, vagas: '1 livre', valor: 389000, cond: 500, vistaMar: true, obs: 'Varanda com vista mar. Chaves na portaria.' }),
-      rv(AEJ, { un: '44', dorm: 2, suites: 1, area: 67.55, vagas: '1 livre', valor: 389000, cond: 500, vistaMar: true, obs: 'Varanda com vista mar. Chaves na portaria.' }),
     ],
   },
   {
@@ -275,19 +238,8 @@ const predios = [
     notas: ['Revenda da R Gonçalves. O apto 181 (2 dorms, 1 suíte) aparece na tabela sem valor legível; não entrou. Chave na portaria com CRECI.'],
     unidades: [
       rv(RGON, { un: 'Cobertura 221', dorm: 4, suites: 4, area: 252, vagas: '4', valor: 4250000, cond: 1720, iptu: 1440, vistaMar: true, tipologia: 'Cobertura 4 dorms (4 suítes)', obs: 'Sala de 3 ambientes integrada à varanda gourmet; um banheiro com hidromassagem. Chave na portaria (apresentar CRECI).' }),
-      rv(RGON, { un: '82', dorm: 3, suites: 1, area: 126, vagas: '2', valor: 1600000, cond: 884, iptu: 777, obs: 'Móveis planejados (cozinha e quartos). Chave na portaria (apresentar CRECI).' }),
       rv(RGON, { un: '43', dorm: 2, suites: 2, area: 103, vagas: '2', valor: 1100000, cond: 768, iptu: 630, obs: 'Móveis planejados, cooktop, forno e aquecedor. Chave na portaria (apresentar CRECI).' }),
     ],
-  },
-  {
-    id: 'mariana-miyazi',
-    nome: 'Mariana Miyazi',
-    cidade: 'Praia Grande',
-    bairro: 'Canto do Forte',
-    endereco: 'Avenida Paris, 454 - Canto do Forte - Praia Grande/SP',
-    fase: 'pronto',
-    tabelas: tab(RGON, PREFIXO + 'R GONÇALVES - Aptos 2 dorm (Forte-Aviação) + Aptos 3 dorm (Forte-Ocian) + Aptos 4 dorm (Forte).pdf'),
-    unidades: [rv(RGON, { un: '91', dorm: 3, suites: 2, area: 116, vagas: '2', valor: 830000, conf: true, obs: 'Semimobiliado, lazer na cobertura. À vista, banco ou permuta + à vista/banco. Comissão 5%. Confirmar: a página do portal mostra "disponível" e "reservado" junto a essa unidade.' })],
   },
   {
     id: 'res-jc-dos-santos',
@@ -690,18 +642,6 @@ const predios = [
     unidades: [rv(GBM, { un: '61', dorm: 3, suites: 1, area: 125, vagas: '2', valor: 900000, cond: 627.21, iptu: 590, obs: 'Mobiliado, sacada gourmet. Prédio com piscina, churrasqueira, salões, sauna, academia e espaço kids. Aceita financiamento e apto 2 dorms de menor valor. Comissão 5% (Fifty).' })],
   },
   {
-    id: 'ed-safira-boqueirao',
-    nome: 'Ed. Safira',
-    cidade: 'Praia Grande',
-    bairro: 'Boqueirão',
-    endereco: 'Rua Jaú, 815 - Boqueirão - Praia Grande/SP',
-    fase: 'pronto',
-    tabelas: tab(M2, PREFIXO + 'METRO QUADRADO - Aptos 1 dorm (Aviação-Ocian) + Aptos 2 dorm (Aviação).pdf'),
-    unidades: [
-      rv(M2, { un: '211', tipologia: 'Kitnet', dorm: 0, suites: 0, area: 31, vagas: '1', valor: 235000, cond: 380, iptu: 103, obs: 'Sala, cozinha, mobiliado. À vista ou financiamento bancário; aceita carro sob avaliação. Chaves: agendar.' }),
-    ],
-  },
-  {
     id: 'res-rosales',
     nome: 'Res. Rosales',
     cidade: 'Praia Grande',
@@ -710,7 +650,7 @@ const predios = [
     fase: 'pronto',
     tabelas: tab(M2, PREFIXO + 'METRO QUADRADO - Aptos 1 dorm (Aviação-Ocian) + Aptos 2 dorm (Aviação).pdf'),
     unidades: [
-      rv({ ...M2, contato: 'Bárbara (13) 99615-4928 · M² Imóveis (13) 3596-1322' }, { un: '63', dorm: 1, suites: 0, area: 60, vagas: '1', valor: 360000, cond: 590, iptu: 248, vistaMar: true, obs: 'Mobiliado, vista mar, salão de jogos e de festas, elevador, portaria 24h. À vista ou financiamento bancário; aceita carro sob avaliação.' }),
+      rv({ ...M2, contato: 'Bárbara (13) 99615-4928 · M² Imóveis (13) 3596-1322' }, { un: '63', dorm: 1, suites: 0, area: 60, vagas: '1', valor: 355000, cond: 590, iptu: 248, vistaMar: true, obs: 'Mobiliado, vista mar, salão de jogos e de festas, elevador, portaria 24h. À vista ou financiamento bancário; aceita carro sob avaliação.' }),
     ],
   },
   {
@@ -724,19 +664,6 @@ const predios = [
     unidades: [
       rv(M2V, { un: '128', dorm: 2, suites: 1, area: 65, vagas: '1', valor: 600000, obs: 'Entrega em 07/2026 (chaves na obra). Entrada R$ 180 mil + chaves R$ 70 mil + saldo em 48 parcelas. Comissão Fifty.' }),
       rv(M2V, { un: '191', dorm: 2, suites: 1, area: 65, vagas: '2 privativas', valor: 630000, obs: 'Entrega em 07/2026 (chaves na obra). Entrada R$ 180 mil + chaves R$ 70 mil + saldo em 48 parcelas. Comissão Fifty.' }),
-    ],
-  },
-  {
-    id: 'res-vermont',
-    nome: 'Res. Vermont',
-    cidade: 'Praia Grande',
-    bairro: 'Caiçara',
-    endereco: 'Av. Juscelino Kubitschek de Oliveira, 1751 - Caiçara - Praia Grande/SP',
-    fase: 'pronto',
-    tabelas: tab(M2, PREFIXO + 'METRO QUADRADO - Aptos 1 dorm (Aviação-Ocian) + Aptos 2 dorm (Aviação).pdf'),
-    unidades: [
-      rv(M2, { un: '77', dorm: 2, suites: 1, area: 67, vagas: '1', valor: 590000, cond: 515, iptu: 280, vistaMar: true, fluxo: { entrada: 180000, anualQtd: 8, anualVal: 10000, parcQtd: 103, parcVal: 3200 }, obs: 'Vista mar, em reforma. Financiamento direto: entrada R$ 180.000 + 103x de R$ 3.200 + 8 anuais de R$ 10.000. Mini mercado e lavanderia no prédio. Comissão Fifty.' }),
-      rv(M2, { un: '54', dorm: 2, suites: 1, area: 67, vagas: '1', valor: 685000, cond: 515, iptu: 280, vistaMar: true, fluxo: { entrada: 250000, anualQtd: 8, anualVal: 18000, parcQtd: 85, parcVal: 3421 }, obs: 'Mobiliado, vista mar. Financiamento direto: entrada R$ 250.000 + 85x de R$ 3.421 + 8 anuais de R$ 18.000. Comissão Fifty.' }),
     ],
   },
   {
@@ -761,18 +688,6 @@ const predios = [
     tabelas: tab(M2, PREFIXO + 'METRO QUADRADO - Aptos 1 dorm (Aviação-Ocian) + Aptos 2 dorm (Aviação).pdf'),
     unidades: [
       rv(M2, { un: '25', dorm: 3, suites: 3, area: 125, vagas: '2', valor: 1199000, obs: 'Em obras (chaves na obra). Varanda gourmet, lazer completo, portaria 24h. Somente à vista; aceita carro sob avaliação. Comissão Fifty.' }),
-    ],
-  },
-  {
-    id: 'res-copacabana-beach-m2',
-    nome: 'Res. Copacabana Beach',
-    cidade: 'Praia Grande',
-    bairro: 'Guilhermina',
-    endereco: 'Rua Copacabana, 80 - Praia Grande/SP',
-    fase: 'pronto',
-    tabelas: tab(M2, PREFIXO + 'METRO QUADRADO - Aptos 1 dorm (Aviação-Ocian) + Aptos 2 dorm (Aviação).pdf'),
-    unidades: [
-      rv(M2, { un: '142', dorm: 3, suites: 3, area: 141, vagas: '2', valor: 1450000, obs: '5 banheiros, sacada gourmet, lazer completo, portaria 24h. À vista ou financiamento bancário; aceita carro sob avaliação. Chaves: agendar.' }),
     ],
   },
   {
@@ -1160,16 +1075,6 @@ const predios = [
     entrega: '12/2026',
     tabelas: tab(MAIORANO, PREFIXO + '2. CASAS/DANIEL MAIORANO - Sobrado 3 dorm (Forte).pdf'),
     unidades: [rv(MAIORANO, { un: '148 A', dorm: 2, suites: 1, area: 79, vagas: '1', valor: 580000, vistaMar: true, obs: 'Prédio frente mar, sacada gourmet vista mar, lazer completo. Entrega 12/2026.' })],
-  },
-  {
-    id: 'res-rosas-kitao',
-    nome: 'Residencial Rosas',
-    cidade: 'Praia Grande',
-    bairro: 'Caiçara',
-    endereco: 'Rua Flauzina de Oliveira Rosa, 141 - Vila Caiçara - Praia Grande/SP',
-    fase: 'pronto',
-    tabelas: tab({ ...MAIORANO, contato: 'Marcelo (13) 99164-6148' }, PREFIXO + '2. CASAS/DANIEL MAIORANO - Sobrado 3 dorm (Forte).pdf'),
-    unidades: [rv({ ...MAIORANO, contato: 'Marcelo (13) 99164-6148' }, { un: '12 (bloco Pernambuco)', tipologia: 'Kitão', dorm: 0, suites: 0, area: 28.36, vagas: '1', valor: 230000, cond: 470, iptu: 102.11, obs: 'Térreo, mobiliado, portão eletrônico, portaria noturna, a 100 m da praia. Exclusividade.' })],
   },
   {
     id: 'casa-eucaliptos-samambaia',

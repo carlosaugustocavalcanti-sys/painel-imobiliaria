@@ -7216,17 +7216,17 @@
      "final": 8,
      "tipologia": "2 dormitórios (1 suíte)",
      "area": 78.79,
-     "valor": 630000,
-     "entrada": 126000,
-     "financ": 552000,
+     "valor": 590000,
+     "entrada": 118000,
+     "financ": 472000,
      "status": "disponivel",
      "obs": "1 vaga coletiva · Área total 117,33 m²; frente Rua Primeiro de Janeiro",
-     "parcela": 6530.87,
-     "renda": 21800
+     "parcela": 5584.37,
+     "renda": 18700
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "01/10/2026",
+   "atualizadoEm": "10/12/2026",
    "modalidade": "bancario",
    "entrega": "Entregue",
    "endereco": "Rua Primeiro de Janeiro nº 110 - Vila Mirim / Praia Grande - SP",
@@ -11337,19 +11337,6 @@
      "renda": 29300
     },
     {
-     "unidade": "64",
-     "andar": 6,
-     "final": 4,
-     "tipologia": "2 dormitórios (2 suítes)",
-     "valor": 772000,
-     "entrada": 274400,
-     "financ": 497600,
-     "status": "disponivel",
-     "obs": "SS-TR-G1-G2 · decorado; entrada de R$ 274.400,00 foge dos 20% da tabela; cond, R$ 509,00 / IPTU R$ 926,00",
-     "parcela": 5889.71,
-     "renda": 19700
-    },
-    {
      "unidade": "72",
      "andar": 7,
      "final": 2,
@@ -11455,7 +11442,7 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "29/10/2026",
+   "atualizadoEm": "10/12/2026",
    "modalidade": "bancario",
    "entrega": "Entregue",
    "endereco": "Rua Itapuã, 78 - Guilhermina, Praia Grande/SP",
@@ -11467,7 +11454,7 @@
    ],
    "book": {
     "resumo": [
-     "65 unidades; 5 apartamentos por andar; 20 disponíveis, 0 reservados, 45 vendidos (cabeçalho da tabela)",
+     "65 unidades; 5 apartamentos por andar; 19 disponíveis, 0 reservados, 46 vendidos (cabeçalho da tabela de 10/12/2026)",
      "Finais 1 e 3 a 5 conforme tipologia; final 2 = 3 dorm.",
      "Garagem: SS-TR-G1-G2 como na tabela (sem legenda); G1/G2/TR/SS conforme coluna Garagem",
      "Não é permitida locação temporária/Airbnb (assembleia)"

@@ -517,16 +517,6 @@
    ]
   },
   {
-   "id": "veneto-aviacao",
-   "nome": "Ed. Veneto",
-   "bairro": "Aviação",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Imigrantes Imóveis"
-   ]
-  },
-  {
    "id": "viamar-caicara",
    "nome": "Ed. Viamar",
    "bairro": "Caiçara",
@@ -3580,7 +3570,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Bol%C3%ADvia%2C+190%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Imigrantes Imóveis · propostas por WhatsApp com Tonon ou Erick · dúvidas dos imóveis: Camila",
    "fonte": "Imigrantes Imóveis (Comissão 5%)",
-   "atualizadoEm": "07/10/2026"
+   "atualizadoEm": "11/12/2026"
   },
   "maralto-guilhermina": {
    "itens": [
@@ -3605,7 +3595,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Guilhermina%2C+567%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Imigrantes Imóveis · propostas por WhatsApp com Tonon ou Erick · dúvidas dos imóveis: Camila",
    "fonte": "Imigrantes Imóveis (Comissão 5%)",
-   "atualizadoEm": "07/10/2026"
+   "atualizadoEm": "11/12/2026"
   },
   "fratello-caicara": {
    "itens": [
@@ -3630,7 +3620,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Santo+Agostinho%2C+646%2C+Cai%C3%A7ara+Praia+Grande%2C+SP",
    "contato": "Imigrantes Imóveis · propostas por WhatsApp com Tonon ou Erick · dúvidas dos imóveis: Camila",
    "fonte": "Imigrantes Imóveis (Comissão 5%)",
-   "atualizadoEm": "07/10/2026"
+   "atualizadoEm": "11/12/2026"
   },
   "cozumel-tupi": {
    "itens": [
@@ -3655,32 +3645,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Doutor+Freud%2C+540%2C+Tupi+Praia+Grande%2C+SP",
    "contato": "Imigrantes Imóveis · propostas por WhatsApp com Tonon ou Erick · dúvidas dos imóveis: Camila",
    "fonte": "Imigrantes Imóveis (Comissão 5%)",
-   "atualizadoEm": "07/10/2026"
-  },
-  "veneto-aviacao": {
-   "itens": [
-    {
-     "unidade": "113",
-     "tipologia": "2 dorms",
-     "det": "1 suíte, piscina, fitness",
-     "area": 64,
-     "valor": 492000,
-     "vfin": 510000,
-     "cond": 454.78,
-     "iptu": 453.8,
-     "vg": "2 coletivas",
-     "fonte": "Imigrantes Imóveis",
-     "status": "disponivel",
-     "obs": "Valor à vista R$ 492 mil; a prazo/permuta R$ 510 mil (entrada R$ 280 mil + 60x R$ 3.833,33). Taxa de condomínio extra R$ 149,32. 450 m da praia. Fechadura eletrônica: solicitar senha; agendamento necessário. Reserva só com proposta escrita assinada + 5% do valor da venda pago na conta indicada. Parcelas a prazo corrigidas 1% ao mês (acumulativa). Só aceita carro (não leilão) e imóvel em Praia Grande como parte do pagamento. Financiamento só com a correspondente indicada. ",
-     "conf": false,
-     "acesso": "elevador"
-    }
-   ],
-   "endereco": "Rua Senador Nilo Coelho, 70 · Aviação",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Senador+Nilo+Coelho%2C+70%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
-   "contato": "Imigrantes Imóveis · propostas por WhatsApp com Tonon ou Erick · dúvidas dos imóveis: Camila",
-   "fonte": "Imigrantes Imóveis (Comissão 5%)",
-   "atualizadoEm": "07/10/2026"
+   "atualizadoEm": "11/12/2026"
   },
   "helena-elaine-boqueirao": {
    "itens": [
