@@ -50,7 +50,7 @@ const SHOPHOUSE = { fonte: 'Shop House (tabela Últimas Unidades, outubro/2026)'
 const SALES = { fonte: 'Sales Construtora (tabela de revendas atualizada em 09/10/2026)', contato: 'Gustavo (13) 99682-6115', data: '09/10/2026' };
 const CORALON = { fonte: 'Coralon (revenda)', contato: 'Claudio (13) 99639-2663', data: 'sem data (arquivo de 09/12/2026)' };
 const JR = { fonte: 'Junior Ramos Investimentos (tabela atualizada em 10/10/2026)', contato: '(13) 99643-4540', data: '10/10/2026' };
-const KI = { fonte: 'K. Iannelli Imóveis (tabela de 12/09/2026)', contato: '(13) 99721-2868 · (13) 97407-2868', data: '12/09/2026' };
+const KI = { fonte: 'K. Iannelli Imóveis (tabela de 11/12/2026)', contato: '(13) 99721-2868 · (13) 97407-2868', data: '11/12/2026' };
 const GBM = { fonte: 'GB Menezes Imóveis (tabela atualizada em 19/10/2026)', contato: 'Guga Menezes (13) 97404-6043', data: '19/10/2026' };
 const CONSTRULIBERA = { fonte: 'Construlibera', contato: '(13) 99610-9657', data: 'sem data (arquivo de 26/10/2026)' };
 const M2 = { fonte: 'M² Imóveis (tabela de 23/10/2026)', contato: 'Gustavo (13) 99727-7776 · M² Imóveis (13) 3596-1322', data: '23/10/2026' };
@@ -630,16 +630,6 @@ const predios = [
     fase: 'pronto',
     tabelas: tab(KI, PREFIXO + 'K IANNELLI - Apto 2 dorm (Guilhermina-Tupi).pdf'),
     unidades: [rv(KI, { un: '33', dorm: 1, suites: 0, area: 55, vagas: '1', valor: 335000, cond: 480, iptu: 236, obs: 'Preço baixou de R$ 340 mil para R$ 335 mil. Será entregue reformado, sacada vista livre, lazer completo. 300 m da praia. Chaves na portaria.' })],
-  },
-  {
-    id: 'res-alfa',
-    nome: 'Residencial Alfa',
-    cidade: 'Praia Grande',
-    bairro: 'Canto do Forte',
-    endereco: 'Avenida Costa Machado, 292 - Canto do Forte - Praia Grande/SP',
-    fase: 'pronto',
-    tabelas: tab(KI, PREFIXO + 'K IANNELLI - Apto 2 dorm (Guilhermina-Tupi).pdf'),
-    unidades: [rv(KI, { un: '84', andar: 8, dorm: 2, suites: 1, area: 86, vagas: '1', valor: 460000, cond: 720, iptu: 380, obs: '150 m da praia, 2 elevadores, lazer com sauna, academia, salão de jogos e de festas.' })],
   },
   {
     id: 'res-gramado-xiii',
@@ -1400,16 +1390,6 @@ const predios = [
     fase: 'pronto',
     tabelas: tab(ADRIANOS, PREFIXO + '2. CASAS/ADRIANOS - Casa 2 dorm (Caiçara) + Sobrado 2 dorm (Guilhermina) + Sobrado 4 dorm (Tupi).pdf'),
     unidades: [rv(ADRIANOS, { un: 'Frente rua', dorm: 2, suites: 1, area: 90, vagas: '', valor: 540000, cond: 500, iptu: 370, obs: '200 m do mar, apartamento de frente para a rua. Lazer: piscina, salões, ginástica. Imóvel escriturado; aceita financiamento bancário. Comissão 6% (fifty).' })],
-  },
-  {
-    id: 'casa-bestilleiro-lopes-685',
-    nome: 'Casa triplex Rua José Bestilleiro Lopes, 685',
-    cidade: 'Praia Grande',
-    bairro: 'Nova Mirim',
-    endereco: 'Rua José Bestilleiro Lopes, 685 - Nova Mirim (zona 3) - Praia Grande/SP',
-    fase: 'pronto',
-    tabelas: tab(ERICK, PREFIXO + '2. CASAS/ERICK PEREIRA - Triplex geminado 3 dorm (Nova Mirim).pdf'),
-    unidades: [rv(ERICK, { un: 'Casa', categoria: 'casa', tipologia: 'Casa triplex geminada 3 dorms (1 suíte)', dorm: 3, suites: 1, area: 175, vagas: '1 coberta', valor: 440000, iptu: 284, obs: 'Sala de TV com banheiro, 2 edículas assobradadas (1 dormitório, sala, cozinha e banheiro, acesso individual), espaço gourmet com churrasqueira no último pavimento. Terreno 5 x 25,90 m; 175 m² construídos. Fica mobiliada. Aceita financiamento bancário. Visitas agendadas e acompanhadas. Comissão 5%.' })],
   },
   // Tabela da Mérito Imóveis (atualização 24/10/2026). O Copacabana Beach dela (R$ 1,85 mi) já estava no painel Vista Mar.
   {

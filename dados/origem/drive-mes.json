@@ -2224,9 +2224,9 @@
    "fase": "pronto",
    "tabelas": [
     {
-     "fonte": "K. Iannelli Imóveis (tabela de 12/09/2026)",
+     "fonte": "K. Iannelli Imóveis (tabela de 11/12/2026)",
      "contato": "(13) 99721-2868 · (13) 97407-2868",
-     "atualizadoEm": "12/09/2026",
+     "atualizadoEm": "11/12/2026",
      "arquivo": "9. REVENDAS/K IANNELLI - Apto 2 dorm (Guilhermina-Tupi).pdf"
     }
    ],
@@ -2246,7 +2246,7 @@
      "iptu": 364,
      "status": "disponivel",
      "obs": "Preço baixou de R$ 230 mil para R$ 220 mil. 100 m da praia. Chaves na K. Iannelli. À vista ou financiamento bancário.",
-     "fonte": "K. Iannelli Imóveis (tabela de 12/09/2026)",
+     "fonte": "K. Iannelli Imóveis (tabela de 11/12/2026)",
      "contato": "(13) 99721-2868 · (13) 97407-2868",
      "tabela": "12/09/2026",
      "conf": true
@@ -2262,9 +2262,9 @@
    "fase": "pronto",
    "tabelas": [
     {
-     "fonte": "K. Iannelli Imóveis (tabela de 12/09/2026)",
+     "fonte": "K. Iannelli Imóveis (tabela de 11/12/2026)",
      "contato": "(13) 99721-2868 · (13) 97407-2868",
-     "atualizadoEm": "12/09/2026",
+     "atualizadoEm": "11/12/2026",
      "arquivo": "9. REVENDAS/K IANNELLI - Apto 2 dorm (Guilhermina-Tupi).pdf"
     }
    ],
@@ -2281,43 +2281,7 @@
      "iptu": 236,
      "status": "disponivel",
      "obs": "Preço baixou de R$ 340 mil para R$ 335 mil. Será entregue reformado, sacada vista livre, lazer completo. 300 m da praia. Chaves na portaria.",
-     "fonte": "K. Iannelli Imóveis (tabela de 12/09/2026)",
-     "contato": "(13) 99721-2868 · (13) 97407-2868",
-     "tabela": "12/09/2026"
-    }
-   ],
-   "notas": []
-  },
-  {
-   "id": "res-alfa",
-   "nome": "Residencial Alfa",
-   "cidade": "Praia Grande",
-   "bairro": "Canto do Forte",
-   "endereco": "Avenida Costa Machado, 292 - Canto do Forte - Praia Grande/SP",
-   "fase": "pronto",
-   "tabelas": [
-    {
-     "fonte": "K. Iannelli Imóveis (tabela de 12/09/2026)",
-     "contato": "(13) 99721-2868 · (13) 97407-2868",
-     "atualizadoEm": "12/09/2026",
-     "arquivo": "9. REVENDAS/K IANNELLI - Apto 2 dorm (Guilhermina-Tupi).pdf"
-    }
-   ],
-   "unidades": [
-    {
-     "unidade": "84",
-     "andar": 8,
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 86,
-     "vagas": "1",
-     "valor": 460000,
-     "cond": 720,
-     "iptu": 380,
-     "status": "disponivel",
-     "obs": "150 m da praia, 2 elevadores, lazer com sauna, academia, salão de jogos e de festas.",
-     "fonte": "K. Iannelli Imóveis (tabela de 12/09/2026)",
+     "fonte": "K. Iannelli Imóveis (tabela de 11/12/2026)",
      "contato": "(13) 99721-2868 · (13) 97407-2868",
      "tabela": "12/09/2026"
     }
@@ -2333,9 +2297,9 @@
    "fase": "pronto",
    "tabelas": [
     {
-     "fonte": "K. Iannelli Imóveis (tabela de 12/09/2026)",
+     "fonte": "K. Iannelli Imóveis (tabela de 11/12/2026)",
      "contato": "(13) 99721-2868 · (13) 97407-2868",
-     "atualizadoEm": "12/09/2026",
+     "atualizadoEm": "11/12/2026",
      "arquivo": "9. REVENDAS/K IANNELLI - Apto 2 dorm (Guilhermina-Tupi).pdf"
     }
    ],
@@ -2352,7 +2316,7 @@
      "iptu": 360,
      "status": "disponivel",
      "obs": "Sacada gourmet com churrasqueira envidraçada, móveis planejados, 450 m da orla. Lazer: piscina adulto e infantil, academia, salão de jogos, sauna, brinquedoteca, salão de festas.",
-     "fonte": "K. Iannelli Imóveis (tabela de 12/09/2026)",
+     "fonte": "K. Iannelli Imóveis (tabela de 11/12/2026)",
      "contato": "(13) 99721-2868 · (13) 97407-2868",
      "tabela": "12/09/2026"
     }
@@ -2368,9 +2332,9 @@
    "fase": "pronto",
    "tabelas": [
     {
-     "fonte": "K. Iannelli Imóveis (tabela de 12/09/2026)",
+     "fonte": "K. Iannelli Imóveis (tabela de 11/12/2026)",
      "contato": "(13) 99721-2868 · (13) 97407-2868",
-     "atualizadoEm": "12/09/2026",
+     "atualizadoEm": "11/12/2026",
      "arquivo": "9. REVENDAS/K IANNELLI - Apto 2 dorm (Guilhermina-Tupi).pdf"
     }
    ],
@@ -2385,7 +2349,7 @@
      "valor": 590000,
      "status": "disponivel",
      "obs": "Entregue em setembro de 2026. Lazer: salão de jogos, salão de festas, fitness, espaço kids, sauna, piscina. Agendar visita.",
-     "fonte": "K. Iannelli Imóveis (tabela de 12/09/2026)",
+     "fonte": "K. Iannelli Imóveis (tabela de 11/12/2026)",
      "contato": "(13) 99721-2868 · (13) 97407-2868",
      "tabela": "12/09/2026"
     }
@@ -2402,9 +2366,9 @@
    "entrega": "Dez/2027",
    "tabelas": [
     {
-     "fonte": "K. Iannelli Imóveis (tabela de 12/09/2026)",
+     "fonte": "K. Iannelli Imóveis (tabela de 11/12/2026)",
      "contato": "(13) 99721-2868 · (13) 97407-2868",
-     "atualizadoEm": "12/09/2026",
+     "atualizadoEm": "11/12/2026",
      "arquivo": "9. REVENDAS/K IANNELLI - Apto 2 dorm (Guilhermina-Tupi).pdf"
     }
    ],
@@ -2419,7 +2383,7 @@
      "valor": 780000,
      "status": "disponivel",
      "obs": "Entrega em dezembro de 2027. Lazer: salão de jogos e de festas, academia, spa, espaço gourmet, pet care, sauna, piscina adulto e infantil.",
-     "fonte": "K. Iannelli Imóveis (tabela de 12/09/2026)",
+     "fonte": "K. Iannelli Imóveis (tabela de 11/12/2026)",
      "contato": "(13) 99721-2868 · (13) 97407-2868",
      "tabela": "12/09/2026"
     },
@@ -2433,7 +2397,7 @@
      "valor": 770000,
      "status": "disponivel",
      "obs": "Entrega em dezembro de 2027. Mesmo lazer do apto 84.",
-     "fonte": "K. Iannelli Imóveis (tabela de 12/09/2026)",
+     "fonte": "K. Iannelli Imóveis (tabela de 11/12/2026)",
      "contato": "(13) 99721-2868 · (13) 97407-2868",
      "tabela": "12/09/2026"
     },
@@ -2465,9 +2429,9 @@
    "fase": "pronto",
    "tabelas": [
     {
-     "fonte": "K. Iannelli Imóveis (tabela de 12/09/2026)",
+     "fonte": "K. Iannelli Imóveis (tabela de 11/12/2026)",
      "contato": "(13) 99721-2868 · (13) 97407-2868",
-     "atualizadoEm": "12/09/2026",
+     "atualizadoEm": "11/12/2026",
      "arquivo": "9. REVENDAS/K IANNELLI - Apto 2 dorm (Guilhermina-Tupi).pdf"
     }
    ],
@@ -2484,7 +2448,7 @@
      "cond": 550,
      "status": "disponivel",
      "obs": "126 m² no total, 100 m da praia, 2 apartamentos por andar, churrasqueira, box privativo. Somente à vista; enviar CRECI à K. Iannelli para liberar. IPTU ainda não lançado.",
-     "fonte": "K. Iannelli Imóveis (tabela de 12/09/2026)",
+     "fonte": "K. Iannelli Imóveis (tabela de 11/12/2026)",
      "contato": "(13) 99721-2868 · (13) 97407-2868",
      "tabela": "12/09/2026"
     },
@@ -2499,7 +2463,7 @@
      "cond": 550,
      "status": "disponivel",
      "obs": "Ampla varanda gourmet com churrasqueira elétrica, 400 m da praia, lazer completo. Somente à vista. A tabela não informa o número do apartamento.",
-     "fonte": "K. Iannelli Imóveis (tabela de 12/09/2026)",
+     "fonte": "K. Iannelli Imóveis (tabela de 11/12/2026)",
      "contato": "(13) 99721-2868 · (13) 97407-2868",
      "tabela": "12/09/2026",
      "conf": true
@@ -5179,41 +5143,6 @@
      "fonte": "Adriano's Imóveis (tabela de exclusividades, outubro/2026)",
      "contato": "(13) 97412-2695",
      "tabela": "outubro/2026"
-    }
-   ],
-   "notas": []
-  },
-  {
-   "id": "casa-bestilleiro-lopes-685",
-   "nome": "Casa triplex Rua José Bestilleiro Lopes, 685",
-   "cidade": "Praia Grande",
-   "bairro": "Nova Mirim",
-   "endereco": "Rua José Bestilleiro Lopes, 685 - Nova Mirim (zona 3) - Praia Grande/SP",
-   "fase": "pronto",
-   "tabelas": [
-    {
-     "fonte": "Erick Pereira (tabela de 22/10/2026)",
-     "contato": "(13) 98127-8835",
-     "atualizadoEm": "22/10/2026",
-     "arquivo": "9. REVENDAS/2. CASAS/ERICK PEREIRA - Triplex geminado 3 dorm (Nova Mirim).pdf"
-    }
-   ],
-   "unidades": [
-    {
-     "unidade": "Casa",
-     "tipologia": "Casa triplex geminada 3 dorms (1 suíte)",
-     "categoria": "casa",
-     "dorm": 3,
-     "suites": 1,
-     "area": 175,
-     "vagas": "1 coberta",
-     "valor": 440000,
-     "iptu": 284,
-     "status": "disponivel",
-     "obs": "Sala de TV com banheiro, 2 edículas assobradadas (1 dormitório, sala, cozinha e banheiro, acesso individual), espaço gourmet com churrasqueira no último pavimento. Terreno 5 x 25,90 m; 175 m² construídos. Fica mobiliada. Aceita financiamento bancário. Visitas agendadas e acompanhadas. Comissão 5%.",
-     "fonte": "Erick Pereira (tabela de 22/10/2026)",
-     "contato": "(13) 98127-8835",
-     "tabela": "22/10/2026"
     }
    ],
    "notas": []
