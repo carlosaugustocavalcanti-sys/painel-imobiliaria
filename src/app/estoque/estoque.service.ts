@@ -2,7 +2,11 @@ import { Injectable, computed, signal } from '@angular/core';
 import { montarLinhas } from './busca';
 import { Estoque } from './modelo';
 
-/** Carrega public/dados/estoque.json uma vez e expõe prédios e linhas de busca. */
+/**
+ * Carrega public/dados/estoque.json e expõe prédios e linhas de busca.
+ * Quando a aba volta a ficar visível (ou a cada 10 min aberta), confere se há
+ * versão nova publicada e troca os dados sem recarregar a página.
+ */
 @Injectable({ providedIn: 'root' })
 export class EstoqueService {
   readonly estoque = signal<Estoque | null>(null);
@@ -19,8 +23,19 @@ export class EstoqueService {
     ),
   );
 
+  private versao: string | null = null;
+  private ultimaConferencia = 0;
+
   constructor() {
     this.carregar();
+    if (typeof document !== 'undefined') {
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible') this.conferirAtualizacao();
+      });
+      setInterval(() => {
+        if (document.visibilityState === 'visible') this.conferirAtualizacao();
+      }, 10 * 60 * 1000);
+    }
   }
 
   async carregar() {
@@ -28,9 +43,27 @@ export class EstoqueService {
     try {
       const r = await fetch('dados/estoque.json', { cache: 'no-cache' });
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      this.versao = r.headers.get('etag') ?? r.headers.get('last-modified');
+      this.ultimaConferencia = Date.now();
       this.estoque.set(await r.json());
     } catch (e) {
       this.erro.set(e instanceof Error ? e.message : String(e));
+    }
+  }
+
+  /** Troca os dados se o arquivo publicado mudou; falhas aqui não mostram erro (os dados atuais continuam). */
+  async conferirAtualizacao() {
+    if (!this.estoque() || Date.now() - this.ultimaConferencia < 60 * 1000) return;
+    this.ultimaConferencia = Date.now();
+    try {
+      const r = await fetch('dados/estoque.json', { cache: 'no-cache' });
+      if (!r.ok) return;
+      const versao = r.headers.get('etag') ?? r.headers.get('last-modified');
+      if (versao && versao === this.versao) return;
+      this.versao = versao;
+      this.estoque.set(await r.json());
+    } catch {
+      /* sem rede: mantém o que já está na tela */
     }
   }
 }
