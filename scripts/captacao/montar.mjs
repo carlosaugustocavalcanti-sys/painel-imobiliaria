@@ -75,7 +75,9 @@ const ARQ_ATIVOS = join(BRUTO, 'ativos.json');
 if (existsSync(ARQ_ATIVOS)) {
   const a = JSON.parse(readFileSync(ARQ_ATIVOS, 'utf8'));
   // Lista incompleta ou bem menor que o normal: melhor mostrar anúncio antigo do que esconder anúncio vivo.
-  if (a.completo && a.ids?.length >= fichas.size * 0.5) ativos = new Set(a.ids.map(Number));
+  // O mínimo é fixo: as fichas se acumulam semana a semana (já passam de mil), então comparar com elas barrava toda leitura.
+  // Praia Grande tem uns 450 a 600 anúncios de particulares por semana.
+  if (a.completo && a.ids?.length >= 250) ativos = new Set(a.ids.map(Number));
   else console.warn(`ativos.json ignorado (completo: ${a.completo}, ${a.ids?.length ?? 0} ids)`);
 }
 /** Fichas de buscas avulsas (ex.: frente mar em Mongaguá) não estão na lista semanal de Praia Grande: valem por 14 dias desde a leitura. */
