@@ -1,6 +1,6 @@
 {
  "arquivo": "Praedium (app.praedium.com.br/imoveis, imóveis ativos da Lesan)",
- "lidoEm": "2026-12-09",
+ "lidoEm": "2026-12-16",
  "sobre": "Endereço de cada imóvel anunciado no site da Lesan, pelo código do anúncio, como está no cadastro interno da Praedium (lido com o login do Carlos). Sem dados de proprietário.",
  "enderecos": {
   "1": "Canto do Forte, Praia Grande/SP - Rua Xixová, 548, Apto 116 - 11º Andar",
@@ -276,6 +276,13 @@
   "329": "Aparecida, Santos/SP - Avenida Almirante Cochrane, 40, 56 - 5º Andar - Tierra Blanca",
   "330": "Canto do Forte, Praia Grande/SP - Avenida Costa Machado, 291 - 10º Andar",
   "331": "Vila Tupi, Praia Grande/SP - Rua Tupinambás, 326, 73 A - 7º Andar",
-  "332": "Aviação, Praia Grande/SP - Avenida Presidente Castelo Branco, 4388, 76 - 7º Andar"
+  "332": "Aviação, Praia Grande/SP - Avenida Presidente Castelo Branco, 4388, 76 - 7º Andar",
+  "333": "Balneário Maracanã, Praia Grande/SP - Rua Professora Maria José Barone Fernandes da Silva, 45, 77 - 7º Andar",
+  "334": "Vila Tupi, Praia Grande/SP - Rua Tamoios, 512, Apto 71 - 7º Andar - Edifício Cristina",
+  "335": "Guilhermina, Praia Grande/SP - Avenida Presidente Castelo Branco, 2900, 74 - 7º Andar",
+  "336": "Aviação, Praia Grande/SP - Avenida Jorge Hagge, 542, 96 - 9º Andar",
+  "337": "Cidade Ocian, Praia Grande/SP - Rua Afonso Chaves, 86, AP 11 - 1º Andar",
+  "340": "Cidade Ocian, Praia Grande/SP - Rua Guimarães Rosa, 475, 11 - 1º Andar",
+  "341": "Cidade Ocian, Praia Grande/SP - Avenida Osasco, 338, 11 - 1º Andar"
  }
 }
