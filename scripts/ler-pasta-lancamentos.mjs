@@ -389,15 +389,15 @@ function toninho() {
 }
 
 /* ============================================================
- * ECTUAL — tabela de 26/11/2026 ("ECTUAL - Apto 3 dorm (Flórida_).pdf", em ~/Downloads, ou ECTUAL_PDF=caminho)
+ * ECTUAL — tabela de dezembro/2026 ("ECTUAL - Apto 3 dorm (Flórida_).pdf", em ~/Downloads, ou ECTUAL_PDF=caminho)
  * ============================================================ */
-const ECT = { fonte: 'Ectual Imóveis (tabela de 26/11/2026)', contato: 'André (13) 98112-7028 · CRECI 028.493-J', tabela: '26/11/2026' };
+const ECT = { fonte: 'Ectual Imóveis (tabela de dezembro/2026)', contato: 'André (13) 98112-7028 · CRECI 028.493-J', tabela: '12/2026' };
 const ARQ_ECTUAL = process.env.ECTUAL_PDF ?? join(homedir(), 'Downloads/ECTUAL - Apto 3 dorm (Flórida_).pdf');
 const NOME_ARQ_ECTUAL = 'ECTUAL - Apto 3 dorm (Flórida_).pdf';
 const GERAL_ECTUAL =
   'Condição geral da tabela Ectual (vale onde não houver forma de pagamento própria): financiamento direto com entrada a partir de 40% e saldo em até 100x, corrigido pela poupança + 0,5% ao mês acumulativo; à vista com desconto a partir de 10%.';
 // Reservado/vendido por carimbo na imagem: "unidade na tabela" → status. Vendidas ficam fora do painel.
-const STATUS_ECTUAL = { 'ocean-park|174 A': 'reservado', 'ocean-park|175 A': 'vendido', 'ocean-park|167 B': 'vendido' };
+const STATUS_ECTUAL = { 'parque-dos-coqueiros|85 O': 'reservado', 'torres|138 A': 'reservado', 'ocean-park|175 A': 'vendido', 'ocean-park|167 B': 'vendido' };
 // Links "FOTOS" da tabela
 const FOTOS_ECTUAL = {
   'casa-rua-puri-59|59': 'https://drive.google.com/drive/folders/1Nuf3DLiW1IeetFcg55XK0L6H-gkzfPHU',
