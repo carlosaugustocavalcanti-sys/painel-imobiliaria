@@ -1,8 +1,323 @@
 {
  "arquivo": "https://www.lesanimoveis.com.br/imoveis/a-venda",
- "lidoEm": "2026-12-16",
+ "lidoEm": "2026-12-19",
  "sobre": "Imóveis à venda no site da Lesan Imóveis.",
  "predios": [
+  {
+   "id": "lesan-site-348",
+   "nome": "Ed. Ipe",
+   "cidade": "Praia Grande",
+   "bairro": "Guilhermina",
+   "fase": "pronto",
+   "endereco": "Rua Colômbia, 665 - Guilhermina - Praia Grande/SP",
+   "lazer": [
+    "Academia",
+    "Aceita Pet",
+    "Brinquedoteca",
+    "Mini Quadra",
+    "Piscina",
+    "Piscina Coberta",
+    "Piscina Infantil",
+    "Piscina para Adulto",
+    "Playground",
+    "Salão de Festas",
+    "Salão de Jogos"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 348)",
+     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
+     "atualizadoEm": "19/12/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "803",
+     "andar": 8,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 96,
+     "vagas": "2",
+     "valor": 650000,
+     "cond": 650,
+     "iptu": 420,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "96 m² na Guilhermina a 350 Metros da Praia por R$ 650 Mil",
+     "fonte": "Site Lesan Imóveis (cód. 348)",
+     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
+     "tabela": "19/12/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-guilhermina-praia-grande-sp-96m2-id-348"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-339",
+   "nome": "Avenida Ângelo Perino, 156",
+   "cidade": "Praia Grande",
+   "bairro": "Maracanã",
+   "fase": "pronto",
+   "endereco": "Avenida Ângelo Perino, 156 - Maracanã - Praia Grande/SP",
+   "lazer": [
+    "Churrasqueira"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 339)",
+     "contato": "Jefferson Sousa (CRECI 320041) · Lesan (13) 99786-4368",
+     "atualizadoEm": "19/12/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "Cód. 339",
+     "tipologia": "Casa 2 dorms",
+     "categoria": "casa",
+     "dorm": 2,
+     "area": 54,
+     "vagas": "1",
+     "valor": 395000,
+     "status": "disponivel",
+     "obs": "Sobrado à venda no Maracanã: 54 m² na quadra do mar. Armário de Cozinha, Cozinha Americana, Sacada",
+     "fonte": "Site Lesan Imóveis (cód. 339)",
+     "contato": "Jefferson Sousa (CRECI 320041) · Lesan (13) 99786-4368",
+     "tabela": "19/12/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/casa-a-venda-2-quartos-maracana-praia-grande-sp-id-339"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-347",
+   "nome": "Rua Vinte e Três de Maio, 376",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Mirim",
+   "fase": "pronto",
+   "endereco": "Rua Vinte e Três de Maio, 376 - Vila Mirim - Praia Grande/SP",
+   "lazer": [
+    "Academia",
+    "Aceita Pet",
+    "Brinquedoteca",
+    "Churrasqueira à Gás",
+    "Deck Molhado",
+    "Espaço Fitness",
+    "Piscina",
+    "Piscina Infantil",
+    "Salão de Festas",
+    "Salão de Jogos",
+    "Sauna",
+    "Área de Lazer"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 347)",
+     "contato": "Sandro Souza (CRECI 278186-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "19/12/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "104",
+     "andar": 10,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 77.88,
+     "vagas": "1",
+     "valor": 515000,
+     "vista": "Vista para o mar",
+     "status": "disponivel",
+     "obs": "Apartamento à venda na Vila Mirim com Vista Mar a partir de R$ 515 mil. Bloco A. Ambientes Integrados, Cozinha Grande, Sala de jantar, Vista para o Mar. Entregue em 2026",
+     "fonte": "Site Lesan Imóveis (cód. 347)",
+     "contato": "Sandro Souza (CRECI 278186-F) · Lesan (13) 99786-4368",
+     "tabela": "19/12/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-mirim-praia-grande-sp-77m2-id-347"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-346",
+   "nome": "Rua das Palmas, 93",
+   "cidade": "Praia Grande",
+   "bairro": "Balneário Flórida",
+   "fase": "pronto",
+   "endereco": "Rua das Palmas, 93 - Balneário Flórida - Praia Grande/SP",
+   "lazer": [
+    "Churrasqueira à Carvão",
+    "Jardim",
+    "Piscina",
+    "Salão de Festas",
+    "Salão de Jogos"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 346)",
+     "contato": "Jefferson Sousa (CRECI 320041) · Lesan (13) 99786-4368",
+     "atualizadoEm": "19/12/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "Cód. 346",
+     "tipologia": "Casa 4 dorms (4 suítes)",
+     "categoria": "casa",
+     "dorm": 4,
+     "suites": 4,
+     "area": 402.01,
+     "vagas": "3",
+     "valor": 2130000,
+     "iptu": 1600,
+     "status": "disponivel",
+     "obs": "Área total 768 m². Armário Embutido, Cozinha Grande, Escritório, Lavanderia, Móveis Planejados, Quintal, Sala Grande, Sala de jantar",
+     "fonte": "Site Lesan Imóveis (cód. 346)",
+     "contato": "Jefferson Sousa (CRECI 320041) · Lesan (13) 99786-4368",
+     "tabela": "19/12/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/casa-a-venda-4-quartos-balneario-florida-praia-grande-sp-id-346"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-345",
+   "nome": "Ed. Nossa Senhora da Gloria",
+   "cidade": "Praia Grande",
+   "bairro": "Cidade Ocian",
+   "fase": "pronto",
+   "endereco": "Avenida Presidente Castelo Branco, 8086 - Cidade Ocian - Praia Grande/SP",
+   "lazer": [
+    "Aceita Pet"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 345)",
+     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
+     "atualizadoEm": "19/12/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "Cód. 345",
+     "andar": 10,
+     "tipologia": "2 dorms",
+     "dorm": 2,
+     "area": 60,
+     "vagas": "1",
+     "valor": 380000,
+     "cond": 676,
+     "iptu": 185,
+     "vista": "Frente mar",
+     "status": "disponivel",
+     "obs": "Frente Mar na Ocian: 60 m² por R$ 380 Mil. Vista para o Mar",
+     "fonte": "Site Lesan Imóveis (cód. 345)",
+     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
+     "tabela": "19/12/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-cidade-ocian-praia-grande-sp-60m2-id-345"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-344",
+   "nome": "Ed. Mirai",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "fase": "pronto",
+   "endereco": "Rua Caribas, 55 - Aviação - Praia Grande/SP",
+   "lazer": [],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 344)",
+     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
+     "atualizadoEm": "19/12/2026"
+    },
+    {
+     "fonte": "Site Lesan Imóveis (cód. 328)",
+     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
+     "atualizadoEm": "02/12/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "1105",
+     "andar": 11,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 38,
+     "vagas": "1",
+     "valor": 295000,
+     "cond": 350,
+     "iptu": 89,
+     "acesso": "elevador",
+     "vista": "Frente mar",
+     "status": "disponivel",
+     "obs": "Kit dividida, reformada frente Mar. Armário de Cozinha, Box Blindex, Frente para o mar, Mobiliado, Móveis Planejados, Vista para o Mar",
+     "fonte": "Site Lesan Imóveis (cód. 344)",
+     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
+     "tabela": "19/12/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-aviacao-praia-grande-sp-38m2-id-344"
+    },
+    {
+     "unidade": "105",
+     "andar": 5,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 38,
+     "vagas": "1",
+     "valor": 285000,
+     "cond": 350,
+     "iptu": 89,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "Armário de Cozinha, Box Blindex, Mobiliado, Móveis Planejados",
+     "fonte": "Site Lesan Imóveis (cód. 328)",
+     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
+     "tabela": "02/12/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-aviacao-praia-grande-sp-38m2-id-328"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-343",
+   "nome": "Rua Uirapuru, 39",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Tupi",
+   "fase": "pronto",
+   "endereco": "Rua Uirapuru, 39 - Vila Tupi - Praia Grande/SP",
+   "lazer": [],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 343)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "atualizadoEm": "19/12/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "801",
+     "tipologia": "3 dorms (2 suítes)",
+     "dorm": 3,
+     "suites": 2,
+     "area": 119,
+     "vagas": "1",
+     "valor": 525000,
+     "cond": 1111,
+     "iptu": 399,
+     "acesso": "elevador",
+     "vista": "Frente para o mar",
+     "status": "disponivel",
+     "obs": "Apartamento à venda na Vila Tupi: 119 m² de frente para o mar. Ambientes Integrados, Armário de Cozinha, Armário no Banheiro, Box Blindex, Cozinha Grande, Frente para o mar, Lavanderia, Mobiliado, Móveis Planejados, Sala Grande, Sala de jantar, Vista para o Mar",
+     "fonte": "Site Lesan Imóveis (cód. 343)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "tabela": "19/12/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-3-quartos-vila-tupi-praia-grande-sp-119m2-id-343"
+    }
+   ]
+  },
   {
    "id": "lesan-site-341",
    "nome": "Avenida Osasco, 338",
@@ -1166,43 +1481,6 @@
      "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
      "tabela": "02/12/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-aparecida-santos-sp-91m2-id-329"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-328",
-   "nome": "Ed. Mirai",
-   "cidade": "Praia Grande",
-   "bairro": "Aviação",
-   "fase": "pronto",
-   "endereco": "Rua Caribas, 55 - Aviação - Praia Grande/SP",
-   "lazer": [],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 328)",
-     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
-     "atualizadoEm": "02/12/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "105",
-     "andar": 5,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 38,
-     "vagas": "1",
-     "valor": 285000,
-     "cond": 350,
-     "iptu": 89,
-     "acesso": "elevador",
-     "status": "disponivel",
-     "obs": "Armário de Cozinha, Box Blindex, Mobiliado, Móveis Planejados",
-     "fonte": "Site Lesan Imóveis (cód. 328)",
-     "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
-     "tabela": "02/12/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-aviacao-praia-grande-sp-38m2-id-328"
     }
    ]
   },
