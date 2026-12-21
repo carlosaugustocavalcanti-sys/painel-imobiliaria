@@ -12,35 +12,60 @@
 /* ---------- passo 1: ids dos anúncios de particulares na lista ---------- */
 window.__anunciosDaLista = (html) => {
   const ads = [];
-  const re = /\\"subject\\":\\"((?:[^\\]|\\\\[^"])*?)\\",\\"priceValue\\"[\s\S]*?\\"professionalAd\\":(true|false),\\"listId\\":(\d+)/g;
-  let m;
-  while ((m = re.exec(html))) ads.push({ id: +m[3], prof: m[2] === 'true' });
+  // um pedaço por anúncio, para nunca misturar os campos de um com os do vizinho
+  for (const p of html.split(/(?=\\"subject\\":\\")/).slice(1)) {
+    const id = p.match(/\\"professionalAd\\":(true|false),\\"listId\\":(\d+)/);
+    if (!id) continue;
+    ads.push({
+      id: +id[2], prof: id[1] === 'true',
+      preco: +(p.match(/\\"priceValue\\":\\"R\$ ([\d.]+)/)?.[1] ?? '').replace(/\./g, '') || 0,
+      local: p.match(/\\"location\\":\\"([^\\]*)/)?.[1] ?? '',
+    });
+  }
   return ads;
 };
 window.__lista = new Map();
 window.__llog = [];
+// A OLX calcula as páginas como total/50, mas repete os mesmos anúncios de profissionais (7) em todas elas: só ~43 lugares
+// são de particulares, e os últimos da lista nunca aparecem (21/12/2026: 60 de 489 ficavam de fora). Depois da última página
+// ela completa com outras cidades. Por isso a leitura é em voltas: a lista normal e depois por menor preço, recomeçando
+// do maior preço já lido até a volta caber inteira.
+window.__volta = async (filtro, pausa, maxPaginas) => {
+  const vistos = new Map(), profs = new Set();
+  let total = 0;
+  for (let o = 1; o <= maxPaginas; o++) {
+    if (__llog.length) await new Promise((ok) => setTimeout(ok, pausa));
+    const r = await fetch(location.pathname + '?f=p' + filtro + '&o=' + o).catch(() => ({ status: 'erro' }));
+    const t = r.text ? await r.text() : '';
+    const a = __anunciosDaLista(t);
+    __llog.push([filtro, o, r.status, a.length]);
+    if (r.status !== 200 || !a.length) return null;
+    // o total certo é o da 1ª página: nas páginas além do fim vem o da região inteira
+    if (!total) total = +(t.match(/\\"totalOfAds\\":(\d+)/)?.[1] ?? 0);
+    if (!total) return null;
+    for (const x of a) {
+      if (x.prof) profs.add(x.id);
+      else if (/^Praia Grande/.test(x.local)) { vistos.set(x.id, x); __lista.set(x.id, x); }
+    }
+    if (o * 50 >= total) return { esperado: total - profs.size, lidos: vistos.size, maior: Math.max(0, ...[...vistos.values()].map((x) => x.preco)) };
+  }
+  return null; // bateu no limite de páginas sem achar o fim
+};
 window.__listar = async (pausa = 3000, maxPaginas = 60) => {
   __lista.clear();
   __llog.length = 0;
-  let total = 0;
-  for (let o = 1; o <= maxPaginas; o++) {
-    if (o > 1) await new Promise((ok) => setTimeout(ok, pausa));
-    const r = await fetch(location.pathname + '?f=p&o=' + o).catch(() => ({ status: 'erro' }));
-    const t = r.text ? await r.text() : '';
-    let a = __anunciosDaLista(t);
-    __llog.push([o, r.status, a.length]);
-    if (r.status !== 200) { __llog.push('parou'); return; }
-    if (!a.length) { __llog.push('fim'); return; }
-    // Depois da última página do filtro a OLX não devolve lista vazia: completa com anúncios de outras cidades,
-    // e nessa página o totalOfAds já vem com o total da região inteira. Por isso o total certo é o da 1ª página,
-    // e na última página só valem os primeiros anúncios (o resto é de outras cidades).
-    if (!total) total = +(t.match(/\\"totalOfAds\\":(\d+)/)?.[1] ?? 0);
-    const fim = total && o * 50 >= total;
-    if (fim) a = a.slice(0, total - (o - 1) * 50);
-    for (const x of a) if (!x.prof) __lista.set(x.id, x);
-    if (fim) { __llog.push('fim'); return; }
+  const geral = await __volta('', pausa, maxPaginas);
+  if (!geral) { __llog.push('parou'); return; }
+  let desde = 0;
+  for (let n = 0; n < 8 && __lista.size < geral.esperado; n++) {
+    const v = await __volta('&sp=1' + (desde ? '&ps=' + desde : ''), pausa, maxPaginas);
+    if (!v) { __llog.push('parou'); return; }
+    if (v.lidos >= v.esperado || v.maior <= desde) break;
+    desde = v.maior;
   }
-  __llog.push('parou'); // bateu no limite de páginas sem achar o fim: lista incompleta
+  __llog.push({ esperado: geral.esperado, lidos: __lista.size });
+  // folga de 2%: anúncio que entra ou sai da OLX durante a leitura
+  __llog.push(__lista.size >= geral.esperado * 0.98 ? 'fim' : 'parou');
 };
 window.__ativos = () => ({ lidoEm: new Date().toISOString().slice(0, 10), completo: __llog.at(-1) === 'fim', ids: [...__lista.keys()] });
 
