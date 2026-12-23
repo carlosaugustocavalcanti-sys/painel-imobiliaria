@@ -1077,8 +1077,8 @@
    "tabelas": [
     {
      "fonte": "Arco-Íris-Mar (tabela de lançamento)",
-     "atualizadoEm": "17/10/2026",
-     "arquivo": "PARQUE DAS ARAUCARIAS/PARQUE DAS ARAUCARIAS - TABELA.pdf"
+     "atualizadoEm": "01/12/2026",
+     "arquivo": "7. LANÇAMENTOS/Jd Real/Parque das Araucárias - Aptos 2 e 3 dorm (Jd Real).pdf"
     }
    ],
    "unidades": [
@@ -1090,44 +1090,44 @@
      "suites": 1,
      "area": 79.51,
      "vagas": "2",
-     "valor": 795100,
-     "entrada": 119265,
-     "chaves": 119265,
+     "valor": 796000,
+     "entrada": 119400,
+     "chaves": 119400,
      "fluxo": {
-      "entrada": 119265,
-      "chaves": 119265,
+      "entrada": 119400,
+      "chaves": 119400,
       "anualQtd": 0,
       "parcQtd": 120,
-      "parcVal": 4638.08
+      "parcVal": 4643.33
      },
      "status": "disponivel",
-     "obs": "Área total 160,033 m² e garagem de 20,70 m² por vaga (colunas da tabela). Entrada em 15% e 15% na entrega. A tabela mostra a área privativa como \"79.510\", lida como 79,51 m².",
+     "obs": "Área total 160,033 m² e garagem de 20,70 m² por vaga. Ato de 15% + chaves de 15% + 120 mensais.",
      "fonte": "Arco-Íris-Mar (tabela de lançamento)",
-     "tabela": "17/10/2026",
+     "tabela": "01/12/2026",
      "vistaMar": false
     },
     {
-     "unidade": "106",
-     "andar": 10,
+     "unidade": "201",
+     "andar": 20,
      "tipologia": "2 dorms (1 suíte)",
      "dorm": 2,
      "suites": 1,
-     "area": 77.01,
+     "area": 79.51,
      "vagas": "2",
-     "valor": 777801,
-     "entrada": 116670.15,
-     "chaves": 116670.15,
+     "valor": 804000,
+     "entrada": 120600,
+     "chaves": 120600,
      "fluxo": {
-      "entrada": 116670.15,
-      "chaves": 116670.15,
+      "entrada": 120600,
+      "chaves": 120600,
       "anualQtd": 0,
       "parcQtd": 120,
-      "parcVal": 4537.17
+      "parcVal": 4690
      },
      "status": "disponivel",
-     "obs": "Área total 155,836 m² e garagem de 20,70 m² por vaga (colunas da tabela). Entrada em 15% e 15% na entrega. A tabela mostra a área privativa como \"77.010\", lida como 77,01 m².",
+     "obs": "Ato de 15% + chaves de 15% + 120 mensais.",
      "fonte": "Arco-Íris-Mar (tabela de lançamento)",
-     "tabela": "17/10/2026",
+     "tabela": "01/12/2026",
      "vistaMar": false
     }
    ]

@@ -23,16 +23,6 @@
    ]
   },
   {
-   "id": "alexandre-ii-boqueirao",
-   "nome": "Ed. Alexandre II",
-   "bairro": "Boqueirão",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Erick Pereira"
-   ]
-  },
-  {
    "id": "anna-carolina-guilhermina",
    "nome": "Ed. Anna Carolina",
    "bairro": "Guilhermina",
@@ -562,26 +552,6 @@
    "bairro": "Aviação",
    "cat": "obra",
    "entrega": "Jul/2027",
-   "fontes": [
-    "Kalyl Imóveis"
-   ]
-  },
-  {
-   "id": "jardim-das-tulipas-caicara",
-   "nome": "Jardim das Tulipas",
-   "bairro": "Caiçara",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Kalyl Imóveis"
-   ]
-  },
-  {
-   "id": "joia-boqueirao",
-   "nome": "Jóia",
-   "bairro": "Boqueirão",
-   "cat": "pronto",
-   "entrega": "Entregue",
    "fontes": [
     "Kalyl Imóveis"
    ]
@@ -1289,39 +1259,9 @@
    ]
   },
   {
-   "id": "suely-canto-do-forte",
-   "nome": "Suely",
-   "bairro": "Canto do Forte",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Kalyl Imóveis"
-   ]
-  },
-  {
    "id": "marcia-ocian",
    "nome": "Márcia",
    "bairro": "Ocian",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Kalyl Imóveis"
-   ]
-  },
-  {
-   "id": "luxor-canto-do-forte",
-   "nome": "De Luxor",
-   "bairro": "Canto do Forte",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Kalyl Imóveis"
-   ]
-  },
-  {
-   "id": "casa-raja-atique-maracana",
-   "nome": "Casa (R. Raja Atique)",
-   "bairro": "Maracanã",
    "cat": "pronto",
    "entrega": "Entregue",
    "fontes": [
@@ -1342,16 +1282,6 @@
    "id": "casa-demar-peres-maracana",
    "nome": "Casa (R. José Demar Peres)",
    "bairro": "Maracanã",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Kalyl Imóveis"
-   ]
-  },
-  {
-   "id": "casa-paris-boqueirao",
-   "nome": "Casa Paris",
-   "bairro": "Boqueirão",
    "cat": "pronto",
    "entrega": "Entregue",
    "fontes": [
@@ -1722,31 +1652,6 @@
    "fonte": "LEC, Leon Gurgel (Comissão 5%)",
    "atualizadoEm": "12/12/2026"
   },
-  "joia-boqueirao": {
-   "itens": [
-    {
-     "unidade": "222",
-     "tipologia": "Kitnet",
-     "det": "preço reduzido",
-     "area": 33.19,
-     "valor": 230000,
-     "vfin": 240000,
-     "cond": 401,
-     "iptu": 116.22,
-     "vg": "1 coletiva",
-     "fonte": "Kalyl Imóveis",
-     "status": "disponivel",
-     "obs": "Preço reduzido em 09/12/2026: R$ 230.000 à vista (era R$ 240.000); R$ 240.000 no financiamento ou permuta. Cód. 10862. 80 m do mar, portaria 24h, pia e gabinete instalados. IPTU quitado até dezembro. Apartamento aberto, chaves na portaria e na Kalyl.",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Av. Pres. Costa e Silva, 105 · Boqueirão",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Pres.+Costa+e+Silva%2C+105%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
-   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
-   "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "09/12/2026"
-  },
   "monaco-canto-do-forte": {
    "itens": [
     {
@@ -1770,7 +1675,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Tiradentes%2C+345%2C+Canto+do+Forte+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "09/12/2026"
+   "atualizadoEm": "21/12/2026"
   },
   "florenca-aviacao": {
    "itens": [
@@ -1795,32 +1700,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Luzia+Encarna%C3%A7%C3%A3o+Vidal%2C+316%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "09/12/2026"
-  },
-  "jardim-das-tulipas-caicara": {
-   "itens": [
-    {
-     "unidade": "1102",
-     "tipologia": "3 dorms",
-     "det": "2 suítes, vista mar",
-     "area": 107.73,
-     "valor": 1250000,
-     "vfin": 1300000,
-     "cond": 859.1,
-     "iptu": 826.96,
-     "vg": "3",
-     "fonte": "Kalyl Imóveis",
-     "status": "disponivel",
-     "obs": "Cód. 10337. À vista R$ 1.250.000; R$ 1.300.000 na permuta. Todo planejado e semimobiliado, ar-condicionado em todos os ambientes, sacada gourmet envidraçada. Lazer completo com piscina. Chaves: enviar CRECI para autorizar na portaria.",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Av. Nossa Senhora de Fátima, 171 · Caiçara",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Nossa+Senhora+de+F%C3%A1tima%2C+171%2C+Cai%C3%A7ara+Praia+Grande%2C+SP",
-   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
-   "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "09/12/2026"
+   "atualizadoEm": "21/12/2026"
   },
   "ocean-park-ocian": {
    "itens": [
@@ -1845,7 +1725,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Comendador+Otto+Carlos+Golanda%2C+200%2C+Ocian+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "09/12/2026"
+   "atualizadoEm": "21/12/2026"
   },
   "epic-canto-do-forte": {
    "itens": [
@@ -1870,7 +1750,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+General+Os%C3%B3rio%2C+403%2C+Canto+do+Forte+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "09/12/2026"
+   "atualizadoEm": "21/12/2026"
   },
   "parque-xixova-canto-do-forte": {
    "itens": [
@@ -1895,7 +1775,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Xixov%C3%A1%2C+600%2C+Canto+do+Forte+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "09/12/2026"
+   "atualizadoEm": "21/12/2026"
   },
   "praia-grande-residencial-aviacao": {
    "itens": [
@@ -2111,32 +1991,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Jos%C3%A9+Calixto+do+Carmo%2C+234%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Erick Pereira (13) 98127-8835",
    "fonte": "Erick Pereira (Comissão 5%)",
-   "atualizadoEm": "08/12/2026"
-  },
-  "alexandre-ii-boqueirao": {
-   "itens": [
-    {
-     "unidade": "805",
-     "tipologia": "1 dorm",
-     "det": "8º andar, mobiliado",
-     "area": 52,
-     "valor": 300000,
-     "vfin": null,
-     "cond": 639,
-     "iptu": 282,
-     "vg": "1",
-     "fonte": "Erick Pereira",
-     "status": "reservado",
-     "obs": "Proposta: valor anterior R$ 330 mil, tabela mostra R$ 300 mil. Aceita financiamento bancário. 250 m da praia, vista livre, gás encanado, portaria 24h, salão de jogos. Condomínio + rateio extra R$ 53 (até 11/2026); água inclusa. Ficará mobiliado.",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Rua Londrina, 272 · Boqueirão",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Londrina%2C+272%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
-   "contato": "Erick Pereira (13) 98127-8835",
-   "fonte": "Erick Pereira (Comissão 5%)",
-   "atualizadoEm": "08/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "barra-da-tijuca-guilhermina": {
    "itens": [
@@ -2161,7 +2016,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Peru%2C+334%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Erick Pereira (13) 98127-8835",
    "fonte": "Erick Pereira (Comissão 5%)",
-   "atualizadoEm": "08/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "acaua-aviacao": {
    "itens": [
@@ -2202,7 +2057,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Mem+de+S%C3%A1%2C+169%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Erick Pereira (13) 98127-8835",
    "fonte": "Erick Pereira (Comissão 5%)",
-   "atualizadoEm": "08/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "hildegard-angel-guilhermina": {
    "itens": [
@@ -2227,7 +2082,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Brasil%2C+685%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Erick Pereira (13) 98127-8835",
    "fonte": "Erick Pereira (Comissão 5%)",
-   "atualizadoEm": "08/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "roma-aviacao": {
    "itens": [
@@ -2252,7 +2107,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Bartolomeu+Dias%2C+163%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Erick Pereira (13) 98127-8835",
    "fonte": "Erick Pereira (Comissão 5%)",
-   "atualizadoEm": "08/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "viamar-caicara": {
    "itens": [
@@ -2277,7 +2132,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+S%C3%A3o+Jo%C3%A3o%2C+38%2C+Cai%C3%A7ara+Praia+Grande%2C+SP",
    "contato": "Erick Pereira (13) 98127-8835",
    "fonte": "Erick Pereira (Comissão 5%)",
-   "atualizadoEm": "08/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "bianca-sao-paulo": {
    "itens": [
@@ -4946,32 +4801,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Ja%C3%BA%2C+558%2C+Canto+do+Forte+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "09/12/2026"
-  },
-  "suely-canto-do-forte": {
-   "itens": [
-    {
-     "unidade": "307",
-     "tipologia": "Kitnet",
-     "det": "mobiliada, elevador",
-     "area": 30.87,
-     "valor": 249000,
-     "vfin": null,
-     "cond": 302.7,
-     "iptu": 176.57,
-     "vg": "1 coletiva",
-     "fonte": "Kalyl Imóveis",
-     "status": "disponivel",
-     "obs": "Cód. 11288. R$ 249 mil à vista; aceita financiamento bancário e permuta. Perto da Mallet, prédio com elevador. Chaves na Kalyl.",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Av. Marechal Maurício José Cardoso, 718 · Canto do Forte",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Marechal+Maur%C3%ADcio+Jos%C3%A9+Cardoso%2C+718%2C+Canto+do+Forte+Praia+Grande%2C+SP",
-   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
-   "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "09/12/2026"
+   "atualizadoEm": "21/12/2026"
   },
   "marcia-ocian": {
    "itens": [
@@ -4996,58 +4826,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Monteiro+Lobato%2C+391%2C+Ocian+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "09/12/2026"
-  },
-  "luxor-canto-do-forte": {
-   "itens": [
-    {
-     "unidade": "34",
-     "tipologia": "2 dorms",
-     "det": "sacada, elevador",
-     "area": 56.41,
-     "valor": 390000,
-     "vfin": 400000,
-     "cond": 836.8,
-     "iptu": 289.29,
-     "vg": "1",
-     "fonte": "Kalyl Imóveis",
-     "status": "disponivel",
-     "obs": "Cód. 11117. À vista R$ 390 mil; R$ 400 mil no financiamento bancário ou permuta. Sala com sacada e ar-condicionado, cozinha com armários, prédio com elevador e portaria. Chaves na Kalyl.",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Av. Marechal Hermes, 370 · Canto do Forte",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Marechal+Hermes%2C+370%2C+Canto+do+Forte+Praia+Grande%2C+SP",
-   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
-   "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "09/12/2026"
-  },
-  "casa-raja-atique-maracana": {
-   "itens": [
-    {
-     "unidade": "Casa",
-     "tipologia": "Casa 2 dorms",
-     "det": "1 suíte, quintal",
-     "area": 125,
-     "valor": 395000,
-     "vfin": 420000,
-     "cond": null,
-     "iptu": 231.34,
-     "vg": "2",
-     "fonte": "Kalyl Imóveis",
-     "status": "disponivel",
-     "obs": "Cód. 10929. À vista R$ 395 mil; R$ 420 mil no financiamento bancário ou permuta. 125 m² de área total, terreno 5x25. 500 m do mar, pintura nova. Chaves na Kalyl ou na Imobiliária Cem por Cento (Av. Pres. Kennedy, 10923).",
-     "conf": false,
-     "acesso": "",
-     "categoria": "casa"
-    }
-   ],
-   "endereco": "Rua Raja Atique, 577 · Maracanã",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Raja+Atique%2C+577%2C+Maracan%C3%A3+Praia+Grande%2C+SP",
-   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
-   "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "09/12/2026"
+   "atualizadoEm": "21/12/2026"
   },
   "raquel-aviacao": {
    "itens": [
@@ -5072,7 +4851,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+S%C3%A3o+Pedro%2C+362%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "09/12/2026"
+   "atualizadoEm": "21/12/2026"
   },
   "casa-demar-peres-maracana": {
    "itens": [
@@ -5098,33 +4877,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Jos%C3%A9+Demar+Peres%2C+139%2C+Maracan%C3%A3+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "09/12/2026"
-  },
-  "casa-paris-boqueirao": {
-   "itens": [
-    {
-     "unidade": "Casa",
-     "tipologia": "Casa 3 dorms",
-     "det": "1 suíte, preço reduzido",
-     "area": 91.5,
-     "valor": 630000,
-     "vfin": 650000,
-     "cond": null,
-     "iptu": 277.8,
-     "vg": "2",
-     "fonte": "Kalyl Imóveis",
-     "status": "disponivel",
-     "obs": "Cód. 11077. Preço reduzido: R$ 630 mil à vista; R$ 650 mil no financiamento bancário ou permuta. Terreno 5x32, quintal. Perto da Av. Paris e da Mallet. Chaves na Kalyl ou na Imobiliária Casa Paris (Av. Marechal Mallet, 1683).",
-     "conf": false,
-     "acesso": "",
-     "categoria": "casa"
-    }
-   ],
-   "endereco": "Praça João Brito dos Santos, 29 · Boqueirão",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Jo%C3%A3o+Brito+dos+Santos%2C+29%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
-   "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
-   "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "09/12/2026"
+   "atualizadoEm": "21/12/2026"
   },
   "max-9-caicara": {
    "itens": [
@@ -5133,14 +4886,14 @@
      "tipologia": "2 dorms",
      "det": "1 suíte, vista mar, mobiliado",
      "area": 72.42,
-     "valor": 650000,
+     "valor": 655000,
      "vfin": null,
      "cond": 748.75,
      "iptu": 587.86,
      "vg": "2",
      "fonte": "Kalyl Imóveis",
      "status": "disponivel",
-     "obs": "Cód. 11270. R$ 650 mil à vista. Direto com a construtora: entrada R$ 444.066,41 + 53 mensais de R$ 2.987,79 + 5 anuais de R$ 9.516,12. 80 m do mar, planejado e mobiliado, sacada gourmet, lazer completo. Chaves na Kalyl (enviar CRECI para autorizar na portaria).",
+     "obs": "Cód. 11270. R$ 655 mil à vista. Direto com a construtora: entrada R$ 450.000,00 + 52 mensais de R$ 3.007,51 + 5 anuais de R$ 9.516,04. 80 m do mar, planejado e mobiliado, sacada gourmet, lazer completo. Chaves na Kalyl (enviar CRECI para autorizar na portaria).",
      "conf": false,
      "acesso": ""
     }
@@ -5149,7 +4902,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Juscelino+Kubitschek+de+Oliveira%2C+715%2C+Cai%C3%A7ara+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "09/12/2026"
+   "atualizadoEm": "21/12/2026"
   },
   "kalyl-xx-tupi": {
    "itens": [
@@ -5243,7 +4996,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Caet%C3%A9s%2C+401%2C+Tupi+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "09/12/2026"
+   "atualizadoEm": "21/12/2026"
   },
   "kalyl-x-vila-mirim": {
    "itens": [
@@ -5269,7 +5022,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Martiniano+Jos%C3%A9+das+Neves%2C+165%2C+Vila+Mirim+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "09/12/2026"
+   "atualizadoEm": "21/12/2026"
   },
   "enseada-tude-bastos": {
    "itens": [
@@ -5295,7 +5048,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Dep.+Em%C3%ADlio+Justo%2C+64%2C+Tude+Bastos+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "09/12/2026"
+   "atualizadoEm": "21/12/2026"
   },
   "grygor-guilhermina": {
    "itens": [
@@ -5320,7 +5073,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Peru%2C+240%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "09/12/2026"
+   "atualizadoEm": "21/12/2026"
   },
   "casa-venezuela-guilhermina": {
    "itens": [
@@ -5346,7 +5099,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Venezuela%2C+417%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "09/12/2026"
+   "atualizadoEm": "21/12/2026"
   },
   "monaco-castelo-branco-caicara": {
    "itens": [
@@ -5371,7 +5124,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Pres.+Castelo+Branco%2C+14450%2C+Cai%C3%A7ara+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "09/12/2026"
+   "atualizadoEm": "21/12/2026"
   },
   "santiago-aviacao": {
    "itens": [

@@ -37,7 +37,7 @@
     "Martino": ["copenhagen", "ilha-de-malta", "riviera-maya"],
     "MEC": ["placido-carvalho", "res-eduardo-macedo", "res-ravena"],
     "Megalar": ["evoque"],
-    "MGQ": ["dumont-residence", "primor-alice", "primor-antonela", "primor-square-garden", "res-14-bis"],
+    "MGQ": ["dumont-residence", "primor-alice", "primor-antonela", "primor-square-garden", "res-14-bis", "cravina"],
     "Miyazi": ["melissa-miyazi"],
     "MJR": ["pedro-menezes"],
     "Nascimar": ["ed-caratinga", "ed-hortencia", "ed-roviaki", "res-fortvillage", "res-gabriel", "res-nieto"],
@@ -68,7 +68,8 @@
     "Trianon": ["trianon-ix"],
     "TalenCo": ["grena", "maina", "marino"],
     "Terral": ["acaua", "guayi", "smart"],
-    "Terrace": ["funchal-residence"],
+    "RX Santos": ["parque-das-sementeiras"],
+    "Terrace": ["funchal-residence", "terrace-square"],
     "Terranova": ["bela-colina", "harmony-residence", "liberty"],
     "Vila Verde": ["nicolas"],
     "WR Empreendimentos": ["galpao-antonio-correa-brasil-52", "galpao-antonio-correa-brasil-68"]

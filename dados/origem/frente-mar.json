@@ -1,7 +1,7 @@
 {
  "arquivo": "Google Drive/5. FRENTE MAR",
  "lidoEm": "2026-12-10",
- "sobre": "Apartamentos escritos \"frente mar\" ou na Av. Pres. Castelo Branco, tirados das tabelas em PDF da pasta \"5. FRENTE MAR\" do Drive (55 prédios, 65 unidades). Casas, locações e unidades só com \"vista mar\" fora da Av. Castelo Branco ficaram de fora. Quando o prédio não tem nome na tabela, o código do anúncio vira o nome.",
+ "sobre": "Apartamentos escritos \"frente mar\" ou na Av. Pres. Castelo Branco, tirados das tabelas em PDF da pasta \"5. FRENTE MAR\" do Drive (57 prédios, 68 unidades). Casas, locações e unidades só com \"vista mar\" fora da Av. Castelo Branco ficaram de fora. Quando o prédio não tem nome na tabela, o código do anúncio vira o nome.",
  "predios": [
   {
    "id": "guayi-frente-mar",
@@ -113,6 +113,26 @@
      "vistaMar": true,
      "vista": "Frente mar",
      "fase": "pronto"
+    },
+    {
+     "unidade": "—",
+     "tipologia": "3 dorms (3 suítes)",
+     "dorm": 3,
+     "suites": 3,
+     "status": "disponivel",
+     "area": 173.13,
+     "vagas": "2 demarcadas",
+     "valor": 2200000,
+     "iptu": 857,
+     "cond": 1195,
+     "det": "3 suítes e lavabo",
+     "obs": "Revenda; a corretora não informa o número do apartamento. Aceita financiamento. Visitas com agendamento. Comissão 5%.",
+     "fonte": "Nathalia Evangelista (tabela de dezembro/2026)",
+     "contato": "Nathalia Evangelista (13) 99808-1300 · CRECI 239515-F",
+     "tabela": "12/2026",
+     "vistaMar": true,
+     "vista": "Frente mar",
+     "fase": "pronto"
     }
    ],
    "cidade": "Praia Grande",
@@ -127,6 +147,12 @@
      "contato": "Mario Sérgio (13) 99670-5456 · Terral (13) 99115-5075",
      "atualizadoEm": "08/2026",
      "arquivo": "Guayi - Aptos 2 e 3 dorm (Aviação).pdf"
+    },
+    {
+     "fonte": "Nathalia Evangelista (tabela de dezembro/2026)",
+     "contato": "Nathalia Evangelista (13) 99808-1300 · CRECI 239515-F",
+     "atualizadoEm": "12/2026",
+     "arquivo": "Nathalia Evangelista - Aptos 3 dorm (Boqueirão-Aviação).pdf"
     }
    ]
   },
@@ -280,7 +306,7 @@
     {
      "fonte": "M² Imóveis (tabela de 01/12/2026)",
      "contato": "Gustavo (13) 99727-7776 · M² Imóveis (13) 3596-1322",
-     "atualizadoEm": "10/12/2026",
+     "atualizadoEm": "01/12/2026",
      "arquivo": "METRO QUADRADO - Apto 2 dorm (Caiçara) + Locação - Apto 3 dorm (Aviação).pdf"
     }
    ]
@@ -319,7 +345,7 @@
     {
      "fonte": "M² Imóveis (tabela de 01/12/2026)",
      "contato": "Vinicius (13) 99102-7652 · M² Imóveis (13) 3596-1322",
-     "atualizadoEm": "10/12/2026",
+     "atualizadoEm": "01/12/2026",
      "arquivo": "METRO QUADRADO - Apto 2 dorm (Caiçara) + Locação - Apto 3 dorm (Aviação).pdf"
     }
    ]
@@ -462,6 +488,84 @@
    ]
   },
   {
+   "id": "res-dalton-frente-mar",
+   "nome": "Res. Dalton",
+   "bairro": "Boqueirão",
+   "endereco": "Av. Pres. Castelo Branco, 1144 - Boqueirão - Praia Grande/SP",
+   "fase": "pronto",
+   "unidades": [
+    {
+     "unidade": "—",
+     "tipologia": "3 dorms (1 suíte)",
+     "dorm": 3,
+     "suites": 1,
+     "status": "disponivel",
+     "area": 113,
+     "vagas": "1",
+     "valor": 800000,
+     "iptu": 581.22,
+     "cond": 1338.7,
+     "det": "vista mar definitiva, churrasqueira na cobertura",
+     "obs": "Aceita financiamento e estuda permuta por apartamento de 2 dormitórios. Visitas com agendamento. Comissão 5%.",
+     "fonte": "Nathalia Evangelista (tabela de dezembro/2026)",
+     "contato": "Nathalia Evangelista (13) 99808-1300 · CRECI 239515-F",
+     "tabela": "12/2026",
+     "vistaMar": true,
+     "vista": "Frente mar",
+     "fase": "pronto"
+    }
+   ],
+   "cidade": "Praia Grande",
+   "notas": [],
+   "tabelas": [
+    {
+     "fonte": "Nathalia Evangelista (tabela de dezembro/2026)",
+     "contato": "Nathalia Evangelista (13) 99808-1300 · CRECI 239515-F",
+     "atualizadoEm": "12/2026",
+     "arquivo": "Nathalia Evangelista - Aptos 3 dorm (Boqueirão-Aviação).pdf"
+    }
+   ]
+  },
+  {
+   "id": "jardim-do-mar-frente-mar",
+   "nome": "Jardim do Mar",
+   "bairro": "Boqueirão",
+   "endereco": "Av. Pres. Castelo Branco, 1800 - Boqueirão - Praia Grande/SP",
+   "fase": "pronto",
+   "unidades": [
+    {
+     "unidade": "—",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "status": "disponivel",
+     "area": 80,
+     "vagas": "1",
+     "valor": 1200000,
+     "iptu": 400,
+     "cond": 800,
+     "det": "vista mar definitiva, varanda envidraçada, sala integrada com cozinha e sacada",
+     "obs": "À vista ou financiamento bancário. Visitas com agendamento. Comissão 5%.",
+     "fonte": "Nathalia Evangelista (tabela de dezembro/2026)",
+     "contato": "Nathalia Evangelista (13) 99808-1300 · CRECI 239515-F",
+     "tabela": "12/2026",
+     "vistaMar": true,
+     "vista": "Frente mar",
+     "fase": "pronto"
+    }
+   ],
+   "cidade": "Praia Grande",
+   "notas": [],
+   "tabelas": [
+    {
+     "fonte": "Nathalia Evangelista (tabela de dezembro/2026)",
+     "contato": "Nathalia Evangelista (13) 99808-1300 · CRECI 239515-F",
+     "atualizadoEm": "12/2026",
+     "arquivo": "Nathalia Evangelista - Aptos 3 dorm (Boqueirão-Aviação).pdf"
+    }
+   ]
+  },
+  {
    "id": "onix-frente-mar",
    "nome": "Ônix",
    "bairro": "Guilhermina",
@@ -481,9 +585,9 @@
      "cond": 756.21,
      "det": "sacada envidraçada com vista mar, lazer e portaria 24h",
      "obs": "Código Kalyl 11239. R$ 570 mil à vista; R$ 590 mil no financiamento bancário ou permuta. Condomínio R$ 756,21 (+ taxa de elevador R$ 38,12). Chaves: portaria ou Kalyl; enviar CRECI para autorizar. Comissão 5%.",
-     "fonte": "Kalyl Imóveis (tabela de 09/12/2026)",
+     "fonte": "Kalyl Imóveis (tabela de 21/12/2026)",
      "contato": "Kalyl Imóveis (13) 98850-1016",
-     "tabela": "09/12/2026",
+     "tabela": "21/12/2026",
      "vistaMar": true,
      "vista": "Frente mar",
      "fase": "pronto"
@@ -493,10 +597,10 @@
    "notas": [],
    "tabelas": [
     {
-     "fonte": "Kalyl Imóveis (tabela de 09/12/2026)",
+     "fonte": "Kalyl Imóveis (tabela de 21/12/2026)",
      "contato": "Kalyl Imóveis (13) 98850-1016",
-     "atualizadoEm": "09/12/2026",
-     "arquivo": "KALYL - Apto 1 dorm (Boqueirão) + Apto 2 dorm (Maracanã) + Aptos 3 dorm (Guilhermina-Aviação).pdf"
+     "atualizadoEm": "21/12/2026",
+     "arquivo": "KALYL - Aptos 2 dorm (Guilhermina-Caiçara) + Loja Comercial (Boqueirão).pdf"
     }
    ]
   },
@@ -1319,9 +1423,9 @@
      "cond": 1368,
      "det": "área gourmet, lazer completo",
      "obs": "À vista ou financiamento. Comissão 6%. A tabela não nomeia o prédio.",
-     "fonte": "Jean Diegues Imóveis (arquivo de 24/11/2026)",
+     "fonte": "Jean Diegues Imóveis (arquivo de 18/12/2026)",
      "contato": "(13) 99807-8987 · (13) 98156-9018",
-     "tabela": "sem data (arquivo de 24/11/2026)",
+     "tabela": "sem data (arquivo de 18/12/2026)",
      "vistaMar": true,
      "vista": "Frente mar",
      "fase": "pronto"
@@ -1331,9 +1435,9 @@
    "notas": [],
    "tabelas": [
     {
-     "fonte": "Jean Diegues Imóveis (arquivo de 24/11/2026)",
+     "fonte": "Jean Diegues Imóveis (arquivo de 18/12/2026)",
      "contato": "(13) 99807-8987 · (13) 98156-9018",
-     "atualizadoEm": "11/12/2026",
+     "atualizadoEm": "sem data (arquivo de 18/12/2026)",
      "arquivo": "JEAN DIEGUES - Apto 3 dorm (Tupi).pdf"
     }
    ]
@@ -1359,9 +1463,9 @@
      "andar": 11,
      "det": "mobiliado, bicicletário",
      "obs": "Tabela diz \"frente praia\". 11º andar. À vista ou financiamento. Comissão 5%.",
-     "fonte": "Jean Diegues Imóveis (arquivo de 24/11/2026)",
+     "fonte": "Jean Diegues Imóveis (arquivo de 18/12/2026)",
      "contato": "(13) 99807-8987 · (13) 98156-9018",
-     "tabela": "sem data (arquivo de 24/11/2026)",
+     "tabela": "sem data (arquivo de 18/12/2026)",
      "vistaMar": true,
      "vista": "Frente praia",
      "fase": "pronto"
@@ -1371,9 +1475,9 @@
    "notas": [],
    "tabelas": [
     {
-     "fonte": "Jean Diegues Imóveis (arquivo de 24/11/2026)",
+     "fonte": "Jean Diegues Imóveis (arquivo de 18/12/2026)",
      "contato": "(13) 99807-8987 · (13) 98156-9018",
-     "atualizadoEm": "11/12/2026",
+     "atualizadoEm": "sem data (arquivo de 18/12/2026)",
      "arquivo": "JEAN DIEGUES - Apto 3 dorm (Tupi).pdf"
     }
    ]
@@ -1399,9 +1503,9 @@
      "andar": 5,
      "det": "mobiliado, bicicletário",
      "obs": "Tabela diz \"frente praia\". 5º andar. À vista ou financiamento. Comissão fifty.",
-     "fonte": "Jean Diegues Imóveis (arquivo de 24/11/2026)",
+     "fonte": "Jean Diegues Imóveis (arquivo de 18/12/2026)",
      "contato": "(13) 99807-8987 · (13) 98156-9018",
-     "tabela": "sem data (arquivo de 24/11/2026)",
+     "tabela": "sem data (arquivo de 18/12/2026)",
      "vistaMar": true,
      "vista": "Frente praia",
      "fase": "pronto"
@@ -1411,9 +1515,9 @@
    "notas": [],
    "tabelas": [
     {
-     "fonte": "Jean Diegues Imóveis (arquivo de 24/11/2026)",
+     "fonte": "Jean Diegues Imóveis (arquivo de 18/12/2026)",
      "contato": "(13) 99807-8987 · (13) 98156-9018",
-     "atualizadoEm": "11/12/2026",
+     "atualizadoEm": "sem data (arquivo de 18/12/2026)",
      "arquivo": "JEAN DIEGUES - Apto 3 dorm (Tupi).pdf"
     }
    ]
@@ -1433,15 +1537,15 @@
      "status": "disponivel",
      "area": 55,
      "vagas": "1",
-     "valor": 350000,
+     "valor": 345000,
      "iptu": 271,
      "cond": 493,
      "andar": 2,
      "det": "mobiliado; portaria 24h, elevador, piscina, churrasqueira, salão de festas, solário",
      "obs": "Novo na tabela de 17/11/2026. 2º andar. À vista ou financiamento. Comissão 5%. A tabela não nomeia o prédio.",
-     "fonte": "Jean Diegues Imóveis (arquivo de 24/11/2026)",
+     "fonte": "Jean Diegues Imóveis (arquivo de 18/12/2026)",
      "contato": "(13) 99807-8987 · (13) 98156-9018",
-     "tabela": "sem data (arquivo de 24/11/2026)",
+     "tabela": "sem data (arquivo de 18/12/2026)",
      "vistaMar": true,
      "vista": "Prédio frente mar · vista mar",
      "fase": "pronto"
@@ -1451,9 +1555,9 @@
    "notas": [],
    "tabelas": [
     {
-     "fonte": "Jean Diegues Imóveis (arquivo de 24/11/2026)",
+     "fonte": "Jean Diegues Imóveis (arquivo de 18/12/2026)",
      "contato": "(13) 99807-8987 · (13) 98156-9018",
-     "atualizadoEm": "11/12/2026",
+     "atualizadoEm": "sem data (arquivo de 18/12/2026)",
      "arquivo": "JEAN DIEGUES - Apto 3 dorm (Tupi).pdf"
     }
    ]
@@ -1478,9 +1582,9 @@
      "cond": 422,
      "det": "andar alto, portaria 24h",
      "obs": "Novo na tabela de dezembro/2026. Kit com vista mar lateral. À vista ou financiamento. Comissão 5%.",
-     "fonte": "Jean Diegues Imóveis (arquivo de 24/11/2026)",
+     "fonte": "Jean Diegues Imóveis (arquivo de 18/12/2026)",
      "contato": "(13) 99807-8987 · (13) 98156-9018",
-     "tabela": "sem data (arquivo de 24/11/2026)",
+     "tabela": "sem data (arquivo de 18/12/2026)",
      "vistaMar": true,
      "vista": "Frente mar · vista mar lateral",
      "fase": "pronto"
@@ -1490,9 +1594,9 @@
    "notas": [],
    "tabelas": [
     {
-     "fonte": "Jean Diegues Imóveis (arquivo de 24/11/2026)",
+     "fonte": "Jean Diegues Imóveis (arquivo de 18/12/2026)",
      "contato": "(13) 99807-8987 · (13) 98156-9018",
-     "atualizadoEm": "11/12/2026",
+     "atualizadoEm": "sem data (arquivo de 18/12/2026)",
      "arquivo": "JEAN DIEGUES - Apto 3 dorm (Tupi).pdf"
     }
    ]
@@ -1518,9 +1622,9 @@
      "andar": 2,
      "det": "sala, cozinha, área de serviço individual; portaria 24h, elevador",
      "obs": "Novo na tabela de 17/11/2026. 2º andar. À vista ou financiamento. Comissão 5%. A tabela não nomeia o prédio.",
-     "fonte": "Jean Diegues Imóveis (arquivo de 24/11/2026)",
+     "fonte": "Jean Diegues Imóveis (arquivo de 18/12/2026)",
      "contato": "(13) 99807-8987 · (13) 98156-9018",
-     "tabela": "sem data (arquivo de 24/11/2026)",
+     "tabela": "sem data (arquivo de 18/12/2026)",
      "vistaMar": true,
      "vista": "Frente mar · 2 sacadas com vista mar definitiva",
      "fase": "pronto"
@@ -1530,9 +1634,9 @@
    "notas": [],
    "tabelas": [
     {
-     "fonte": "Jean Diegues Imóveis (arquivo de 24/11/2026)",
+     "fonte": "Jean Diegues Imóveis (arquivo de 18/12/2026)",
      "contato": "(13) 99807-8987 · (13) 98156-9018",
-     "atualizadoEm": "11/12/2026",
+     "atualizadoEm": "sem data (arquivo de 18/12/2026)",
      "arquivo": "JEAN DIEGUES - Apto 3 dorm (Tupi).pdf"
     }
    ]
@@ -1924,7 +2028,7 @@
     {
      "fonte": "Coliseum Imóveis (tabela de 08/12/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "atualizadoEm": "11/12/2026",
+     "atualizadoEm": "08/12/2026",
      "arquivo": "COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf"
     }
    ]
@@ -1963,7 +2067,7 @@
     {
      "fonte": "Coliseum Imóveis (tabela de 08/12/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "atualizadoEm": "11/12/2026",
+     "atualizadoEm": "08/12/2026",
      "arquivo": "COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf"
     }
    ]
@@ -2002,7 +2106,7 @@
     {
      "fonte": "Coliseum Imóveis (tabela de 08/12/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "atualizadoEm": "11/12/2026",
+     "atualizadoEm": "08/12/2026",
      "arquivo": "COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf"
     }
    ]
@@ -2041,7 +2145,7 @@
     {
      "fonte": "Coliseum Imóveis (tabela de 08/12/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "atualizadoEm": "11/12/2026",
+     "atualizadoEm": "08/12/2026",
      "arquivo": "COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf"
     }
    ]
@@ -2080,7 +2184,7 @@
     {
      "fonte": "Coliseum Imóveis (tabela de 08/12/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "atualizadoEm": "11/12/2026",
+     "atualizadoEm": "08/12/2026",
      "arquivo": "COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf"
     }
    ]
@@ -2119,7 +2223,7 @@
     {
      "fonte": "Coliseum Imóveis (tabela de 08/12/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "atualizadoEm": "11/12/2026",
+     "atualizadoEm": "08/12/2026",
      "arquivo": "COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf"
     }
    ]
@@ -2158,7 +2262,7 @@
     {
      "fonte": "Coliseum Imóveis (tabela de 08/12/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "atualizadoEm": "11/12/2026",
+     "atualizadoEm": "08/12/2026",
      "arquivo": "COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf"
     }
    ]
@@ -2197,7 +2301,7 @@
     {
      "fonte": "Coliseum Imóveis (tabela de 08/12/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "atualizadoEm": "11/12/2026",
+     "atualizadoEm": "08/12/2026",
      "arquivo": "COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf"
     }
    ]
@@ -2234,7 +2338,7 @@
     {
      "fonte": "Coliseum Imóveis (tabela de 08/12/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "atualizadoEm": "11/12/2026",
+     "atualizadoEm": "08/12/2026",
      "arquivo": "COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf"
     }
    ]
@@ -2271,7 +2375,7 @@
     {
      "fonte": "Coliseum Imóveis (tabela de 08/12/2026)",
      "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "atualizadoEm": "11/12/2026",
+     "atualizadoEm": "08/12/2026",
      "arquivo": "COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf"
     }
    ]

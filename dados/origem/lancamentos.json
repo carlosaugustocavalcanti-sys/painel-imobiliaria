@@ -30,13 +30,11 @@
    "status": "a_gravar",
    "ordem": 2,
    "diferenciais": [
-    "Valores abaixo do laudo da Caixa",
     "Apartamentos amplos: 80 a 105 m², todos com 2 vagas",
     "Acabamento e estrutura do prédio",
-    "Entrada de 5% + financiamento Caixa",
     "Lazer completo de +730 m² mobiliado e decorado",
     "Fechadura digital + box privativo no andar",
-    "Promoções: R$ 792 mil (final 1, 3 dorms) e R$ 845 mil"
+    "Entrada de 10% + financiamento Caixa, ou saldo em 48 mensais direto com a construtora"
    ],
    "pendencias": [
     "Confirmar padrão (alto?)"
@@ -592,7 +590,7 @@
    ],
    "pendencias": [],
    "confirmar": true,
-   "notas": "Unidades 201 e 203 RESERVADO: entrada e parcelas não constam • Tabela lista só 10 unidades; vendidas não identificáveis (null)",
+   "notas": "Unidade 201 é o apartamento decorado e a 302 está reservada: a tabela de 09/12/2026 não traz o preço das duas",
    "site": false,
    "cat": "pronto"
   },
@@ -853,7 +851,7 @@
     "tabela desatualizada (27/01/2026)"
    ],
    "confirmar": true,
-   "notas": "TABELA ANTIGA (27/01/2026): valores e disponibilidade provavelmente desatualizados, confirmar • Unidade 53 (final 03) consta como DECORADO, sem valores; omitida • Correção monetária e situação de entrega não constam; assumido Entregue",
+   "notas": "Tabela de 30/10/2026 (Drive, arquivo de 17/12/2026), com os mesmos valores da anterior • Unidade 53 (final 03) consta como DECORADO, sem valores; omitida • Correção monetária e situação de entrega não constam; assumido Entregue",
    "site": false,
    "cat": "pronto"
   },
@@ -1089,7 +1087,7 @@
    ],
    "pendencias": [],
    "confirmar": true,
-   "notas": "Condição dos aptos finais 03 vale para setembro/2026 (pode ter vencido em outubro) - confirmar com a construtora • Reservadas (501, 601, 703, 1103): tabela não informa entrada/prestação • Registro de incorporação não consta",
+   "notas": "703 é o apartamento decorado (sem preço na tabela de dezembro/2026) e o 907 está reservado; o valor dos dois é o da última tabela com preço • Registro de incorporação não consta",
    "site": false,
    "cat": "pronto"
   },
@@ -1781,7 +1779,7 @@
     "tabela desatualizada (07/03/2026)"
    ],
    "confirmar": true,
-   "notas": "Finais 01 e 02 incluem dependência (3 suítes + dependência, 3 vagas) • Data de atualização divergente: arquivo xlsx cita 19.01.2026, páginas citam 07/03/2026 • Status lido pela cor da linha; campo entrada = valor do ato (parcelas de 30 e 60 dias estão em obs)",
+   "notas": "Finais 01 e 02 incluem dependência (3 suítes + dependência, 3 vagas) • Status lido pela cor da linha; campo entrada = valor do ato (parcelas de 30 e 60 dias estão em obs)",
    "site": false,
    "cat": "lanc"
   },
@@ -1863,123 +1861,135 @@
   "bela-colina": {
    "itens": [
     {
+     "unidade": "51",
+     "andar": 5,
+     "tipologia": "3 dorms (1 suíte + 2 demi)",
+     "area": 105.62,
+     "valor": 878000,
+     "entrada": 87800,
+     "laudo": 878000,
+     "status": "disponivel",
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 890.000. com ato de R$ 630.000 + 48 mensais de R$ 5.416,67 (poupança + 0,5%)",
+     "financ": 790200,
+     "parcela": 9337.97,
+     "renda": 31200,
+     "final": 1
+    },
+    {
      "unidade": "61",
      "andar": 6,
      "tipologia": "3 dorms (1 suíte + 2 demi)",
      "area": 105.62,
-     "valor": 792000,
-     "entrada": 39600,
-     "financ": 712800,
+     "valor": 878000,
+     "entrada": 87800,
      "laudo": 878000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 878.000 (R$ 86 mil abaixo do laudo)",
-     "parcela": 8425.97,
-     "renda": 28100,
-     "final": 1,
-     "chaves": 39600,
-     "promo": "R$ 792 mil"
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 890.000. com ato de R$ 630.000 + 48 mensais de R$ 5.416,67 (poupança + 0,5%)",
+     "financ": 790200,
+     "parcela": 9337.97,
+     "renda": 31200,
+     "final": 1
     },
     {
-     "unidade": "71",
-     "andar": 7,
+     "unidade": "81",
+     "andar": 8,
      "tipologia": "3 dorms (1 suíte + 2 demi)",
      "area": 105.62,
-     "valor": 792000,
-     "entrada": 39600,
-     "financ": 712800,
+     "valor": 895000,
+     "entrada": 89500,
      "laudo": 895000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 895.000 (R$ 103 mil abaixo do laudo)",
-     "parcela": 8425.97,
-     "renda": 28100,
-     "final": 1,
-     "chaves": 39600,
-     "promo": "R$ 792 mil"
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 890.000. com ato de R$ 630.000 + 48 mensais de R$ 5.416,67 (poupança + 0,5%)",
+     "financ": 805500,
+     "parcela": 9518.29,
+     "renda": 31800,
+     "final": 1
     },
     {
      "unidade": "91",
      "andar": 9,
      "tipologia": "3 dorms (1 suíte + 2 demi)",
      "area": 105.62,
-     "valor": 792000,
-     "entrada": 39600,
-     "financ": 712800,
+     "valor": 895000,
+     "entrada": 89500,
      "laudo": 895000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 895.000 (R$ 103 mil abaixo do laudo)",
-     "parcela": 8425.97,
-     "renda": 28100,
-     "final": 1,
-     "chaves": 39600,
-     "promo": "R$ 792 mil"
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 890.000. com ato de R$ 630.000 + 48 mensais de R$ 5.416,67 (poupança + 0,5%)",
+     "financ": 805500,
+     "parcela": 9518.29,
+     "renda": 31800,
+     "final": 1
     },
     {
      "unidade": "101",
      "andar": 10,
      "tipologia": "3 dorms (1 suíte + 2 demi)",
      "area": 105.62,
-     "valor": 845000,
-     "entrada": 42250,
-     "financ": 760500,
+     "valor": 912000,
+     "entrada": 91200,
      "laudo": 912000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 912.000 (R$ 67 mil abaixo do laudo)",
-     "parcela": 8988.16,
-     "renda": 30000,
-     "final": 1,
-     "chaves": 42250,
-     "promo": "R$ 845 mil"
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 950.000. com ato de R$ 650.000 + 48 mensais de R$ 6.250,00 (poupança + 0,5%)",
+     "financ": 820800,
+     "parcela": 9698.61,
+     "renda": 32400,
+     "final": 1
     },
     {
      "unidade": "111",
      "andar": 11,
      "tipologia": "3 dorms (1 suíte + 2 demi)",
      "area": 105.62,
-     "valor": 845000,
-     "entrada": 42250,
-     "financ": 760500,
+     "valor": null,
+     "status": "reservado",
+     "obs": "Reservada na tabela de dezembro/2026, sem preço · 2 vagas privativas + box no andar",
+     "chaves": null,
+     "final": 1
+    },
+    {
+     "unidade": "121",
+     "andar": 12,
+     "tipologia": "3 dorms (1 suíte + 2 demi)",
+     "area": 105.62,
+     "valor": 912000,
+     "entrada": 91200,
      "laudo": 912000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 912.000 (R$ 67 mil abaixo do laudo)",
-     "parcela": 8988.16,
-     "renda": 30000,
-     "final": 1,
-     "chaves": 42250,
-     "promo": "R$ 845 mil"
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 950.000. com ato de R$ 650.000 + 48 mensais de R$ 6.250,00 (poupança + 0,5%)",
+     "financ": 820800,
+     "parcela": 9698.61,
+     "renda": 32400,
+     "final": 1
     },
     {
      "unidade": "131",
      "andar": 13,
      "tipologia": "3 dorms (1 suíte + 2 demi)",
      "area": 105.62,
-     "valor": 845000,
-     "entrada": 42250,
-     "financ": 760500,
+     "valor": 924000,
+     "entrada": 92400,
      "laudo": 924000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 924.000 (R$ 79 mil abaixo do laudo)",
-     "parcela": 8988.16,
-     "renda": 30000,
-     "final": 1,
-     "chaves": 42250,
-     "promo": "R$ 845 mil"
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 950.000. com ato de R$ 650.000 + 48 mensais de R$ 6.250,00 (poupança + 0,5%)",
+     "financ": 831600,
+     "parcela": 9825.9,
+     "renda": 32800,
+     "final": 1
     },
     {
      "unidade": "141",
      "andar": 14,
      "tipologia": "3 dorms (1 suíte + 2 demi)",
      "area": 105.62,
-     "valor": 845000,
-     "entrada": 42250,
-     "financ": 760500,
-     "laudo": 924001,
+     "valor": 924000,
+     "entrada": 92400,
+     "laudo": 924000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 924.001 (R$ 79 mil abaixo do laudo)",
-     "parcela": 8988.16,
-     "renda": 30000,
-     "final": 1,
-     "chaves": 42250,
-     "promo": "R$ 845 mil"
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 950.000. com ato de R$ 650.000 + 48 mensais de R$ 6.250,00 (poupança + 0,5%)",
+     "financ": 831600,
+     "parcela": 9825.9,
+     "renda": 32800,
+     "final": 1
     },
     {
      "unidade": "72",
@@ -1987,298 +1997,298 @@
      "tipologia": "2 dorms (1 suíte)",
      "area": 81.57,
      "valor": 683000,
-     "entrada": 34150,
-     "financ": 614700,
+     "entrada": 68300,
      "laudo": 683000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 683.000",
-     "parcela": 7269.78,
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 730.000. com ato de R$ 480.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 614700,
+     "parcela": 7269.6,
      "renda": 24300,
-     "final": 2,
-     "chaves": 34150
+     "final": 2
+    },
+    {
+     "unidade": "82",
+     "andar": 8,
+     "tipologia": "2 dorms (1 suíte)",
+     "area": 81.57,
+     "valor": null,
+     "status": "reservado",
+     "obs": "Reservada na tabela de dezembro/2026, sem preço · 2 vagas privativas + box no andar",
+     "chaves": null,
+     "final": 2
     },
     {
      "unidade": "92",
      "andar": 9,
      "tipologia": "2 dorms (1 suíte)",
      "area": 81.57,
-     "valor": 683000,
-     "entrada": 34150,
-     "financ": 614700,
-     "laudo": 683000,
-     "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 683.000",
-     "parcela": 7269.78,
-     "renda": 24300,
-     "final": 2,
-     "chaves": 34150
+     "valor": null,
+     "status": "reservado",
+     "obs": "Reservada na tabela de dezembro/2026, sem preço · 2 vagas privativas + box no andar",
+     "chaves": null,
+     "final": 2
     },
     {
      "unidade": "112",
      "andar": 11,
      "tipologia": "2 dorms (1 suíte)",
      "area": 81.57,
-     "valor": 730000,
-     "entrada": 51800,
-     "financ": 626400,
+     "valor": 696000,
+     "entrada": 69600,
      "laudo": 696000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 696.000",
-     "parcela": 7407.67,
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 750.000. com ato de R$ 500.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 626400,
+     "parcela": 7407.49,
      "renda": 24700,
-     "final": 2,
-     "chaves": 51800
+     "final": 2
     },
     {
      "unidade": "122",
      "andar": 12,
      "tipologia": "2 dorms (1 suíte)",
      "area": 81.57,
-     "valor": 730000,
-     "entrada": 51800,
-     "financ": 626400,
+     "valor": 696000,
+     "entrada": 69600,
      "laudo": 696000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 696.000",
-     "parcela": 7407.67,
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 750.000. com ato de R$ 500.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 626400,
+     "parcela": 7407.49,
      "renda": 24700,
-     "final": 2,
-     "chaves": 51800
+     "final": 2
     },
     {
      "unidade": "132",
      "andar": 13,
      "tipologia": "2 dorms (1 suíte)",
      "area": 81.57,
-     "valor": 742000,
-     "entrada": 52850,
-     "financ": 636300,
+     "valor": 707000,
+     "entrada": 70700,
      "laudo": 707000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 707.000",
-     "parcela": 7524.35,
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 750.000. com ato de R$ 500.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 636300,
+     "parcela": 7524.17,
      "renda": 25100,
-     "final": 2,
-     "chaves": 52850
+     "final": 2
+    },
+    {
+     "unidade": "142",
+     "andar": 14,
+     "tipologia": "2 dorms (1 suíte)",
+     "area": 81.57,
+     "valor": 707000,
+     "entrada": 70700,
+     "laudo": 707000,
+     "status": "disponivel",
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 750.000. com ato de R$ 500.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 636300,
+     "parcela": 7524.17,
+     "renda": 25100,
+     "final": 2
     },
     {
      "unidade": "83",
      "andar": 8,
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.07,
-     "valor": 673000,
-     "entrada": 33650,
-     "financ": 605700,
+     "valor": 674000,
+     "entrada": 67400,
      "laudo": 674000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 674.000 (R$ 1 mil abaixo do laudo)",
-     "parcela": 7163.71,
-     "renda": 23900,
-     "final": 3,
-     "chaves": 33650
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 720.000. com ato de R$ 470.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 606600,
+     "parcela": 7174.14,
+     "renda": 24000,
+     "final": 3
     },
     {
      "unidade": "93",
      "andar": 9,
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.07,
-     "valor": 673000,
-     "entrada": 33650,
-     "financ": 605700,
+     "valor": 674000,
+     "entrada": 67400,
      "laudo": 674000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 674.000 (R$ 1 mil abaixo do laudo)",
-     "parcela": 7163.71,
-     "renda": 23900,
-     "final": 3,
-     "chaves": 33650
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 720.000. com ato de R$ 470.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 606600,
+     "parcela": 7174.14,
+     "renda": 24000,
+     "final": 3
     },
     {
      "unidade": "113",
      "andar": 11,
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.07,
-     "valor": 721000,
-     "entrada": 51350,
-     "financ": 618300,
+     "valor": 687000,
+     "entrada": 68700,
      "laudo": 687000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 687.000",
-     "parcela": 7312.21,
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 740.000. com ato de R$ 490.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 618300,
+     "parcela": 7312.03,
      "renda": 24400,
-     "final": 3,
-     "chaves": 51350
+     "final": 3
     },
     {
      "unidade": "123",
      "andar": 12,
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.07,
-     "valor": 721000,
-     "entrada": 51350,
-     "financ": 618300,
+     "valor": 687000,
+     "entrada": 68700,
      "laudo": 687000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 687.000",
-     "parcela": 7312.21,
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 740.000. com ato de R$ 490.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 618300,
+     "parcela": 7312.03,
      "renda": 24400,
-     "final": 3,
-     "chaves": 51350
+     "final": 3
     },
     {
      "unidade": "133",
      "andar": 13,
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.07,
-     "valor": 731000,
-     "entrada": 52300,
-     "financ": 626400,
+     "valor": 696000,
+     "entrada": 69600,
      "laudo": 696000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 696.000",
-     "parcela": 7407.67,
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 740.000. com ato de R$ 490.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 626400,
+     "parcela": 7407.49,
      "renda": 24700,
-     "final": 3,
-     "chaves": 52300
+     "final": 3
     },
     {
      "unidade": "143",
      "andar": 14,
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.07,
-     "valor": 731000,
-     "entrada": 52300,
-     "financ": 626400,
+     "valor": 696000,
+     "entrada": 69600,
      "laudo": 696000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 696.000",
-     "parcela": 7407.67,
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 740.000. com ato de R$ 490.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 626400,
+     "parcela": 7407.49,
      "renda": 24700,
-     "final": 3,
-     "chaves": 52300
+     "final": 3
     },
     {
      "unidade": "74",
      "andar": 7,
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.07,
-     "valor": 673000,
-     "entrada": 33650,
-     "financ": 605700,
+     "valor": 674000,
+     "entrada": 67400,
      "laudo": 674000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 674.000 (R$ 1 mil abaixo do laudo)",
-     "parcela": 7163.71,
-     "renda": 23900,
-     "final": 4,
-     "chaves": 33650
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 720.000. com ato de R$ 470.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 606600,
+     "parcela": 7174.14,
+     "renda": 24000,
+     "final": 4
     },
     {
      "unidade": "84",
      "andar": 8,
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.07,
-     "valor": 673000,
-     "entrada": 33650,
-     "financ": 605700,
+     "valor": 674000,
+     "entrada": 67400,
      "laudo": 674000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 674.000 (R$ 1 mil abaixo do laudo)",
-     "parcela": 7163.71,
-     "renda": 23900,
-     "final": 4,
-     "chaves": 33650
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 720.000. com ato de R$ 470.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 606600,
+     "parcela": 7174.14,
+     "renda": 24000,
+     "final": 4
+    },
+    {
+     "unidade": "94",
+     "andar": 9,
+     "tipologia": "2 dorms (1 suíte)",
+     "area": 80.07,
+     "valor": 674000,
+     "entrada": 67400,
+     "laudo": 674000,
+     "status": "disponivel",
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 720.000. com ato de R$ 470.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 606600,
+     "parcela": 7174.14,
+     "renda": 24000,
+     "final": 4
     },
     {
      "unidade": "104",
      "andar": 10,
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.07,
-     "valor": 721000,
-     "entrada": 51350,
-     "financ": 618300,
-     "laudo": 687000,
-     "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 687.000",
-     "parcela": 7312.21,
-     "renda": 24400,
-     "final": 4,
-     "chaves": 51350
+     "valor": null,
+     "status": "reservado",
+     "obs": "Reservada na tabela de dezembro/2026, sem preço · 2 vagas privativas + box no andar",
+     "chaves": null,
+     "final": 4
     },
     {
      "unidade": "114",
      "andar": 11,
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.07,
-     "valor": 721000,
-     "entrada": 51350,
-     "financ": 618300,
+     "valor": 687000,
+     "entrada": 68700,
      "laudo": 687000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 687.000",
-     "parcela": 7312.21,
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 740.000. com ato de R$ 490.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 618300,
+     "parcela": 7312.03,
      "renda": 24400,
-     "final": 4,
-     "chaves": 51350
+     "final": 4
     },
     {
      "unidade": "124",
      "andar": 12,
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.07,
-     "valor": 721000,
-     "entrada": 51350,
-     "financ": 618300,
+     "valor": 687000,
+     "entrada": 68700,
      "laudo": 687000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 687.000",
-     "parcela": 7312.21,
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 740.000. com ato de R$ 490.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 618300,
+     "parcela": 7312.03,
      "renda": 24400,
-     "final": 4,
-     "chaves": 51350
+     "final": 4
     },
     {
      "unidade": "134",
      "andar": 13,
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.07,
-     "valor": 731000,
-     "entrada": 52300,
-     "financ": 626400,
-     "laudo": 696000,
-     "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 696.000",
-     "parcela": 7407.67,
-     "renda": 24700,
-     "final": 4,
-     "chaves": 52300
+     "valor": null,
+     "status": "reservado",
+     "obs": "Com proposta na tabela de dezembro/2026, sem preço · 2 vagas privativas + box no andar",
+     "chaves": null,
+     "final": 4
     },
     {
      "unidade": "144",
      "andar": 14,
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.07,
-     "valor": 731000,
-     "entrada": 52300,
-     "financ": 626400,
+     "valor": 696000,
+     "entrada": 69600,
      "laudo": 696000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 696.000",
-     "parcela": 7407.67,
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 740.000. com ato de R$ 490.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 626400,
+     "parcela": 7407.49,
      "renda": 24700,
-     "final": 4,
-     "chaves": 52300
-    },
-    {
-     "unidade": "65",
-     "andar": 6,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 80.51,
-     "valor": null,
-     "status": "reservado",
-     "obs": "Reservada · 2 vagas + box",
-     "final": 5,
-     "chaves": null
+     "final": 4
     },
     {
      "unidade": "75",
@@ -2286,175 +2296,220 @@
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.51,
      "valor": 677000,
-     "entrada": 33850,
-     "financ": 609300,
+     "entrada": 67700,
      "laudo": 677000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 677.000",
-     "parcela": 7206.14,
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 730.000. com ato de R$ 480.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 609300,
+     "parcela": 7205.96,
      "renda": 24100,
-     "final": 5,
-     "chaves": 33850
+     "final": 5
+    },
+    {
+     "unidade": "85",
+     "andar": 8,
+     "tipologia": "2 dorms (1 suíte)",
+     "area": 80.51,
+     "valor": 677000,
+     "entrada": 67700,
+     "laudo": 677000,
+     "status": "disponivel",
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 730.000. com ato de R$ 480.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 609300,
+     "parcela": 7205.96,
+     "renda": 24100,
+     "final": 5
     },
     {
      "unidade": "105",
      "andar": 10,
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.51,
-     "valor": 724000,
-     "entrada": 51500,
-     "financ": 621000,
+     "valor": 690000,
+     "entrada": 69000,
      "laudo": 690000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 690.000",
-     "parcela": 7344.03,
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 750.000. com ato de R$ 500.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 621000,
+     "parcela": 7343.85,
      "renda": 24500,
-     "final": 5,
-     "chaves": 51500
+     "final": 5
     },
     {
      "unidade": "115",
      "andar": 11,
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.51,
-     "valor": 724000,
-     "entrada": 51500,
-     "financ": 621000,
+     "valor": 690000,
+     "entrada": 69000,
      "laudo": 690000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 690.000",
-     "parcela": 7344.03,
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 750.000. com ato de R$ 500.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 621000,
+     "parcela": 7343.85,
      "renda": 24500,
-     "final": 5,
-     "chaves": 51500
+     "final": 5
     },
     {
      "unidade": "125",
      "andar": 12,
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.51,
-     "valor": 724000,
-     "entrada": 51500,
-     "financ": 621000,
+     "valor": 690000,
+     "entrada": 69000,
      "laudo": 690000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 690.000",
-     "parcela": 7344.03,
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 750.000. com ato de R$ 500.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 621000,
+     "parcela": 7343.85,
      "renda": 24500,
-     "final": 5,
-     "chaves": 51500
+     "final": 5
+    },
+    {
+     "unidade": "135",
+     "andar": 13,
+     "tipologia": "2 dorms (1 suíte)",
+     "area": 80.51,
+     "valor": 698000,
+     "entrada": 69800,
+     "laudo": 698000,
+     "status": "disponivel",
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 750.000. com ato de R$ 500.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 628200,
+     "parcela": 7428.71,
+     "renda": 24800,
+     "final": 5
     },
     {
      "unidade": "145",
      "andar": 14,
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.51,
-     "valor": 733000,
-     "entrada": 52400,
-     "financ": 628200,
+     "valor": 698000,
+     "entrada": 69800,
      "laudo": 698000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 698.000",
-     "parcela": 7428.89,
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 750.000. com ato de R$ 500.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 628200,
+     "parcela": 7428.71,
      "renda": 24800,
-     "final": 5,
-     "chaves": 52400
+     "final": 5
     },
     {
      "unidade": "66",
      "andar": 6,
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.51,
-     "valor": 653000,
-     "entrada": 32650,
-     "financ": 587700,
+     "valor": 645000,
+     "entrada": 64500,
      "laudo": 645000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 645.000",
-     "parcela": 6951.56,
-     "renda": 23200,
-     "final": 6,
-     "chaves": 32650
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 730.000. com ato de R$ 480.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 580500,
+     "parcela": 6866.54,
+     "renda": 22900,
+     "final": 6
     },
     {
      "unidade": "76",
      "andar": 7,
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.51,
+     "valor": null,
+     "status": "reservado",
+     "obs": "Reservada na tabela de dezembro/2026, sem preço · 2 vagas privativas + box no andar",
+     "chaves": null,
+     "final": 6
+    },
+    {
+     "unidade": "86",
+     "andar": 8,
+     "tipologia": "2 dorms (1 suíte)",
+     "area": 80.51,
      "valor": 677000,
-     "entrada": 33850,
-     "financ": 609300,
+     "entrada": 67700,
      "laudo": 677000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 677.000",
-     "parcela": 7206.14,
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 730.000. com ato de R$ 480.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 609300,
+     "parcela": 7205.96,
      "renda": 24100,
-     "final": 6,
-     "chaves": 33850
+     "final": 6
+    },
+    {
+     "unidade": "106",
+     "andar": 10,
+     "tipologia": "2 dorms (1 suíte)",
+     "area": 80.51,
+     "valor": 690000,
+     "entrada": 69000,
+     "laudo": 690000,
+     "status": "disponivel",
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 750.000. com ato de R$ 500.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 621000,
+     "parcela": 7343.85,
+     "renda": 24500,
+     "final": 6
     },
     {
      "unidade": "116",
      "andar": 11,
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.51,
-     "valor": 724000,
-     "entrada": 51500,
-     "financ": 621000,
+     "valor": 690000,
+     "entrada": 69000,
      "laudo": 690000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 690.000",
-     "parcela": 7344.03,
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 750.000. com ato de R$ 500.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 621000,
+     "parcela": 7343.85,
      "renda": 24500,
-     "final": 6,
-     "chaves": 51500
+     "final": 6
     },
     {
      "unidade": "126",
      "andar": 12,
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.51,
-     "valor": 724000,
-     "entrada": 51500,
-     "financ": 621000,
+     "valor": 690000,
+     "entrada": 69000,
      "laudo": 690000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 690.000",
-     "parcela": 7344.03,
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 750.000. com ato de R$ 500.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 621000,
+     "parcela": 7343.85,
      "renda": 24500,
-     "final": 6,
-     "chaves": 51500
+     "final": 6
     },
     {
      "unidade": "136",
      "andar": 13,
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.51,
-     "valor": 733000,
-     "entrada": 52400,
-     "financ": 628200,
+     "valor": 698000,
+     "entrada": 69800,
      "laudo": 698000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 698.000",
-     "parcela": 7428.89,
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 750.000. com ato de R$ 500.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 628200,
+     "parcela": 7428.71,
      "renda": 24800,
-     "final": 6,
-     "chaves": 52400
+     "final": 6
     },
     {
      "unidade": "146",
      "andar": 14,
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.51,
-     "valor": 733000,
-     "entrada": 52400,
-     "financ": 628200,
+     "valor": 698000,
+     "entrada": 69800,
      "laudo": 698000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 698.000",
-     "parcela": 7428.89,
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 750.000. com ato de R$ 500.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 628200,
+     "parcela": 7428.71,
      "renda": 24800,
-     "final": 6,
-     "chaves": 52400
+     "final": 6
     },
     {
      "unidade": "77",
@@ -2462,15 +2517,14 @@
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.7,
      "valor": 678000,
-     "entrada": 33900,
-     "financ": 610200,
+     "entrada": 67800,
      "laudo": 678000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 678.000",
-     "parcela": 7216.74,
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 720.000. com ato de R$ 470.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 610200,
+     "parcela": 7216.57,
      "renda": 24100,
-     "final": 7,
-     "chaves": 33900
+     "final": 7
     },
     {
      "unidade": "87",
@@ -2478,15 +2532,14 @@
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.7,
      "valor": 678000,
-     "entrada": 33900,
-     "financ": 610200,
+     "entrada": 67800,
      "laudo": 678000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 678.000",
-     "parcela": 7216.74,
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 720.000. com ato de R$ 470.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 610200,
+     "parcela": 7216.57,
      "renda": 24100,
-     "final": 7,
-     "chaves": 33900
+     "final": 7
     },
     {
      "unidade": "97",
@@ -2494,127 +2547,97 @@
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.7,
      "valor": 678000,
-     "entrada": 33900,
-     "financ": 610200,
+     "entrada": 67800,
      "laudo": 678000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 678.000",
-     "parcela": 7216.74,
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 720.000. com ato de R$ 470.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 610200,
+     "parcela": 7216.57,
      "renda": 24100,
-     "final": 7,
-     "chaves": 33900
+     "final": 7
     },
     {
      "unidade": "107",
      "andar": 10,
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.7,
-     "valor": 725000,
-     "entrada": 51550,
-     "financ": 621900,
+     "valor": 691000,
+     "entrada": 69100,
      "laudo": 691000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 691.000",
-     "parcela": 7354.64,
-     "renda": 24600,
-     "final": 7,
-     "chaves": 51550
-    },
-    {
-     "unidade": "127",
-     "andar": 12,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 80.7,
-     "valor": 725000,
-     "entrada": 51550,
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 740.000. com ato de R$ 490.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
      "financ": 621900,
-     "laudo": 691000,
-     "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 691.000",
-     "parcela": 7354.64,
+     "parcela": 7354.46,
      "renda": 24600,
-     "final": 7,
-     "chaves": 51550
-    },
-    {
-     "unidade": "137",
-     "andar": 13,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 80.7,
-     "valor": 735000,
-     "entrada": 56550,
-     "financ": 621900,
-     "laudo": 700000,
-     "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 700.000 · entrada e chaves de R$ 56.550 (conforme tabela)",
-     "parcela": 7354.64,
-     "renda": 24600,
-     "final": 7,
-     "chaves": 56550
-    },
-    {
-     "unidade": "147",
-     "andar": 14,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 80.7,
-     "valor": 735000,
-     "entrada": 52500,
-     "financ": 630000,
-     "laudo": 700000,
-     "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 700.000",
-     "parcela": 7450.1,
-     "renda": 24900,
-     "final": 7,
-     "chaves": 52500
-    },
-    {
-     "unidade": "142",
-     "andar": 14,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 81.57,
-     "valor": 742000,
-     "entrada": 52850,
-     "chaves": 52850,
-     "financ": 636300,
-     "laudo": 707000,
-     "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 707.000",
-     "parcela": 7524.35,
-     "renda": 25100,
-     "final": 2
+     "final": 7
     },
     {
      "unidade": "117",
      "andar": 11,
      "tipologia": "2 dorms (1 suíte)",
      "area": 80.7,
-     "valor": 725001,
-     "entrada": 51550.5,
-     "chaves": 51550.5,
-     "financ": 621900,
+     "valor": 691000,
+     "entrada": 69100,
      "laudo": 691000,
      "status": "disponivel",
-     "obs": "2 vagas + box · laudo Caixa 691.000 (tabela traz R$ 725.001,00)",
-     "parcela": 7354.64,
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 740.000. com ato de R$ 490.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 621900,
+     "parcela": 7354.46,
      "renda": 24600,
+     "final": 7
+    },
+    {
+     "unidade": "127",
+     "andar": 12,
+     "tipologia": "2 dorms (1 suíte)",
+     "area": 80.7,
+     "valor": null,
+     "status": "reservado",
+     "obs": "Reservada na tabela de dezembro/2026, sem preço · 2 vagas privativas + box no andar",
+     "chaves": null,
+     "final": 7
+    },
+    {
+     "unidade": "137",
+     "andar": 13,
+     "tipologia": "2 dorms (1 suíte)",
+     "area": 80.7,
+     "valor": null,
+     "status": "reservado",
+     "obs": "Com proposta na tabela de dezembro/2026, sem preço · 2 vagas privativas + box no andar",
+     "chaves": null,
+     "final": 7
+    },
+    {
+     "unidade": "147",
+     "andar": 14,
+     "tipologia": "2 dorms (1 suíte)",
+     "area": 80.7,
+     "valor": 700000,
+     "entrada": 70000,
+     "laudo": 700000,
+     "status": "disponivel",
+     "obs": "2 vagas privativas + box no andar · valor do laudo Caixa: 10% de entrada + 90% financiado · direto com a construtora: R$ 740.000. com ato de R$ 490.000 + 48 mensais de R$ 5.208,33 (poupança + 0,5%)",
+     "financ": 630000,
+     "parcela": 7449.92,
+     "renda": 24900,
      "final": 7
     }
    ],
-   "fonte": "Tabela Terranova – Bella Collina (valores abaixo do laudo) + Book Bella Collina Residence",
-   "atualizadoEm": "out/2026",
+   "fonte": "Tabela TerraNova – Bella Collina (laudo Caixa ou direto com a construtora)",
+   "atualizadoEm": "sem data (arquivo de 17/12/2026)",
    "entrega": "Out/2026",
    "endereco": "Rua Limeira, 273 – Boqueirão, Praia Grande/SP",
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Limeira,+273,+Boqueir%C3%A3o,+Praia+Grande,+SP",
    "contato": "Escritório Terranova (13) 3491-1223 · Fernanda – adm. de vendas (13) 99634-6566 · www.empreendimentosterranova.com.br",
-   "notaValor": "Entrada 5% + 5% nas chaves + até 90% financiamento Caixa (sujeito à aprovação de crédito)",
+   "notaValor": "Valor do laudo Caixa: entrada de 10% + até 90% de financiamento (sujeito à aprovação de crédito). Direto com a construtora: preço maior, com ato + 48 mensais (na observação de cada unidade)",
    "modalidade": "bancario",
    "book": {
     "resumo": [
      "Bella Collina Residence · construtora e incorporadora TerraNova · \"O lugar perfeito para chamar de lar\"",
      "2 e 3 dormitórios · 80 m² a 105 m² · 2 vagas privativas · fechadura digital · box privativo no andar",
      "Localização no coração da Praia Grande (Boqueirão) · armários de praia e lazer mobiliado (tabela)",
-     "Valores abaixo do laudo Caixa e até 90% de aprovação de crédito bancário"
+     "Preço pelo laudo da Caixa, com até 90% de crédito bancário, ou direto com a construtora em 48 mensais"
     ],
     "finais": [
      "Final 1 · 105,62 m² · 3 dorms (1 suíte + 2 demi-suítes) + lavabo · varanda gourmet · 2 vagas + 1 box",
@@ -2638,12 +2661,9 @@
      "Salão de festas"
     ],
     "condicoes": [
-     "Promoção R$ 792 mil: unidades 61, 71 e 91 (final 1)",
-     "Promoção R$ 845 mil: unidades 101, 111, 131 e 141 (final 1)",
-     "Em caso de parcelamento da entrada, a correção monetária é pelo INCC",
+     "No parcelamento direto com a construtora, correção pela poupança + 0,5%",
      "Obrigatória aprovação de crédito bancário (Caixa Econômica)",
-     "Tabela sujeita a alteração sem aviso prévio; imagens meramente ilustrativas",
-     "Unidade 65 (final 5): reservada"
+     "Tabela sujeita a alteração sem aviso prévio; imagens meramente ilustrativas"
     ],
     "legal": [
      "R.I.: 241.586, de 07/10/2024",
@@ -3278,7 +3298,7 @@
      "area": 86.75,
      "valor": 952527.81,
      "entrada": 190505.56,
-     "status": "reservado",
+     "status": "disponivel",
      "obs": "1 vaga",
      "fluxo": {
       "entrada": 190505.56,
@@ -3344,25 +3364,6 @@
       "anualVal": 15257.01,
       "parcQtd": 120,
       "parcVal": 4304.17
-     },
-     "final": 1
-    },
-    {
-     "unidade": "171",
-     "andar": 17,
-     "tipologia": "2 suítes",
-     "area": 86.75,
-     "valor": 1103199.02,
-     "entrada": 220639.8,
-     "status": "disponivel",
-     "obs": "2 vagas",
-     "fluxo": {
-      "entrada": 220639.8,
-      "chaves": 209607.81,
-      "anualQtd": 10,
-      "anualVal": 15345.5,
-      "parcQtd": 120,
-      "parcVal": 4329.14
      },
      "final": 1
     },
@@ -3506,7 +3507,7 @@
      "area": 70.72,
      "valor": 799000.88,
      "entrada": 159800.18,
-     "status": "disponivel",
+     "status": "reservado",
      "obs": "1 vaga",
      "fluxo": {
       "entrada": 159800.18,
@@ -3899,8 +3900,8 @@
      "final": 5
     }
    ],
-   "fonte": "Tabela Res. Porto Marina – atualizada em 05/12/2026 (Plascom Construtora)",
-   "atualizadoEm": "09/12/2026 (válida até 31/12/2026)",
+   "fonte": "Tabela Res. Porto Marina – atualizada em 17/12/2026 (Plascom Construtora)",
+   "atualizadoEm": "17/12/2026 (válida até 31/12/2026)",
    "entrega": "Ago/2027",
    "endereco": "Av. Pres. Castelo Branco, 12.192 (esq. Av. Lincoln) – Vila Caiçara, Praia Grande",
    "contato": "Plantão de vendas (13) 3596-8587 · Gestor imobiliário (13) 99784-9019 · plascom@plascomconstrutora.com.br · @construtoraplacompg",
@@ -5719,7 +5720,7 @@
      "valor": 839475,
      "entrada": 50368.5,
      "financ": 613554.75,
-     "status": "disponivel",
+     "status": "reservado",
      "obs": "2 vagas demarcadas",
      "chaves": 75552.75,
      "fluxo": {
@@ -5838,50 +5839,27 @@
      }
     },
     {
-     "unidade": "24",
-     "andar": 2,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 63.67,
-     "valor": 544583.06,
-     "entrada": 29952.07,
-     "financ": 397543.52,
-     "status": "disponivel",
-     "obs": "1 vaga",
-     "chaves": 49012.48,
-     "fluxo": {
-      "entrada": 29952.07,
-      "chaves": 49012.48,
-      "anualQtd": 1,
-      "anualVal": 19061,
-      "parcQtd": 18,
-      "parcVal": 2723,
-      "financiamento": 394820.6
-     },
-     "parcela": 4710.4,
-     "renda": 15700
-    },
-    {
      "unidade": "34",
      "andar": 3,
      "tipologia": "2 dorms (1 suíte)",
      "area": 63.67,
      "valor": 561957.71,
-     "entrada": 33717.46,
-     "financ": 411969.05,
+     "entrada": 30907.67,
+     "financ": 414778.84,
      "status": "disponivel",
      "obs": "1 vaga",
      "chaves": 50576.19,
      "fluxo": {
-      "entrada": 33717.46,
+      "entrada": 30907.67,
       "chaves": 50576.19,
       "anualQtd": 1,
       "anualVal": 19669,
       "parcQtd": 18,
       "parcVal": 2557,
-      "financiamento": 406853.1
+      "financiamento": 414778.84
      },
-     "parcela": 4880.41,
-     "renda": 16300
+     "parcela": 4913.41,
+     "renda": 16400
     },
     {
      "unidade": "84",
@@ -5901,10 +5879,10 @@
       "anualVal": 20504,
       "parcQtd": 18,
       "parcVal": 2930,
-      "financiamento": 423516.05
+      "financiamento": 424101.85
      },
-     "parcela": 5023.41,
-     "renda": 16700
+     "parcela": 5023.29,
+     "renda": 16800
     },
     {
      "unidade": "94",
@@ -5924,9 +5902,9 @@
       "anualVal": 20564,
       "parcQtd": 18,
       "parcVal": 2938,
-      "financiamento": 423010.22
+      "financiamento": 424772.79
      },
-     "parcela": 5031.32,
+     "parcela": 5031.2,
      "renda": 16800
     },
     {
@@ -5977,22 +5955,22 @@
      "tipologia": "2 dorms (1 suíte)",
      "area": 63.37,
      "valor": 548928.08,
-     "entrada": 31837.83,
-     "financ": 405093.72,
+     "entrada": 29093.19,
+     "financ": 407838.36,
      "status": "disponivel",
      "obs": "1 vaga",
      "chaves": 49403.53,
      "fluxo": {
-      "entrada": 31837.83,
+      "entrada": 29093.19,
       "chaves": 49403.53,
       "anualQtd": 1,
       "anualVal": 19213,
       "parcQtd": 18,
       "parcVal": 2410,
-      "financiamento": 397965.87
+      "financiamento": 407838.36
      },
-     "parcela": 4799.38,
-     "renda": 16000
+     "parcela": 4831.62,
+     "renda": 16200
     },
     {
      "unidade": "86",
@@ -6012,9 +5990,9 @@
       "anualVal": 20410,
       "parcQtd": 18,
       "parcVal": 2916,
-      "financiamento": 421583.78
+      "financiamento": 422166.9
      },
-     "parcela": 5000.61,
+     "parcela": 5000.49,
      "renda": 16700
     },
     {
@@ -6035,10 +6013,10 @@
       "anualVal": 20649,
       "parcQtd": 18,
       "parcVal": 2950,
-      "financiamento": 425351.03
+      "financiamento": 426530.93
      },
-     "parcela": 5052.04,
-     "renda": 16800
+     "parcela": 5051.92,
+     "renda": 16900
     },
     {
      "unidade": "106",
@@ -6067,22 +6045,22 @@
      "tipologia": "2 dorms (1 suíte)",
      "area": 62.8,
      "valor": 537355.05,
-     "entrada": 29990,
+     "entrada": 29990.0,
      "financ": 397733.1,
-     "status": "disponivel",
+     "status": "reservado",
      "obs": "1 vaga",
      "chaves": 48361.95,
      "fluxo": {
-      "entrada": 29990,
+      "entrada": 29990.0,
       "chaves": 48361.95,
       "anualQtd": 1,
       "anualVal": 18808,
       "parcQtd": 18,
       "parcVal": 2359,
-      "financiamento": 389577.79
+      "financiamento": 397733.1
      },
-     "parcela": 4712.63,
-     "renda": 15700
+     "parcela": 4712.52,
+     "renda": 15800
     },
     {
      "unidade": "88",
@@ -6127,29 +6105,31 @@
      }
     },
     {
-     "unidade": "99",
-     "andar": 9,
+     "unidade": "76",
+     "andar": 7,
      "tipologia": "2 dorms (1 suíte)",
-     "area": 63.81,
-     "valor": 545746.21,
-     "entrada": 32744.77,
-     "financ": 401600.28,
+     "area": 63.37,
+     "valor": 569100,
+     "entrada": 32438.7,
+     "financ": 420559.3,
      "status": "disponivel",
      "obs": "1 vaga",
-     "chaves": 49117.16,
+     "chaves": 51219.0,
      "fluxo": {
-      "entrada": 32744.77,
-      "chaves": 49117.16,
+      "entrada": 32438.7,
+      "chaves": 51219.0,
       "anualQtd": 1,
-      "anualVal": 19102,
+      "anualVal": 19919,
       "parcQtd": 18,
-      "parcVal": 2399,
-      "financiamento": 401600.28
-     }
+      "parcVal": 2498,
+      "financiamento": 420559.3
+     },
+     "parcela": 4981.54,
+     "renda": 16700
     }
    ],
    "fonte": "Tabela de vendas – Residencial Valparaíso",
-   "atualizadoEm": "dez/2026 (arquivo de 15/12/2026)",
+   "atualizadoEm": "dez/2026 (arquivo de 22/12/2026)",
    "entrega": "Ago/2028",
    "endereco": "Rua Chile, 417 - Guilhermina - Praia Grande/SP",
    "contato": "WhatsApp (13) 99162-7186",
@@ -8735,18 +8715,18 @@
      "andar": 1,
      "final": 1,
      "tipologia": "2 dormitórios (1 suíte)",
-     "area": 79.91,
-     "valor": 719190,
-     "entrada": 287676,
+     "area": 80.02,
+     "valor": 720000,
+     "entrada": 288000,
      "status": "disponivel",
      "obs": "2 vagas · Área total 163,709 m²",
      "fluxo": {
-      "entrada": 287676,
+      "entrada": 288000,
       "chaves": null,
       "anualQtd": 0,
       "anualVal": 0,
       "parcQtd": 120,
-      "parcVal": 3595.95
+      "parcVal": 3600
      }
     },
     {
@@ -8757,25 +8737,25 @@
      "area": 79.91,
      "valor": 719190,
      "status": "reservado",
-     "obs": "2 vagas · Área total 163,709 m²"
+     "obs": "2 vagas · Área total 163,709 m²; apartamento decorado, sem preço na tabela de 09/12/2026: valor da tabela anterior"
     },
     {
      "unidade": "301",
      "andar": 3,
      "final": 1,
      "tipologia": "2 dormitórios (1 suíte)",
-     "area": 79.91,
-     "valor": 731176.5,
-     "entrada": 292470.6,
+     "area": 80.02,
+     "valor": 732000,
+     "entrada": 292800,
      "status": "disponivel",
      "obs": "2 vagas · Área total 163,709 m²",
      "fluxo": {
-      "entrada": 292470.6,
+      "entrada": 292800,
       "chaves": null,
       "anualQtd": 0,
       "anualVal": 0,
       "parcQtd": 120,
-      "parcVal": 3655.88
+      "parcVal": 3660
      }
     },
     {
@@ -8783,18 +8763,18 @@
      "andar": 2,
      "final": 2,
      "tipologia": "2 dormitórios (1 suíte)",
-     "area": 79.49,
-     "valor": 715410,
-     "entrada": 286164,
+     "area": 80.95,
+     "valor": 716000,
+     "entrada": 286400,
      "status": "disponivel",
      "obs": "2 vagas · Área total 162,232 m²",
      "fluxo": {
-      "entrada": 286164,
+      "entrada": 286400,
       "chaves": null,
       "anualQtd": 0,
       "anualVal": 0,
       "parcQtd": 120,
-      "parcVal": 3577.05
+      "parcVal": 3580
      }
     },
     {
@@ -8805,8 +8785,8 @@
      "area": 79.49,
      "valor": 727333.5,
      "entrada": 290933.4,
-     "status": "disponivel",
-     "obs": "2 vagas · Área total 162,232 m²",
+     "status": "reservado",
+     "obs": "2 vagas · Área total 162,232 m²; reservada na tabela de 09/12/2026, sem preço: valor da tabela anterior",
      "fluxo": {
       "entrada": 290933.4,
       "chaves": null,
@@ -8821,47 +8801,37 @@
      "andar": 1,
      "final": 3,
      "tipologia": "2 dormitórios (1 suíte)",
-     "area": 85.5,
-     "valor": 769500,
-     "entrada": 307800,
+     "area": 86.84,
+     "valor": 770000,
+     "entrada": 308000,
      "status": "disponivel",
      "obs": "2 vagas · Área total 172,738 m²",
      "fluxo": {
-      "entrada": 307800,
+      "entrada": 308000,
       "chaves": null,
       "anualQtd": 0,
       "anualVal": 0,
       "parcQtd": 120,
-      "parcVal": 3847.5
+      "parcVal": 3850
      }
-    },
-    {
-     "unidade": "203",
-     "andar": 2,
-     "final": 3,
-     "tipologia": "2 dormitórios (1 suíte)",
-     "area": 85.5,
-     "valor": 769500,
-     "status": "reservado",
-     "obs": "2 vagas · Área total 172,738 m²"
     },
     {
      "unidade": "104",
      "andar": 1,
      "final": 4,
      "tipologia": "2 dormitórios (1 suíte)",
-     "area": 88.99,
-     "valor": 800910,
-     "entrada": 320364,
+     "area": 90.26,
+     "valor": 801000,
+     "entrada": 320400,
      "status": "disponivel",
      "obs": "2 vagas · Área total 178,739 m²",
      "fluxo": {
-      "entrada": 320364,
+      "entrada": 320400,
       "chaves": null,
       "anualQtd": 0,
       "anualVal": 0,
       "parcQtd": 120,
-      "parcVal": 4004.55
+      "parcVal": 4005
      }
     },
     {
@@ -8869,18 +8839,18 @@
      "andar": 2,
      "final": 4,
      "tipologia": "2 dormitórios (1 suíte)",
-     "area": 88.99,
-     "valor": 800910,
-     "entrada": 320364,
+     "area": 90.26,
+     "valor": 801000,
+     "entrada": 320400,
      "status": "disponivel",
      "obs": "2 vagas · Área total 178,739 m²",
      "fluxo": {
-      "entrada": 320364,
+      "entrada": 320400,
       "chaves": null,
       "anualQtd": 0,
       "anualVal": 0,
       "parcQtd": 120,
-      "parcVal": 4004.55
+      "parcVal": 4005
      }
     },
     {
@@ -8888,23 +8858,23 @@
      "andar": 1,
      "final": 5,
      "tipologia": "2 dormitórios (1 suíte)",
-     "area": 79.55,
-     "valor": 715950,
-     "entrada": 286380,
+     "area": 81.77,
+     "valor": 716000,
+     "entrada": 286400,
      "status": "disponivel",
      "obs": "2 vagas · Área total 162,335 m²",
      "fluxo": {
-      "entrada": 286380,
+      "entrada": 286400,
       "chaves": null,
       "anualQtd": 0,
       "anualVal": 0,
       "parcQtd": 120,
-      "parcVal": 3579.75
+      "parcVal": 3580
      }
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "02/10/2026 18:13",
+   "atualizadoEm": "09/12/2026",
    "modalidade": "direto",
    "entrega": "Entregue",
    "endereco": "Rua Campinas, 289 - Boqueirão - Praia Grande/SP",
@@ -11849,8 +11819,8 @@
      "area": 71.8,
      "valor": 535000,
      "entrada": 271000,
-     "status": "reservado",
-     "obs": "1 vaga · Final 01; consta RESERVADO",
+     "status": "disponivel",
+     "obs": "1 vaga",
      "fluxo": {
       "entrada": 271000,
       "chaves": null,
@@ -11880,25 +11850,6 @@
      }
     },
     {
-     "unidade": "83",
-     "andar": 8,
-     "final": 3,
-     "tipologia": "1 dormitório",
-     "area": 45.25,
-     "valor": 440000,
-     "entrada": 257800,
-     "status": "disponivel",
-     "obs": "1 vaga · Final 03",
-     "fluxo": {
-      "entrada": 257800,
-      "chaves": null,
-      "anualQtd": 6,
-      "anualVal": 2500,
-      "parcQtd": 80,
-      "parcVal": 2090
-     }
-    },
-    {
      "unidade": "103",
      "andar": 10,
      "final": 3,
@@ -11916,29 +11867,10 @@
       "parcQtd": 80,
       "parcVal": 2090
      }
-    },
-    {
-     "unidade": "75",
-     "andar": 7,
-     "final": 5,
-     "tipologia": "1 dormitório",
-     "area": 45.24,
-     "valor": 398000,
-     "entrada": 211000,
-     "status": "reservado",
-     "obs": "1 vaga · Final 05; consta RESERVADO",
-     "fluxo": {
-      "entrada": 211000,
-      "chaves": null,
-      "anualQtd": 6,
-      "anualVal": 2500,
-      "parcQtd": 80,
-      "parcVal": 2150
-     }
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "02/10/2026",
+   "atualizadoEm": "16/12/2026",
    "modalidade": "direto",
    "entrega": "Entregue",
    "endereco": "Av. Juscelino Kubitschek de Oliveira, 1.265 - Vila Caiçara, Praia Grande/SP, CEP 11706-440",
@@ -12645,7 +12577,7 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "27/01/2026 (TABELA ANTIGA)",
+   "atualizadoEm": "30/10/2026",
    "modalidade": "direto",
    "entrega": "Entregue",
    "endereco": "Av. Juscelino Kubitschek de Oliveira, 1.301 - Vila Caiçara, Praia Grande/SP",
@@ -13470,25 +13402,10 @@
      "obs": "1",
      "parcela": 6728.88,
      "renda": 22500
-    },
-    {
-     "unidade": "124",
-     "andar": 12,
-     "final": 4,
-     "tipologia": "2 dormitórios (1 suíte)",
-     "area": 72.39,
-     "valor": 654435,
-     "entrada": 85635,
-     "financ": 568800,
-     "laudo": 632000,
-     "status": "disponivel",
-     "obs": "1",
-     "parcela": 6728.88,
-     "renda": 22500
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "Setembro/2026 (arquivo de 01/12/2026)",
+   "atualizadoEm": "Setembro/2026 (arquivo de 16/12/2026)",
    "modalidade": "bancario",
    "entrega": "Obra em fase final (jul/2026)",
    "endereco": "Rua Argentina, 220 - Guilhermina, Praia Grande/SP",
@@ -14305,25 +14222,6 @@
      }
     },
     {
-     "unidade": "1002",
-     "andar": 10,
-     "final": 2,
-     "tipologia": "2 dormitórios (1 suíte)",
-     "area": 73.27,
-     "valor": 653000,
-     "entrada": 180000,
-     "status": "disponivel",
-     "obs": "2 vagas (20,70 m²) · Área total 149,87 m²; entrada + 120 prestações",
-     "fluxo": {
-      "entrada": 180000,
-      "chaves": null,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 120,
-      "parcVal": 3941.67
-     }
-    },
-    {
      "unidade": "1102",
      "andar": 11,
      "final": 2,
@@ -14388,7 +14286,7 @@
      "area": 66.98,
      "valor": 588000,
      "status": "reservado",
-     "obs": "2 vagas (20,70 m²) · Área total 140,085 m²; condição especial: entrada em dinheiro, válida para setembro/2026; entrada + 140 prestações"
+     "obs": "2 vagas (20,70 m²) · Área total 140,085 m²; condição especial: entrada em dinheiro, válida para setembro/2026; entrada + 140 prestações; apartamento decorado, sem preço na tabela de dezembro/2026"
     },
     {
      "unidade": "1103",
@@ -14439,15 +14337,15 @@
      }
     }
    ],
-   "fonte": "Tabela de vendas da construtora Arco-Íris-Mar (novembro/2026)",
-   "atualizadoEm": "19/11/2026",
+   "fonte": "Tabela de vendas da construtora Arco-Íris-Mar (dezembro/2026)",
+   "atualizadoEm": "10/12/2026",
    "modalidade": "direto",
    "entrega": "Entregue",
    "endereco": "Rua Urca, 94 (esquina com R. Praia dos Sonhos), Jardim Guilhermina - Praia Grande/SP",
    "contato": "Material de divulgação em pasta do Google Drive linkada na tabela; chaves na portaria (apresentar credencial do CRECI)",
    "notaValor": "Entrada + 120 prestações (aptos 501 a 1101, 402-1102, 507, 907) ou entrada em dinheiro + 140 prestações (aptos finais 03); direto com a construtora; aceita financiamento bancário",
    "fluxoInfo": [
-    "Grupo 1 (501, 601, 701, 901, 1101, 402, 702, 1002, 1102, 507, 907): entrada de R$ 180.000,00 + 120 prestações",
+    "Grupo 1 (501, 601, 701, 901, 1101, 402, 702, 1102, 507, 907): entrada de R$ 180.000,00 + 120 prestações",
     "Grupo 2 (1103, 1203, 1303), promoção de fim de ano válida até 31/12/2026: entrada de R$ 150.000,00 + 140 prestações",
     "Saldo corrigido pela poupança cumulativa + 0,3% a.m.",
     "Aceita financiamento bancário"
@@ -17202,28 +17100,6 @@
      "renda": 14000
     },
     {
-     "unidade": "409",
-     "andar": 4,
-     "final": 9,
-     "tipologia": "1 dormitório com suíte",
-     "area": 52.02,
-     "valor": 448620,
-     "entrada": 44860,
-     "financ": 350500,
-     "status": "disponivel",
-     "obs": "Valor bancário: R$ 438.120 · 1 vaga · Cond. R$ 564,60; bancário: entrada R$ 74.480 + 30 dias R$ 13.140 + financ. banco R$ 350.500",
-     "fluxo": {
-      "entrada": 44860,
-      "chaves": 53840,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 72,
-      "parcVal": 4860
-     },
-     "parcela": 4155.95,
-     "renda": 13900
-    },
-    {
      "unidade": "809",
      "andar": 8,
      "final": 9,
@@ -17303,28 +17179,6 @@
      "renda": 20400
     },
     {
-     "unidade": "807",
-     "andar": 8,
-     "final": 7,
-     "tipologia": "2 dormitórios com suíte",
-     "area": 66.4,
-     "status": "disponivel",
-     "valor": 691952,
-     "entrada": 83100,
-     "financ": 460000,
-     "obs": "Valor bancário: R$ 678.000 · 1 vaga · Apartamento decorado; Cond. R$ 720,66; bancário: entrada R$ 83.100 + 30 dias R$ 134.900 + financ. banco R$ 460.000",
-     "fluxo": {
-      "entrada": 83100,
-      "chaves": 110900,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 72,
-      "parcVal": 6916
-     },
-     "parcela": 5446.5,
-     "renda": 18200
-    },
-    {
      "unidade": "1005",
      "andar": 10,
      "final": 5,
@@ -17345,6 +17199,28 @@
      },
      "parcela": 4040.45,
      "renda": 13500
+    },
+    {
+     "unidade": "509",
+     "andar": 5,
+     "final": 9,
+     "tipologia": "1 dormitório com suíte",
+     "area": 52.02,
+     "valor": 455550,
+     "entrada": 45560,
+     "financ": 355900,
+     "status": "disponivel",
+     "obs": "Valor bancário: R$ 444.800 · 1 vaga · Cond. R$ 564,60; bancário: entrada R$ 75.630 + 30 dias R$ 13.350 + financ. banco R$ 355.900",
+     "fluxo": {
+      "entrada": 45560,
+      "chaves": 54670,
+      "anualQtd": 0,
+      "anualVal": 0,
+      "parcQtd": 72,
+      "parcVal": 4935
+     },
+     "parcela": 4219.49,
+     "renda": 14100
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
@@ -19020,26 +18896,6 @@
   "francisco-de-goya": {
    "itens": [
     {
-     "unidade": "46",
-     "andar": 4,
-     "final": 6,
-     "tipologia": "2 dormitórios (1 suíte)",
-     "area": 63.85,
-     "valor": 471900,
-     "status": "reservado",
-     "obs": "1 · Área total 96,87 m²; valor avaliado R$ 541.000,00"
-    },
-    {
-     "unidade": "62",
-     "andar": 6,
-     "final": 2,
-     "tipologia": "2 dormitórios (1 suíte)",
-     "area": 60.18,
-     "valor": 478200,
-     "status": "disponivel",
-     "obs": "1 · Área total 104,15 m²; valor avaliado R$ 511.000,00"
-    },
-    {
      "unidade": "71",
      "andar": 7,
      "final": 1,
@@ -19048,16 +18904,6 @@
      "valor": 545200,
      "status": "disponivel",
      "obs": "1 · Área total 113,14 m²; valor avaliado R$ 541.000,00"
-    },
-    {
-     "unidade": "73",
-     "andar": 7,
-     "final": 3,
-     "tipologia": "2 dormitórios (1 suíte)",
-     "area": 57.62,
-     "valor": 421500,
-     "status": "reservado",
-     "obs": "1 · Área total 87,77 m²; valor avaliado R$ 499.000,00"
     },
     {
      "unidade": "76",
@@ -19091,13 +18937,13 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor, pasta 2026)",
-   "atualizadoEm": "12/12/2026",
+   "atualizadoEm": "21/12/2026",
    "modalidade": "bancario",
    "entrega": "Fev/2027",
    "endereco": "Rua Doutor João Sampaio, 569 - Jardim Guilhermina - Praia Grande/SP",
-   "notaValor": "Valor total da unidade; empreendimento financiado pela CEF; entrada parcelada em 3 meses",
+   "notaValor": "Valor total da unidade; empreendimento financiado pela CEF; entrada parcelada em 2 meses",
    "fluxoInfo": [
-    "Parcelamento da entrada: 3 meses",
+    "Parcelamento da entrada: 2 meses",
     "Devido à alta rotatividade de reservas, confirmar a unidade pretendida",
     "Tabela sujeita a alteração sem aviso prévio"
    ],
@@ -21089,25 +20935,6 @@
   "paradise": {
    "itens": [
     {
-     "unidade": "11",
-     "andar": 1,
-     "final": 1,
-     "tipologia": "3 dormitórios (1 suíte)",
-     "area": 100,
-     "valor": 927262,
-     "entrada": 370904.8,
-     "status": "disponivel",
-     "obs": "2 demarcadas",
-     "fluxo": {
-      "entrada": 370904.8,
-      "chaves": null,
-      "anualQtd": 5,
-      "anualVal": 15000,
-      "parcQtd": 60,
-      "parcVal": 8022.62
-     }
-    },
-    {
      "unidade": "21",
      "andar": 2,
      "final": 1,
@@ -21431,25 +21258,6 @@
      }
     },
     {
-     "unidade": "152",
-     "andar": 15,
-     "final": 2,
-     "tipologia": "3 dormitórios (1 suíte)",
-     "area": 103,
-     "valor": 1028839.87,
-     "entrada": 411535.95,
-     "status": "disponivel",
-     "obs": "2 demarcadas",
-     "fluxo": {
-      "entrada": 411535.95,
-      "chaves": null,
-      "anualQtd": 5,
-      "anualVal": 15000,
-      "parcQtd": 60,
-      "parcVal": 9038.4
-     }
-    },
-    {
      "unidade": "33",
      "andar": 3,
      "final": 3,
@@ -21542,25 +21350,6 @@
       "anualVal": 10000,
       "parcQtd": 60,
       "parcVal": 6024.2
-     }
-    },
-    {
-     "unidade": "123",
-     "andar": 12,
-     "final": 3,
-     "tipologia": "2 dormitórios (1 suíte)",
-     "area": 76,
-     "valor": 691020.67,
-     "entrada": 276408.27,
-     "status": "disponivel",
-     "obs": "2 coletivas",
-     "fluxo": {
-      "entrada": 276408.27,
-      "chaves": null,
-      "anualQtd": 5,
-      "anualVal": 10000,
-      "parcQtd": 60,
-      "parcVal": 6076.87
      }
     },
     {
@@ -21716,25 +21505,6 @@
      }
     },
     {
-     "unidade": "64",
-     "andar": 6,
-     "final": 4,
-     "tipologia": "2 suítes",
-     "area": 81,
-     "valor": 751820.3,
-     "entrada": 300728.12,
-     "status": "disponivel",
-     "obs": "2 demarcadas",
-     "fluxo": {
-      "entrada": 300728.12,
-      "chaves": null,
-      "anualQtd": 5,
-      "anualVal": 10000,
-      "parcQtd": 60,
-      "parcVal": 6684.87
-     }
-    },
-    {
      "unidade": "124",
      "andar": 12,
      "final": 4,
@@ -21884,25 +21654,6 @@
       "anualVal": 10000,
       "parcQtd": 60,
       "parcVal": 6737.56
-     }
-    },
-    {
-     "unidade": "105",
-     "andar": 10,
-     "final": 5,
-     "tipologia": "2 suítes",
-     "area": 81,
-     "valor": 772895.08,
-     "entrada": 309158.03,
-     "status": "disponivel",
-     "obs": "2 demarcadas",
-     "fluxo": {
-      "entrada": 309158.03,
-      "chaves": null,
-      "anualQtd": 5,
-      "anualVal": 10000,
-      "parcQtd": 60,
-      "parcVal": 6895.62
      }
     },
     {
@@ -22154,7 +21905,7 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor, pasta 2026)",
-   "atualizadoEm": "26/10/2026",
+   "atualizadoEm": "arquivo de 17/12/2026",
    "modalidade": "direto",
    "entrega": "2026",
    "endereco": "Rua Alberto Santos Dumont, 141 - Guilhermina - Praia Grande/SP",
@@ -23428,7 +23179,7 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor, pasta 2026)",
-   "atualizadoEm": "07/03/2026 (nome do arquivo xlsx: 19.01.2026)",
+   "atualizadoEm": "22/10/2026",
    "modalidade": "direto",
    "entrega": "Dez/2026",
    "endereco": "Av. Costa Machado x Marechal Rondon - Canto do Forte, Praia Grande/SP",
@@ -23533,25 +23284,6 @@
       "anualVal": 9019.19,
       "parcQtd": 100,
       "parcVal": 5362.76
-     }
-    },
-    {
-     "unidade": "204",
-     "andar": 2,
-     "final": 4,
-     "tipologia": "2 suítes",
-     "area": 91.95,
-     "valor": 978468.05,
-     "entrada": 72406.64,
-     "status": "disponivel",
-     "obs": "2 · Torre B (Antonela). final 04; ato + 30 + 60 dias: 3x R$ 72.406,64",
-     "fluxo": {
-      "entrada": 72406.64,
-      "chaves": 150684.08,
-      "anualQtd": 8,
-      "anualVal": 9050.83,
-      "parcQtd": 100,
-      "parcVal": 5381.57
      }
     },
     {
@@ -24183,7 +23915,7 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor, pasta 2026)",
-   "atualizadoEm": "07/03/2026",
+   "atualizadoEm": "22/10/2026",
    "modalidade": "direto",
    "entrega": "Dez/2026",
    "endereco": "Av. Costa Machado x Marechal Rondon - Canto do Forte, Praia Grande/SP",

@@ -15,7 +15,8 @@ const FONTES = {
   m2: { fonte: 'M² Imóveis (tabela de 01/12/2026)', contato: 'Gustavo (13) 99727-7776 · M² Imóveis (13) 3596-1322', data: '01/12/2026', arquivo: 'METRO QUADRADO - Apto 2 dorm (Caiçara) + Locação - Apto 3 dorm (Aviação).pdf' },
   m2vinicius: { fonte: 'M² Imóveis (tabela de 01/12/2026)', contato: 'Vinicius (13) 99102-7652 · M² Imóveis (13) 3596-1322', data: '01/12/2026', arquivo: 'METRO QUADRADO - Apto 2 dorm (Caiçara) + Locação - Apto 3 dorm (Aviação).pdf' },
   vistaAtlantico: { fonte: 'Vista Atlântico Imóveis (tabela de 17/11/2026)', contato: 'Vista Atlântico (13) 3494-5840', data: '17/11/2026', arquivo: 'VISTA ATLÂNTICO - Aptos 2 dorm (Guilhermina).pdf' },
-  kalyl: { fonte: 'Kalyl Imóveis (tabela de 09/12/2026)', contato: 'Kalyl Imóveis (13) 98850-1016', data: '09/12/2026', arquivo: 'KALYL - Apto 1 dorm (Boqueirão) + Apto 2 dorm (Maracanã) + Aptos 3 dorm (Guilhermina-Aviação).pdf' },
+  kalyl: { fonte: 'Kalyl Imóveis (tabela de 21/12/2026)', contato: 'Kalyl Imóveis (13) 98850-1016', data: '21/12/2026', arquivo: 'KALYL - Aptos 2 dorm (Guilhermina-Caiçara) + Loja Comercial (Boqueirão).pdf' },
+  nathalia: { fonte: 'Nathalia Evangelista (tabela de dezembro/2026)', contato: 'Nathalia Evangelista (13) 99808-1300 · CRECI 239515-F', data: '12/2026', arquivo: 'Nathalia Evangelista - Aptos 3 dorm (Boqueirão-Aviação).pdf' },
   lucato: { fonte: 'Lucato Imóveis (tabela de 27/10/2026)', contato: 'Lucato (13) 98835-4051 · (13) 99161-8893', data: '27/10/2026', arquivo: 'LUCATO - Apto 1 dorm (Guilhermina).pdf' },
   veraneio: { fonte: 'Veraneio Imóveis (tabela de 23/11/2026)', contato: 'Veraneio (13) 97405-5688 (gerente de vendas)', data: '23/11/2026', arquivo: 'VERANEIO - Apto 2 dorm (Jd. Real).pdf' },
   leandro: { fonte: 'Imóveis Leandro Carvalho (Cabelo), tabela Black Friday', contato: 'Leandro Carvalho (Cabelo)', data: '11/2026 (Black Friday)', arquivo: 'LEANDRO CABELO - Apto 2 dorm (Forte).pdf' },
@@ -26,7 +27,7 @@ const FONTES = {
   novaHome: { fonte: 'Nova Home (tabela de 14/12/2026)', contato: 'Daniela (13) 97409-3105', data: '14/12/2026', arquivo: 'NOVA HOME - Aptos 3 dorm (Caiçara-Jd Real).pdf' },
   marcio: { fonte: 'Márcio Masumoto Jr (tabela de 22/09/2026)', contato: 'Márcio Masumoto Jr (Instagram @marciomasumotojr)', data: '22/09/2026', arquivo: 'MÁRCIO MASUMOTO JR - Apto 3 dorm (Flórida).pdf' },
   ariani: { fonte: 'Ariani Galeano Imóveis', contato: 'Wellington (13) 99631-9271', data: '20/10/2026', arquivo: 'ARIANI GALEANO - Apto 2 dorm (Boqueirão).pdf' },
-  jean: { fonte: 'Jean Diegues Imóveis (arquivo de 24/11/2026)', contato: '(13) 99807-8987 · (13) 98156-9018', data: 'sem data (arquivo de 24/11/2026)', arquivo: 'JEAN DIEGUES - Apto 3 dorm (Tupi).pdf' },
+  jean: { fonte: 'Jean Diegues Imóveis (arquivo de 18/12/2026)', contato: '(13) 99807-8987 · (13) 98156-9018', data: 'sem data (arquivo de 18/12/2026)', arquivo: 'JEAN DIEGUES - Apto 3 dorm (Tupi).pdf' },
   kfKatia: { fonte: 'Kátia Tavares e Flávio Belchior (tabela de 15/10/2026)', contato: 'Kátia (13) 99679-4782', data: '15/10/2026', arquivo: 'KF - Kit (Guilhermina) + Aptos 1 dorm (Tupi-Caiçara) + Aptos 2 dorm (Flórida-Jd.Real) + Aptos 3 dorm (Caiçara-Jd.Real).pdf' },
   kfFlavio: { fonte: 'Kátia Tavares e Flávio Belchior (tabela de 15/10/2026)', contato: 'Flávio (13) 99782-6694', data: '15/10/2026', arquivo: 'KF - Kit (Guilhermina) + Aptos 1 dorm (Tupi-Caiçara) + Aptos 2 dorm (Flórida-Jd.Real) + Aptos 3 dorm (Caiçara-Jd.Real).pdf' },
   coliseum: { fonte: 'Coliseum Imóveis (tabela de 08/12/2026)', contato: 'Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049', data: '08/12/2026', arquivo: 'COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf' },
@@ -83,7 +84,7 @@ const CB = (n) => `Av. Pres. Castelo Branco, ${n}`;
 
 const predios = [
   /* ---------- Terral: Guayi (Av. Castelo Branco 3.972, frente mar, pronto) ---------- */
-  predio('guayi-frente-mar', 'Guayi', 'Aviação', `${CB('3.972')} - Campo da Aviação - Praia Grande/SP`, ['terral'], [
+  predio('guayi-frente-mar', 'Guayi', 'Aviação', `${CB('3.972')} - Campo da Aviação - Praia Grande/SP`, ['terral', 'nathalia'], [
     ...[
       ['141', 3, 903800, 15063.33, 1807600],
       ['161', 3, 925800, 15430, 1851600],
@@ -92,6 +93,7 @@ const predios = [
       un('terral', { unidade: n, dorm: 3, suites: 3, area: 173.13, vagas: '2', valor: total, entrada: ato, iptu: 857, cond: 1195, fluxo: { entrada: ato, parcQtd: 60, parcVal: parc }, obs: 'Final 1: 3 suítes, 173,13 m² + 0,8 m² de depósito. Ato + 60 parcelas mensais (IPCA + 1% ao mês).', det: 'Final 1 · 3 suítes · beach box independente' }),
     ),
     un('terral', { unidade: '135', dorm: 2, suites: 2, area: 106.02, vagas: '2', valor: 950000, entrada: 475000, iptu: 550, cond: 776, fluxo: { entrada: 475000, parcQtd: 60, parcVal: 7916.67 }, obs: 'Final 5: 2 suítes, 106,02 m² + 0,8 m² de depósito. Ato + 60 parcelas mensais (IPCA + 1% ao mês).', det: 'Final 5 · 2 suítes · beach box independente' }),
+    un('nathalia', { dorm: 3, suites: 3, area: 173.13, vagas: '2 demarcadas', valor: 2200000, iptu: 857, cond: 1195, det: '3 suítes e lavabo', obs: 'Revenda; a corretora não informa o número do apartamento. Aceita financiamento. Visitas com agendamento. Comissão 5%.' }),
   ], {
     notas: ['Pronto para morar, frente para o mar. Chaves no stand de vendas (Av. Pres. Castelo Branco, 3.996).', '5% de desconto para pagamento à vista ou financiamento bancário.', 'Tabela sujeita a alterações; IPTU e condomínio são valores estimados.'],
   }),
@@ -128,6 +130,14 @@ const predios = [
   predio('nicolas-frente-mar', 'Nicolas', 'Guilhermina', 'Av. Castelo Branco, 3236', ['vistaAtlantico'], [
     un('vistaAtlantico', { unidade: '1305', dorm: 2, suites: 1, area: 84, vagas: '2', valor: 627000, iptu: 517.65, cond: 871.59, vista: 'Vista mar · Av. Castelo Branco', det: 'sacada, lazer completo, mobiliado', obs: 'Aceita financiamento. Comissão 5%.' }),
     un('vistaAtlantico', { unidade: '1201', dorm: 3, suites: 1, area: 149, vagas: '3', valor: 1300000, iptu: 315, cond: 918.36, vista: 'Vista mar frontal · Av. Pres. Castelo Branco', det: 'dependência com WC, 3 vagas demarcadas, lazer completo, mobiliado', obs: 'Novo na tabela de 28/10/2026. Condomínio e IPTU saem iguais aos do Paulo Roberto VII na mesma tabela; confirmar com a imobiliária. Aceita financiamento. Comissão 5%.' }),
+  ]),
+
+  /* ---------- Nathalia Evangelista (não informa o número do apartamento) ---------- */
+  predio('res-dalton-frente-mar', 'Res. Dalton', 'Boqueirão', `${CB('1144')} - Boqueirão - Praia Grande/SP`, ['nathalia'], [
+    un('nathalia', { dorm: 3, suites: 1, area: 113, vagas: '1', valor: 800000, iptu: 581.22, cond: 1338.7, det: 'vista mar definitiva, churrasqueira na cobertura', obs: 'Aceita financiamento e estuda permuta por apartamento de 2 dormitórios. Visitas com agendamento. Comissão 5%.' }),
+  ]),
+  predio('jardim-do-mar-frente-mar', 'Jardim do Mar', 'Boqueirão', `${CB('1800')} - Boqueirão - Praia Grande/SP`, ['nathalia'], [
+    un('nathalia', { dorm: 2, suites: 1, area: 80, vagas: '1', valor: 1200000, iptu: 400, cond: 800, det: 'vista mar definitiva, varanda envidraçada, sala integrada com cozinha e sacada', obs: 'À vista ou financiamento bancário. Visitas com agendamento. Comissão 5%.' }),
   ]),
 
   /* ---------- Kalyl ---------- */

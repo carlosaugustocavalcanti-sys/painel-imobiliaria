@@ -353,6 +353,8 @@ const PRIORIDADE = { lancamentos: 0, lesan: 1, isildo: 2, 'lanc-drive': 2.5, 'dr
 predios.forEach((p) => (p.bairro = bairroCanonico(p.bairroTexto)));
 /** Fusões conferidas à mão que a regra automática não pega (bairro divergente entre tabelas). */
 const FUNDIR_MANUAL = [
+  // Res. 14 Bis (MGQ, Rua Alberto Santos Dumont): a construtora diz o nº 82 e o Isildo, o nº 205.
+  ['lanc-drive:14-bis', 'isildo:res-14-bis'],
   // Mesmo prédio na Av. Pres. Castelo Branco, 16.140: Lançamentos diz Imperador, Vista Mar diz Jardim Real.
   ['lancamentos:melissa-miyazi', 'vista-mar:g107'],
   // Costa do Mar: a Ectual escreve "Rua Maria de Lourdes Simões e Simões" e o painel Vista Mar, "R. Maria Simões, 50".

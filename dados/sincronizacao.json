@@ -1,6 +1,6 @@
 {
   "sobre": "Estado da sincronização com o Google Drive. A rotina diária lê só os PDFs modificados depois de ultimaVarredura, dentro da pasta do mês vigente. Ver dados/SINCRONIZACAO.md.",
-  "ultimaVarredura": "2026-12-16T10:02:00Z",
+  "ultimaVarredura": "2026-12-23T10:05:00Z",
   "pastaDoMes": {
     "padraoDoNome": "<Mês por extenso> - Tabelas (ex.: \"Outubro - Tabelas\", \"Novembro - Tabelas\")",
     "idConhecido": "1OEsQ3PXPmAd18fbatoAqfIhNetObWtZr",
@@ -906,6 +906,139 @@
         "Site da Lesan (www.lesanimoveis.com.br) + cadastro Praedium"
       ],
       "resumo": "Site da Lesan: 7 novos (cód. 339 casa 2 dorms, Av. Ângelo Perino 156, Maracanã, R$ 395.000; cód. 343 Rua Uirapuru 39 apto 801, Vila Tupi, 3 dorms, R$ 525.000; cód. 344 Ed. Mirai apto 1105, Rua Caribas 55, Aviação, R$ 295.000; cód. 345 Ed. Nossa Senhora da Glória, Av. Presidente Castelo Branco 8086, 10º andar, Cidade Ocian, R$ 380.000; cód. 346 casa 4 suítes, Rua das Palmas 93, Balneário Flórida, R$ 2.130.000; cód. 347 Rua Vinte e Três de Maio 376 apto 104 Bloco A, Vila Mirim, R$ 515.000; cód. 348 Ed. Ipê apto 803, Rua Colômbia 665, Guilhermina, R$ 650.000). 0 retirados, 0 com valor alterado. Anunciados no site = 263, igual à Praedium. Sem pendências."
+    },
+    {
+      "data": "2026-12-23",
+      "arquivosLidos": [
+        "14 Bis - Aptos 2 dorm (Aviação)",
+        "ARIANI GALEANO - Apto 2 dorm (Boqueirão\")",
+        "Acauã - Aptos 1 e 2 dorm (Aviação)",
+        "Affinity - Aptos 1 dorm (Caiçara)",
+        "Allure - Aptos 2 dorm (Forte)",
+        "Andaraguá - Aptos 1 e 2 dorm (Jd. Real)",
+        "Apolo - Aptos 2 dorm (Guilhermina)",
+        "Arcoli 3 - Apto 2 dorm (Mirim)",
+        "Arcoli 4 (Torre I) - Aptos 2 dorm (Mirim)",
+        "Arcoli 4 (Torre II) - Aptos 2 dorm (Mirim)",
+        "Ascot - Aptos 2 dorm (Forte)",
+        "Atlantic Square - Aptos 2 dorm (Guilhermina)",
+        "Azure (Fn.Direto) - Aptos 2 dorm (Guilhermina)",
+        "Azure - Aptos 2 dorm (Guilhermina)",
+        "Águia de Haia - Aptos 2 e 3 dorm (Forte)",
+        "Beach Park - Aptos 2 dorm (Caiçara)",
+        "Bela Ipanema - Aptos 1, 2 e 3 dorm (Guilhermina)",
+        "Bella Collina - Aptos 2 e 3 dorm (Boqueirão)",
+        "Bellagio - Aptos 2 e 3 dorm (Guilhermina) (EXITO)",
+        "Berilo (A Vista) - Aptos 2 dorm (Guilhermina)",
+        "Berilo - Aptos 2 dorm (Guilhermina)",
+        "COLISEUM - Aptos 2 dorm (V.Assunção\"/Flórida\") + Aptos 3 dorm (Solemar\"/Vilamar\")",
+        "Cabernet - Aptos 2 dorm (Mirim)",
+        "Concept - Aptos 2 dorm (Caiçara)",
+        "Copenhagen - Aptos 2 e 3 dorm (Forte)",
+        "Copenhagen - Aptos 2 e 3 dorm (Forte) (Banco)",
+        "Costa Del Mare - Aptos 2 e 3 dorm (Aviação)",
+        "Costa Maggiore - Aptos 3 e 4 dorm (Forte)",
+        "Cravina - Aptos 1 e 2 dorm (Jd.Real)",
+        "Dante Alighieri - Aptos 2 e 3 dorm (Aviação)",
+        "Dunas (Fn. Direto) - Aptos 2 e 3 dorm (Forte)",
+        "Dunas - Aptos 2 e 3 dorm (Forte)",
+        "ECTUAL - Apto 3 dorm (Flórida\")",
+        "ERICK PEREIRA - Apto 2 dorm (Caiçara\")",
+        "Essência - Aptos 3 dorm (Forte)",
+        "Evoque - Aptos 2 dorm (Tupi)",
+        "Évora A - Aptos 2 e 3 dorm (Flórida)",
+        "Évora B - Aptos 2 e 3 dorm (Flórida)",
+        "Flamboyant - Aptos 2 e 3 dorm (Flórida)",
+        "Francisco de Goya - Aptos 2 dorm (Guilhermina)",
+        "GOMES E FERREIRA - Aptos 2 dorm (Caiçara\")",
+        "Guayi - Aptos 2 e 3 dorm (Aviação'')",
+        "Havana - Aptos 2 e 3 dorm (Tupi)",
+        "House Garden (Apoio a Produção) - Aptos 2 dorm (Forte)",
+        "House Garden (Habite-se) - Aptos 2 dorm (Forte)",
+        "Infinity One (Alex Ranciaro) - Aptos 2 dorm (Guilhermina)",
+        "Infinity One - Aptos 2 dorm (Guilhermina)",
+        "JEAN DIEGUES - Apto 1 dorm (Guilhermina\") + Apto 3 dorm (Tupi\")",
+        "Jardim das Bromélias - Aptos 2 dorm (Boqueirão)",
+        "Jardim do Forte - Aptos 2 e 3 dorm (Forte)",
+        "Jequitibá - Aptos 3 dorm (Forte)",
+        "Jocelino VIII - Aptos 2 e 3 dorm (Aviação)",
+        "José Gonçalves - aptos 1, 2 ou 3 dorm (Guilhermina)",
+        "KALYL - Aptos 2 dorm (Guilhermina\"/Caiçara\") + Loja Comercial (Boqueirão\")",
+        "LEANDRO CABELO - Apto 2 dorm (Forte’’)",
+        "Lagos - Aptos 2 dorm (Guilhermina)",
+        "Le Jardin - Aptos 2 e 3 dorm (Forte)",
+        "Manoel Augusto Novais - Aptos 2 dorm (Forte)",
+        "Maresias Beach - Aptos 2 e 3 dorm (Guilhermina)",
+        "Maria Fernandes - Aptos 2 e 3 dorm (Jd. Imperador)",
+        "Max 10 (Bancário) - Aptos 1 e 2 dorm (Guilhermina)",
+        "Max 10 (Direto) - Aptos 1 e 2 dorm (Guilhermina)",
+        "Maya - Aptos 2 dorm (Guilhermina)",
+        "Maya - Aptos 2 dorm (Jd Real)",
+        "Merlot Residence - Aptos 2 e 3 dorm (Ocian)",
+        "Miami - Aptos 2 e 3 dorm (Guilhermina) (EXITO)",
+        "Miosotis - Aptos 1, 2 e 3 dorm (Flórida)",
+        "Montreal - Aptos 1 e 2 dorm (Guilhermina)",
+        "Murillo Antonio - Apto 3 dorm (Boqueirão)",
+        "NOVA CPI - Apto 2 dorm (Caiçara\")",
+        "Napoli (Jéssica Cuerba) - Apto 2 dorm (Guilhermina)",
+        "Nathalia Evangelista - Aptos 3 dorm (Boqueirão\"/Aviação\")",
+        "New Jersey - Aptos 1 e 2 dorm (Caiçara)",
+        "Nicolas - Aptos 3 dorm (Guilhermina)",
+        "Oásis Camboriú - Aptos 2 dorm (Aviação)",
+        "PGI - Aptos 1 dorm (Tupi\"/Maracanã\")",
+        "Palazzo - Aptos 1 e 2 dorm (Caiçara)",
+        "Palermo - Aptos 2 dorm (Aviação)",
+        "Pallazo di Mare - Aptos 2 e 3 dorm (Caiçara)",
+        "Panorama - Aptos 2 e 3 dorm (Solemar)",
+        "Paradise - Aptos 2 e 3 dorm (Guilhermina)",
+        "Park Avenue (Alex Ranciaro) - Aptos 1 e 2 dorm (Guilhermina)",
+        "Park Avenue - Aptos 2 e 3 dorm (Guilhermina)",
+        "Parque das Araucárias - Aptos 2 e 3 dorm (Jd Real)",
+        "Parque das Sementeiras - Casas em Cond 2 dorm (Ocian)",
+        "Parque dos Pássaros - Apto 2 dorm (Forte) (EXITO)",
+        "Pedro Menezes - Aptos 2 dorm (Guilhermina)",
+        "Perfect - Aptos 2 dorm (Guilhermina)",
+        "Platinus - Aptos 3 dorm (Forte)",
+        "Plácido Carvalho - Aptos 2 e 3 dorm (Aviação)",
+        "Porto Marina - Aptos 2 dorm (Caiçara)",
+        "Portugal A - Aptos 2 e 3 dorm (Caiçara)",
+        "Portugal B - Aptos 2 e 3 dorm (Caiçara)",
+        "Pq. das Amoreiras - Aptos 3 e 4 dorm (Forte)",
+        "Pq. dos Coqueiros - Aptos 2 e 3 dorm (Caiçara)",
+        "Praia do Sancho - Aptos 2 e 3 dorm (Aviação)",
+        "Praia do Sancho A Vista - Aptos 2 e 3 dorm (Aviação)",
+        "Primor (Alice) - Aptos 3 dorm (Forte)",
+        "Primor (Antonela) - Aptos 2 e 3 dorm (Forte)",
+        "Recanto das Figueiras - Aptos 2 dorm (Guilhermina)",
+        "Rio D'Ouro IX e XII - Aptos 2 e 3 dorm (Ocian)",
+        "Romero - Aptos 2 dorm (Jd Real)",
+        "Romeu (Bancário) - Aptos 2 e 3 dorm (Forte)",
+        "Romeu (Direto) - Aptos 2 e 3 dorm (Forte)",
+        "SAGA - Cobertura 6 dorm (Tupi\")",
+        "Santo Antônio 6 (Direto) - Aptos 1 e 2 dorm (Caiçara')",
+        "Smart - Aptos 1 e 2 dorm (Guilhermina)",
+        "Solange Brant - Aptos 1 e 2 dorm (Guilhermina)",
+        "Studio 65 - Aptos 1 dorm (Boqueirão) (EXITO)",
+        "Terrace Square - Aptos 2 dorm (Tupi)",
+        "The One - Aptos 2 dorm (Guilhermina)",
+        "Torres - Aptos 2 dorm (Caiçara) (EXITO)",
+        "Trianon IX (Fim 1 e 2) - Aptos 2 dorm (Ocian)",
+        "Trianon IX (Fim 3 e 4) - Aptos 2 dorm (Ocian)",
+        "Turim - Aptos 2 e 3 dorm (Caiçara)",
+        "Unique - Aptos 3 dorm (Forte)",
+        "VISTA ATLÂNTICO - Aptos 2 dorm (Guilhermina\")",
+        "Valparaiso - Aptos 2 dorm (Guilhermina)",
+        "Vancouver - Apto 2 dorm (Tupi)",
+        "Vaz 300 - Aptos 3 e 4 dorm (Forte)",
+        "Villa Verano (Bancário) - Aptos 1 e 2 dorm (Guilhermina)",
+        "Villa Verano (Direto) - Aptos 1 e 2 dorm (Guilhermina)",
+        "Villaggio Di Fiore - Aptos 2 e 3 dorm (Ocian)",
+        "Vision - Aptos 2 dorm (Solemar'')",
+        "Vita Nostra - Cobertura 3 dorm (Caiçara)",
+        "WILLIAM BUONGIOVANNI - Aptos 1 dorm (Mongaguá-SP\") + Apto 2 dorm (Imperador\") + Apto 3 dorm (Mongaguá\")"
+      ],
+      "resumo": "Pastas 7. LANÇAMENTOS e 5. FRENTE MAR, arquivos alterados desde 16/12. Vendidas por cor que ainda estavam no painel: Cravina, 68 aptos (ficam 28), e Primor Antonela 204. Tabelas novas: Bella Collina (53 aptos; saem 71 e 65; preço agora é o laudo da Caixa ou o direto em 48x), Concept (48 aptos, novembro/2026, R$ 620 mil a R$ 640 mil, entrega jul/2029), Vaz 300 (24 mensais; 193 e 154 reservadas), Jardim das Bromélias, Parque das Araucárias, Infinity One 112 (R$ 645 mil) e 114 (R$ 630 mil), Valparaíso. Entram: Cabernet (33 aptos, só tinha a ficha), Parque das Sementeiras (12 casas, Ocian), 14 Bis (8 aptos da construtora), Terrace Square 104, Costa del Mare 64, 74 e 84, Dante Alighieri 24, Valparaíso 76, Villa Verano 509, Araucárias 201; frente mar: Res. Dalton (R$ 800 mil), Jardim do Mar (R$ 1,2 mi) e Guayi 173 m² (R$ 2,2 mi), da Nathalia Evangelista. Saem (sumiram ou vendidas): Francisco de Goya 46, 62 e 73; New Jersey 83 e 75; Pedro Menezes 124; Paradise 11, 152, 123, 64 e 105; Recanto das Figueiras 1002; Bromélias 203; Porto Marina 171; Villa Verano 409 e 807; Valparaíso 24 e 99; Vision 31; Évora 51 B; Jequitibá 601; Araucárias 106; Kalyl (21/12): casas Raja Atique e Paris, Luxor 34, Jardim das Tulipas 1102, Jóia 222, Suely 307; Erick Pereira (17/12): Alexandre II 805. Status: Porto Marina 61 e New Jersey 101 voltam a disponível; reservadas Porto Marina 93, Bromélias 302, Plácido Carvalho 123, Valparaíso 32 e 28. Max 9 161 (Kalyl) sobe para R$ 655 mil. Palazzo di Mare passa à tabela de 30/10/2026, com os mesmos valores. Demais arquivos: iguais.",
+      "pendentes": "14 Bis: a tabela da construtora é de 23/07/2026 e diz nº 82 (o Isildo diz nº 205): confirmar. Concept 53: as parcelas somam R$ 625 mil e o preço é R$ 630 mil. Costa del Mare 74 e 84: conclusão de obras impressa em R$ 85 mil, a soma não fecha com o total. Cabernet 14, 152 e 154: a tabela não diz os dormitórios. Jardim do Mar (Av. Castelo Branco, 1800) foi reunido por endereço com o Jardins do Mar da Lesan: confirmar. William Buongiovanni (21/12): segue sem dar para saber quais dos 2 dorms têm carimbo VENDIDO. Arcoli 4: a tabela da Smartcon no Drive continua diferente da Litoral, não alterado. House Garden 104: R$ 667.680 numa tabela e R$ 677.680 na outra. Revendas novas não lançadas: Kalyl (Angelmar I 21, Hara 73, Raimundo Gomes 54, Jóia 216), Erick (Terrace IV 61, casa Mirim), Nathalia Evangelista (Asturias, Maria Alice Bayer, Praia da Urca, Chopin, Piazzoli, Romeu Sacchetto, Parque Xixová, Le Jardin, Ilhas do Forte), Gomes e Ferreira (Maria Hozana 61, Raimundo Gomes 141 a 147). Não lidos: Kamila Amancio (174 MB). Ignorados: Priority e Affinity (multipropriedade). Sem origem mapeada (não lidos, alterados desde 16/12): Belleville, Diogo Couto, Ideal, Ivone Conceição, Maxcon, Ortega, Tempone, Galcon, J Santos, Alex Ranciaro, Mazotti, ABC, Construlibera, Gênesis, MMF, NSH, Araújo IV, Roberto, Garrett, Levítico, Carmo, Vêneto e Haus, Backdoor, Hanauma Bay, Barra da Tijuca, Mr Village III e outros das pastas de revendas, vista mar, casas e corretores (só a primeira página da busca foi listada)."
     }
   ],
   "pendentes": {
@@ -1002,18 +1135,6 @@
         "motivo": "21 MB, comparar"
       },
       {
-        "id": "1RtBG7ECWaq1mE2u0mYIR1zpNJPPRdqdD",
-        "titulo": "Bella Collina - Aptos 2 e 3 dorm (Boqueirão)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 03/11; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "1ciYtSYzP4b4ChkA4W0r_TYrUZVssBXrx",
-        "titulo": "Costa Maggiore - Aptos 3 e 4 dorm (Forte)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 30/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
         "id": "1C21rMiTXjumzyvCuuqGBmNJgHANpDrPy",
         "titulo": "Évora A - Aptos 2 e 3 dorm (Flórida)",
         "pasta": "7. LANÇAMENTOS",
@@ -1044,18 +1165,6 @@
         "motivo": "alterado em 03/11; ficou na fila da varredura de 04/11/2026 (não lido)"
       },
       {
-        "id": "1C5G9vk5H8phYawbcJSciiNRIzYjjO_a0",
-        "titulo": "New Jersey - Aptos 1 e 2 dorm (Caiçara)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 30/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "170GsCaA-nML4SvU1aSTVaHMRTMjfddtc",
-        "titulo": "Pallazo di Mare - Aptos 2 e 3 dorm (Caiçara)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 30/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
         "id": "1jsxSx2Kd0IEDmdJ4T8W9FSSOnlNRtWl_",
         "titulo": "Papito I - Aptos 2 dorm (Caiçara)",
         "pasta": "7. LANÇAMENTOS",
@@ -1074,12 +1183,6 @@
         "motivo": "alterado em 03/11; ficou na fila da varredura de 04/11/2026 (não lido)"
       },
       {
-        "id": "12x28rdWzmcEVFWw1lgwdSKwwQbIF5xYl",
-        "titulo": "Recanto das Figueiras - Aptos 2 dorm (Guilhermina)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 31/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
         "id": "1XwTOfRFu9w3__N5JHLFXKbHHtZOUlpjh",
         "titulo": "Safira - Aptos 2 e 3 dorm (Guilhermina)",
         "pasta": "7. LANÇAMENTOS",
@@ -1090,30 +1193,6 @@
         "titulo": "Versalhes - Aptos 2 e 3 dorm (Forte)",
         "pasta": "7. LANÇAMENTOS",
         "motivo": "alterado em 03/11; ficou na fila da varredura de 04/11/2026 (não lido)"
-      },
-      {
-        "id": "17yroz9ljv1z5I7E7cH2ffQ-0AuwoJMa7",
-        "titulo": "14 Bis - Aptos 2 dorm (Aviação)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 12/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "16OoklKlOqTw-zSN8o5CogsjHG8wYIg9C",
-        "titulo": "Cravina - Aptos 1 e 2 dorm (Jd.Real)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 12/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1vUIECXGKh5uKIq5TCA8BT4gBaqvQThMs",
-        "titulo": "Primor (Alice) - Aptos 3 dorm (Forte)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 12/11/2026; não lido na execução de 18/11"
-      },
-      {
-        "id": "1IUBXAGsTO1tDAMIssNoz_9wdGlp0vcaN",
-        "titulo": "Primor (Antonela) - Aptos 2 e 3 dorm (Forte)",
-        "pasta": "7. LANÇAMENTOS",
-        "motivo": "alterado em 12/11/2026; não lido na execução de 18/11"
       },
       {
         "id": "1vRxqF5yhkAPsAU6zXNWjLc5WuPdatF2A",
@@ -1128,16 +1207,16 @@
         "motivo": "67 MB, PDF sem texto"
       },
       {
-        "id": "1YWHJLre9lEkBYg48lgdmk4JKLgvsGo_1",
+        "id": "1ET6L9fkVZKr1ev9_9X3jtuTaCAWi0Ggm",
         "titulo": "KAMILA AMANCIO - Aptos 2 dorm (Mongaguá-SP\") + Aptos 3 dorm (Mongaguá-SP\"/Flórida\")",
         "pasta": "Dezembro - Tabelas / 5. FRENTE MAR",
-        "motivo": "169 MB"
+        "motivo": "174 MB (arquivo de 17/12/2026)"
       },
       {
-        "id": "1KDM-3qCJtETy4xW-DOsx_eq-NTsDIidp",
+        "id": "1fml28l6qbXgphRDxT1CPTofldYHOsebf",
         "titulo": "Maresias Beach - Aptos 2 e 3 dorm (Guilhermina)",
         "pasta": "Dezembro - Tabelas / 7. LANÇAMENTOS",
-        "motivo": "tabela da Veraneio com preço \"a partir de\" por final e coberturas com texto embaralhado; o painel tem as unidades da revenda Morais"
+        "motivo": "tabela da Veraneio de 17/12/2026, 19 MB (acima do limite de download), com preço \"a partir de\" por final e coberturas com texto embaralhado; o painel tem as unidades da revenda Morais"
       },
       {
         "id": "1i-oycaE8FdQ5_XPBLIR6N5avBgSm-X3f",
@@ -1146,10 +1225,10 @@
         "motivo": "alterado em 14/12/2026; 36 MB (acima do limite de download) e sem texto; o painel segue a tabela de 11/09/2026"
       },
       {
-        "id": "1sxxqZNfSZbsiN76GlB_16nH9KnXOx-lE",
-        "titulo": "WILLIAM BUONGIOVANNI - 15/12/2026",
+        "id": "1RqES4EfiefLoqjkek9IiwLheavAUtb_5",
+        "titulo": "WILLIAM BUONGIOVANNI - 21/12/2026",
         "pasta": "Dezembro - Tabelas / 5. FRENTE MAR",
-        "motivo": "12 MB (acima do limite de download); dois imóveis de 2 dorms têm carimbo VENDIDO e o texto não diz quais (podem ser o de Mongaguá de R$ 350 mil e o da Flórida de 74,51 m²)"
+        "motivo": "12 MB, tabela de 21/12/2026 (acima do limite de download); dois imóveis de 2 dorms têm carimbo VENDIDO e o texto não diz quais (podem ser o de Mongaguá de R$ 350 mil e o da Flórida de 74,51 m²)"
       }
     ],
     "casasEComerciais": [
