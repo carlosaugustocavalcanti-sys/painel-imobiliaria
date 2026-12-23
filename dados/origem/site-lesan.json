@@ -1,8 +1,961 @@
 {
  "arquivo": "https://www.lesanimoveis.com.br/imoveis/a-venda",
- "lidoEm": "2026-12-19",
+ "lidoEm": "2026-12-23",
  "sobre": "Imóveis à venda no site da Lesan Imóveis.",
  "predios": [
+  {
+   "id": "lesan-site-129",
+   "nome": "Rua Alberto Santos Dumont, 148",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Guilhermina",
+   "fase": "pronto",
+   "endereco": "Rua Alberto Santos Dumont, 148 - Vila Guilhermina - Praia Grande/SP",
+   "lazer": [
+    "Academia",
+    "Aceita Pet",
+    "Brinquedoteca",
+    "Churrasqueira",
+    "Piscina",
+    "Salão de Festas",
+    "Salão de Jogos",
+    "Sauna",
+    "Área de Lazer",
+    "Espaço Gourmet"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 129)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "112",
+     "andar": 11,
+     "tipologia": "2 dorms (2 suítes)",
+     "dorm": 2,
+     "suites": 2,
+     "area": 100,
+     "vagas": "1",
+     "valor": 650000,
+     "cond": 848,
+     "iptu": 700,
+     "vista": "Vista para o mar",
+     "status": "disponivel",
+     "obs": "Apartamento Vista Mar à Venda na Guilhermina - 2 Suítes e Lazer Completo. Ar condicionado, Armário de Cozinha, Armário no Banheiro, Box Blindex, Churrasqueira na Varanda, Cozinha Americana, Janela Panorâmica, Lavabo, Lavanderia, Sala Grande, Varanda, Varanda Fechada com Vidro, Vista para o Mar",
+     "fonte": "Site Lesan Imóveis (cód. 129)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-guilhermina-praia-grande-sp-100m2-id-129"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-130",
+   "nome": "Rua Marajoara, 63",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Guilhermina",
+   "fase": "pronto",
+   "endereco": "Rua Marajoara, 63 - Vila Guilhermina - Praia Grande/SP",
+   "lazer": [
+    "Academia",
+    "Aceita Pet",
+    "Churrasqueira",
+    "Piscina",
+    "Salão de Jogos"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 130)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "84",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 88,
+     "vagas": "1",
+     "valor": 600000,
+     "cond": 806,
+     "iptu": 380,
+     "status": "disponivel",
+     "obs": "Apartamento à Venda na Guilhermina – 2 Dormitórios com suite e Lazer completo. Ar condicionado, Armário de Cozinha, Varanda",
+     "fonte": "Site Lesan Imóveis (cód. 130)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-guilhermina-praia-grande-sp-88m2-id-130"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-137",
+   "nome": "Rua Tupi, 353",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Tupi",
+   "fase": "pronto",
+   "endereco": "Rua Tupi, 353 - Vila Tupi - Praia Grande/SP",
+   "lazer": [
+    "Piscina",
+    "Salão de Festas",
+    "Salão de Jogos",
+    "Sauna"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 137)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "46",
+     "andar": 4,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 45,
+     "vagas": "1",
+     "valor": 310000,
+     "cond": 453,
+     "iptu": 240,
+     "acesso": "elevador",
+     "vista": "Vista para o mar",
+     "status": "disponivel",
+     "obs": "Apartamento Vila Tupi – 1 Dormitório com lazer completo. Armário de Cozinha, Armário no Banheiro, Semimobiliado",
+     "fonte": "Site Lesan Imóveis (cód. 137)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-vila-tupi-praia-grande-sp-45m2-id-137"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-138",
+   "nome": "Avenida Presidente Sarmiento, 298",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Tupi",
+   "fase": "pronto",
+   "endereco": "Avenida Presidente Sarmiento, 298 - Vila Tupi - Praia Grande/SP",
+   "lazer": [
+    "Churrasqueira",
+    "Piscina",
+    "Salão de Jogos"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 138)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "24",
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 46,
+     "vagas": "1",
+     "valor": 325000,
+     "cond": 542,
+     "iptu": 290,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "Apartamento à Venda na Vila Tupi com Vaga e Excelente Localização. Semimobiliado, Varanda",
+     "fonte": "Site Lesan Imóveis (cód. 138)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-vila-tupi-praia-grande-sp-46m2-id-138"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-139",
+   "nome": "Rua Acaris, 112",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Tupi",
+   "fase": "pronto",
+   "endereco": "Rua Acaris, 112 - Vila Tupi - Praia Grande/SP",
+   "lazer": [
+    "Academia",
+    "Aceita Pet",
+    "Brinquedoteca",
+    "Salão de Festas",
+    "Salão de Jogos"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 139)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "Cód. 139",
+     "andar": 1,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 74,
+     "vagas": "1",
+     "valor": 310000,
+     "cond": 475,
+     "iptu": 310,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "Apartamento à Venda na Vila Tupi a 300 Metros da Praia. Armário no Banheiro, Lavanderia, Sacada",
+     "fonte": "Site Lesan Imóveis (cód. 139)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-vila-tupi-praia-grande-sp-74m2-id-139"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-151",
+   "nome": "Rua Caribas, 354",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "fase": "pronto",
+   "endereco": "Rua Caribas, 354 - Aviação - Praia Grande/SP",
+   "lazer": [],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 151)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "112",
+     "andar": 1,
+     "tipologia": "Kitnet",
+     "dorm": 0,
+     "area": 38,
+     "vagas": "1",
+     "valor": 220000,
+     "cond": 334,
+     "iptu": 135,
+     "status": "disponivel",
+     "obs": "Kitnet Aviação - R$ 220.000,00 - Com vaga",
+     "fonte": "Site Lesan Imóveis (cód. 151)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/kitnet-a-venda-1-quarto-aviacao-praia-grande-sp-38m2-id-151"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-152",
+   "nome": "Rua Comendador Oto Carlos Golanda, 260",
+   "cidade": "Praia Grande",
+   "bairro": "Cidade Ocian",
+   "fase": "pronto",
+   "endereco": "Rua Comendador Oto Carlos Golanda, 260 - Cidade Ocian - Praia Grande/SP",
+   "lazer": [
+    "Academia",
+    "Brinquedoteca",
+    "Churrasqueira",
+    "Piscina",
+    "Piscina Infantil",
+    "Playground",
+    "Salão de Festas",
+    "Salão de Jogos",
+    "Sauna"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 152)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "74",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 65,
+     "vagas": "1",
+     "valor": 550000,
+     "cond": 500,
+     "iptu": 338,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "Apartamento 2 dormitórios com suite - Ocian - Lazer completo. Bloco A. Ar condicionado",
+     "fonte": "Site Lesan Imóveis (cód. 152)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-cidade-ocian-praia-grande-sp-65m2-id-152"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-164",
+   "nome": "Rua José Demar Péres, 137",
+   "cidade": "Praia Grande",
+   "bairro": "Maracanã",
+   "fase": "pronto",
+   "endereco": "Rua José Demar Péres, 137 - Maracanã - Praia Grande/SP",
+   "lazer": [],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 164)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "Cód. 164",
+     "tipologia": "Casa 2 dorms (1 suíte)",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 1,
+     "area": 70,
+     "vagas": "2",
+     "valor": 430000,
+     "iptu": 252,
+     "status": "disponivel",
+     "obs": "Casa à Venda no Maracanã por R$ 430 Mil: Conforto e Praticidade",
+     "fonte": "Site Lesan Imóveis (cód. 164)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/casa-a-venda-2-quartos-maracana-praia-grande-sp-70m2-id-164"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-165",
+   "nome": "Avenida Presidente Sarmiento, 261",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Tupi",
+   "fase": "pronto",
+   "endereco": "Avenida Presidente Sarmiento, 261 - Vila Tupi - Praia Grande/SP",
+   "lazer": [
+    "Piscina"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 165)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "Cód. 165",
+     "tipologia": "Casa Sobreposta 3 dorms (3 suítes)",
+     "categoria": "casa",
+     "dorm": 3,
+     "suites": 3,
+     "area": 130,
+     "vagas": "2",
+     "valor": 850000,
+     "iptu": 546,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "Casa Sobreposta na Vila Tupi: 3 Quartos e 3 Suítes por R$ 850 Mil. Ar condicionado, Quintal, Sala Grande",
+     "fonte": "Site Lesan Imóveis (cód. 165)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/sobreposta-a-venda-3-quartos-vila-tupi-praia-grande-sp-130m2-id-165"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-168",
+   "nome": "Avenida 31 de Março, 362",
+   "cidade": "Praia Grande",
+   "bairro": "Nova Mirim",
+   "fase": "pronto",
+   "endereco": "Avenida 31 de Março, 362 - Nova Mirim - Praia Grande/SP",
+   "lazer": [
+    "Salão de Festas",
+    "Salão de Jogos"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 168)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "16",
+     "andar": 1,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 52,
+     "vagas": "1",
+     "valor": 280000,
+     "cond": 885,
+     "iptu": 285,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "Apartamento 1 Dormitório na Vila Mirim – Praia Grande por Apenas R$ 280 Mil. Armário Embutido, Armário no Banheiro, Box Blindex, Lavanderia, Mobiliado, Varanda",
+     "fonte": "Site Lesan Imóveis (cód. 168)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-nova-mirim-praia-grande-sp-52m2-id-168"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-176",
+   "nome": "Rua Timbiras, 100",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Tupi",
+   "fase": "pronto",
+   "endereco": "Rua Timbiras, 100 - Vila Tupi - Praia Grande/SP",
+   "lazer": [
+    "Piscina",
+    "Playground"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 176)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "41",
+     "andar": 4,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 85,
+     "vagas": "1",
+     "valor": 480000,
+     "cond": 780,
+     "iptu": 400,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "Oportunidade na Vila Tupi: Apartamento de 85m² por R$ 480 mil. Box Blindex, Varanda",
+     "fonte": "Site Lesan Imóveis (cód. 176)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-tupi-praia-grande-sp-85m2-id-176"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-233",
+   "nome": "Avenida Doutor Vicente de Carvalho, 282",
+   "cidade": "Praia Grande",
+   "bairro": "Cidade Ocian",
+   "fase": "pronto",
+   "endereco": "Avenida Doutor Vicente de Carvalho, 282 - Cidade Ocian - Praia Grande/SP",
+   "lazer": [],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 233)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "18/11/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "24",
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 27,
+     "valor": 200000,
+     "cond": 278,
+     "iptu": 107,
+     "status": "disponivel",
+     "obs": "Kitnet à Venda na Cidade Ocian – Praia Grande/SP – R$ 200 Mil. Box Blindex",
+     "fonte": "Site Lesan Imóveis (cód. 233)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "tabela": "18/11/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-cidade-ocian-praia-grande-sp-27m2-id-233"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-234",
+   "nome": "Rua Copacabana, 80",
+   "cidade": "Praia Grande",
+   "bairro": "Guilhermina",
+   "fase": "pronto",
+   "endereco": "Rua Copacabana, 80 - Guilhermina - Praia Grande/SP",
+   "lazer": [
+    "Academia",
+    "Aceita Pet",
+    "Brinquedoteca",
+    "Cinema",
+    "Espaço Fitness",
+    "Piscina",
+    "Piscina para Adulto",
+    "Playground",
+    "Sauna"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 234)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "53",
+     "tipologia": "3 dorms (3 suítes)",
+     "dorm": 3,
+     "suites": 3,
+     "area": 140,
+     "vagas": "2",
+     "valor": 1600000,
+     "cond": 1000,
+     "iptu": 970,
+     "status": "disponivel",
+     "obs": "Ar condicionado, Armário Embutido, Armário de Cozinha, Armário no Banheiro, Box Blindex, Sacada Gourmet",
+     "fonte": "Site Lesan Imóveis (cód. 234)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-3-quartos-guilhermina-praia-grande-sp-140m2-id-234"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-236",
+   "nome": "Rua Copacabana, 483",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Guilhermina",
+   "fase": "pronto",
+   "endereco": "Rua Copacabana, 483 - Vila Guilhermina - Praia Grande/SP",
+   "lazer": [
+    "Salão de Festas",
+    "Churrasqueira"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 236)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "44",
+     "andar": 4,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 44,
+     "vagas": "1",
+     "valor": 315000,
+     "cond": 462,
+     "iptu": 250,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "Apartamento de 1 Dormitório na Vila Guilhermina - Proximo da Praia. Box Blindex, Varanda",
+     "fonte": "Site Lesan Imóveis (cód. 236)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-vila-guilhermina-praia-grande-sp-44m2-id-236"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-246",
+   "nome": "Rua Doutor Cyro Carneiro, 156",
+   "cidade": "Praia Grande",
+   "bairro": "Guilhermina",
+   "fase": "pronto",
+   "endereco": "Rua Doutor Cyro Carneiro, 156 - Guilhermina - Praia Grande/SP",
+   "lazer": [],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 246)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "308",
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 51,
+     "valor": 250000,
+     "cond": 520,
+     "iptu": 116,
+     "status": "disponivel",
+     "obs": "Apartamento a venda 1 dormitório - Vila Guilhermina",
+     "fonte": "Site Lesan Imóveis (cód. 246)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-guilhermina-praia-grande-sp-51m2-id-246"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-262",
+   "nome": "Rua Monteiro Lobato, 84",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Assunção",
+   "fase": "pronto",
+   "endereco": "Rua Monteiro Lobato, 84 - Vila Assunção - Praia Grande/SP",
+   "lazer": [
+    "Churrasqueira"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 262)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "102",
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 48,
+     "vagas": "1",
+     "valor": 330000,
+     "cond": 510,
+     "iptu": 210,
+     "acesso": "elevador",
+     "vista": "Vista mar",
+     "status": "disponivel",
+     "obs": "Apartamento 1 Dormitório com Vista Mar e Varanda à Venda na Cidade Ocian. Box Blindex, Lavanderia, Varanda, Vista para o Mar",
+     "fonte": "Site Lesan Imóveis (cód. 262)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-vila-assuncao-praia-grande-sp-48m2-id-262"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-283",
+   "nome": "Rua Caiapós, 434",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Tupi",
+   "fase": "pronto",
+   "endereco": "Rua Caiapós, 434 - Vila Tupi - Praia Grande/SP",
+   "lazer": [],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 283)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "07",
+     "andar": "Térreo",
+     "tipologia": "2 dorms",
+     "dorm": 2,
+     "area": 68,
+     "vagas": "1",
+     "valor": 330000,
+     "cond": 660,
+     "iptu": 210,
+     "status": "disponivel",
+     "obs": "Apartamento Vila Tupi - 2 Dormitórios e 68m² - Proximo á praia. Box Blindex, Mobiliado",
+     "fonte": "Site Lesan Imóveis (cód. 283)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-tupi-praia-grande-sp-68m2-id-283"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-284",
+   "nome": "Rua Tamoios, 22",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Tupi",
+   "fase": "pronto",
+   "endereco": "Rua Tamoios, 22 - Vila Tupi - Praia Grande/SP",
+   "lazer": [],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 284)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "109",
+     "andar": 1,
+     "tipologia": "2 dorms",
+     "dorm": 2,
+     "area": 57,
+     "vagas": "1",
+     "valor": 390000,
+     "cond": 566,
+     "iptu": 226,
+     "vista": "Vista para o mar",
+     "status": "disponivel",
+     "obs": "Apartamento Vista Mar - 2 dormitórios - Vila Tupi - R$ 390.000,00. Box Blindex, Cozinha Grande, Lavanderia, Mobiliado, Vista para o Mar",
+     "fonte": "Site Lesan Imóveis (cód. 284)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-tupi-praia-grande-sp-57m2-id-284"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-285",
+   "nome": "Avenida 31 de Março, 126",
+   "cidade": "Praia Grande",
+   "bairro": "Nova Mirim",
+   "fase": "pronto",
+   "endereco": "Avenida 31 de Março, 126 - Nova Mirim - Praia Grande/SP",
+   "lazer": [],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 285)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "104",
+     "andar": 1,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 45,
+     "vagas": "1",
+     "valor": 280000,
+     "cond": 490,
+     "iptu": 239,
+     "acesso": "elevador",
+     "vista": "Vista mar",
+     "status": "disponivel",
+     "obs": "Apartamento 1 dormitório - Vista Mar - Vila mirim - R$ 280.000,00. Box Blindex, Varanda, Vista para o Mar",
+     "fonte": "Site Lesan Imóveis (cód. 285)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-nova-mirim-praia-grande-sp-45m2-id-285"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-294",
+   "nome": "Avenida 31 de Março, 94",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Mirim",
+   "fase": "pronto",
+   "endereco": "Avenida 31 de Março, 94 - Vila Mirim - Praia Grande/SP",
+   "lazer": [
+    "Churrasqueira",
+    "Piscina",
+    "Salão de Jogos"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 294)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "108",
+     "andar": 1,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 42,
+     "vagas": "1",
+     "valor": 280000,
+     "cond": 760,
+     "iptu": 168,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "Apartamento Vila Mirim R$ 280 Mil - 1 Dormitório - Piscina - 100 metros da praia. Box Blindex, Lavanderia, Sacada",
+     "fonte": "Site Lesan Imóveis (cód. 294)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-vila-mirim-praia-grande-sp-42m2-id-294"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-295",
+   "nome": "Rua Caiapós, 520",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Tupi",
+   "fase": "pronto",
+   "endereco": "Rua Caiapós, 520 - Vila Tupi - Praia Grande/SP",
+   "lazer": [
+    "Churrasqueira"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 295)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "26",
+     "andar": 2,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 47,
+     "vagas": "1",
+     "valor": 270000,
+     "cond": 630,
+     "iptu": 215,
+     "vista": "Vista para o mar",
+     "status": "disponivel",
+     "obs": "Apartamento Vila Tupi R$ 270 Mil - 1 Dormitório - Reformado. Armário Embutido, Armário de Cozinha, Armário no Banheiro, Box Blindex, Lavanderia, Vista para o Mar",
+     "fonte": "Site Lesan Imóveis (cód. 295)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-vila-tupi-praia-grande-sp-47m2-id-295"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-299",
+   "nome": "Rua Tupi, 406",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Tupi",
+   "fase": "pronto",
+   "endereco": "Rua Tupi, 406 - Vila Tupi - Praia Grande/SP",
+   "lazer": [],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 299)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "32",
+     "andar": 3,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 70,
+     "vagas": "1",
+     "valor": 350000,
+     "cond": 600,
+     "iptu": 280,
+     "status": "disponivel",
+     "obs": "Apartamento 2 Dormitórios com Suíte na Vila Tupi | R$ 350 Mil. Armário Embutido, Armário de Cozinha, Armário no Banheiro, Box Blindex, Cozinha Americana",
+     "fonte": "Site Lesan Imóveis (cód. 299)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-tupi-praia-grande-sp-70m2-id-299"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-300",
+   "nome": "Rua Oceânica Amábile, 572",
+   "cidade": "Praia Grande",
+   "bairro": "Cidade Ocian",
+   "fase": "pronto",
+   "endereco": "Rua Oceânica Amábile, 572 - Cidade Ocian - Praia Grande/SP",
+   "lazer": [
+    "Aceita Pet"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 300)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "29/10/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "07",
+     "andar": "Térreo",
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "area": 58,
+     "vagas": "1",
+     "valor": 250000,
+     "cond": 477,
+     "iptu": 178,
+     "status": "disponivel",
+     "obs": "Apartamento à Venda na Cidade Ocian, Praia Grande – 58m² por R$ 250 Mil",
+     "fonte": "Site Lesan Imóveis (cód. 300)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "tabela": "29/10/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-cidade-ocian-praia-grande-sp-58m2-id-300"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-320",
+   "nome": "Rua Martins Fontes, 61",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Tupi",
+   "fase": "pronto",
+   "endereco": "Rua Martins Fontes, 61 - Vila Tupi - Praia Grande/SP",
+   "lazer": [
+    "Aceita Pet"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 320)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "atualizadoEm": "18/11/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "12",
+     "andar": 1,
+     "tipologia": "Kitnet",
+     "dorm": 0,
+     "area": 34,
+     "vagas": "1",
+     "valor": 220000,
+     "cond": 625,
+     "iptu": 140,
+     "status": "disponivel",
+     "obs": "Kitnet mobiliada - R$ 220 Mil - Vila tupi - 50 metros da praia. Ar condicionado, Armário de Cozinha, Armário no Banheiro, Box Blindex, Mobiliado",
+     "fonte": "Site Lesan Imóveis (cód. 320)",
+     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
+     "tabela": "18/11/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/kitnet-a-venda-1-quarto-vila-tupi-praia-grande-sp-34m2-id-320"
+    }
+   ]
+  },
   {
    "id": "lesan-site-348",
    "nome": "Ed. Ipe",
@@ -3592,44 +4545,6 @@
    ]
   },
   {
-   "id": "lesan-site-320",
-   "nome": "Rua Martins Fontes, 61",
-   "cidade": "Praia Grande",
-   "bairro": "Vila Tupi",
-   "fase": "pronto",
-   "endereco": "Rua Martins Fontes, 61 - Vila Tupi - Praia Grande/SP",
-   "lazer": [
-    "Aceita Pet"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 320)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "atualizadoEm": "18/11/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "12",
-     "andar": 1,
-     "tipologia": "Kitnet",
-     "dorm": 0,
-     "area": 34,
-     "vagas": "1",
-     "valor": 220000,
-     "cond": 625,
-     "iptu": 140,
-     "status": "disponivel",
-     "obs": "Kitnet mobiliada - R$ 220 Mil - Vila tupi - 50 metros da praia. Ar condicionado, Armário de Cozinha, Armário no Banheiro, Box Blindex, Mobiliado",
-     "fonte": "Site Lesan Imóveis (cód. 320)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "tabela": "18/11/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/kitnet-a-venda-1-quarto-vila-tupi-praia-grande-sp-34m2-id-320"
-    }
-   ]
-  },
-  {
    "id": "lesan-site-319",
    "nome": "Avenida Presidente Castelo Branco, 12100",
    "cidade": "Praia Grande",
@@ -3669,40 +4584,6 @@
      "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
      "tabela": "18/11/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-vila-caicara-praia-grande-sp-45m2-id-319"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-233",
-   "nome": "Avenida Doutor Vicente de Carvalho, 282",
-   "cidade": "Praia Grande",
-   "bairro": "Cidade Ocian",
-   "fase": "pronto",
-   "endereco": "Avenida Doutor Vicente de Carvalho, 282 - Cidade Ocian - Praia Grande/SP",
-   "lazer": [],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 233)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "atualizadoEm": "18/11/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "24",
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 27,
-     "valor": 200000,
-     "cond": 278,
-     "iptu": 107,
-     "status": "disponivel",
-     "obs": "Kitnet à Venda na Cidade Ocian – Praia Grande/SP – R$ 200 Mil. Box Blindex",
-     "fonte": "Site Lesan Imóveis (cód. 233)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "tabela": "18/11/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-cidade-ocian-praia-grande-sp-27m2-id-233"
     }
    ]
   },
@@ -5434,236 +6315,6 @@
    ]
   },
   {
-   "id": "lesan-site-284",
-   "nome": "Rua Tamoios, 22",
-   "cidade": "Praia Grande",
-   "bairro": "Vila Tupi",
-   "fase": "pronto",
-   "endereco": "Rua Tamoios, 22 - Vila Tupi - Praia Grande/SP",
-   "lazer": [],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 284)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "109",
-     "andar": 1,
-     "tipologia": "2 dorms",
-     "dorm": 2,
-     "area": 57,
-     "vagas": "1",
-     "valor": 390000,
-     "cond": 566,
-     "iptu": 226,
-     "vista": "Vista para o mar",
-     "status": "disponivel",
-     "obs": "Apartamento Vista Mar - 2 dormitórios - Vila Tupi - R$ 390.000,00. Box Blindex, Cozinha Grande, Lavanderia, Mobiliado, Vista para o Mar",
-     "fonte": "Site Lesan Imóveis (cód. 284)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-tupi-praia-grande-sp-57m2-id-284"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-300",
-   "nome": "Rua Oceânica Amábile, 572",
-   "cidade": "Praia Grande",
-   "bairro": "Cidade Ocian",
-   "fase": "pronto",
-   "endereco": "Rua Oceânica Amábile, 572 - Cidade Ocian - Praia Grande/SP",
-   "lazer": [
-    "Aceita Pet"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 300)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "07",
-     "andar": "Térreo",
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 58,
-     "vagas": "1",
-     "valor": 250000,
-     "cond": 477,
-     "iptu": 178,
-     "status": "disponivel",
-     "obs": "Apartamento à Venda na Cidade Ocian, Praia Grande – 58m² por R$ 250 Mil",
-     "fonte": "Site Lesan Imóveis (cód. 300)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-cidade-ocian-praia-grande-sp-58m2-id-300"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-299",
-   "nome": "Rua Tupi, 406",
-   "cidade": "Praia Grande",
-   "bairro": "Vila Tupi",
-   "fase": "pronto",
-   "endereco": "Rua Tupi, 406 - Vila Tupi - Praia Grande/SP",
-   "lazer": [],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 299)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "32",
-     "andar": 3,
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 70,
-     "vagas": "1",
-     "valor": 350000,
-     "cond": 600,
-     "iptu": 280,
-     "status": "disponivel",
-     "obs": "Apartamento 2 Dormitórios com Suíte na Vila Tupi | R$ 350 Mil. Armário Embutido, Armário de Cozinha, Armário no Banheiro, Box Blindex, Cozinha Americana",
-     "fonte": "Site Lesan Imóveis (cód. 299)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-tupi-praia-grande-sp-70m2-id-299"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-285",
-   "nome": "Avenida 31 de Março, 126",
-   "cidade": "Praia Grande",
-   "bairro": "Nova Mirim",
-   "fase": "pronto",
-   "endereco": "Avenida 31 de Março, 126 - Nova Mirim - Praia Grande/SP",
-   "lazer": [],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 285)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "104",
-     "andar": 1,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 45,
-     "vagas": "1",
-     "valor": 280000,
-     "cond": 490,
-     "iptu": 239,
-     "acesso": "elevador",
-     "vista": "Vista mar",
-     "status": "disponivel",
-     "obs": "Apartamento 1 dormitório - Vista Mar - Vila mirim - R$ 280.000,00. Box Blindex, Varanda, Vista para o Mar",
-     "fonte": "Site Lesan Imóveis (cód. 285)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-nova-mirim-praia-grande-sp-45m2-id-285"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-294",
-   "nome": "Avenida 31 de Março, 94",
-   "cidade": "Praia Grande",
-   "bairro": "Vila Mirim",
-   "fase": "pronto",
-   "endereco": "Avenida 31 de Março, 94 - Vila Mirim - Praia Grande/SP",
-   "lazer": [
-    "Churrasqueira",
-    "Piscina",
-    "Salão de Jogos"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 294)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "108",
-     "andar": 1,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 42,
-     "vagas": "1",
-     "valor": 280000,
-     "cond": 760,
-     "iptu": 168,
-     "acesso": "elevador",
-     "status": "disponivel",
-     "obs": "Apartamento Vila Mirim R$ 280 Mil - 1 Dormitório - Piscina - 100 metros da praia. Box Blindex, Lavanderia, Sacada",
-     "fonte": "Site Lesan Imóveis (cód. 294)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-vila-mirim-praia-grande-sp-42m2-id-294"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-295",
-   "nome": "Rua Caiapós, 520",
-   "cidade": "Praia Grande",
-   "bairro": "Vila Tupi",
-   "fase": "pronto",
-   "endereco": "Rua Caiapós, 520 - Vila Tupi - Praia Grande/SP",
-   "lazer": [
-    "Churrasqueira"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 295)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "26",
-     "andar": 2,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 47,
-     "vagas": "1",
-     "valor": 270000,
-     "cond": 630,
-     "iptu": 215,
-     "vista": "Vista para o mar",
-     "status": "disponivel",
-     "obs": "Apartamento Vila Tupi R$ 270 Mil - 1 Dormitório - Reformado. Armário Embutido, Armário de Cozinha, Armário no Banheiro, Box Blindex, Lavanderia, Vista para o Mar",
-     "fonte": "Site Lesan Imóveis (cód. 295)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-vila-tupi-praia-grande-sp-47m2-id-295"
-    }
-   ]
-  },
-  {
    "id": "lesan-site-293",
    "nome": "Rua General Euclides de Figueiredo, 203",
    "cidade": "Praia Grande",
@@ -5994,42 +6645,6 @@
    ]
   },
   {
-   "id": "lesan-site-283",
-   "nome": "Rua Caiapós, 434",
-   "cidade": "Praia Grande",
-   "bairro": "Vila Tupi",
-   "fase": "pronto",
-   "endereco": "Rua Caiapós, 434 - Vila Tupi - Praia Grande/SP",
-   "lazer": [],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 283)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "07",
-     "andar": "Térreo",
-     "tipologia": "2 dorms",
-     "dorm": 2,
-     "area": 68,
-     "vagas": "1",
-     "valor": 330000,
-     "cond": 660,
-     "iptu": 210,
-     "status": "disponivel",
-     "obs": "Apartamento Vila Tupi - 2 Dormitórios e 68m² - Proximo á praia. Box Blindex, Mobiliado",
-     "fonte": "Site Lesan Imóveis (cód. 283)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-tupi-praia-grande-sp-68m2-id-283"
-    }
-   ]
-  },
-  {
    "id": "lesan-site-282",
    "nome": "Avenida Presidente Castelo Branco, 12192",
    "cidade": "Praia Grande",
@@ -6171,46 +6786,6 @@
      "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
      "tabela": "29/10/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-3-quartos-forte-praia-grande-sp-148m2-id-276"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-236",
-   "nome": "Rua Copacabana, 483",
-   "cidade": "Praia Grande",
-   "bairro": "Vila Guilhermina",
-   "fase": "pronto",
-   "endereco": "Rua Copacabana, 483 - Vila Guilhermina - Praia Grande/SP",
-   "lazer": [
-    "Salão de Festas",
-    "Churrasqueira"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 236)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "44",
-     "andar": 4,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 44,
-     "vagas": "1",
-     "valor": 315000,
-     "cond": 462,
-     "iptu": 250,
-     "acesso": "elevador",
-     "status": "disponivel",
-     "obs": "Apartamento de 1 Dormitório na Vila Guilhermina - Proximo da Praia. Box Blindex, Varanda",
-     "fonte": "Site Lesan Imóveis (cód. 236)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-vila-guilhermina-praia-grande-sp-44m2-id-236"
     }
    ]
   },
@@ -6406,40 +6981,6 @@
    ]
   },
   {
-   "id": "lesan-site-246",
-   "nome": "Rua Doutor Cyro Carneiro, 156",
-   "cidade": "Praia Grande",
-   "bairro": "Guilhermina",
-   "fase": "pronto",
-   "endereco": "Rua Doutor Cyro Carneiro, 156 - Guilhermina - Praia Grande/SP",
-   "lazer": [],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 246)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "308",
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 51,
-     "valor": 250000,
-     "cond": 520,
-     "iptu": 116,
-     "status": "disponivel",
-     "obs": "Apartamento a venda 1 dormitório - Vila Guilhermina",
-     "fonte": "Site Lesan Imóveis (cód. 246)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-guilhermina-praia-grande-sp-51m2-id-246"
-    }
-   ]
-  },
-  {
    "id": "lesan-site-267",
    "nome": "Avenida Presidente Castelo Branco, 18358",
    "cidade": "Praia Grande",
@@ -6520,45 +7061,6 @@
      "contato": "Vitor Matheus Rodrigues Silva (CRECI 300851) · Lesan (13) 99786-4368",
      "tabela": "29/10/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-aviacao-praia-grande-sp-54m2-id-266"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-262",
-   "nome": "Rua Monteiro Lobato, 84",
-   "cidade": "Praia Grande",
-   "bairro": "Vila Assunção",
-   "fase": "pronto",
-   "endereco": "Rua Monteiro Lobato, 84 - Vila Assunção - Praia Grande/SP",
-   "lazer": [
-    "Churrasqueira"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 262)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "102",
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 48,
-     "vagas": "1",
-     "valor": 330000,
-     "cond": 510,
-     "iptu": 210,
-     "acesso": "elevador",
-     "vista": "Vista mar",
-     "status": "disponivel",
-     "obs": "Apartamento 1 Dormitório com Vista Mar e Varanda à Venda na Cidade Ocian. Box Blindex, Lavanderia, Varanda, Vista para o Mar",
-     "fonte": "Site Lesan Imóveis (cód. 262)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-vila-assuncao-praia-grande-sp-48m2-id-262"
     }
    ]
   },
@@ -6874,6 +7376,11 @@
      "fonte": "Site Lesan Imóveis (cód. 251)",
      "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
      "atualizadoEm": "29/10/2026"
+    },
+    {
+     "fonte": "Site Lesan Imóveis (cód. 350)",
+     "contato": "Jefferson Sousa (CRECI 320041) · Lesan (13) 99786-4368",
+     "atualizadoEm": "23/12/2026"
     }
    ],
    "notas": [],
@@ -6893,46 +7400,23 @@
      "contato": "Rita Amaro (CRECI 292925) · Lesan (13) 99786-4368",
      "tabela": "29/10/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-canto-do-forte-praia-grande-sp-65m2-id-251"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-168",
-   "nome": "Avenida 31 de Março, 362",
-   "cidade": "Praia Grande",
-   "bairro": "Nova Mirim",
-   "fase": "pronto",
-   "endereco": "Avenida 31 de Março, 362 - Nova Mirim - Praia Grande/SP",
-   "lazer": [
-    "Salão de Festas",
-    "Salão de Jogos"
-   ],
-   "tabelas": [
+    },
     {
-     "fonte": "Site Lesan Imóveis (cód. 168)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "16",
-     "andar": 1,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 52,
+     "unidade": "63",
+     "andar": 6,
+     "tipologia": "2 dorms",
+     "dorm": 2,
+     "area": 67,
      "vagas": "1",
-     "valor": 280000,
-     "cond": 885,
-     "iptu": 285,
-     "acesso": "elevador",
+     "valor": 390000,
+     "cond": 800,
+     "iptu": 154,
      "status": "disponivel",
-     "obs": "Apartamento 1 Dormitório na Vila Mirim – Praia Grande por Apenas R$ 280 Mil. Armário Embutido, Armário no Banheiro, Box Blindex, Lavanderia, Mobiliado, Varanda",
-     "fonte": "Site Lesan Imóveis (cód. 168)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-nova-mirim-praia-grande-sp-52m2-id-168"
+     "obs": "Apartamento à venda no Canto do Forte em Praia Grande: oportunidade imperdível!. Área total 90,72 m². Armário de Cozinha, Box Blindex, Cozinha Grande, Lavanderia, Semimobiliado",
+     "fonte": "Site Lesan Imóveis (cód. 350)",
+     "contato": "Jefferson Sousa (CRECI 320041) · Lesan (13) 99786-4368",
+     "tabela": "23/12/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-canto-do-forte-praia-grande-sp-67m2-id-350"
     }
    ]
   },
@@ -7331,52 +7815,6 @@
      "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
      "tabela": "29/10/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-3-quartos-canto-do-forte-praia-grande-sp-117m2-id-235"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-234",
-   "nome": "Rua Copacabana, 80",
-   "cidade": "Praia Grande",
-   "bairro": "Guilhermina",
-   "fase": "pronto",
-   "endereco": "Rua Copacabana, 80 - Guilhermina - Praia Grande/SP",
-   "lazer": [
-    "Academia",
-    "Aceita Pet",
-    "Brinquedoteca",
-    "Cinema",
-    "Espaço Fitness",
-    "Piscina",
-    "Piscina para Adulto",
-    "Playground",
-    "Sauna"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 234)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "53",
-     "tipologia": "3 dorms (3 suítes)",
-     "dorm": 3,
-     "suites": 3,
-     "area": 140,
-     "vagas": "2",
-     "valor": 1600000,
-     "cond": 1000,
-     "iptu": 970,
-     "status": "disponivel",
-     "obs": "Ar condicionado, Armário Embutido, Armário de Cozinha, Armário no Banheiro, Box Blindex, Sacada Gourmet",
-     "fonte": "Site Lesan Imóveis (cód. 234)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-3-quartos-guilhermina-praia-grande-sp-140m2-id-234"
     }
    ]
   },
@@ -8115,47 +8553,6 @@
    ]
   },
   {
-   "id": "lesan-site-176",
-   "nome": "Rua Timbiras, 100",
-   "cidade": "Praia Grande",
-   "bairro": "Vila Tupi",
-   "fase": "pronto",
-   "endereco": "Rua Timbiras, 100 - Vila Tupi - Praia Grande/SP",
-   "lazer": [
-    "Piscina",
-    "Playground"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 176)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "41",
-     "andar": 4,
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 85,
-     "vagas": "1",
-     "valor": 480000,
-     "cond": 780,
-     "iptu": 400,
-     "acesso": "elevador",
-     "status": "disponivel",
-     "obs": "Oportunidade na Vila Tupi: Apartamento de 85m² por R$ 480 mil. Box Blindex, Varanda",
-     "fonte": "Site Lesan Imóveis (cód. 176)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-tupi-praia-grande-sp-85m2-id-176"
-    }
-   ]
-  },
-  {
    "id": "lesan-site-173",
    "nome": "Rua Cynthia Giuffrida, 331",
    "cidade": "Praia Grande",
@@ -8277,81 +8674,6 @@
    ]
   },
   {
-   "id": "lesan-site-165",
-   "nome": "Avenida Presidente Sarmiento, 261",
-   "cidade": "Praia Grande",
-   "bairro": "Vila Tupi",
-   "fase": "pronto",
-   "endereco": "Avenida Presidente Sarmiento, 261 - Vila Tupi - Praia Grande/SP",
-   "lazer": [
-    "Piscina"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 165)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "Cód. 165",
-     "tipologia": "Casa Sobreposta 3 dorms (3 suítes)",
-     "categoria": "casa",
-     "dorm": 3,
-     "suites": 3,
-     "area": 130,
-     "vagas": "2",
-     "valor": 850000,
-     "iptu": 546,
-     "acesso": "elevador",
-     "status": "disponivel",
-     "obs": "Casa Sobreposta na Vila Tupi: 3 Quartos e 3 Suítes por R$ 850 Mil. Ar condicionado, Quintal, Sala Grande",
-     "fonte": "Site Lesan Imóveis (cód. 165)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/sobreposta-a-venda-3-quartos-vila-tupi-praia-grande-sp-130m2-id-165"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-164",
-   "nome": "Rua José Demar Péres, 137",
-   "cidade": "Praia Grande",
-   "bairro": "Maracanã",
-   "fase": "pronto",
-   "endereco": "Rua José Demar Péres, 137 - Maracanã - Praia Grande/SP",
-   "lazer": [],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 164)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "Cód. 164",
-     "tipologia": "Casa 2 dorms (1 suíte)",
-     "categoria": "casa",
-     "dorm": 2,
-     "suites": 1,
-     "area": 70,
-     "vagas": "2",
-     "valor": 430000,
-     "iptu": 252,
-     "status": "disponivel",
-     "obs": "Casa à Venda no Maracanã por R$ 430 Mil: Conforto e Praticidade",
-     "fonte": "Site Lesan Imóveis (cód. 164)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/casa-a-venda-2-quartos-maracana-praia-grande-sp-70m2-id-164"
-    }
-   ]
-  },
-  {
    "id": "lesan-site-162",
    "nome": "Avenida Paris, 724",
    "cidade": "Praia Grande",
@@ -8460,180 +8782,6 @@
    ]
   },
   {
-   "id": "lesan-site-151",
-   "nome": "Rua Caribas, 354",
-   "cidade": "Praia Grande",
-   "bairro": "Aviação",
-   "fase": "pronto",
-   "endereco": "Rua Caribas, 354 - Aviação - Praia Grande/SP",
-   "lazer": [],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 151)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "112",
-     "andar": 1,
-     "tipologia": "Kitnet",
-     "dorm": 0,
-     "area": 38,
-     "vagas": "1",
-     "valor": 220000,
-     "cond": 334,
-     "iptu": 135,
-     "status": "disponivel",
-     "obs": "Kitnet Aviação - R$ 220.000,00 - Com vaga",
-     "fonte": "Site Lesan Imóveis (cód. 151)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/kitnet-a-venda-1-quarto-aviacao-praia-grande-sp-38m2-id-151"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-152",
-   "nome": "Rua Comendador Oto Carlos Golanda, 260",
-   "cidade": "Praia Grande",
-   "bairro": "Cidade Ocian",
-   "fase": "pronto",
-   "endereco": "Rua Comendador Oto Carlos Golanda, 260 - Cidade Ocian - Praia Grande/SP",
-   "lazer": [
-    "Academia",
-    "Brinquedoteca",
-    "Churrasqueira",
-    "Piscina",
-    "Piscina Infantil",
-    "Playground",
-    "Salão de Festas",
-    "Salão de Jogos",
-    "Sauna"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 152)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "74",
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 65,
-     "vagas": "1",
-     "valor": 550000,
-     "cond": 500,
-     "iptu": 338,
-     "acesso": "elevador",
-     "status": "disponivel",
-     "obs": "Apartamento 2 dormitórios com suite - Ocian - Lazer completo. Bloco A. Ar condicionado",
-     "fonte": "Site Lesan Imóveis (cód. 152)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-cidade-ocian-praia-grande-sp-65m2-id-152"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-129",
-   "nome": "Rua Alberto Santos Dumont, 148",
-   "cidade": "Praia Grande",
-   "bairro": "Vila Guilhermina",
-   "fase": "pronto",
-   "endereco": "Rua Alberto Santos Dumont, 148 - Vila Guilhermina - Praia Grande/SP",
-   "lazer": [
-    "Academia",
-    "Aceita Pet",
-    "Brinquedoteca",
-    "Churrasqueira",
-    "Piscina",
-    "Salão de Festas",
-    "Salão de Jogos",
-    "Sauna",
-    "Área de Lazer",
-    "Espaço Gourmet"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 129)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "112",
-     "andar": 11,
-     "tipologia": "2 dorms (2 suítes)",
-     "dorm": 2,
-     "suites": 2,
-     "area": 100,
-     "vagas": "1",
-     "valor": 650000,
-     "cond": 848,
-     "iptu": 700,
-     "vista": "Vista para o mar",
-     "status": "disponivel",
-     "obs": "Apartamento Vista Mar à Venda na Guilhermina - 2 Suítes e Lazer Completo. Ar condicionado, Armário de Cozinha, Armário no Banheiro, Box Blindex, Churrasqueira na Varanda, Cozinha Americana, Janela Panorâmica, Lavabo, Lavanderia, Sala Grande, Varanda, Varanda Fechada com Vidro, Vista para o Mar",
-     "fonte": "Site Lesan Imóveis (cód. 129)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-guilhermina-praia-grande-sp-100m2-id-129"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-130",
-   "nome": "Rua Marajoara, 63",
-   "cidade": "Praia Grande",
-   "bairro": "Vila Guilhermina",
-   "fase": "pronto",
-   "endereco": "Rua Marajoara, 63 - Vila Guilhermina - Praia Grande/SP",
-   "lazer": [
-    "Academia",
-    "Aceita Pet",
-    "Churrasqueira",
-    "Piscina",
-    "Salão de Jogos"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 130)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "84",
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 88,
-     "vagas": "1",
-     "valor": 600000,
-     "cond": 806,
-     "iptu": 380,
-     "status": "disponivel",
-     "obs": "Apartamento à Venda na Guilhermina – 2 Dormitórios com suite e Lazer completo. Ar condicionado, Armário de Cozinha, Varanda",
-     "fonte": "Site Lesan Imóveis (cód. 130)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-vila-guilhermina-praia-grande-sp-88m2-id-130"
-    }
-   ]
-  },
-  {
    "id": "lesan-site-141",
    "nome": "Rua Brigadeiro José Ferreira, 247",
    "cidade": "Praia Grande",
@@ -8667,132 +8815,6 @@
      "contato": "Sandro Souza (CRECI 278186-F) · Lesan (13) 99786-4368",
      "tabela": "29/10/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/casa-geminada-a-venda-3-quartos-canto-do-forte-praia-grande-sp-id-141"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-138",
-   "nome": "Avenida Presidente Sarmiento, 298",
-   "cidade": "Praia Grande",
-   "bairro": "Vila Tupi",
-   "fase": "pronto",
-   "endereco": "Avenida Presidente Sarmiento, 298 - Vila Tupi - Praia Grande/SP",
-   "lazer": [
-    "Churrasqueira",
-    "Piscina",
-    "Salão de Jogos"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 138)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "24",
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 46,
-     "vagas": "1",
-     "valor": 325000,
-     "cond": 542,
-     "iptu": 290,
-     "acesso": "elevador",
-     "status": "disponivel",
-     "obs": "Apartamento à Venda na Vila Tupi com Vaga e Excelente Localização. Semimobiliado, Varanda",
-     "fonte": "Site Lesan Imóveis (cód. 138)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-vila-tupi-praia-grande-sp-46m2-id-138"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-137",
-   "nome": "Rua Tupi, 353",
-   "cidade": "Praia Grande",
-   "bairro": "Vila Tupi",
-   "fase": "pronto",
-   "endereco": "Rua Tupi, 353 - Vila Tupi - Praia Grande/SP",
-   "lazer": [
-    "Piscina",
-    "Salão de Festas",
-    "Salão de Jogos",
-    "Sauna"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 137)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "46",
-     "andar": 4,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 45,
-     "vagas": "1",
-     "valor": 310000,
-     "cond": 453,
-     "iptu": 240,
-     "acesso": "elevador",
-     "vista": "Vista para o mar",
-     "status": "disponivel",
-     "obs": "Apartamento Vila Tupi – 1 Dormitório com lazer completo. Armário de Cozinha, Armário no Banheiro, Semimobiliado",
-     "fonte": "Site Lesan Imóveis (cód. 137)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-vila-tupi-praia-grande-sp-45m2-id-137"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-139",
-   "nome": "Rua Acaris, 112",
-   "cidade": "Praia Grande",
-   "bairro": "Vila Tupi",
-   "fase": "pronto",
-   "endereco": "Rua Acaris, 112 - Vila Tupi - Praia Grande/SP",
-   "lazer": [
-    "Academia",
-    "Aceita Pet",
-    "Brinquedoteca",
-    "Salão de Festas",
-    "Salão de Jogos"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 139)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "Cód. 139",
-     "andar": 1,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 74,
-     "vagas": "1",
-     "valor": 310000,
-     "cond": 475,
-     "iptu": 310,
-     "acesso": "elevador",
-     "status": "disponivel",
-     "obs": "Apartamento à Venda na Vila Tupi a 300 Metros da Praia. Armário no Banheiro, Lavanderia, Sacada",
-     "fonte": "Site Lesan Imóveis (cód. 139)",
-     "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-vila-tupi-praia-grande-sp-74m2-id-139"
     }
    ]
   },
@@ -9738,6 +9760,11 @@
      "atualizadoEm": "29/10/2026"
     },
     {
+     "fonte": "Site Lesan Imóveis (cód. 342)",
+     "contato": "Anna de Moraes (CRECI 338993) · Lesan (13) 99786-4368",
+     "atualizadoEm": "23/12/2026"
+    },
+    {
      "fonte": "Site Lesan Imóveis (cód. 2)",
      "contato": "Sandro Souza (CRECI 278186-F) · Lesan (13) 99786-4368",
      "atualizadoEm": "29/10/2026"
@@ -9774,6 +9801,25 @@
      "contato": "Sandro Souza (CRECI 278186-F) · Lesan (13) 99786-4368",
      "tabela": "29/10/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-canto-do-forte-praia-grande-sp-68m2-id-1"
+    },
+    {
+     "unidade": "115",
+     "andar": 11,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 74,
+     "vagas": "1",
+     "valor": 610000,
+     "cond": 735,
+     "iptu": 466,
+     "acesso": "elevador",
+     "status": "disponivel",
+     "obs": "Área total 123 m². Armário de Cozinha, Box Blindex, Lavanderia, Semimobiliado, Varanda",
+     "fonte": "Site Lesan Imóveis (cód. 342)",
+     "contato": "Anna de Moraes (CRECI 338993) · Lesan (13) 99786-4368",
+     "tabela": "23/12/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-canto-do-forte-praia-grande-sp-74m2-id-342"
     },
     {
      "unidade": "106",
@@ -9872,6 +9918,102 @@
      "contato": "Leonardo Andrade (CRECI 314824) · Lesan (13) 99786-4368",
      "tabela": "29/10/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-canto-do-forte-praia-grande-sp-75m2-id-14"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-351",
+   "nome": "Rua Tiradentes, 699",
+   "cidade": "Praia Grande",
+   "bairro": "Canto do Forte",
+   "fase": "pronto",
+   "endereco": "Rua Tiradentes, 699 - Canto do Forte - Praia Grande/SP",
+   "lazer": [
+    "Academia",
+    "Aceita Pet",
+    "Espaço Fitness",
+    "Espaço Gourmet",
+    "Piscina",
+    "Piscina Infantil",
+    "Piscina para Adulto",
+    "Salão de Festas",
+    "Salão de Jogos",
+    "Sauna",
+    "Área de Lazer"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 351)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "atualizadoEm": "23/12/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "92",
+     "andar": 9,
+     "tipologia": "2 dorms (2 suítes)",
+     "dorm": 2,
+     "suites": 2,
+     "area": 88,
+     "vagas": "2",
+     "valor": 1150000,
+     "cond": 843,
+     "iptu": 585,
+     "acesso": "elevador",
+     "vista": "Vista para o mar",
+     "status": "disponivel",
+     "obs": "Apartamento à venda no Canto do Forte com vista para o mar e 2 suítes. Área total 158 m². Ambientes Integrados, Ar condicionado, Armário Embutido, Armário de Cozinha, Armário no Banheiro, Box Blindex, Cozinha Americana, Cozinha Gourmet, Cozinha Grande, Fechadura Digital, Janela Panorâmica, Lavabo, Lavanderia, Móveis Planejados, Sacada, Sacada Fechada com Vidro, Sala Grande, Sala de jantar, Semimobiliado, Varanda Fechada com Vidro, Vista Panorâmica, Vista para o Mar",
+     "fonte": "Site Lesan Imóveis (cód. 351)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "tabela": "23/12/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-canto-do-forte-praia-grande-sp-88m2-id-351"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-349",
+   "nome": "Rua Venezuela, 108",
+   "cidade": "Praia Grande",
+   "bairro": "Guilhermina",
+   "fase": "pronto",
+   "endereco": "Rua Venezuela, 108 - Guilhermina - Praia Grande/SP",
+   "lazer": [
+    "Academia",
+    "Aceita Pet",
+    "Espaço Fitness",
+    "Espaço Gourmet",
+    "Salão de Festas"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 349)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "atualizadoEm": "23/12/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "13",
+     "andar": 1,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 83.64,
+     "vagas": "1",
+     "valor": 420000,
+     "cond": 804,
+     "iptu": 409,
+     "acesso": "elevador",
+     "vista": "Vista para o mar",
+     "status": "disponivel",
+     "obs": "Apartamento à venda na Guilhermina com vista para o mar. Box Blindex, Cozinha Grande, Lavanderia, Sacada, Sala Grande, Sala de jantar, Vista para o Mar",
+     "fonte": "Site Lesan Imóveis (cód. 349)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "tabela": "23/12/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-guilhermina-praia-grande-sp-83m2-id-349"
     }
    ]
   }

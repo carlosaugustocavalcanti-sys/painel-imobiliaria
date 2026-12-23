@@ -1,6 +1,6 @@
 {
  "arquivo": "Praedium (app.praedium.com.br/imoveis, imóveis ativos da Lesan)",
- "lidoEm": "2026-12-19",
+ "lidoEm": "2026-12-23",
  "sobre": "Endereço de cada imóvel anunciado no site da Lesan, pelo código do anúncio, como está no cadastro interno da Praedium (lido com o login do Carlos). Sem dados de proprietário.",
  "enderecos": {
   "1": "Canto do Forte, Praia Grande/SP - Rua Xixová, 548, Apto 116 - 11º Andar",
@@ -290,6 +290,10 @@
   "345": "Cidade Ocian, Praia Grande/SP - Avenida Presidente Castelo Branco, 8086 - 10º Andar - Edificio Nossa Senhora da Gloria",
   "346": "Balneário Flórida, Praia Grande/SP - Rua das Palmas, 93",
   "347": "Vila Mirim, Praia Grande/SP - Rua Vinte e Três de Maio, 376, 104 - 10º Andar - Bloco A",
-  "348": "Guilhermina, Praia Grande/SP - Rua colômbia 665, 665, 803 - 8º Andar - Edificio Ipe"
+  "348": "Guilhermina, Praia Grande/SP - Rua colômbia 665, 665, 803 - 8º Andar - Edificio Ipe",
+  "342": "Canto do Forte, Praia Grande/SP - Rua Xixová, 548, 115 - 11º Andar",
+  "349": "Guilhermina, Praia Grande/SP - Rua Venezuela, 108, 13 - 1º Andar",
+  "350": "Canto do Forte, Praia Grande/SP - Avenida Marechal Hermes, 571, 63 - 6º Andar",
+  "351": "Canto do Forte, Praia Grande/SP - Rua Tiradentes, 699, 92 - 9º Andar"
  }
 }

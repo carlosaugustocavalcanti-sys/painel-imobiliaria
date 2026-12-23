@@ -307,6 +307,11 @@ for (const c of unicos) {
 // "Avenida Presidente Costa e Silva" e "Av Costa e Silva" são a mesma rua
 const chaveRua = (end) =>
   slug(end.split(' - ')[0].replace(/\b(avenida|av|rua|r|presidente|pres|doutor|dr|general|marechal|brigadeiro|professora|profa|deputado|jornalista|comendador)\b\.?/gi, ''));
+// o anúncio que já dava id e bairro ao prédio continua dando, mesmo que o site mude a ordem da listagem
+const ARQ = 'dados/origem/site-lesan.json';
+const anterior = existsSync(ARQ) ? JSON.parse(readFileSync(ARQ, 'utf8')) : null;
+const idsAntes = new Set((anterior?.predios ?? []).map((p) => p.id));
+predios.sort((a, b) => idsAntes.has(b.id) - idsAntes.has(a.id));
 const porNome = new Map();
 for (const p of predios) {
   const k = p.endereco ? chaveRua(p.endereco) + '|' + p.cidade : p.id;
@@ -327,10 +332,8 @@ for (const p of saida) {
   }
 }
 // o que mudou desde a leitura anterior, pelo código do anúncio
-const ARQ = 'dados/origem/site-lesan.json';
 const codigo = (u) => u.fonte.match(/cód\. (\d+)/)[1];
 const porCodigo = (ps) => new Map(ps.flatMap((p) => p.unidades.map((u) => [codigo(u), { valor: u.valor, nome: p.nome, unidade: u.unidade }])));
-const anterior = existsSync(ARQ) ? JSON.parse(readFileSync(ARQ, 'utf8')) : null;
 const antes = anterior ? porCodigo(anterior.predios) : new Map();
 // anúncio sem nenhuma mudança fica com a data da leitura em que apareceu ou mudou pela última vez
 const semData = (u) => JSON.stringify({ ...u, tabela: '' });
