@@ -3741,9 +3741,9 @@
    },
    "tabelas": [
     {
-     "fonte": "Sales Construtora (tabela de 14/12/2026)",
+     "fonte": "Sales Construtora (tabela de 23/12/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "atualizadoEm": "14/12/2026",
+     "atualizadoEm": "23/12/2026",
      "arquivo": "Napoli - Aptos 2 e 3 dorm (Guilhermina)"
     },
     {
@@ -3778,9 +3778,9 @@
      "modalidade": "bancario",
      "status": "disponivel",
      "obs": "Garden. Entrada em 3x de R$ 107.333,33 + 12 mensais de R$ 5.000 (até dez/2027) + R$ 322.000 na conclusão (chaves) + saldo de R$ 584.000 por financiamento ou quitação. Correção pelo INCC até a entrega; depois, poupança + 0,9%. Avalia permuta em imóveis e veículos. Vaga: coletiva.",
-     "fonte": "Sales Construtora (tabela de 14/12/2026)",
+     "fonte": "Sales Construtora (tabela de 23/12/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "14/12/2026",
+     "tabela": "23/12/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -3808,9 +3808,9 @@
      "modalidade": "bancario",
      "status": "disponivel",
      "obs": "Entrada em 3x de R$ 97.976 + 12 mensais de R$ 4.000 (até dez/2027) + R$ 244.940 na conclusão (chaves) + saldo de R$ 392.892 por financiamento ou quitação. Correção pelo INCC até a entrega; depois, poupança + 0,9%. Avalia permuta em imóveis e veículos. Vaga: coletiva.",
-     "fonte": "Sales Construtora (tabela de 14/12/2026)",
+     "fonte": "Sales Construtora (tabela de 23/12/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "14/12/2026",
+     "tabela": "23/12/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -3838,9 +3838,9 @@
      "modalidade": "bancario",
      "status": "disponivel",
      "obs": "Entrada em 3x de R$ 124.397,50 + 12 mensais de R$ 5.000 (até dez/2027) + R$ 310.993,75 na conclusão (chaves) + saldo de R$ 499.788,75 por financiamento ou quitação. Correção pelo INCC até a entrega; depois, poupança + 0,9%. Avalia permuta em imóveis e veículos. Vaga: coletiva.",
-     "fonte": "Sales Construtora (tabela de 14/12/2026)",
+     "fonte": "Sales Construtora (tabela de 23/12/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "14/12/2026",
+     "tabela": "23/12/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -3868,9 +3868,9 @@
      "modalidade": "bancario",
      "status": "disponivel",
      "obs": "Apartamento decorado. Entrada em 3x de R$ 135.000 + 12 mensais de R$ 5.000 (até dez/2027) + R$ 405.000 na conclusão (chaves) + saldo de R$ 750.000 por financiamento ou quitação. Correção pelo INCC até a entrega; depois, poupança + 0,9%. Avalia permuta em imóveis e veículos. Vaga: 2 demarcadas G2.",
-     "fonte": "Sales Construtora (tabela de 14/12/2026)",
+     "fonte": "Sales Construtora (tabela de 23/12/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "14/12/2026",
+     "tabela": "23/12/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -3898,9 +3898,9 @@
      "modalidade": "bancario",
      "status": "disponivel",
      "obs": "Entrada em 3x de R$ 110.022,64 + 12 mensais de R$ 5.000 (até dez/2027) + R$ 275.056,60 na conclusão (chaves) + saldo de R$ 435.101,88 por financiamento ou quitação. Correção pelo INCC até a entrega; depois, poupança + 0,9%. Avalia permuta em imóveis e veículos. Vaga: coletiva.",
-     "fonte": "Sales Construtora (tabela de 14/12/2026)",
+     "fonte": "Sales Construtora (tabela de 23/12/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "14/12/2026",
+     "tabela": "23/12/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -3928,39 +3928,9 @@
      "modalidade": "bancario",
      "status": "disponivel",
      "obs": "Entrada em 3x de R$ 99.000 + 12 mensais de R$ 5.000 (até dez/2027) + R$ 297.000 na conclusão (chaves) + saldo de R$ 534.000 por financiamento ou quitação. Correção pelo INCC até a entrega; depois, poupança + 0,9%. Avalia permuta em imóveis e veículos. Vaga: G2.",
-     "fonte": "Sales Construtora (tabela de 14/12/2026)",
+     "fonte": "Sales Construtora (tabela de 23/12/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "14/12/2026",
-     "vistaMar": false,
-     "entregaUnidade": "Dez/2027"
-    },
-    {
-     "unidade": "64",
-     "andar": 6,
-     "final": 4,
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 90.71,
-     "vagas": "1",
-     "valor": 834522.8,
-     "entrada": 250356.84,
-     "chaves": 208630.7,
-     "financ": 327535.26,
-     "fluxo": {
-      "entrada": 250356.84,
-      "entradaQtd": 3,
-      "chaves": 208630.7,
-      "anualQtd": 0,
-      "parcQtd": 12,
-      "parcVal": 4000
-     },
-     "modalidade": "bancario",
-     "status": "disponivel",
-     "obs": "Entrada em 3x de R$ 83.452,28 + 12 mensais de R$ 4.000 (até dez/2027) + R$ 208.630,70 na conclusão (chaves) + saldo de R$ 327.535,26 por financiamento ou quitação. Correção pelo INCC até a entrega; depois, poupança + 0,9%. Avalia permuta em imóveis e veículos. Vaga: coletiva.",
-     "fonte": "Sales Construtora (tabela de 14/12/2026)",
-     "contato": "Gustavo (13) 99682-6115",
-     "tabela": "14/12/2026",
+     "tabela": "23/12/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -3988,9 +3958,9 @@
      "modalidade": "bancario",
      "status": "disponivel",
      "obs": "Entrada em 3x de R$ 111.231,68 + 12 mensais de R$ 5.000 (até dez/2027) + R$ 278.079,20 na conclusão (chaves) + saldo de R$ 440.542,56 por financiamento ou quitação. Correção pelo INCC até a entrega; depois, poupança + 0,9%. Avalia permuta em imóveis e veículos. Vaga: coletiva.",
-     "fonte": "Sales Construtora (tabela de 14/12/2026)",
+     "fonte": "Sales Construtora (tabela de 23/12/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "14/12/2026",
+     "tabela": "23/12/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -4018,9 +3988,9 @@
      "modalidade": "bancario",
      "status": "disponivel",
      "obs": "Entrada em 3x de R$ 84.359,37 + 12 mensais de R$ 4.000 (até dez/2027) + R$ 210.898,43 na conclusão (chaves) + saldo de R$ 331.617,17 por financiamento ou quitação. Correção pelo INCC até a entrega; depois, poupança + 0,9%. Avalia permuta em imóveis e veículos. Vaga: coletiva.",
-     "fonte": "Sales Construtora (tabela de 14/12/2026)",
+     "fonte": "Sales Construtora (tabela de 23/12/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "14/12/2026",
+     "tabela": "23/12/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -4048,9 +4018,9 @@
      "modalidade": "bancario",
      "status": "disponivel",
      "obs": "Entrada em 3x de R$ 86.173,55 + 12 mensais de R$ 4.000 (até dez/2027) + R$ 215.433,88 na conclusão (chaves) + saldo de R$ 339.780,98 por financiamento ou quitação. Correção pelo INCC até a entrega; depois, poupança + 0,9%. Avalia permuta em imóveis e veículos. Vaga: coletiva.",
-     "fonte": "Sales Construtora (tabela de 14/12/2026)",
+     "fonte": "Sales Construtora (tabela de 23/12/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "14/12/2026",
+     "tabela": "23/12/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -4078,9 +4048,9 @@
      "modalidade": "bancario",
      "status": "disponivel",
      "obs": "Entrada em 3x de R$ 76.587,98 + 12 mensais de R$ 3.000 (até dez/2027) + R$ 191.469,95 na conclusão (chaves) + saldo de R$ 308.645,91 por financiamento ou quitação. Correção pelo INCC até a entrega; depois, poupança + 0,9%. Avalia permuta em imóveis e veículos. Vaga: coletiva.",
-     "fonte": "Sales Construtora (tabela de 14/12/2026)",
+     "fonte": "Sales Construtora (tabela de 23/12/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "14/12/2026",
+     "tabela": "23/12/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -4108,9 +4078,9 @@
      "modalidade": "bancario",
      "status": "disponivel",
      "obs": "Entrada em 3x de R$ 87.080,64 + 12 mensais de R$ 4.000 (até dez/2027) + R$ 217.701,60 na conclusão (chaves) + saldo de R$ 343.862,88 por financiamento ou quitação. Correção pelo INCC até a entrega; depois, poupança + 0,9%. Avalia permuta em imóveis e veículos. Vaga: coletiva.",
-     "fonte": "Sales Construtora (tabela de 14/12/2026)",
+     "fonte": "Sales Construtora (tabela de 23/12/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "14/12/2026",
+     "tabela": "23/12/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -4138,9 +4108,9 @@
      "modalidade": "bancario",
      "status": "disponivel",
      "obs": "Entrada em 3x de R$ 78.360,20 + 12 mensais de R$ 3.000 (até dez/2027) + R$ 195.900,50 na conclusão (chaves) + saldo de R$ 316.620,90 por financiamento ou quitação. Correção pelo INCC até a entrega; depois, poupança + 0,9%. Avalia permuta em imóveis e veículos. Vaga: coletiva.",
-     "fonte": "Sales Construtora (tabela de 14/12/2026)",
+     "fonte": "Sales Construtora (tabela de 23/12/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "14/12/2026",
+     "tabela": "23/12/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -4168,9 +4138,9 @@
      "modalidade": "bancario",
      "status": "disponivel",
      "obs": "Entrada em 3x de R$ 89.801,91 + 12 mensais de R$ 4.000 (até dez/2027) + R$ 224.504,78 na conclusão (chaves) + saldo de R$ 356.108,60 por financiamento ou quitação. Correção pelo INCC até a entrega; depois, poupança + 0,9%. Avalia permuta em imóveis e veículos. Vaga: coletiva.",
-     "fonte": "Sales Construtora (tabela de 14/12/2026)",
+     "fonte": "Sales Construtora (tabela de 23/12/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "14/12/2026",
+     "tabela": "23/12/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -4198,9 +4168,9 @@
      "modalidade": "bancario",
      "status": "disponivel",
      "obs": "Entrada em 3x de R$ 118.485,92 + 12 mensais de R$ 5.000 (até dez/2027) + R$ 296.214,80 na conclusão (chaves) + saldo de R$ 473.186,64 por financiamento ou quitação. Correção pelo INCC até a entrega; depois, poupança + 0,9%. Avalia permuta em imóveis e veículos. Vaga: G1.",
-     "fonte": "Sales Construtora (tabela de 14/12/2026)",
+     "fonte": "Sales Construtora (tabela de 23/12/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "14/12/2026",
+     "tabela": "23/12/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -4228,9 +4198,9 @@
      "modalidade": "bancario",
      "status": "disponivel",
      "obs": "Entrada em 3x de R$ 105.538,33 + 12 mensais de R$ 5.000 (até dez/2027) + R$ 316.615 na conclusão (chaves) + saldo de R$ 573.230 por financiamento ou quitação. Correção pelo INCC até a entrega; depois, poupança + 0,9%. Avalia permuta em imóveis e veículos. Vaga: térreo.",
-     "fonte": "Sales Construtora (tabela de 14/12/2026)",
+     "fonte": "Sales Construtora (tabela de 23/12/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "14/12/2026",
+     "tabela": "23/12/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -4258,9 +4228,9 @@
      "modalidade": "bancario",
      "status": "disponivel",
      "obs": "Entrada em 3x de R$ 122.113,04 + 12 mensais de R$ 5.000 (até dez/2027) + R$ 305.282,60 na conclusão (chaves) + saldo de R$ 489.508,68 por financiamento ou quitação. Correção pelo INCC até a entrega; depois, poupança + 0,9%. Avalia permuta em imóveis e veículos. Vaga: SS / G2.",
-     "fonte": "Sales Construtora (tabela de 14/12/2026)",
+     "fonte": "Sales Construtora (tabela de 23/12/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "14/12/2026",
+     "tabela": "23/12/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -4288,9 +4258,9 @@
      "modalidade": "bancario",
      "status": "disponivel",
      "obs": "Entrada em 3x de R$ 107.567,92 + 12 mensais de R$ 5.000 (até dez/2027) + R$ 322.703,75 na conclusão (chaves) + saldo de R$ 585.407,50 por financiamento ou quitação. Correção pelo INCC até a entrega; depois, poupança + 0,9%. Avalia permuta em imóveis e veículos. Vaga: térreo.",
-     "fonte": "Sales Construtora (tabela de 14/12/2026)",
+     "fonte": "Sales Construtora (tabela de 23/12/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "14/12/2026",
+     "tabela": "23/12/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -4318,9 +4288,9 @@
      "modalidade": "bancario",
      "status": "disponivel",
      "obs": "Entrada em 3x de R$ 84.012,33 + 12 mensais de R$ 3.000 (até dez/2027) + R$ 210.030,81 na conclusão (chaves) + saldo de R$ 342.055,46 por financiamento ou quitação. Correção pelo INCC até a entrega; depois, poupança + 0,9%. Avalia permuta em imóveis e veículos. Vaga: coletiva.",
-     "fonte": "Sales Construtora (tabela de 14/12/2026)",
+     "fonte": "Sales Construtora (tabela de 23/12/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "14/12/2026",
+     "tabela": "23/12/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -4348,9 +4318,9 @@
      "modalidade": "bancario",
      "status": "disponivel",
      "obs": "Entrada em 3x de R$ 126.949,20 + 12 mensais de R$ 5.000 (até dez/2027) + R$ 317.373 na conclusão (chaves) + saldo de R$ 511.271,40 por financiamento ou quitação. Correção pelo INCC até a entrega; depois, poupança + 0,9%. Avalia permuta em imóveis e veículos. Vaga: SS / G1.",
-     "fonte": "Sales Construtora (tabela de 14/12/2026)",
+     "fonte": "Sales Construtora (tabela de 23/12/2026)",
      "contato": "Gustavo (13) 99682-6115",
-     "tabela": "14/12/2026",
+     "tabela": "23/12/2026",
      "vistaMar": false,
      "entregaUnidade": "Dez/2027"
     },
@@ -20945,9 +20915,9 @@
    },
    "tabelas": [
     {
-     "fonte": "Construtora (tabela de 21/12/2026)",
+     "fonte": "Construtora (tabela de 28/12/2026)",
      "contato": "",
-     "atualizadoEm": "21/12/2026",
+     "atualizadoEm": "28/12/2026",
      "arquivo": "Aviação/Dante Alighieri - Aptos 2 e 3 dorm (Aviação).pdf"
     }
    ],
@@ -20963,8 +20933,8 @@
      "valor": 577600,
      "status": "disponivel",
      "obs": "Área total 117 m²; valor avaliado (CEF) R$ 499000. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -20978,8 +20948,8 @@
      "valor": 583000,
      "status": "disponivel",
      "obs": "Área total 117 m²; valor avaliado (CEF) R$ 499000. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -20993,8 +20963,8 @@
      "valor": 583000,
      "status": "disponivel",
      "obs": "Área total 117 m²; valor avaliado (CEF) R$ 499000. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21008,8 +20978,8 @@
      "valor": 378000,
      "status": "disponivel",
      "obs": "Área total 75.73 m²; valor avaliado (CEF) R$ 336872. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21023,8 +20993,8 @@
      "valor": 457500,
      "status": "disponivel",
      "obs": "Área total 91.857 m²; valor avaliado (CEF) R$ 408000. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21038,8 +21008,8 @@
      "valor": 588600,
      "status": "disponivel",
      "obs": "Área total 117 m²; valor avaliado (CEF) R$ 499000. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21053,8 +21023,8 @@
      "valor": 588600,
      "status": "disponivel",
      "obs": "Área total 117 m²; valor avaliado (CEF) R$ 499000. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21068,8 +21038,8 @@
      "valor": 462000,
      "status": "disponivel",
      "obs": "Área total 91.857 m²; valor avaliado (CEF) R$ 408000. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21083,8 +21053,8 @@
      "valor": 462000,
      "status": "disponivel",
      "obs": "Área total 91.857 m²; valor avaliado (CEF) R$ 408000. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21098,8 +21068,8 @@
      "valor": 416100,
      "status": "reservado",
      "obs": "Área total 81.58 m²; valor avaliado (CEF) R$ 362644. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21113,8 +21083,8 @@
      "valor": 595600,
      "status": "disponivel",
      "obs": "Área total 117 m²; valor avaliado (CEF) R$ 499000. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21128,8 +21098,8 @@
      "valor": 595600,
      "status": "disponivel",
      "obs": "Área total 117 m²; valor avaliado (CEF) R$ 499000. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21143,8 +21113,8 @@
      "valor": 386100,
      "status": "reservado",
      "obs": "Área total 75.95 m²; valor avaliado (CEF) R$ 337824. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21158,8 +21128,8 @@
      "valor": 466500,
      "status": "disponivel",
      "obs": "Área total 91.857 m²; valor avaliado (CEF) R$ 408000. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21173,8 +21143,8 @@
      "valor": 466500,
      "status": "disponivel",
      "obs": "Área total 91.857 m²; valor avaliado (CEF) R$ 408000. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21188,8 +21158,8 @@
      "valor": 633900,
      "status": "disponivel",
      "obs": "Área total 130.16 m²; valor avaliado (CEF) R$ 499000. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21203,8 +21173,8 @@
      "valor": 633900,
      "status": "disponivel",
      "obs": "Área total 130.16 m²; valor avaliado (CEF) R$ 499000. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21218,8 +21188,8 @@
      "valor": 639700,
      "status": "disponivel",
      "obs": "Área total 130.16 m²; valor avaliado (CEF) R$ 499000. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21233,8 +21203,8 @@
      "valor": 639700,
      "status": "disponivel",
      "obs": "Área total 130.16 m²; valor avaliado (CEF) R$ 499000. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21248,8 +21218,8 @@
      "valor": 432700,
      "status": "disponivel",
      "obs": "Área total 81.58 m²; valor avaliado (CEF) R$ 362644. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21263,8 +21233,8 @@
      "valor": 646200,
      "status": "disponivel",
      "obs": "Área total 130.16 m²; valor avaliado (CEF) R$ 499000. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21278,8 +21248,8 @@
      "valor": 646200,
      "status": "disponivel",
      "obs": "Área total 130.16 m²; valor avaliado (CEF) R$ 499000. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21293,8 +21263,8 @@
      "valor": 414300,
      "status": "disponivel",
      "obs": "Área total 75.95 m²; valor avaliado (CEF) R$ 337824. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21308,8 +21278,8 @@
      "valor": 435900,
      "status": "disponivel",
      "obs": "Área total 81.36 m²; valor avaliado (CEF) R$ 361692. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21323,8 +21293,8 @@
      "valor": 436800,
      "status": "disponivel",
      "obs": "Área total 81.58 m²; valor avaliado (CEF) R$ 362644. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21338,8 +21308,8 @@
      "valor": 652500,
      "status": "disponivel",
      "obs": "Área total 130.16 m²; valor avaliado (CEF) R$ 499000. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21353,8 +21323,8 @@
      "valor": 652500,
      "status": "disponivel",
      "obs": "Área total 130.16 m²; valor avaliado (CEF) R$ 499000. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21368,8 +21338,8 @@
      "valor": 406600,
      "status": "disponivel",
      "obs": "Área total 75.73 m²; valor avaliado (CEF) R$ 336872. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21383,8 +21353,8 @@
      "valor": 490800,
      "status": "disponivel",
      "obs": "Área total 91.857 m²; valor avaliado (CEF) R$ 408000. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21398,8 +21368,8 @@
      "valor": 490800,
      "status": "disponivel",
      "obs": "Área total 91.857 m²; valor avaliado (CEF) R$ 408000. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21413,8 +21383,8 @@
      "valor": 440400,
      "status": "disponivel",
      "obs": "Área total 81.36 m²; valor avaliado (CEF) R$ 361692. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -21428,8 +21398,8 @@
      "valor": 440800,
      "status": "disponivel",
      "obs": "Área total 81.58 m²; valor avaliado (CEF) R$ 362644. 1 vaga por apartamento. Preço à vista, com opção de financiamento bancário; sinal parcelável direto com a construtora até as chaves com atualização de 0,99% a.m.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     }
    ]
@@ -44611,8 +44581,8 @@
    },
    "tabelas": [
     {
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "atualizadoEm": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "atualizadoEm": "22/12/2026",
      "arquivo": "Maya - Aptos 2 dorm (Guilhermina).pdf"
     }
    ],
@@ -44639,8 +44609,8 @@
      },
      "status": "disponivel",
      "obs": "Final 1. Garden com 13,58 m² de área exclusiva. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 1
     },
@@ -44666,8 +44636,8 @@
      },
      "status": "disponivel",
      "obs": "Final 1. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 1
     },
@@ -44693,8 +44663,8 @@
      },
      "status": "disponivel",
      "obs": "Final 1. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 1
     },
@@ -44720,8 +44690,8 @@
      },
      "status": "disponivel",
      "obs": "Final 1. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 1
     },
@@ -44747,8 +44717,8 @@
      },
      "status": "disponivel",
      "obs": "Final 2. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 2
     },
@@ -44774,8 +44744,8 @@
      },
      "status": "disponivel",
      "obs": "Final 2. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 2
     },
@@ -44801,8 +44771,8 @@
      },
      "status": "disponivel",
      "obs": "Final 2. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 2
     },
@@ -44828,8 +44798,8 @@
      },
      "status": "disponivel",
      "obs": "Final 2. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 2
     },
@@ -44855,8 +44825,8 @@
      },
      "status": "disponivel",
      "obs": "Final 2. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 2
     },
@@ -44882,8 +44852,8 @@
      },
      "status": "disponivel",
      "obs": "Final 2. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 2
     },
@@ -44909,8 +44879,8 @@
      },
      "status": "disponivel",
      "obs": "Final 3. Garden com 6,84 m² de área exclusiva. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 3
     },
@@ -44936,8 +44906,8 @@
      },
      "status": "disponivel",
      "obs": "Final 3. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 3
     },
@@ -44963,8 +44933,8 @@
      },
      "status": "disponivel",
      "obs": "Final 3. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 3
     },
@@ -44990,8 +44960,8 @@
      },
      "status": "disponivel",
      "obs": "Final 3. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 3
     },
@@ -45017,8 +44987,8 @@
      },
      "status": "disponivel",
      "obs": "Final 3. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 3
     },
@@ -45044,8 +45014,8 @@
      },
      "status": "disponivel",
      "obs": "Final 3. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 3
     },
@@ -45071,8 +45041,8 @@
      },
      "status": "disponivel",
      "obs": "Final 3. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 3
     },
@@ -45098,8 +45068,8 @@
      },
      "status": "disponivel",
      "obs": "Final 3. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 3
     },
@@ -45125,8 +45095,8 @@
      },
      "status": "disponivel",
      "obs": "Final 4. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 4
     },
@@ -45152,8 +45122,8 @@
      },
      "status": "disponivel",
      "obs": "Final 4. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 4
     },
@@ -45179,8 +45149,8 @@
      },
      "status": "disponivel",
      "obs": "Final 4. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 4
     },
@@ -45206,8 +45176,8 @@
      },
      "status": "disponivel",
      "obs": "Final 4. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 4
     },
@@ -45233,8 +45203,8 @@
      },
      "status": "disponivel",
      "obs": "Final 5. Garden com 15,84 m² de área exclusiva. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 5
     },
@@ -45260,8 +45230,8 @@
      },
      "status": "disponivel",
      "obs": "Final 5. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 5
     },
@@ -45287,8 +45257,8 @@
      },
      "status": "disponivel",
      "obs": "Final 5. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 5
     },
@@ -45314,8 +45284,8 @@
      },
      "status": "disponivel",
      "obs": "Final 5. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 5
     },
@@ -45341,8 +45311,8 @@
      },
      "status": "disponivel",
      "obs": "Final 5. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 5
     },
@@ -45368,8 +45338,8 @@
      },
      "status": "disponivel",
      "obs": "Final 5. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 5
     },
@@ -45395,8 +45365,8 @@
      },
      "status": "disponivel",
      "obs": "Final 5. Entrada + 32 mensais fixas + 3 anuais (fev/27, fev/28, fev/29) + parcela na conclusão da obra + saldo final (conclusão e saldo corrigidos pelo INCC-M).",
-     "fonte": "HLA / Residencial Maya (tabela de 14/12/2026)",
-     "tabela": "14/12/2026",
+     "fonte": "HLA / Residencial Maya (tabela de 22/12/2026)",
+     "tabela": "22/12/2026",
      "vistaMar": false,
      "final": 5
     }

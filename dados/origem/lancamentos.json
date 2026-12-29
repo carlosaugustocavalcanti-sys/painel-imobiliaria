@@ -4028,19 +4028,6 @@
      "renda": 28400
     },
     {
-     "unidade": "141",
-     "andar": 14,
-     "tipologia": "3 dorms (1 suíte + 2 demi)",
-     "area": 109.12,
-     "valor": 1062080,
-     "entrada": 53104,
-     "financ": 756897.6,
-     "status": "disponivel",
-     "obs": "Box com 2 vagas privativas g1 (g1)",
-     "parcela": 8945.7,
-     "renda": 29900
-    },
-    {
      "unidade": "22",
      "andar": 2,
      "tipologia": "3 dorms (1 suíte + 2 demi)",
@@ -4065,19 +4052,6 @@
      "obs": "Área exclusiva 2 m²; Vagas privativas (g2)",
      "parcela": 8497.31,
      "renda": 28400
-    },
-    {
-     "unidade": "112",
-     "andar": 11,
-     "tipologia": "3 dorms (1 suíte + 2 demi)",
-     "area": 104.81,
-     "valor": 1003290,
-     "entrada": 50164.5,
-     "financ": 714568.8,
-     "status": "disponivel",
-     "obs": "Área exclusiva 2 m²; Vagas privativas (subsolo)",
-     "parcela": 8446.82,
-     "renda": 28200
     },
     {
      "unidade": "13",
@@ -4143,19 +4117,6 @@
      "obs": "Área exclusiva 1 m²; Vaga privativa (g2)",
      "parcela": 6367.13,
      "renda": 21300
-    },
-    {
-     "unidade": "93",
-     "andar": 9,
-     "tipologia": "2 suítes",
-     "area": 78.61,
-     "valor": 773212,
-     "entrada": 38660.6,
-     "financ": 548912.64,
-     "status": "disponivel",
-     "obs": "Área exclusiva 1 m²; Vaga privativa (g1)",
-     "parcela": 6494.42,
-     "renda": 21700
     },
     {
      "unidade": "24",
@@ -4382,7 +4343,7 @@
     }
    ],
    "fonte": "Tabela de reservas GMV – Residencial Park Avenue",
-   "atualizadoEm": "08/12/2026",
+   "atualizadoEm": "24/12/2026",
    "entrega": "Jan/2029",
    "endereco": "Av. Guilhermina, 591 – Guilhermina",
    "contato": "",
@@ -10188,7 +10149,7 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "15/12/2026",
+   "atualizadoEm": "28/12/2026",
    "modalidade": "direto",
    "entrega": "Entregue",
    "endereco": "Vila Negro Velho - Quadra E - Lotes 01 pte, 02 pte, 03, 04 pte e 06 - Praia Grande-SP",
@@ -10465,7 +10426,7 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "15/12/2026",
+   "atualizadoEm": "28/12/2026",
    "modalidade": "direto",
    "entrega": "Entregue",
    "endereco": "R. Dr. Júlio de Mesquita Filho, 152 - Aviação - Praia Grande/SP",
@@ -10743,7 +10704,7 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "10/12/2026",
+   "atualizadoEm": "18/12/2026",
    "modalidade": "bancario",
    "entrega": "Entregue",
    "endereco": "Rua Itapuã, 78 - Guilhermina, Praia Grande/SP",
@@ -13756,7 +13717,7 @@
      "final": 5,
      "tipologia": "1 dormitório",
      "status": "disponivel",
-     "obs": "À vista: R$ 380.000 · Só valor à vista na tabela (sem fluxo parcelado)"
+     "obs": "À vista: R$ 480.000 · Só valor à vista na tabela (sem fluxo parcelado)"
     },
     {
      "unidade": "165",
@@ -14702,7 +14663,7 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "14/12/2026",
+   "atualizadoEm": "23/12/2026",
    "modalidade": "bancario",
    "entrega": "Entregue",
    "endereco": "Rua São Benedito, 207, Vila Caiçara, Praia Grande/SP, CEP 11706-250",
@@ -18937,7 +18898,7 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor, pasta 2026)",
-   "atualizadoEm": "21/12/2026",
+   "atualizadoEm": "28/12/2026",
    "modalidade": "bancario",
    "entrega": "Fev/2027",
    "endereco": "Rua Doutor João Sampaio, 569 - Jardim Guilhermina - Praia Grande/SP",
