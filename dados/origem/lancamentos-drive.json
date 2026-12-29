@@ -7878,9 +7878,9 @@
      "arquivo": "Plácido Carvalho - Aptos 2 e 3 dorm (Aviação) (1).pdf"
     },
     {
-     "fonte": "Plascom Incorporadora (tabela de 11/11/2026, válida até 30/11/2026)",
+     "fonte": "Plascom Incorporadora (tabela de 09/12/2026, válida até 31/12/2026)",
      "contato": "Plantão Plascom (13) 3596-8587 · gestor imobiliário (13) 99784-9019",
-     "atualizadoEm": "11/11/2026",
+     "atualizadoEm": "09/12/2026",
      "arquivo": "Plácido Carvalho - Aptos 2 e 3 dorm (Aviação).pdf"
     }
    ],
@@ -10006,33 +10006,8 @@
      },
      "status": "disponivel",
      "obs": "Tabela da Plascom: entrada no ato + 110 mensais + 9 anuais + parcela única em outubro/2027 (no campo chaves). Correção pelo INCC até a entrega e, depois, 1%. Churrasqueira na varanda. Final 2.",
-     "fonte": "Plascom Incorporadora (tabela de 11/11/2026, válida até 30/11/2026)",
-     "tabela": "11/11/2026",
-     "vistaMar": false
-    },
-    {
-     "unidade": "23",
-     "andar": 2,
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 78.24,
-     "vagas": "2",
-     "valor": 680688,
-     "entrada": 106097.57,
-     "chaves": 138179.66,
-     "fluxo": {
-      "entrada": 106097.57,
-      "chaves": 138179.66,
-      "anualQtd": 9,
-      "anualVal": 10588.48,
-      "parcQtd": 110,
-      "parcVal": 3038.34
-     },
-     "status": "reservado",
-     "obs": "Tabela da Plascom: entrada no ato + 110 mensais + 9 anuais + parcela única em outubro/2027 (no campo chaves). Correção pelo INCC até a entrega e, depois, 1%. Churrasqueira na varanda. Final 3. Na tabela, entrada e parcelas somam R$ 673.790,95, abaixo do total de R$ 680.688,00.",
-     "fonte": "Plascom Incorporadora (tabela de 11/11/2026, válida até 30/11/2026)",
-     "tabela": "11/11/2026",
+     "fonte": "Plascom Incorporadora (tabela de 09/12/2026, válida até 31/12/2026)",
+     "tabela": "09/12/2026",
      "vistaMar": false
     },
     {
@@ -10054,35 +10029,10 @@
       "parcQtd": 110,
       "parcVal": 3085.7
      },
-     "status": "disponivel",
-     "obs": "Tabela da Plascom: entrada no ato + 110 mensais + 9 anuais + parcela única em outubro/2027 (no campo chaves). Correção pelo INCC até a entrega e, depois, 1%. Churrasqueira na varanda. Final 3.",
-     "fonte": "Plascom Incorporadora (tabela de 11/11/2026, válida até 30/11/2026)",
-     "tabela": "11/11/2026",
-     "vistaMar": false
-    },
-    {
-     "unidade": "24",
-     "andar": 2,
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 78.53,
-     "vagas": "2",
-     "valor": 689493.4,
-     "entrada": 114455.9,
-     "chaves": 139967.16,
-     "fluxo": {
-      "entrada": 114455.9,
-      "chaves": 139967.16,
-      "anualQtd": 9,
-      "anualVal": 10725.45,
-      "parcQtd": 110,
-      "parcVal": 3077.65
-     },
      "status": "reservado",
-     "obs": "Tabela da Plascom: entrada no ato + 110 mensais + 9 anuais + parcela única em outubro/2027 (no campo chaves). Correção pelo INCC até a entrega e, depois, 1%. Churrasqueira na varanda. Final 4.",
-     "fonte": "Plascom Incorporadora (tabela de 11/11/2026, válida até 30/11/2026)",
-     "tabela": "11/11/2026",
+     "obs": "Tabela da Plascom: entrada no ato + 110 mensais + 9 anuais + parcela única em outubro/2027 (no campo chaves). Correção pelo INCC até a entrega e, depois, 1%. Churrasqueira na varanda. Final 3.",
+     "fonte": "Plascom Incorporadora (tabela de 09/12/2026, válida até 31/12/2026)",
+     "tabela": "09/12/2026",
      "vistaMar": false
     },
     {
@@ -10106,8 +10056,8 @@
      },
      "status": "disponivel",
      "obs": "Tabela da Plascom: entrada no ato + 110 mensais + 9 anuais + parcela única em outubro/2027 (no campo chaves). Correção pelo INCC até a entrega e, depois, 1%. Churrasqueira na varanda. Final 4.",
-     "fonte": "Plascom Incorporadora (tabela de 11/11/2026, válida até 30/11/2026)",
-     "tabela": "11/11/2026",
+     "fonte": "Plascom Incorporadora (tabela de 09/12/2026, válida até 31/12/2026)",
+     "tabela": "09/12/2026",
      "vistaMar": false
     },
     {
@@ -10131,33 +10081,8 @@
      },
      "status": "disponivel",
      "obs": "Tabela da Plascom: entrada no ato + 110 mensais + 9 anuais + parcela única em outubro/2027 (no campo chaves). Correção pelo INCC até a entrega e, depois, 1%. Churrasqueira na varanda. Final 4.",
-     "fonte": "Plascom Incorporadora (tabela de 11/11/2026, válida até 30/11/2026)",
-     "tabela": "11/11/2026",
-     "vistaMar": false
-    },
-    {
-     "unidade": "26",
-     "andar": 2,
-     "tipologia": "2 dorms (2 suítes)",
-     "dorm": 2,
-     "suites": 2,
-     "area": 83.36,
-     "vagas": "2",
-     "valor": 718563.2,
-     "entrada": 120934.19,
-     "chaves": 145868.33,
-     "fluxo": {
-      "entrada": 120934.19,
-      "chaves": 145868.33,
-      "anualQtd": 9,
-      "anualVal": 11177.65,
-      "parcQtd": 110,
-      "parcVal": 3192.38
-     },
-     "status": "reservado",
-     "obs": "Tabela da Plascom: entrada no ato + 110 mensais + 9 anuais + parcela única em outubro/2027 (no campo chaves). Correção pelo INCC até a entrega e, depois, 1%. Churrasqueira na varanda. Final 6.",
-     "fonte": "Plascom Incorporadora (tabela de 11/11/2026, válida até 30/11/2026)",
-     "tabela": "11/11/2026",
+     "fonte": "Plascom Incorporadora (tabela de 09/12/2026, válida até 31/12/2026)",
+     "tabela": "09/12/2026",
      "vistaMar": false
     },
     {
@@ -10181,8 +10106,8 @@
      },
      "status": "disponivel",
      "obs": "Tabela da Plascom: entrada no ato + 110 mensais + 9 anuais + parcela única em outubro/2027 (no campo chaves). Correção pelo INCC até a entrega e, depois, 1%. Churrasqueira na varanda. Final 7.",
-     "fonte": "Plascom Incorporadora (tabela de 11/11/2026, válida até 30/11/2026)",
-     "tabela": "11/11/2026",
+     "fonte": "Plascom Incorporadora (tabela de 09/12/2026, válida até 31/12/2026)",
+     "tabela": "09/12/2026",
      "vistaMar": false
     },
     {
@@ -10206,8 +10131,8 @@
      },
      "status": "disponivel",
      "obs": "Tabela da Plascom: entrada no ato + 110 mensais + 9 anuais + parcela única em outubro/2027 (no campo chaves). Correção pelo INCC até a entrega e, depois, 1%. Churrasqueira na varanda. Final 7.",
-     "fonte": "Plascom Incorporadora (tabela de 11/11/2026, válida até 30/11/2026)",
-     "tabela": "11/11/2026",
+     "fonte": "Plascom Incorporadora (tabela de 09/12/2026, válida até 31/12/2026)",
+     "tabela": "09/12/2026",
      "vistaMar": false
     },
     {
@@ -10231,8 +10156,8 @@
      },
      "status": "disponivel",
      "obs": "Tabela da Plascom: entrada no ato + 110 mensais + 9 anuais + parcela única em outubro/2027 (no campo chaves). Correção pelo INCC até a entrega e, depois, 1%. Churrasqueira na varanda. Final 7.",
-     "fonte": "Plascom Incorporadora (tabela de 11/11/2026, válida até 30/11/2026)",
-     "tabela": "11/11/2026",
+     "fonte": "Plascom Incorporadora (tabela de 09/12/2026, válida até 31/12/2026)",
+     "tabela": "09/12/2026",
      "vistaMar": false
     }
    ]
@@ -22373,15 +22298,15 @@
    },
    "tabelas": [
     {
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
      "contato": "Pablo Balboa (13) 99646-0500",
-     "atualizadoEm": "03/12/2026",
+     "atualizadoEm": "14/12/2026",
      "arquivo": "Forte/House Garden (Apoio a Produção) - Aptos 2 dorm (Forte).pdf"
     },
     {
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
      "contato": "Pablo Balboa (13) 99646-0500",
-     "atualizadoEm": "03/12/2026",
+     "atualizadoEm": "14/12/2026",
      "arquivo": "Forte/House Garden (Habite-se) - Aptos 2 dorm (Forte).pdf"
     }
    ],
@@ -22414,8 +22339,8 @@
       "diferenca": 45000
      },
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 672012. Garagem 10.35 m². ATENÇÃO: soma do fluxo impresso (R$ 741680) difere do valor total (R$ 696680) em R$ 45000; conferir com a construtora. Saldo impresso 672.012 (esperado 627.012 pelo fluxo de 5%+5%+90%).",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -22446,8 +22371,8 @@
       "diferenca": -120
      },
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 627012. Garagem 10.35 m². ATENÇÃO: soma do fluxo impresso (R$ 696680) difere do valor total (R$ 696800) em R$ -120; conferir com a construtora. Valor impresso 696.800; o restante do fluxo (5%/15%/saldo) corresponde a 696.680, igual ao da unidade 31 - provável erro de digitação.",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -22473,8 +22398,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 629712. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -22505,8 +22430,8 @@
       "diferenca": -36680
      },
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 658800. Garagem 20.7 m². ATENÇÃO: soma do fluxo impresso (R$ 732000) difere do valor total (R$ 768680) em R$ -36680; conferir com a construtora. Entrada impressa não bate com 5%/15% do valor total; confirmar com a construtora.",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -22532,8 +22457,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 694512. Garagem 20.7 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -22559,8 +22484,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 697212. Garagem 20.7 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -22586,8 +22511,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 583204.5. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -22613,8 +22538,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 588604.5. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -22640,8 +22565,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 591304.5. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -22667,8 +22592,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 596704.5. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -22694,8 +22619,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 599404.5. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -22721,8 +22646,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 604804.5. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -22748,8 +22673,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 610204.5. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -22775,8 +22700,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 612904.5. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -22802,8 +22727,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 615604.5. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -22829,8 +22754,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 618304.5. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -22856,8 +22781,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 621004.5. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -22883,8 +22808,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 593712. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -22910,8 +22835,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 596412. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -22937,8 +22862,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 607212. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -22969,8 +22894,8 @@
       "diferenca": 10000
      },
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 609912. Garagem 10.35 m². ATENÇÃO: soma do fluxo impresso (R$ 677680) difere do valor total (R$ 667680) em R$ 10000; conferir com a construtora. Valor impresso 667.680 no apoio à produção; entrada, saldo e a tabela do habite-se (677.680) indicam 677.680 - provável erro de digitação.",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -22996,8 +22921,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 612612. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23023,8 +22948,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 615312. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23050,8 +22975,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 618012. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23077,8 +23002,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 620712. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23104,8 +23029,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 623412. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23131,8 +23056,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 626112. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23158,8 +23083,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 628812. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23185,8 +23110,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 591012. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23212,8 +23137,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 599112. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23239,8 +23164,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 607212. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23266,35 +23191,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 609912. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
-     "vistaMar": false
-    },
-    {
-     "unidade": "115",
-     "andar": 11,
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 73.36,
-     "vagas": "1 coletiva (solta)",
-     "valor": 680680,
-     "entrada": 34034,
-     "chaves": 34034,
-     "fluxo": {
-      "entrada": 34034,
-      "chaves": 34034,
-      "anualQtd": 0,
-      "anualVal": 0,
-      "parcQtd": 0,
-      "parcVal": 0,
-      "financiamento": 612612
-     },
-     "modalidade": "apoio_producao",
-     "status": "disponivel",
-     "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 612612. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23320,8 +23218,8 @@
      "modalidade": "apoio_producao",
      "status": "disponivel",
      "obs": "Apoio à produção: entrada 5%, conclusão de obra 5% (sem juros) e saldo a financiar (apoio à produção) de R$ 583204.5. Garagem 10.35 m².",
-     "fonte": "Construtora (Apoio à Produção, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Apoio à Produção, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23347,8 +23245,8 @@
      "modalidade": "habite_se",
      "status": "disponivel",
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 473742.4. Garagem 10.35 m².",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23379,8 +23277,8 @@
       "diferenca": -120
      },
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 473742.4. Garagem 10.35 m². ATENÇÃO: soma do fluxo impresso (R$ 696680) difere do valor total (R$ 696800) em R$ -120; conferir com a construtora. Valor impresso 696.800; o restante do fluxo (5%/15%/saldo) corresponde a 696.680, igual ao da unidade 31 - provável erro de digitação.",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23411,8 +23309,8 @@
       "diferenca": 57.6
      },
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 475840. Garagem 10.35 m². ATENÇÃO: soma do fluxo impresso (R$ 699737.6) difere do valor total (R$ 699680) em R$ 57.6; conferir com a construtora.",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23443,8 +23341,8 @@
       "diferenca": -80
      },
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 497760. Garagem 20.7 m². ATENÇÃO: soma do fluxo impresso (R$ 768600) difere do valor total (R$ 768680) em R$ -80; conferir com a construtora. Entrada impressa não bate com 5%/15% do valor total; confirmar com a construtora.",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23470,8 +23368,8 @@
      "modalidade": "habite_se",
      "status": "disponivel",
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 524742.4. Garagem 20.7 m².",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23497,8 +23395,8 @@
      "modalidade": "habite_se",
      "status": "disponivel",
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 526782.4. Garagem 20.7 m².",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23524,8 +23422,8 @@
      "modalidade": "habite_se",
      "status": "disponivel",
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 473043.65. Garagem 10.35 m².",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23551,8 +23449,8 @@
      "modalidade": "habite_se",
      "status": "disponivel",
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 477423.65. Garagem 10.35 m².",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23583,8 +23481,8 @@
       "diferenca": 50.11
      },
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 479613.65. Garagem 10.35 m². ATENÇÃO: soma do fluxo impresso (R$ 657055.11) difere do valor total (R$ 657005) em R$ 50.11; conferir com a construtora.",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23610,8 +23508,8 @@
      "modalidade": "habite_se",
      "status": "disponivel",
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 483993.65. Garagem 10.35 m².",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23637,8 +23535,8 @@
      "modalidade": "habite_se",
      "status": "disponivel",
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 486183.65. Garagem 10.35 m².",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23664,8 +23562,8 @@
      "modalidade": "habite_se",
      "status": "disponivel",
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 490563.65. Garagem 10.35 m².",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23691,8 +23589,8 @@
      "modalidade": "habite_se",
      "status": "disponivel",
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 494943.65. Garagem 10.35 m².",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23723,8 +23621,8 @@
       "diferenca": -999.89
      },
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 497133.65. Garagem 10.35 m². ATENÇÃO: soma do fluxo impresso (R$ 680005.11) difere do valor total (R$ 681005) em R$ -999.89; conferir com a construtora. Entrada impressa 67.100,50 (10% seria 68.100,50).",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23750,8 +23648,8 @@
      "modalidade": "habite_se",
      "status": "disponivel",
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 499323.65. Garagem 10.35 m².",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23782,8 +23680,8 @@
       "diferenca": -246.89
      },
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 501216.65. Garagem 10.35 m². ATENÇÃO: soma do fluxo impresso (R$ 686758.11) difere do valor total (R$ 687005) em R$ -246.89; conferir com a construtora.",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23809,8 +23707,8 @@
      "modalidade": "habite_se",
      "status": "disponivel",
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 503703.65. Garagem 10.35 m².",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23836,8 +23734,8 @@
      "modalidade": "habite_se",
      "status": "disponivel",
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 481566.4. Garagem 10.35 m².",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23863,8 +23761,8 @@
      "modalidade": "habite_se",
      "status": "disponivel",
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 483756.4. Garagem 10.35 m².",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23890,8 +23788,8 @@
      "modalidade": "habite_se",
      "status": "disponivel",
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 492516.4. Garagem 10.35 m².",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23922,8 +23820,8 @@
       "diferenca": -190
      },
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 494516.4. Garagem 10.35 m². ATENÇÃO: soma do fluxo impresso (R$ 677490) difere do valor total (R$ 677680) em R$ -190; conferir com a construtora.",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23949,8 +23847,8 @@
      "modalidade": "habite_se",
      "status": "disponivel",
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 496896.4. Garagem 10.35 m².",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -23976,8 +23874,8 @@
      "modalidade": "habite_se",
      "status": "disponivel",
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 499086.4. Garagem 10.35 m².",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -24003,8 +23901,8 @@
      "modalidade": "habite_se",
      "status": "disponivel",
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 501276.4. Garagem 10.35 m².",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -24030,8 +23928,8 @@
      "modalidade": "habite_se",
      "status": "disponivel",
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 503466.4. Garagem 10.35 m².",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -24057,8 +23955,8 @@
      "modalidade": "habite_se",
      "status": "disponivel",
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 505656.4. Garagem 10.35 m².",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -24084,8 +23982,8 @@
      "modalidade": "habite_se",
      "status": "disponivel",
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 507846.4. Garagem 10.35 m².",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -24111,8 +24009,8 @@
      "modalidade": "habite_se",
      "status": "disponivel",
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 510036.4. Garagem 10.35 m².",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -24143,8 +24041,8 @@
       "diferenca": 12
      },
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 479376.4. Garagem 10.35 m². ATENÇÃO: soma do fluxo impresso (R$ 656692) difere do valor total (R$ 656680) em R$ 12; conferir com a construtora.",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -24170,8 +24068,8 @@
      "modalidade": "habite_se",
      "status": "disponivel",
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 485946.4. Garagem 10.35 m².",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -24197,8 +24095,8 @@
      "modalidade": "habite_se",
      "status": "disponivel",
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 492516.4. Garagem 10.35 m².",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -24224,35 +24122,8 @@
      "modalidade": "habite_se",
      "status": "disponivel",
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 494706.4. Garagem 10.35 m².",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
-     "vistaMar": false
-    },
-    {
-     "unidade": "115",
-     "andar": 11,
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 73.36,
-     "vagas": "1 coletiva (solta)",
-     "valor": 680680,
-     "entrada": 68068,
-     "chaves": 0,
-     "fluxo": {
-      "entrada": 68068,
-      "chaves": 0,
-      "anualQtd": 2,
-      "anualVal": 23823.8,
-      "parcQtd": 20,
-      "parcVal": 3403.4,
-      "financiamento": 496896.4
-     },
-     "modalidade": "habite_se",
-     "status": "disponivel",
-     "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 496896.4. Garagem 10.35 m².",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     },
     {
@@ -24278,8 +24149,8 @@
      "modalidade": "habite_se",
      "status": "disponivel",
      "obs": "Habite-se: entrada, 20 parcelas fixas, 2 anuais (dez/2026 e dez/2027, fixas) e saldo final com INCC (financiamento) de R$ 473043.65. Garagem 10.35 m².",
-     "fonte": "Construtora (Habite-se, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Construtora (Habite-se, tabela de 14/12/2026)",
+     "tabela": "14/12/2026",
      "vistaMar": false
     }
    ]
@@ -45394,7 +45265,7 @@
    "tabelas": [
     {
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "atualizadoEm": "sem data (arquivo de 15/12/2026)",
+     "atualizadoEm": "sem data (arquivo de 28/12/2026)",
      "arquivo": "Romeu (Direto) / Romeu (Bancário) - Aptos 2 e 3 dorm (Forte).pdf"
     }
    ],
@@ -45407,20 +45278,21 @@
      "suites": 1,
      "area": 128.05,
      "valor": 946687.5,
-     "entrada": 94668.75,
-     "chaves": null,
+     "entrada": 47334.38,
+     "chaves": 47334.38,
      "fluxo": {
-      "entrada": 94668.75,
+      "entrada": 47334.38,
       "anualQtd": 3,
-      "anualVal": 15778.13,
+      "anualVal": 9466.88,
       "parcQtd": 36,
-      "parcVal": 2629.69,
-      "financiamento": 710015.63
+      "parcVal": 1840.78,
+      "chaves": 47334.38,
+      "financiamento": 757350.0
      },
      "status": "disponivel",
-     "obs": "Garden (3º pavimento). À vista R$ 889.886,25, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Garden (3º pavimento). À vista R$ 889.886,25, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false
     },
     {
@@ -45431,44 +45303,21 @@
      "suites": 1,
      "area": 158.61,
      "valor": 1261230.0,
-     "entrada": 126123.0,
-     "chaves": null,
+     "entrada": 63061.5,
+     "chaves": 63061.5,
      "fluxo": {
-      "entrada": 126123.0,
+      "entrada": 63061.5,
       "anualQtd": 3,
-      "anualVal": 21020.5,
+      "anualVal": 12612.3,
       "parcQtd": 36,
-      "parcVal": 3503.42,
-      "financiamento": 945922.5
+      "parcVal": 2452.39,
+      "chaves": 63061.5,
+      "financiamento": 1008984.0
      },
      "status": "disponivel",
-     "obs": "Garden (3º pavimento). À vista R$ 1.185.556,20, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Garden (3º pavimento). À vista R$ 1.185.556,20, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
-     "vistaMar": false
-    },
-    {
-     "unidade": "33",
-     "andar": 3,
-     "tipologia": "2 dorms com suíte (garden)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 74.12,
-     "valor": 592960.0,
-     "entrada": 59296.0,
-     "chaves": null,
-     "fluxo": {
-      "entrada": 59296.0,
-      "anualQtd": 3,
-      "anualVal": 9882.67,
-      "parcQtd": 36,
-      "parcVal": 1647.11,
-      "financiamento": 444720.0
-     },
-     "status": "disponivel",
-     "obs": "Garden (3º pavimento). À vista R$ 557.382,40, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
-     "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false
     },
     {
@@ -45479,20 +45328,21 @@
      "suites": 1,
      "area": 95.18,
      "valor": 761440.0,
-     "entrada": 76144.0,
-     "chaves": null,
+     "entrada": 38072.0,
+     "chaves": 38072.0,
      "fluxo": {
-      "entrada": 76144.0,
+      "entrada": 38072.0,
       "anualQtd": 3,
-      "anualVal": 12690.67,
+      "anualVal": 7614.4,
       "parcQtd": 36,
-      "parcVal": 2115.11,
-      "financiamento": 571080.0
+      "parcVal": 1480.58,
+      "chaves": 38072.0,
+      "financiamento": 609152.0
      },
      "status": "disponivel",
-     "obs": "Garden (3º pavimento). À vista R$ 715.753,60, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Garden (3º pavimento). À vista R$ 715.753,60, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false
     },
     {
@@ -45503,20 +45353,21 @@
      "suites": 1,
      "area": 74.25,
      "valor": 631125.0,
-     "entrada": 63112.5,
-     "chaves": null,
+     "entrada": 31556.25,
+     "chaves": 31556.25,
      "fluxo": {
-      "entrada": 63112.5,
+      "entrada": 31556.25,
       "anualQtd": 3,
-      "anualVal": 10518.75,
+      "anualVal": 6311.25,
       "parcQtd": 36,
-      "parcVal": 1753.13,
-      "financiamento": 473343.75
+      "parcVal": 1227.19,
+      "chaves": 31556.25,
+      "financiamento": 504900.0
      },
      "status": "disponivel",
-     "obs": "Final 1. À vista R$ 593.257,50, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 1. À vista R$ 593.257,50, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 1
     },
@@ -45528,20 +45379,21 @@
      "suites": 1,
      "area": 74.25,
      "valor": 643810.61,
-     "entrada": 64381.06,
-     "chaves": null,
+     "entrada": 32190.53,
+     "chaves": 32190.53,
      "fluxo": {
-      "entrada": 64381.06,
+      "entrada": 32190.53,
       "anualQtd": 3,
-      "anualVal": 10730.18,
+      "anualVal": 6438.11,
       "parcQtd": 36,
-      "parcVal": 1788.36,
-      "financiamento": 482857.96
+      "parcVal": 1251.85,
+      "chaves": 32190.53,
+      "financiamento": 515048.49
      },
      "status": "reservado",
-     "obs": "Final 1. À vista R$ 605.181,98, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 1. À vista R$ 605.181,98, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 1
     },
@@ -45553,20 +45405,21 @@
      "suites": 1,
      "area": 74.25,
      "valor": 656751.21,
-     "entrada": 65675.12,
-     "chaves": null,
+     "entrada": 32837.56,
+     "chaves": 32837.56,
      "fluxo": {
-      "entrada": 65675.12,
+      "entrada": 32837.56,
       "anualQtd": 3,
-      "anualVal": 10945.85,
+      "anualVal": 6567.51,
       "parcQtd": 36,
-      "parcVal": 1824.31,
-      "financiamento": 492563.41
+      "parcVal": 1277.02,
+      "chaves": 32837.56,
+      "financiamento": 525400.97
      },
      "status": "reservado",
-     "obs": "Final 1. À vista R$ 617.346,13, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 1. À vista R$ 617.346,13, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 1
     },
@@ -45578,20 +45431,21 @@
      "suites": 1,
      "area": 74.25,
      "valor": 669951.91,
-     "entrada": 66995.19,
-     "chaves": null,
+     "entrada": 33497.6,
+     "chaves": 33497.6,
      "fluxo": {
-      "entrada": 66995.19,
+      "entrada": 33497.6,
       "anualQtd": 3,
-      "anualVal": 11165.87,
+      "anualVal": 6699.52,
       "parcQtd": 36,
-      "parcVal": 1860.98,
-      "financiamento": 502463.93
+      "parcVal": 1302.68,
+      "chaves": 33497.6,
+      "financiamento": 535961.53
      },
      "status": "reservado",
-     "obs": "Final 1. À vista R$ 629.754,79, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 1. À vista R$ 629.754,79, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 1
     },
@@ -45603,20 +45457,21 @@
      "suites": 1,
      "area": 74.25,
      "valor": 683417.94,
-     "entrada": 68341.79,
-     "chaves": null,
+     "entrada": 34170.9,
+     "chaves": 34170.9,
      "fluxo": {
-      "entrada": 68341.79,
+      "entrada": 34170.9,
       "anualQtd": 3,
-      "anualVal": 11390.3,
+      "anualVal": 6834.18,
       "parcQtd": 36,
-      "parcVal": 1898.38,
-      "financiamento": 512563.46
+      "parcVal": 1328.87,
+      "chaves": 34170.9,
+      "financiamento": 546734.35
      },
      "status": "disponivel",
-     "obs": "Final 1. À vista R$ 642.412,86, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 1. À vista R$ 642.412,86, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 1
     },
@@ -45628,20 +45483,21 @@
      "suites": 1,
      "area": 74.25,
      "valor": 697154.64,
-     "entrada": 69714.64,
-     "chaves": null,
+     "entrada": 34857.73,
+     "chaves": 34857.73,
      "fluxo": {
-      "entrada": 69714.64,
+      "entrada": 34857.73,
       "anualQtd": 3,
-      "anualVal": 11619.24,
+      "anualVal": 6971.55,
       "parcQtd": 36,
-      "parcVal": 1936.51,
-      "financiamento": 522865.98
+      "parcVal": 1355.58,
+      "chaves": 34857.73,
+      "financiamento": 557723.71
      },
      "status": "disponivel",
-     "obs": "Final 1. Saldo do banco calculado como 75% (o valor impresso na tabela bancária saiu com erro). À vista R$ 655.325,36, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 1. Saldo do banco calculado como 75% (o valor impresso na tabela bancária saiu com erro). À vista R$ 655.325,36, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 1
     },
@@ -45653,20 +45509,21 @@
      "suites": 1,
      "area": 98.92,
      "valor": 840820.0,
-     "entrada": 84082.0,
-     "chaves": null,
+     "entrada": 42041.0,
+     "chaves": 42041.0,
      "fluxo": {
-      "entrada": 84082.0,
+      "entrada": 42041.0,
       "anualQtd": 3,
-      "anualVal": 14013.67,
+      "anualVal": 8408.2,
       "parcQtd": 36,
-      "parcVal": 2335.61,
-      "financiamento": 630615.0
+      "parcVal": 1634.93,
+      "chaves": 42041.0,
+      "financiamento": 672656.0
      },
      "status": "disponivel",
-     "obs": "Final 2. À vista R$ 790.370,80, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 2. À vista R$ 790.370,80, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 2
     },
@@ -45678,20 +45535,21 @@
      "suites": 1,
      "area": 98.92,
      "valor": 849228.2,
-     "entrada": 84922.82,
-     "chaves": null,
+     "entrada": 42461.41,
+     "chaves": 42461.41,
      "fluxo": {
-      "entrada": 84922.82,
+      "entrada": 42461.41,
       "anualQtd": 3,
-      "anualVal": 14153.8,
+      "anualVal": 8492.28,
       "parcQtd": 36,
-      "parcVal": 2358.97,
-      "financiamento": 636921.15
+      "parcVal": 1651.28,
+      "chaves": 42461.41,
+      "financiamento": 679382.56
      },
      "status": "disponivel",
-     "obs": "Final 2. À vista R$ 798.274,51, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 2. À vista R$ 798.274,51, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 2
     },
@@ -45703,20 +45561,21 @@
      "suites": 1,
      "area": 98.92,
      "valor": 857720.48,
-     "entrada": 85772.05,
-     "chaves": null,
+     "entrada": 42886.02,
+     "chaves": 42886.02,
      "fluxo": {
-      "entrada": 85772.05,
+      "entrada": 42886.02,
       "anualQtd": 3,
-      "anualVal": 14295.34,
+      "anualVal": 8577.2,
       "parcQtd": 36,
-      "parcVal": 2382.56,
-      "financiamento": 643290.36
+      "parcVal": 1667.79,
+      "chaves": 42886.02,
+      "financiamento": 686176.38
      },
      "status": "disponivel",
-     "obs": "Final 2. À vista R$ 806.257,25, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 2. À vista R$ 806.257,25, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 2
     },
@@ -45728,20 +45587,21 @@
      "suites": 1,
      "area": 98.92,
      "valor": 866297.69,
-     "entrada": 86629.77,
-     "chaves": null,
+     "entrada": 43314.88,
+     "chaves": 43314.88,
      "fluxo": {
-      "entrada": 86629.77,
+      "entrada": 43314.88,
       "anualQtd": 3,
-      "anualVal": 14438.29,
+      "anualVal": 8662.98,
       "parcQtd": 36,
-      "parcVal": 2406.38,
-      "financiamento": 649723.27
+      "parcVal": 1684.47,
+      "chaves": 43314.88,
+      "financiamento": 693038.15
      },
      "status": "disponivel",
-     "obs": "Final 2. À vista R$ 814.319,83, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 2. À vista R$ 814.319,83, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 2
     },
@@ -45753,20 +45613,21 @@
      "suites": 1,
      "area": 98.92,
      "valor": 874960.66,
-     "entrada": 87496.07,
-     "chaves": null,
+     "entrada": 43748.03,
+     "chaves": 43748.03,
      "fluxo": {
-      "entrada": 87496.07,
+      "entrada": 43748.03,
       "anualQtd": 3,
-      "anualVal": 14582.68,
+      "anualVal": 8749.61,
       "parcQtd": 36,
-      "parcVal": 2430.45,
-      "financiamento": 656220.5
+      "parcVal": 1701.31,
+      "chaves": 43748.03,
+      "financiamento": 699968.53
      },
      "status": "disponivel",
-     "obs": "Final 2. À vista R$ 822.463,02, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 2. À vista R$ 822.463,02, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 2
     },
@@ -45778,20 +45639,21 @@
      "suites": 1,
      "area": 98.92,
      "valor": 892547.37,
-     "entrada": 89254.74,
-     "chaves": null,
+     "entrada": 44627.37,
+     "chaves": 44627.37,
      "fluxo": {
-      "entrada": 89254.74,
+      "entrada": 44627.37,
       "anualQtd": 3,
-      "anualVal": 14875.79,
+      "anualVal": 8925.47,
       "parcQtd": 36,
-      "parcVal": 2479.3,
-      "financiamento": 669410.53
+      "parcVal": 1735.51,
+      "chaves": 44627.37,
+      "financiamento": 714037.9
      },
      "status": "disponivel",
-     "obs": "Final 2. À vista R$ 838.994,53, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 2. À vista R$ 838.994,53, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 2
     },
@@ -45803,20 +45665,21 @@
      "suites": 1,
      "area": 98.92,
      "valor": 910487.58,
-     "entrada": 91048.76,
-     "chaves": null,
+     "entrada": 45524.38,
+     "chaves": 45524.38,
      "fluxo": {
-      "entrada": 91048.76,
+      "entrada": 45524.38,
       "anualQtd": 3,
-      "anualVal": 15174.79,
+      "anualVal": 9104.88,
       "parcQtd": 36,
-      "parcVal": 2529.13,
-      "financiamento": 682865.69
+      "parcVal": 1770.39,
+      "chaves": 45524.38,
+      "financiamento": 728390.06
      },
      "status": "disponivel",
-     "obs": "Final 2. À vista R$ 855.858,32, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 2. À vista R$ 855.858,32, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 2
     },
@@ -45828,20 +45691,21 @@
      "suites": 1,
      "area": 98.92,
      "valor": 919592.45,
-     "entrada": 91959.25,
-     "chaves": null,
+     "entrada": 45979.62,
+     "chaves": 45979.62,
      "fluxo": {
-      "entrada": 91959.25,
+      "entrada": 45979.62,
       "anualQtd": 3,
-      "anualVal": 15326.54,
+      "anualVal": 9195.92,
       "parcQtd": 36,
-      "parcVal": 2554.42,
-      "financiamento": 689694.34
+      "parcVal": 1788.1,
+      "chaves": 45979.62,
+      "financiamento": 735673.96
      },
      "status": "disponivel",
-     "obs": "Final 2. À vista R$ 864.416,90, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 2. À vista R$ 864.416,90, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 2
     },
@@ -45853,20 +45717,21 @@
      "suites": 1,
      "area": 98.92,
      "valor": 928788.38,
-     "entrada": 92878.83,
-     "chaves": null,
+     "entrada": 46439.42,
+     "chaves": 46439.42,
      "fluxo": {
-      "entrada": 92878.83,
+      "entrada": 46439.42,
       "anualQtd": 3,
-      "anualVal": 15479.8,
+      "anualVal": 9287.88,
       "parcQtd": 36,
-      "parcVal": 2579.96,
-      "financiamento": 696591.28
+      "parcVal": 1805.98,
+      "chaves": 46439.42,
+      "financiamento": 743030.7
      },
      "status": "disponivel",
-     "obs": "Final 2. À vista R$ 873.061,07, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 2. À vista R$ 873.061,07, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 2
     },
@@ -45878,20 +45743,21 @@
      "suites": 1,
      "area": 66.46,
      "valor": 531680.0,
-     "entrada": 53168.0,
-     "chaves": null,
+     "entrada": 26584.0,
+     "chaves": 26584.0,
      "fluxo": {
-      "entrada": 53168.0,
+      "entrada": 26584.0,
       "anualQtd": 3,
-      "anualVal": 8861.33,
+      "anualVal": 5316.8,
       "parcQtd": 36,
-      "parcVal": 1476.89,
-      "financiamento": 398760.0
+      "parcVal": 1033.82,
+      "chaves": 26584.0,
+      "financiamento": 425344.0
      },
      "status": "disponivel",
-     "obs": "Final 3. À vista R$ 499.779,20, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 3. À vista R$ 499.779,20, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 3
     },
@@ -45903,20 +45769,21 @@
      "suites": 1,
      "area": 66.46,
      "valor": 536996.8,
-     "entrada": 53699.68,
-     "chaves": null,
+     "entrada": 26849.84,
+     "chaves": 26849.84,
      "fluxo": {
-      "entrada": 53699.68,
+      "entrada": 26849.84,
       "anualQtd": 3,
-      "anualVal": 8949.95,
+      "anualVal": 5369.97,
       "parcQtd": 36,
-      "parcVal": 1491.66,
-      "financiamento": 402747.6
+      "parcVal": 1044.16,
+      "chaves": 26849.84,
+      "financiamento": 429597.44
      },
      "status": "disponivel",
-     "obs": "Final 3. À vista R$ 504.776,99, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 3. À vista R$ 504.776,99, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 3
     },
@@ -45928,20 +45795,21 @@
      "suites": 1,
      "area": 66.46,
      "valor": 542366.77,
-     "entrada": 54236.68,
-     "chaves": null,
+     "entrada": 27118.34,
+     "chaves": 27118.34,
      "fluxo": {
-      "entrada": 54236.68,
+      "entrada": 27118.34,
       "anualQtd": 3,
-      "anualVal": 9039.45,
+      "anualVal": 5423.67,
       "parcQtd": 36,
-      "parcVal": 1506.57,
-      "financiamento": 406775.08
+      "parcVal": 1054.6,
+      "chaves": 27118.34,
+      "financiamento": 433893.42
      },
      "status": "disponivel",
-     "obs": "Final 3. À vista R$ 509.824,76, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 3. À vista R$ 509.824,76, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 3
     },
@@ -45953,20 +45821,21 @@
      "suites": 1,
      "area": 66.46,
      "valor": 553268.34,
-     "entrada": 55326.83,
-     "chaves": null,
+     "entrada": 27663.42,
+     "chaves": 27663.42,
      "fluxo": {
-      "entrada": 55326.83,
+      "entrada": 27663.42,
       "anualQtd": 3,
-      "anualVal": 9221.14,
+      "anualVal": 5532.68,
       "parcQtd": 36,
-      "parcVal": 1536.86,
-      "financiamento": 414951.26
+      "parcVal": 1075.8,
+      "chaves": 27663.42,
+      "financiamento": 442614.67
      },
      "status": "disponivel",
-     "obs": "Final 3. À vista R$ 520.072,24, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 3. À vista R$ 520.072,24, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 3
     },
@@ -45978,20 +45847,21 @@
      "suites": 1,
      "area": 66.46,
      "valor": 564389.03,
-     "entrada": 56438.9,
-     "chaves": null,
+     "entrada": 28219.45,
+     "chaves": 28219.45,
      "fluxo": {
-      "entrada": 56438.9,
+      "entrada": 28219.45,
       "anualQtd": 3,
-      "anualVal": 9406.48,
+      "anualVal": 5643.89,
       "parcQtd": 36,
-      "parcVal": 1567.75,
-      "financiamento": 423291.77
+      "parcVal": 1097.42,
+      "chaves": 28219.45,
+      "financiamento": 451511.22
      },
      "status": "disponivel",
-     "obs": "Final 3. À vista R$ 530.525,69, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 3. À vista R$ 530.525,69, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 3
     },
@@ -46003,20 +45873,21 @@
      "suites": 1,
      "area": 66.46,
      "valor": 570032.92,
-     "entrada": 57003.29,
-     "chaves": null,
+     "entrada": 28501.65,
+     "chaves": 28501.65,
      "fluxo": {
-      "entrada": 57003.29,
+      "entrada": 28501.65,
       "anualQtd": 3,
-      "anualVal": 9500.55,
+      "anualVal": 5700.33,
       "parcQtd": 36,
-      "parcVal": 1583.42,
-      "financiamento": 427524.69
+      "parcVal": 1108.4,
+      "chaves": 28501.65,
+      "financiamento": 456026.34
      },
      "status": "disponivel",
-     "obs": "Final 3. À vista R$ 535.830,95, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 3. À vista R$ 535.830,95, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 3
     },
@@ -46028,20 +45899,21 @@
      "suites": 1,
      "area": 66.46,
      "valor": 575733.25,
-     "entrada": 57573.33,
-     "chaves": null,
+     "entrada": 28786.66,
+     "chaves": 28786.66,
      "fluxo": {
-      "entrada": 57573.33,
+      "entrada": 28786.66,
       "anualQtd": 3,
-      "anualVal": 9595.55,
+      "anualVal": 5757.33,
       "parcQtd": 36,
-      "parcVal": 1599.26,
-      "financiamento": 431799.94
+      "parcVal": 1119.48,
+      "chaves": 28786.66,
+      "financiamento": 460586.6
      },
      "status": "disponivel",
-     "obs": "Final 3. À vista R$ 541.189,26, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 3. À vista R$ 541.189,26, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 3
     },
@@ -46053,20 +45925,21 @@
      "suites": 1,
      "area": 66.46,
      "valor": 581490.59,
-     "entrada": 58149.06,
-     "chaves": null,
+     "entrada": 29074.53,
+     "chaves": 29074.53,
      "fluxo": {
-      "entrada": 58149.06,
+      "entrada": 29074.53,
       "anualQtd": 3,
-      "anualVal": 9691.51,
+      "anualVal": 5814.91,
       "parcQtd": 36,
-      "parcVal": 1615.25,
-      "financiamento": 436117.94
+      "parcVal": 1130.68,
+      "chaves": 29074.53,
+      "financiamento": 465192.47
      },
      "status": "disponivel",
-     "obs": "Final 3. À vista R$ 546.601,15, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 3. À vista R$ 546.601,15, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 3
     },
@@ -46078,20 +45951,21 @@
      "suites": 1,
      "area": 66.46,
      "valor": 587305.49,
-     "entrada": 58730.55,
-     "chaves": null,
+     "entrada": 29365.27,
+     "chaves": 29365.27,
      "fluxo": {
-      "entrada": 58730.55,
+      "entrada": 29365.27,
       "anualQtd": 3,
-      "anualVal": 9788.42,
+      "anualVal": 5873.05,
       "parcQtd": 36,
-      "parcVal": 1631.4,
-      "financiamento": 440479.12
+      "parcVal": 1141.98,
+      "chaves": 29365.27,
+      "financiamento": 469844.39
      },
      "status": "disponivel",
-     "obs": "Final 3. À vista R$ 552.067,16, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 3. À vista R$ 552.067,16, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 3
     },
@@ -46103,20 +45977,21 @@
      "suites": 1,
      "area": 73.61,
      "valor": 588880.0,
-     "entrada": 58888.0,
-     "chaves": null,
+     "entrada": 29444.0,
+     "chaves": 29444.0,
      "fluxo": {
-      "entrada": 58888.0,
+      "entrada": 29444.0,
       "anualQtd": 3,
-      "anualVal": 9814.67,
+      "anualVal": 5888.8,
       "parcQtd": 36,
-      "parcVal": 1635.78,
-      "financiamento": 441660.0
+      "parcVal": 1145.04,
+      "chaves": 29444.0,
+      "financiamento": 471104.0
      },
      "status": "disponivel",
-     "obs": "Final 4. À vista R$ 553.547,20, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 4. À vista R$ 553.547,20, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 4
     },
@@ -46128,20 +46003,21 @@
      "suites": 1,
      "area": 73.61,
      "valor": 594768.8,
-     "entrada": 59476.88,
-     "chaves": null,
+     "entrada": 29738.44,
+     "chaves": 29738.44,
      "fluxo": {
-      "entrada": 59476.88,
+      "entrada": 29738.44,
       "anualQtd": 3,
-      "anualVal": 9912.81,
+      "anualVal": 5947.69,
       "parcQtd": 36,
-      "parcVal": 1652.14,
-      "financiamento": 446076.6
+      "parcVal": 1156.49,
+      "chaves": 29738.44,
+      "financiamento": 475815.04
      },
      "status": "disponivel",
-     "obs": "Final 4. À vista R$ 559.082,67, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 4. À vista R$ 559.082,67, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 4
     },
@@ -46153,20 +46029,21 @@
      "suites": 1,
      "area": 73.61,
      "valor": 600716.49,
-     "entrada": 60071.65,
-     "chaves": null,
+     "entrada": 30035.82,
+     "chaves": 30035.82,
      "fluxo": {
-      "entrada": 60071.65,
+      "entrada": 30035.82,
       "anualQtd": 3,
-      "anualVal": 10011.94,
+      "anualVal": 6007.16,
       "parcQtd": 36,
-      "parcVal": 1668.66,
-      "financiamento": 450537.37
+      "parcVal": 1168.06,
+      "chaves": 30035.82,
+      "financiamento": 480573.19
      },
      "status": "disponivel",
-     "obs": "Final 4. À vista R$ 564.673,50, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 4. À vista R$ 564.673,50, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 4
     },
@@ -46178,20 +46055,21 @@
      "suites": 1,
      "area": 73.61,
      "valor": 612790.89,
-     "entrada": 61279.09,
-     "chaves": null,
+     "entrada": 30639.54,
+     "chaves": 30639.54,
      "fluxo": {
-      "entrada": 61279.09,
+      "entrada": 30639.54,
       "anualQtd": 3,
-      "anualVal": 10213.18,
+      "anualVal": 6127.91,
       "parcQtd": 36,
-      "parcVal": 1702.2,
-      "financiamento": 459593.17
+      "parcVal": 1191.54,
+      "chaves": 30639.54,
+      "financiamento": 490232.71
      },
      "status": "disponivel",
-     "obs": "Final 4. À vista R$ 576.023,44, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 4. À vista R$ 576.023,44, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 4
     },
@@ -46203,20 +46081,21 @@
      "suites": 1,
      "area": 73.61,
      "valor": 618918.8,
-     "entrada": 61891.88,
-     "chaves": null,
+     "entrada": 30945.94,
+     "chaves": 30945.94,
      "fluxo": {
-      "entrada": 61891.88,
+      "entrada": 30945.94,
       "anualQtd": 3,
-      "anualVal": 10315.31,
+      "anualVal": 6189.19,
       "parcQtd": 36,
-      "parcVal": 1719.22,
-      "financiamento": 464189.1
+      "parcVal": 1203.45,
+      "chaves": 30945.94,
+      "financiamento": 495135.04
      },
      "status": "disponivel",
-     "obs": "Final 4. À vista R$ 581.783,67, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 4. À vista R$ 581.783,67, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 4
     },
@@ -46228,20 +46107,21 @@
      "suites": 1,
      "area": 73.61,
      "valor": 625107.99,
-     "entrada": 62510.8,
-     "chaves": null,
+     "entrada": 31255.4,
+     "chaves": 31255.4,
      "fluxo": {
-      "entrada": 62510.8,
+      "entrada": 31255.4,
       "anualQtd": 3,
-      "anualVal": 10418.47,
+      "anualVal": 6251.08,
       "parcQtd": 36,
-      "parcVal": 1736.41,
-      "financiamento": 468830.99
+      "parcVal": 1215.49,
+      "chaves": 31255.4,
+      "financiamento": 500086.39
      },
      "status": "disponivel",
-     "obs": "Final 4. À vista R$ 587.601,51, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 4. À vista R$ 587.601,51, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 4
     },
@@ -46253,20 +46133,21 @@
      "suites": 1,
      "area": 73.61,
      "valor": 631359.07,
-     "entrada": 63135.91,
-     "chaves": null,
+     "entrada": 31567.95,
+     "chaves": 31567.95,
      "fluxo": {
-      "entrada": 63135.91,
+      "entrada": 31567.95,
       "anualQtd": 3,
-      "anualVal": 10522.65,
+      "anualVal": 6313.59,
       "parcQtd": 36,
-      "parcVal": 1753.78,
-      "financiamento": 473519.3
+      "parcVal": 1227.64,
+      "chaves": 31567.95,
+      "financiamento": 505087.26
      },
      "status": "disponivel",
-     "obs": "Final 4. À vista R$ 593.477,52, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 4. À vista R$ 593.477,52, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 4
     },
@@ -46278,20 +46159,21 @@
      "suites": 1,
      "area": 73.61,
      "valor": 637672.66,
-     "entrada": 63767.27,
-     "chaves": null,
+     "entrada": 31883.63,
+     "chaves": 31883.63,
      "fluxo": {
-      "entrada": 63767.27,
+      "entrada": 31883.63,
       "anualQtd": 3,
-      "anualVal": 10627.88,
+      "anualVal": 6376.73,
       "parcQtd": 36,
-      "parcVal": 1771.31,
-      "financiamento": 478254.5
+      "parcVal": 1239.92,
+      "chaves": 31883.63,
+      "financiamento": 510138.13
      },
      "status": "disponivel",
-     "obs": "Final 4. À vista R$ 599.412,30, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 4. À vista R$ 599.412,30, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 4
     },
@@ -46303,20 +46185,21 @@
      "suites": 1,
      "area": 73.61,
      "valor": 644049.38,
-     "entrada": 64404.93,
-     "chaves": null,
+     "entrada": 32202.47,
+     "chaves": 32202.47,
      "fluxo": {
-      "entrada": 64404.93,
+      "entrada": 32202.47,
       "anualQtd": 3,
-      "anualVal": 10734.15,
+      "anualVal": 6440.49,
       "parcQtd": 36,
-      "parcVal": 1806.91,
-      "financiamento": 483037.03
+      "parcVal": 1252.32,
+      "chaves": 32202.47,
+      "financiamento": 515239.5
      },
      "status": "disponivel",
-     "obs": "Final 4. À vista R$ 605.406,42, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 4. À vista R$ 605.406,42, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 4
     },
@@ -46328,20 +46211,21 @@
      "suites": 1,
      "area": 73.61,
      "valor": 650489.88,
-     "entrada": 65048.99,
-     "chaves": null,
+     "entrada": 32524.49,
+     "chaves": 32524.49,
      "fluxo": {
-      "entrada": 65048.99,
+      "entrada": 32524.49,
       "anualQtd": 3,
-      "anualVal": 10841.5,
+      "anualVal": 6504.9,
       "parcQtd": 36,
-      "parcVal": 1806.92,
-      "financiamento": 487867.41
+      "parcVal": 1264.84,
+      "chaves": 32524.49,
+      "financiamento": 520391.9
      },
      "status": "disponivel",
-     "obs": "Final 4. À vista R$ 611.460,48, Tabela bancária: entrada 10% + 3 anuais (5%) + 36 mensais (10%) + financiamento 75%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
+     "obs": "Final 4. À vista R$ 611.460,48, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
      "fonte": "Residencial Romeu (tabelas fluxo e bancário do Drive, dez/2026)",
-     "tabela": "sem data (arquivo de 15/12/2026)",
+     "tabela": "sem data (arquivo de 28/12/2026)",
      "vistaMar": false,
      "final": 4
     }
@@ -49750,9 +49634,9 @@
    },
    "tabelas": [
     {
-     "fonte": "Litoral Incorporadora (imóveis para venda, tabela de 03/12/2026)",
+     "fonte": "Litoral Incorporadora (imóveis para venda, tabela de 28/12/2026)",
      "contato": "Litoral Construtora (13) 3471-4580",
-     "atualizadoEm": "03/12/2026",
+     "atualizadoEm": "28/12/2026",
      "arquivo": "arcoli 4.pdf (WhatsApp)"
     }
    ],
@@ -49770,8 +49654,8 @@
      "obs": "Pronto, chave na construtora. R$ 430.000 à vista ou R$ 440.000 com financiamento bancário. Sala com terraço, 1 banheiro, área de serviço. IPTU R$ 449,29; condomínio R$ 648,80.",
      "cond": 648.8,
      "iptu": 449.29,
-     "fonte": "Litoral Incorporadora (imóveis para venda, tabela de 03/12/2026)",
-     "tabela": "03/12/2026",
+     "fonte": "Litoral Incorporadora (imóveis para venda, tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     }
    ]

@@ -3317,7 +3317,7 @@
      "area": 86.75,
      "valor": 958052.47,
      "entrada": 191610.49,
-     "status": "disponivel",
+     "status": "reservado",
      "obs": "1 vaga",
      "fluxo": {
       "entrada": 191610.49,
@@ -3499,25 +3499,6 @@
       "parcVal": 11133.04
      },
      "final": 2
-    },
-    {
-     "unidade": "93",
-     "andar": 9,
-     "tipologia": "2 dorms (1 suíte)",
-     "area": 70.72,
-     "valor": 799000.88,
-     "entrada": 159800.18,
-     "status": "reservado",
-     "obs": "1 vaga",
-     "fluxo": {
-      "entrada": 159800.18,
-      "chaves": 159800.18,
-      "anualQtd": 10,
-      "anualVal": 11545.56,
-      "parcQtd": 120,
-      "parcVal": 3032.87
-     },
-     "final": 3
     },
     {
      "unidade": "193",
@@ -3887,7 +3868,7 @@
      "area": 73.92,
      "valor": 758987.36,
      "entrada": 159387.35,
-     "status": "disponivel",
+     "status": "reservado",
      "obs": "1 vaga",
      "fluxo": {
       "entrada": 159387.35,
@@ -3900,8 +3881,8 @@
      "final": 5
     }
    ],
-   "fonte": "Tabela Res. Porto Marina – atualizada em 17/12/2026 (Plascom Construtora)",
-   "atualizadoEm": "17/12/2026 (válida até 31/12/2026)",
+   "fonte": "Tabela Res. Porto Marina – atualizada em 21/12/2026 (Plascom Construtora)",
+   "atualizadoEm": "21/12/2026 (válida até 31/12/2026)",
    "entrega": "Ago/2027",
    "endereco": "Av. Pres. Castelo Branco, 12.192 (esq. Av. Lincoln) – Vila Caiçara, Praia Grande",
    "contato": "Plantão de vendas (13) 3596-8587 · Gestor imobiliário (13) 99784-9019 · plascom@plascomconstrutora.com.br · @construtoraplacompg",
@@ -17627,16 +17608,6 @@
      "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
     },
     {
-     "unidade": "104",
-     "andar": 10,
-     "final": 4,
-     "tipologia": "2 dorm",
-     "area": 77.88,
-     "valor": 515000,
-     "status": "disponivel",
-     "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
-    },
-    {
      "unidade": "105",
      "andar": 10,
      "final": 5,
@@ -17703,7 +17674,7 @@
      "tipologia": "2 dorm",
      "area": 77.88,
      "valor": 540000,
-     "status": "disponivel",
+     "status": "reservado",
      "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
     },
     {
@@ -17717,8 +17688,8 @@
      "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
     }
    ],
-   "fonte": "Litoral Incorporadora (imóveis para venda, tabela de 03/12/2026)",
-   "atualizadoEm": "03/12/2026",
+   "fonte": "Litoral Incorporadora (imóveis para venda, tabela de 28/12/2026)",
+   "atualizadoEm": "28/12/2026",
    "modalidade": "bancario",
    "entrega": "Entregue",
    "endereco": "Rua Vinte e Três de Maio, nº 376 - Vila Mirim, Praia Grande/SP",
@@ -17868,8 +17839,8 @@
      "obs": "1 vaga · pronto, chaves na construtora; à vista ou financiamento bancário"
     }
    ],
-   "fonte": "Litoral Incorporadora (imóveis para venda, tabela de 03/12/2026)",
-   "atualizadoEm": "03/12/2026",
+   "fonte": "Litoral Incorporadora (imóveis para venda, tabela de 28/12/2026)",
+   "atualizadoEm": "28/12/2026",
    "modalidade": "bancario",
    "entrega": "Entregue",
    "endereco": "Rua Vinte e Três de Maio, nº 376 - Vila Mirim, Praia Grande/SP",

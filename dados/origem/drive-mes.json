@@ -3748,19 +3748,6 @@
    ],
    "unidades": [
     {
-     "unidade": "01",
-     "tipologia": "Casa 2 suítes (Padrão)",
-     "categoria": "casa",
-     "dorm": 2,
-     "suites": 2,
-     "valor": 379990,
-     "status": "disponivel",
-     "obs": "Acabamento premium, lavabo, churrasqueira. Entrega prevista em março/2027.",
-     "fonte": "New Start Home Construtora (tabela 2026)",
-     "contato": "New Start Home",
-     "tabela": "2026"
-    },
-    {
      "unidade": "02",
      "tipologia": "Casa 2 suítes (Padrão)",
      "categoria": "casa",
@@ -3780,19 +3767,6 @@
      "dorm": 2,
      "suites": 2,
      "valor": 399990,
-     "status": "disponivel",
-     "obs": "Acabamento premium, lavabo, churrasqueira. Entrega prevista em março/2027.",
-     "fonte": "New Start Home Construtora (tabela 2026)",
-     "contato": "New Start Home",
-     "tabela": "2026"
-    },
-    {
-     "unidade": "04",
-     "tipologia": "Casa 2 suítes (Piscina privativa)",
-     "categoria": "casa",
-     "dorm": 2,
-     "suites": 2,
-     "valor": 479990,
      "status": "disponivel",
      "obs": "Acabamento premium, lavabo, churrasqueira. Entrega prevista em março/2027.",
      "fonte": "New Start Home Construtora (tabela 2026)",
@@ -3829,7 +3803,7 @@
      "suites": 2,
      "area": 137.44,
      "vagas": "",
-     "valor": 1100000,
+     "valor": 1199900,
      "status": "disponivel",
      "obs": "A 100 m do mar, piscina com jacuzzi, churrasqueira, 4 banheiros, alto padrão. Obras iniciadas em maio/2026, entrega prevista em outubro/2026.",
      "fonte": "New Start Home Construtora (tabela 2026)",
@@ -4481,9 +4455,9 @@
    "fase": "pronto",
    "tabelas": [
     {
-     "fonte": "Adriano's Imóveis (tabela de exclusividades, outubro/2026)",
+     "fonte": "Adriano's Imóveis (tabela de exclusividades, dezembro/2026)",
      "contato": "(13) 97412-2695",
-     "atualizadoEm": "outubro/2026",
+     "atualizadoEm": "dezembro/2026",
      "arquivo": "9. REVENDAS/2. CASAS/ADRIANOS - Casa 2 dorm (Caiçara) + Sobrado 2 dorm (Guilhermina) + Sobrado 4 dorm (Tupi).pdf"
     }
    ],
@@ -4500,9 +4474,9 @@
      "iptu": 250,
      "status": "disponivel",
      "obs": "Terreno 10 x 15 m (150 m²), 2 banheiros, garagem para 3 carros, zona 2. Somente à vista. Chaves: agendar. Comissão 6% (fifty).",
-     "fonte": "Adriano's Imóveis (tabela de exclusividades, outubro/2026)",
+     "fonte": "Adriano's Imóveis (tabela de exclusividades, dezembro/2026)",
      "contato": "(13) 97412-2695",
-     "tabela": "outubro/2026"
+     "tabela": "dezembro/2026"
     }
    ],
    "notas": []
@@ -4516,9 +4490,9 @@
    "fase": "pronto",
    "tabelas": [
     {
-     "fonte": "Adriano's Imóveis (tabela de exclusividades, outubro/2026)",
+     "fonte": "Adriano's Imóveis (tabela de exclusividades, dezembro/2026)",
      "contato": "(13) 97412-2695",
-     "atualizadoEm": "outubro/2026",
+     "atualizadoEm": "dezembro/2026",
      "arquivo": "9. REVENDAS/2. CASAS/ADRIANOS - Casa 2 dorm (Caiçara) + Sobrado 2 dorm (Guilhermina) + Sobrado 4 dorm (Tupi).pdf"
     }
    ],
@@ -4534,9 +4508,9 @@
      "iptu": 190,
      "status": "disponivel",
      "obs": "Entrada lateral individual, mobiliado, lavabo no térreo; 100 m da pista. Sem condomínio. Estuda propostas; aceita financiamento bancário. Comissão 5%.",
-     "fonte": "Adriano's Imóveis (tabela de exclusividades, outubro/2026)",
+     "fonte": "Adriano's Imóveis (tabela de exclusividades, dezembro/2026)",
      "contato": "(13) 97412-2695",
-     "tabela": "outubro/2026"
+     "tabela": "dezembro/2026"
     }
    ],
    "notas": []
@@ -4550,9 +4524,9 @@
    "fase": "pronto",
    "tabelas": [
     {
-     "fonte": "Adriano's Imóveis (tabela de exclusividades, outubro/2026)",
+     "fonte": "Adriano's Imóveis (tabela de exclusividades, dezembro/2026)",
      "contato": "(13) 97412-2695",
-     "atualizadoEm": "outubro/2026",
+     "atualizadoEm": "dezembro/2026",
      "arquivo": "9. REVENDAS/2. CASAS/ADRIANOS - Casa 2 dorm (Caiçara) + Sobrado 2 dorm (Guilhermina) + Sobrado 4 dorm (Tupi).pdf"
     }
    ],
@@ -4566,10 +4540,10 @@
      "vagas": "2",
      "valor": 540000,
      "status": "disponivel",
-     "obs": "150 m do mar. Portão automático, suítes com sacada, cozinha com copa, churrasqueira no fundo. Aceita financiamento bancário. Comissão 6% (fifty).",
-     "fonte": "Adriano's Imóveis (tabela de exclusividades, outubro/2026)",
+     "obs": "150 m do mar. Portão automático, suítes com sacada, cozinha com copa, churrasqueira no fundo. Aceita financiamento bancário. Na tabela de dez/2026 o valor aparece como \"R$ XXX MIL\": confirmar o preço com a Adriano's. Comissão 5%.",
+     "fonte": "Adriano's Imóveis (tabela de exclusividades, dezembro/2026)",
      "contato": "(13) 97412-2695",
-     "tabela": "outubro/2026"
+     "tabela": "dezembro/2026"
     }
    ],
    "notas": []
@@ -4583,9 +4557,9 @@
    "fase": "pronto",
    "tabelas": [
     {
-     "fonte": "Adriano's Imóveis (tabela de exclusividades, outubro/2026)",
+     "fonte": "Adriano's Imóveis (tabela de exclusividades, dezembro/2026)",
      "contato": "(13) 97412-2695",
-     "atualizadoEm": "outubro/2026",
+     "atualizadoEm": "dezembro/2026",
      "arquivo": "9. REVENDAS/3. COMERCIAL/ADRIANOS - Loja (Aviação).pdf"
     }
    ],
@@ -4602,9 +4576,9 @@
      "iptu": 150,
      "status": "disponivel",
      "obs": "2 portas de aço, banheiro dividido em dois, 40 m² construídos. Imóvel escriturado. Comissão 6% (fifty).",
-     "fonte": "Adriano's Imóveis (tabela de exclusividades, outubro/2026)",
+     "fonte": "Adriano's Imóveis (tabela de exclusividades, dezembro/2026)",
      "contato": "(13) 97412-2695",
-     "tabela": "outubro/2026"
+     "tabela": "dezembro/2026"
     }
    ],
    "notas": []
@@ -4618,9 +4592,9 @@
    "fase": "pronto",
    "tabelas": [
     {
-     "fonte": "Adriano's Imóveis (tabela de exclusividades, outubro/2026)",
+     "fonte": "Adriano's Imóveis (tabela de exclusividades, dezembro/2026)",
      "contato": "(13) 97412-2695",
-     "atualizadoEm": "outubro/2026",
+     "atualizadoEm": "dezembro/2026",
      "arquivo": "9. REVENDAS/2. CASAS/ADRIANOS - Casa 2 dorm (Caiçara) + Sobrado 2 dorm (Guilhermina) + Sobrado 4 dorm (Tupi).pdf"
     }
    ],
@@ -4636,10 +4610,10 @@
      "cond": 500,
      "iptu": 370,
      "status": "disponivel",
-     "obs": "200 m do mar, apartamento de frente para a rua. Lazer: piscina, salões, ginástica. Imóvel escriturado; aceita financiamento bancário. Comissão 6% (fifty).",
-     "fonte": "Adriano's Imóveis (tabela de exclusividades, outubro/2026)",
+     "obs": "200 m do mar, apartamento de frente para a rua. Lazer: piscina, salões, ginástica. Imóvel escriturado; aceita financiamento bancário. A tabela de dez/2026 traz a marca RESERVADO junto deste anúncio: confirmar disponibilidade. Comissão 6% (fifty).",
+     "fonte": "Adriano's Imóveis (tabela de exclusividades, dezembro/2026)",
      "contato": "(13) 97412-2695",
-     "tabela": "outubro/2026"
+     "tabela": "dezembro/2026"
     }
    ],
    "notas": []
@@ -5183,8 +5157,8 @@
      "area": 56.99,
      "vagas": "1",
      "valor": 360000,
-     "status": "disponivel",
-     "obs": "Sacada com suíte. Laudo R$ 467.000; crédito aprovado com 100% de financiamento. Porcelanato, teto rebaixado. Alberto Lipe (13) 99678-5042. Comissão 5%.",
+     "status": "reservado",
+     "obs": "RESERVADA na tabela de dez/2026. Sacada com suíte. Laudo R$ 467.000; crédito aprovado com 100% de financiamento. Porcelanato, teto rebaixado. Alberto Lipe (13) 99678-5042. Comissão 5%.",
      "fonte": "William Buongiovanni (tabela de casas em condomínio)",
      "contato": "William (13) 99770-0999 · Alberto Lipe (13) 99678-5042",
      "tabela": "07/12/2026"

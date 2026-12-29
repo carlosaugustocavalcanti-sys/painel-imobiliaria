@@ -372,15 +372,6 @@
    "end": ""
   },
   {
-   "id": "g51",
-   "nome": "AP21522",
-   "cidade": "Praia Grande",
-   "bairro": "Caiçara",
-   "cat": "pronto",
-   "entrega": "",
-   "end": ""
-  },
-  {
    "id": "g53",
    "nome": "Cód. 954",
    "cidade": "Praia Grande",
@@ -2492,29 +2483,6 @@
    "ct": "Wellington (13) 99631-9271",
    "obs": "Semi mobiliado, lavabo, lazer completo. | Financia: Financiamento bancário ou à vista | Comissão: 4%",
    "conf": false
-  },
-  {
-   "el": "e",
-   "g": "g51",
-   "fonte": "Praia Imóveis",
-   "tab": "Praia Imóveis 28/09/2026",
-   "ap": "—",
-   "tipo": "",
-   "dorm": 2,
-   "su": 2,
-   "area": 92,
-   "vg": "1",
-   "valor": 450000,
-   "vp": null,
-   "cond": null,
-   "iptu": null,
-   "vista": "Vista para o mar (100 m da praia)",
-   "st": "d",
-   "fase": "Pronto",
-   "ent": "",
-   "ct": "(13) 97406-3839 · (13) 3356-5176",
-   "obs": "Prédio com elevador e home box. Visita só com agendamento. | Financia: Aceita financiamento bancário | Comissão: Fifty 6%",
-   "conf": true
   },
   {
    "el": "",

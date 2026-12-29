@@ -78,7 +78,7 @@ const WR = { fonte: 'WR Empreendimentos', contato: '(13) 3034-0548 · corretores
 const CHENRIQUE = { fonte: 'Cláudio Henrique (tabela de 09/07/2026)', contato: '(13) 98843-8891', data: '09/07/2026' };
 const OCEANIC = { fonte: 'Oceanic Imóveis (tabela de 15/12/2026)', contato: '(13) 99682-7045', data: '15/12/2026' };
 const SERGIO = { fonte: 'Sérgio Mendes', contato: '(13) 99724-0787', data: 'sem data (arquivo de 27/10/2026)' };
-const ADRIANOS = { fonte: "Adriano's Imóveis (tabela de exclusividades, outubro/2026)", contato: '(13) 97412-2695', data: 'outubro/2026' };
+const ADRIANOS = { fonte: "Adriano's Imóveis (tabela de exclusividades, dezembro/2026)", contato: '(13) 97412-2695', data: 'dezembro/2026' };
 const ERICK = { fonte: 'Erick Pereira (tabela de 22/10/2026)', contato: '(13) 98127-8835', data: '22/10/2026' };
 const MERITO = { fonte: 'Mérito Imóveis (tabela atualizada em 24/10/2026)', contato: 'Marta (13) 99793-5554 · Beatriz (13) 98881-8770 · Mérito (13) 3491-1001', data: '24/10/2026' };
 const MERITO_PDF = 'Downloads/TABELA MÉRITO IMÓVEIS - OUTUBRO ATUALIZADA.pdf (enviada pelo Carlos em 28/10/2026)';
@@ -1075,7 +1075,7 @@ const predios = [
     entrega: 'Mar/2027',
     notas: ['New Start Home. Condomínio de 4 casas de 55 a 77 m², 2 suítes, lavabo, piscina e churrasqueira. Obras iniciadas em maio/2026. Endereço não informado; mapa por nome.'],
     tabelas: tab(NSH, PREFIXO + '2. CASAS/NSH - Casa 3 dorm (Mirim).pdf'),
-    unidades: [['01', 379990, 'Padrão'], ['02', 399990, 'Padrão'], ['03', 399990, 'Padrão'], ['04', 479990, 'Piscina privativa']].map(([un, valor, dif]) => rv(NSH, { un, categoria: 'casa', tipologia: 'Casa 2 suítes (' + dif + ')', dorm: 2, suites: 2, valor, obs: 'Acabamento premium, lavabo, churrasqueira. Entrega prevista em março/2027.' })),
+    unidades: [['02', 399990, 'Padrão'], ['03', 399990, 'Padrão']].map(([un, valor, dif]) => rv(NSH, { un, categoria: 'casa', tipologia: 'Casa 2 suítes (' + dif + ')', dorm: 2, suites: 2, valor, obs: 'Acabamento premium, lavabo, churrasqueira. Entrega prevista em março/2027.' })),
   },
   {
     id: 'casa-nsh-maracana-esquina',
@@ -1087,7 +1087,7 @@ const predios = [
     entrega: 'Out/2026',
     notas: ['Endereço não informado na tabela; mapa por nome.'],
     tabelas: tab(NSH, PREFIXO + '2. CASAS/NSH - Casa 3 dorm (Mirim).pdf'),
-    unidades: [rv(NSH, { un: 'Casa', categoria: 'casa', tipologia: 'Casa de esquina 3 dorms (2 suítes)', dorm: 3, suites: 2, area: 137.44, vagas: '', valor: 1100000, vistaMar: false, obs: 'A 100 m do mar, piscina com jacuzzi, churrasqueira, 4 banheiros, alto padrão. Obras iniciadas em maio/2026, entrega prevista em outubro/2026.' })],
+    unidades: [rv(NSH, { un: 'Casa', categoria: 'casa', tipologia: 'Casa de esquina 3 dorms (2 suítes)', dorm: 3, suites: 2, area: 137.44, vagas: '', valor: 1199900, vistaMar: false, obs: 'A 100 m do mar, piscina com jacuzzi, churrasqueira, 4 banheiros, alto padrão. Obras iniciadas em maio/2026, entrega prevista em outubro/2026.' })],
   },
   {
     id: 'sobrados-jardim-matilde',
@@ -1252,7 +1252,7 @@ const predios = [
     endereco: 'Rua Uruguai, 162 - Vila Guilhermina - Praia Grande/SP',
     fase: 'pronto',
     tabelas: tab(ADRIANOS, PREFIXO + '2. CASAS/ADRIANOS - Casa 2 dorm (Caiçara) + Sobrado 2 dorm (Guilhermina) + Sobrado 4 dorm (Tupi).pdf'),
-    unidades: [rv(ADRIANOS, { un: 'Sobrado', categoria: 'casa', tipologia: 'Sobrado 2 suítes', dorm: 2, suites: 2, vagas: '2', valor: 540000, obs: '150 m do mar. Portão automático, suítes com sacada, cozinha com copa, churrasqueira no fundo. Aceita financiamento bancário. Comissão 6% (fifty).' })],
+    unidades: [rv(ADRIANOS, { un: 'Sobrado', categoria: 'casa', tipologia: 'Sobrado 2 suítes', dorm: 2, suites: 2, vagas: '2', valor: 540000, obs: '150 m do mar. Portão automático, suítes com sacada, cozinha com copa, churrasqueira no fundo. Aceita financiamento bancário. Na tabela de dez/2026 o valor aparece como "R$ XXX MIL": confirmar o preço com a Adriano\'s. Comissão 5%.' })],
   },
   {
     id: 'loja-kennedy-3795',
@@ -1272,7 +1272,7 @@ const predios = [
     endereco: 'Rua Guaianazes, 292 - Vila Tupi - Praia Grande/SP',
     fase: 'pronto',
     tabelas: tab(ADRIANOS, PREFIXO + '2. CASAS/ADRIANOS - Casa 2 dorm (Caiçara) + Sobrado 2 dorm (Guilhermina) + Sobrado 4 dorm (Tupi).pdf'),
-    unidades: [rv(ADRIANOS, { un: 'Frente rua', dorm: 2, suites: 1, area: 90, vagas: '', valor: 540000, cond: 500, iptu: 370, obs: '200 m do mar, apartamento de frente para a rua. Lazer: piscina, salões, ginástica. Imóvel escriturado; aceita financiamento bancário. Comissão 6% (fifty).' })],
+    unidades: [rv(ADRIANOS, { un: 'Frente rua', dorm: 2, suites: 1, area: 90, vagas: '', valor: 540000, cond: 500, iptu: 370, obs: '200 m do mar, apartamento de frente para a rua. Lazer: piscina, salões, ginástica. Imóvel escriturado; aceita financiamento bancário. A tabela de dez/2026 traz a marca RESERVADO junto deste anúncio: confirmar disponibilidade. Comissão 6% (fifty).' })],
   },
   // Tabela da Mérito Imóveis (atualização 24/10/2026). O Copacabana Beach dela (R$ 1,85 mi) já estava no painel Vista Mar.
   {
@@ -1430,7 +1430,7 @@ const predios = [
     fase: 'pronto',
     tabelas: tab(WBC, PREFIXO + WBC_ARQ),
     unidades: [
-      rv(WBC, { un: 'Casa 1', categoria: 'casa', tipologia: 'Casa em condomínio 2 dorms (1 suíte)', dorm: 2, suites: 1, area: 56.99, vagas: '1', valor: 360000, obs: 'Sacada com suíte. Laudo R$ 467.000; crédito aprovado com 100% de financiamento. Porcelanato, teto rebaixado. Alberto Lipe (13) 99678-5042. Comissão 5%.' }),
+      rv(WBC, { un: 'Casa 1', categoria: 'casa', tipologia: 'Casa em condomínio 2 dorms (1 suíte)', dorm: 2, suites: 1, area: 56.99, vagas: '1', valor: 360000, status: 'reservado', obs: 'RESERVADA na tabela de dez/2026. Sacada com suíte. Laudo R$ 467.000; crédito aprovado com 100% de financiamento. Porcelanato, teto rebaixado. Alberto Lipe (13) 99678-5042. Comissão 5%.' }),
       rv(WBC, { un: 'Casa 2', categoria: 'casa', tipologia: 'Sobrado em condomínio 3 dorms (1 suíte)', dorm: 3, suites: 1, area: 67.7, vagas: '1', valor: 390000, obs: 'Quintal exclusivo. Laudo R$ 529.800. Alberto Lipe (13) 99678-5042. Comissão 5%.' }),
       rv(WBC, { un: 'Casa 4', categoria: 'casa', tipologia: 'Sobrado em condomínio 2 dorms', dorm: 2, area: 50.6, vagas: '1', valor: 350000, obs: 'Quintal exclusivo. Laudo ainda não saiu. Alberto Lipe (13) 99678-5042. Comissão 5%.' }),
     ],
