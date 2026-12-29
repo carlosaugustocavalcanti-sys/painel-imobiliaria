@@ -1125,6 +1125,24 @@
     "Unidades novas das tabelas não foram cadastradas (ex.: Splendour 156-A, Ed. Gabriela 25-B da PGI, Ed. Natália 61 e Jocelino I da J Santos, Maresias Beach 31 da Morais).",
     "Ainda não lidas neste lote: tabelas de construtoras e lançamentos (Toninho/Fortaleza, Iris, Navegantes e outras) e arquivos grandes (Praia Imóveis, House Garden, Pettra, Romeu, Rafaela)."
    ]
+  },
+  {
+   "data": "2026-12-29",
+   "arquivosLidos": [
+    "Coralon (Pietra 184)",
+    "Puddo (revenda)",
+    "R Gonçalves (portal de revendas)",
+    "Galcon (revenda)",
+    "Fortaleza Incorporações (revendas 25/09)",
+    "JM Incorporadora (21/07)",
+    "Gomes e Ferreira (revendas nov)",
+    "RA Gomes Pacheco (revendas 15/12)"
+   ],
+   "resumo": "Drive do Márcio Dias, revendas de construtoras (lote 3): todas as unidades do painel continuam nas tabelas com o mesmo valor; nada sai.",
+   "pendencias": [
+    "Tabelas de lançamentos/construtoras ainda não conferidas nesta rodada (cerca de 90 arquivos: Praia do Sancho, Iris, Arjonas/Miosotis, Oásis Camboriú, Napoli, Plácido Carvalho, Trianon, Park Avenue, Romeu, House Garden, Pettra, Rafaela, Jocelino IX, entre outros).",
+    "Datas das tabelas na lista Frente Mar não foram atualizadas nesta rodada."
+   ]
   }
  ],
  "pendentes": {
