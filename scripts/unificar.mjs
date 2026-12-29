@@ -95,8 +95,11 @@ function enderecosCompativeis(a, b) {
 }
 
 /* dormitórios: mesma classificação dos painéis antigos */
+// Kitnet e studio valem mesmo quando a tabela também escreve "1 dorm" (ex.: "Kitnet · 1 dorm").
+const KIT_RE = /kitnet|kit\b|\bstudio|est[úu]dio/i;
 const dmFromText = (t) => {
   t = String(t || '');
+  if (KIT_RE.test(t)) return 'k';
   const m = t.match(/(\d)\s*(?:dorm|su[íi]te|quarto)/i);
   if (m) {
     const n = +m[1];
@@ -105,6 +108,9 @@ const dmFromText = (t) => {
   return /kitnet|studio|est[úu]dio|flat|loft/i.test(t) ? 'k' : null;
 };
 const dmFromNum = (n) => (n == null || n === 0 ? 'k' : n >= 4 ? '4' : String(n));
+/** Unidade com tipologia e número de dormitórios: kitnet/studio no texto vale; sem número (ou 0), o texto decide.
+ *  Assim loja, galpão ou "2 ou 3 dorms (não informado)" não caem no filtro Kitnet. */
+const dmUnid = (x) => (KIT_RE.test(x.tipologia || '') ? 'k' : x.dorm > 0 ? dmFromNum(x.dorm) : dmFromText(x.tipologia));
 
 /** Menção a vista para o mar no texto da tabela (usado fora do painel Vista Mar). */
 const VISTA_RE =
@@ -339,7 +345,7 @@ for (const [origem, b] of [...PASTA.predios.map((b) => ['lesan', b]), ...ISILDO.
         mercado: fase === 'pronto' ? 'revenda' : 'construtora',
         fase,
         ...x,
-        dm: dmFromNum(x.dorm),
+        dm: dmUnid(x),
         vistaMar: vm,
         vistaFonte: vm ? 'texto' : null,
         status: x.status || 'disponivel',

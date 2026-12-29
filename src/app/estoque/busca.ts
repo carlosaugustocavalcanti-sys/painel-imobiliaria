@@ -500,7 +500,7 @@ export function ordenar(linhas: Linha[], ordem: Ordem): Linha[] {
 /* ---------- rótulos ---------- */
 
 export const FASE_ROTULO: Record<Fase, string> = { pronto: 'Pronto', obra: 'Em obra', lancamento: 'Na planta' };
-export const DORM_ROTULO: Record<Dorm, string> = { k: 'Studio', '1': '1 dorm', '2': '2 dorms', '3': '3 dorms', '4': '4+ dorms' };
+export const DORM_ROTULO: Record<Dorm, string> = { k: 'Kitnet', '1': '1 dorm', '2': '2 dorms', '3': '3 dorms', '4': '4+ dorms' };
 export const STATUS_ROTULO = { disponivel: 'Disponível', reservado: 'Reservado', vendido: 'Vendido', suspenso: 'Suspenso' } as const;
 export const ORIGEM_ROTULO: Record<Origem, string> = {
   usados: 'Painel de usados',
