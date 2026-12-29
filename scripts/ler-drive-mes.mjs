@@ -36,7 +36,7 @@ const GALCON = { fonte: 'Galcon Empreendimentos (proprietário)', contato: '(13)
 const LITORAL = { fonte: 'Litoral Incorporadora', contato: '(13) 3471-4580', data: '13/10/2026' };
 const PG = { fonte: 'P&G Construtora (revenda)', contato: 'Pereira (13) 99764-1519 · escritório (13) 3878-2700', data: 'sem data (arquivo de 21/10/2026)' };
 const AEJ = { fonte: 'AEJ (tabela de revenda de 13/10/2026)', contato: 'Afonso Paiva (13) 99661-0903', data: '13/10/2026' };
-const JSANTOS = { fonte: 'J Santos Construtora (revenda de 09/10/2026)', contato: '(13) 3494-3976 · WhatsApp (13) 99753-4833', data: '09/10/2026' };
+const JSANTOS = { fonte: 'J Santos Construtora (revenda de 28/12/2026)', contato: '(13) 3494-3976 · WhatsApp (13) 99753-4833', data: '28/12/2026' };
 const GRAFFIT = { fonte: 'Graffit (Cicero)', contato: 'Cicero (13) 99156-9953', data: 'sem data (arquivo de 23/10/2026)' };
 const RGON = { fonte: 'R Gonçalves Construtora (portal de revendas, out/2026)', contato: '(13) 99661-0903', data: 'Portal de revendas (out/2026)' };
 const FORTALEZA = { fonte: 'Fortaleza Incorporações (tabela de revendas)', contato: 'Diego (13) 98146-4275 · escritório (13) 99636-2004', data: '25/09/2026' };
@@ -76,14 +76,14 @@ const MAFRAN = { fonte: 'Mafran Junior', contato: '(13) 98847-1616', data: 'sem 
 const BIANCA = { fonte: 'Bianca Santana (proprietária)', contato: '(13) 99104-3786', data: '22/09/2026' };
 const WR = { fonte: 'WR Empreendimentos', contato: '(13) 3034-0548 · corretores (13) 98840-0654', data: 'sem data (arquivo de 26/10/2026)' };
 const CHENRIQUE = { fonte: 'Cláudio Henrique (tabela de 09/07/2026)', contato: '(13) 98843-8891', data: '09/07/2026' };
-const OCEANIC = { fonte: 'Oceanic Imóveis (tabela de 22/10/2026)', contato: '(13) 99682-7045', data: '22/10/2026' };
+const OCEANIC = { fonte: 'Oceanic Imóveis (tabela de 15/12/2026)', contato: '(13) 99682-7045', data: '15/12/2026' };
 const SERGIO = { fonte: 'Sérgio Mendes', contato: '(13) 99724-0787', data: 'sem data (arquivo de 27/10/2026)' };
 const ADRIANOS = { fonte: "Adriano's Imóveis (tabela de exclusividades, outubro/2026)", contato: '(13) 97412-2695', data: 'outubro/2026' };
 const ERICK = { fonte: 'Erick Pereira (tabela de 22/10/2026)', contato: '(13) 98127-8835', data: '22/10/2026' };
 const MERITO = { fonte: 'Mérito Imóveis (tabela atualizada em 24/10/2026)', contato: 'Marta (13) 99793-5554 · Beatriz (13) 98881-8770 · Mérito (13) 3491-1001', data: '24/10/2026' };
 const MERITO_PDF = 'Downloads/TABELA MÉRITO IMÓVEIS - OUTUBRO ATUALIZADA.pdf (enviada pelo Carlos em 28/10/2026)';
 const PREFIXO = '9. REVENDAS/';
-const EJS7 = { fonte: 'EJS7 Imóveis (tabela de 08/12/2026)', contato: 'Edivaldo (13) 97420-0311', data: '08/12/2026' };
+const EJS7 = { fonte: 'EJS7 Imóveis (tabela de 24/12/2026)', contato: 'Edivaldo (13) 97420-0311', data: '24/12/2026' };
 const EJS7_ARQ = 'EJS7 IMÓVEIS - Apto 1 dorm (Guilhermina) + Aptos 2 dorm (Guilhermina-Aviação-Tupi) + Casa Comercial 2 dorm (Aviação) + Casa Comercial (Aviação) + Loja (Guilhermina).pdf';
 const WBC = { fonte: 'William Buongiovanni (tabela de casas em condomínio)', contato: 'William (13) 99770-0999 · Alberto Lipe (13) 99678-5042', data: '07/12/2026' };
 const WBC_ARQ = 'IRIS - Casas em Cond 2 e 3 dorm (Imperador) + Casa em Cond 2 dorm (Jd Real) + Sobrado em Cond 3 dorm (Caiçara).pdf';
@@ -198,12 +198,11 @@ const predios = [
     bairro: 'Aviação',
     endereco: 'R. Dr. Júlio de Mesquita Filho, 152 - Aviação - Praia Grande/SP',
     fase: 'pronto',
-    tabelas: tab(JSANTOS, PREFIXO + 'J SANTOS - Aptos 1 e 2 dorm (Aviação) + Cobertura 4 dorm (Aviação).pdf'),
+    tabelas: tab(JSANTOS, PREFIXO + 'J SANTOS - Aptos 1 e 2 dorm (Aviação).pdf'),
     notas: ['Unidades de revenda da J Santos. Correção: poupança acumulativa + 0,5%. A comissão é dividida entre o corretor e a construtora.'],
     unidades: [
       rv(JSANTOS, { un: '53', dorm: 2, suites: 1, area: 80.03, vagas: '1 (coletiva)', valor: 550000, cond: 874.15, obs: 'Sacada gourmet. Entrada e parcelas a combinar. Chaves na portaria.' }),
       rv(JSANTOS, { un: '66', dorm: 2, suites: 1, area: 80.03, vagas: '1 (coletiva)', valor: 550000, cond: 874.15, obs: 'Sacada gourmet. Entrada e parcelas a combinar. Chaves na portaria.' }),
-      rv(JSANTOS, { un: '161', tipologia: 'Cobertura 4 dorms (2 suítes)', dorm: 4, suites: 2, area: 180.31, vagas: '3 demarcadas', valor: 1800000, cond: 1658.67, obs: 'Cobertura com terraço gourmet e piscina. Entrada e parcelas a combinar. Chaves na portaria.' }),
     ],
   },
   {
@@ -213,7 +212,7 @@ const predios = [
     bairro: 'Aviação',
     endereco: 'Av. Castelo Branco, 4100 - Aviação - Praia Grande/SP',
     fase: 'pronto',
-    tabelas: tab(JSANTOS, PREFIXO + 'J SANTOS - Aptos 1 e 2 dorm (Aviação) + Cobertura 4 dorm (Aviação).pdf'),
+    tabelas: tab(JSANTOS, PREFIXO + 'J SANTOS - Aptos 1 e 2 dorm (Aviação).pdf'),
     unidades: [rv(JSANTOS, { un: '34-A', dorm: 1, suites: 0, area: 50, vagas: '1 (coletiva)', valor: 350000, cond: 620, iptu: 260, obs: 'Somente à vista. Chaves na portaria (autorização no escritório da J Santos).' })],
   },
   {
@@ -870,27 +869,6 @@ const predios = [
     ],
   },
   {
-    id: 'ed-mirna',
-    nome: 'Ed. Mirna',
-    cidade: 'Praia Grande',
-    bairro: 'Guilhermina',
-    endereco: 'Rua Leme, 140 - Guilhermina - Praia Grande/SP',
-    fase: 'pronto',
-    tabelas: tab(LATORRACA, PREFIXO + 'La Torraca - Apto 1 dorm (Caiçara) + Cobertura 4 dorm (Tupi) + Casa 2 dorm (Tupi).pdf'),
-    unidades: [rv(LATORRACA, { un: '14', andar: 1, dorm: 1, suites: 0, area: 54.59, vagas: '1', valor: 269000, status: 'reservado', cond: 355, iptu: 284, obs: 'Reservado (imóvel em negociação). Zona 1, churrasqueira e salão de jogos. Chaves na Contemplar Imóveis (Av. Guilhermina, 702). Reserva só após aprovação do crédito.' })],
-  },
-  {
-    id: 'ed-jamil-issa',
-    nome: 'Rua Jamil Issa, 172',
-    cidade: 'Praia Grande',
-    bairro: 'Caiçara',
-    endereco: 'Rua Jamil Issa, 172 - Caiçara - Praia Grande/SP',
-    fase: 'pronto',
-    notas: ['Prédio sem nome na tabela; identificado pelo endereço.'],
-    tabelas: tab(LATORRACA, PREFIXO + 'La Torraca - Apto 1 dorm (Caiçara) + Cobertura 4 dorm (Tupi) + Casa 2 dorm (Tupi).pdf'),
-    unidades: [rv(LATORRACA, { un: '108', andar: 1, dorm: 1, suites: 0, area: 40, vagas: '1', valor: 250000, cond: 349, iptu: 190, obs: 'À vista; financiamento R$ 255 mil. Mobiliado, churrasqueira, 65 m² totais, pertinho da praia. Chaves na Impacto Imóveis (em frente à Feirinha do Caiçara).' })],
-  },
-  {
     id: 'ed-orypaba-forte',
     nome: 'Ed. Orypaba',
     cidade: 'Praia Grande',
@@ -1224,7 +1202,7 @@ const predios = [
     endereco: 'Jardim Real - Praia Grande/SP (a tabela não traz o endereço)',
     fase: 'pronto',
     tabelas: tab(OCEANIC, PREFIXO + '2. CASAS/OCEANIC - Sobrado 2 dorm (Jd.Real).pdf'),
-    unidades: [rv(OCEANIC, { un: 'Sobrado', categoria: 'casa', tipologia: 'Sobrado individual 2 dorms (1 suíte)', dorm: 2, suites: 1, area: 69, vagas: '1', valor: 470000, obs: '150 m da praia. À vista ou financiamento bancário. Chaves: agendar. Comissão fifty.' })],
+    unidades: [rv(OCEANIC, { un: 'Sobrado', categoria: 'casa', tipologia: 'Sobrado individual 2 dorms (1 suíte)', dorm: 2, suites: 1, area: 69, vagas: '1', valor: 475000, obs: '150 m da praia. À vista ou financiamento bancário. Chaves: agendar. Comissão fifty.' })],
   },
   {
     id: 'casa-jose-carlos-borstens-275',

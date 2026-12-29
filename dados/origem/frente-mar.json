@@ -644,43 +644,6 @@
    ]
   },
   {
-   "id": "res-bela-vista-frente-mar",
-   "nome": "Res. Bela Vista",
-   "bairro": "Real",
-   "endereco": "Av. Pres. Castelo Branco, 16578",
-   "fase": "pronto",
-   "unidades": [
-    {
-     "unidade": "76",
-     "tipologia": "2 dorms",
-     "dorm": 2,
-     "suites": 0,
-     "status": "disponivel",
-     "area": 76,
-     "vagas": "1",
-     "valor": 545000,
-     "det": "varanda gourmet, sala 2 ambientes, lazer completo",
-     "obs": "Aceita financiamento bancário. Chaves: agendar. Comissão 5%; o sinal da proposta vai para a conta da Veraneio.",
-     "fonte": "Veraneio Imóveis (tabela de 23/11/2026)",
-     "contato": "Veraneio (13) 97405-5688 (gerente de vendas)",
-     "tabela": "23/11/2026",
-     "vistaMar": true,
-     "vista": "Frente mar",
-     "fase": "pronto"
-    }
-   ],
-   "cidade": "Praia Grande",
-   "notas": [],
-   "tabelas": [
-    {
-     "fonte": "Veraneio Imóveis (tabela de 23/11/2026)",
-     "contato": "Veraneio (13) 97405-5688 (gerente de vendas)",
-     "atualizadoEm": "23/11/2026",
-     "arquivo": "VERANEIO - Apto 2 dorm (Jd. Real).pdf"
-    }
-   ]
-  },
-  {
    "id": "ed-verde-mar-frente-mar",
    "nome": "Ed. Verde Mar",
    "bairro": "Canto do Forte",
@@ -1276,7 +1239,7 @@
      "status": "disponivel",
      "area": 77.36,
      "vagas": "1",
-     "valor": 550000,
+     "valor": 570000,
      "det": "tudo novo, sem uso",
      "obs": "Novo na tabela de 24/11/2026. R$ 550 mil à vista; R$ 560 mil no financiamento bancário. Enviar CRECI para liberar a entrada. Comissão 5% (negociação vira a combinar).",
      "fonte": "Eliana Nemeth (tabela de 24/11/2026)",
@@ -1537,7 +1500,7 @@
      "status": "disponivel",
      "area": 55,
      "vagas": "1",
-     "valor": 345000,
+     "valor": 350000,
      "iptu": 271,
      "cond": 493,
      "andar": 2,
