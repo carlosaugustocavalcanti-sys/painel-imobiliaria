@@ -1249,6 +1249,39 @@
     "Plácido Carvalho: as unidades 203 e 207 da Plascom aparecem como VENDIDO (não estavam no painel).",
     "Fora da região ou locação, não lançados: Casa Paranapanema (SP), chácara em Itanhaém, Construmoura (Mongaguá/Itanhaém), Nayara Ramos (Itanhaém), locações da Safira, Belleville, J Santos e JC dos Santos."
    ]
+  },
+  {
+   "data": "2026-12-29",
+   "arquivosLidos": [
+    "ROMEU - Casas em Cond (HSA)",
+    "Alabama 108 (Reche Matos)",
+    "Hanauma Bay (New Start Home)",
+    "Talismã II (JGMar)",
+    "Corten (Res. Oeiras)",
+    "Navegantes (casa Maracanã)",
+    "ABC Imóveis (casa Imperador)",
+    "Aires (Torre Imperial)",
+    "Litoral (28/12)",
+    "J Santos (2 dorms, 3 dorms e coberturas, 28/12)",
+    "Mazotti (Vêneto, Haus, Maison Rafael Forner)",
+    "Safira Imóveis (28/12)",
+    "Safira M Camargo (casas)",
+    "Trianon (outubro/2026)",
+    "JC dos Santos revenda (dez/2026)",
+    "Viamar revenda (01/12)",
+    "Praia Imóveis (16/12)",
+    "Arco-Íris-Mar (09/12)"
+   ],
+   "resumo": "Lançados os imóveis novos do Drive que não estavam no painel: 75 unidades em 58 prédios. Casas Res. Romeu (HSA) 2, 3 e 6; Alabama 108 (Reche Matos); Hanauma Bay casas 01 a 05 (03 reservada); cobertura Talismã II 161 (R$ 5,45 mi); Res. Oeiras (Corten); casa geminada no Maracanã (Navegantes); casa de esquina no Imperador (ABC); Torre Imperial 42 (Aires); Ed. New York 57 (Litoral); J Santos: Jocelino I 13/22/23, Jocelino VII 13 (frente mar), Natália 61, Guariba IX 41, Jocelino II 11, coberturas César Augusto 1901 e Paulo Henrique 112; Mazotti: Vêneto casas 01 e 04, Haus 41/81/84, Maison Rafael Forner 11; Safira: Malibu, Harmonia, Veraneio, Mônaco, Chiquinha Virga, Bruna Coelho e sobrado no Samambaia; Res. Safira (M Camargo) casas 1 a 6; Trianon VII 112, Aton 76, Trianon VI 111, Cecla Chateaubriand 33; JC dos Santos: Ponta Negra 174 (frente mar) e Hildegard Angel 33; Viamar: Vitória 56 e Choppin 103/104 Torre A; Praia Imóveis: 23 anúncios (apartamentos, coberturas e casas). Arco-Íris-Mar já estava todo no painel.",
+   "pendencias": [
+    "Viamar: texto do PDF saiu embaralhado; não lançados por não dar para ligar preço à unidade: José da Silva Machado, 303 (3 dorms, R$ 675 ou 759 mil), Villaggio di Napoli 702 (frente mar, R$ 559 ou 790 mil), Samuel Augusto Leão de Moura, 115, João Sampaio, 532, Hara 41 e Turim 12/36.",
+    "JC dos Santos: a revenda de dez/2026 traz Jardim do Forte 41, 42, 61 a 66, 85 e 86 disponíveis (cerca de R$ 724 mil), mas a tabela da construtora de 09/12 no painel marca todas como reservadas. Mantido como está; conferir.",
+    "Hildegard Angel 33: prédio deduzido pela área (99,26 m², 3 dorms); confirmar com o Neto.",
+    "Alabama 108 da Reche Matos a R$ 390 mil, bem abaixo das outras unidades da tabela da construtora: confirmar.",
+    "Jocelino VII 114 (lançamentos, tabela até 25/09) não aparece na lista da J Santos de 28/12; mantido.",
+    "Casas Res. Romeu 1, 4 e 5 e Hanauma Bay casa 03: sem valor na tabela.",
+    "Fora de Praia Grande, não lançados: São Vicente (Benedito Calixto, San Vitor), Santos (Paranapuã), São Paulo (Golden Palace), Cambury e Serra Negra (Viamar), Construmoura (Mongaguá/Itanhaém)."
+   ]
   }
  ],
  "pendentes": {

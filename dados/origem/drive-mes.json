@@ -6330,6 +6330,2403 @@
     }
    ],
    "notas": []
+  },
+  {
+   "id": "casas-res-romeu-hsa",
+   "nome": "Casas Res. Romeu (HSA)",
+   "cidade": "Praia Grande",
+   "bairro": "Caiçara",
+   "endereco": "Av. Lincoln, 588 - Vila Caiçara - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Condomínio de 6 casas, pronto. As casas 1, 4 e 5 estão \"consulte / disponível em breve\", sem valor na tabela. Desconto de 5% à vista; comissão 5% + bônus de R$ 2.000 ao corretor na condição da tabela. Aceita permuta e veículo. Chaves na Costa Real Imóveis (Av. Pres. Kennedy, 6237, Tupi)."
+   ],
+   "tabelas": [
+    {
+     "fonte": "HSA Construtora e Incorporadora (Res. Romeu, casas)",
+     "contato": "Henrique (13) 99766-4567 · Samir (13) 97405-3825",
+     "atualizadoEm": "sem data (arquivo de 15/12/2026)",
+     "arquivo": "9. REVENDAS/ROMEU - Casas em Cond 2 e 3 dorm (Caiçara).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Casa 2",
+     "tipologia": "Casa triplex 3 dorms (1 suíte)",
+     "categoria": "casa",
+     "dorm": 3,
+     "suites": 1,
+     "area": 105.06,
+     "vagas": "1",
+     "valor": 550000,
+     "status": "disponivel",
+     "obs": "Triplex com lavabo, área de serviço, espaço gourmet com churrasqueira. Laudo R$ 650.000.",
+     "fonte": "HSA Construtora e Incorporadora (Res. Romeu, casas)",
+     "contato": "Henrique (13) 99766-4567 · Samir (13) 97405-3825",
+     "tabela": "sem data (arquivo de 15/12/2026)"
+    },
+    {
+     "unidade": "Casa 3",
+     "tipologia": "Sobrado 2 dorms",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 0,
+     "area": 57.8,
+     "vagas": "1",
+     "valor": 350000,
+     "status": "disponivel",
+     "obs": "Sobrado com lavabo, banheiro, quintal privativo com área de serviço e churrasqueira. Laudo R$ 452.000.",
+     "fonte": "HSA Construtora e Incorporadora (Res. Romeu, casas)",
+     "contato": "Henrique (13) 99766-4567 · Samir (13) 97405-3825",
+     "tabela": "sem data (arquivo de 15/12/2026)"
+    },
+    {
+     "unidade": "Casa 6",
+     "tipologia": "Sobrado 2 dorms (fundo)",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 0,
+     "area": 60.63,
+     "vagas": "1",
+     "valor": 380000,
+     "status": "disponivel",
+     "obs": "Sobrado do fundo, quintal privativo maior com área de serviço e churrasqueira. Laudo R$ 500.000.",
+     "fonte": "HSA Construtora e Incorporadora (Res. Romeu, casas)",
+     "contato": "Henrique (13) 99766-4567 · Samir (13) 97405-3825",
+     "tabela": "sem data (arquivo de 15/12/2026)"
+    }
+   ]
+  },
+  {
+   "id": "alabama-108-reche-matos",
+   "nome": "Res. Alabama",
+   "cidade": "Praia Grande",
+   "bairro": "Caiçara",
+   "endereco": "Av. Juscelino Kubitschek de Oliveira esquina com Rua Capitão Fritz Rogner - Caiçara - Praia Grande/SP",
+   "fase": "lancamento",
+   "entrega": "Mai/2028",
+   "tabelas": [
+    {
+     "fonte": "Reche Matos Negócios Imobiliários",
+     "contato": "Marcelo Matos (13) 99118-0100 · Marcelo Reche (13) 99678-0777",
+     "atualizadoEm": "sem data (arquivo de 21/12/2026)",
+     "arquivo": "9. REVENDAS/Alabama - Apto 2 dorm (Caiçara).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "108",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 76.22,
+     "vagas": "1",
+     "valor": 390000,
+     "status": "disponivel",
+     "obs": "Oferta da Reche Matos (lançamento, entrega prevista maio/2028); 1 banheiro social. A tabela da construtora no painel traz valores bem maiores para as outras unidades: confirmar o preço antes de oferecer. Comissão 5%.",
+     "fonte": "Reche Matos Negócios Imobiliários",
+     "contato": "Marcelo Matos (13) 99118-0100 · Marcelo Reche (13) 99678-0777",
+     "tabela": "sem data (arquivo de 21/12/2026)"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "res-hanauma-bay-aviacao",
+   "nome": "Res. Hanauma Bay",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "endereco": "Aviação - Praia Grande/SP",
+   "fase": "lancamento",
+   "notas": [
+    "Lançamento da New Start Home: casas duplex com corredor privativo, sala e cozinha integradas, espaço gourmet, garagem privativa. Endereço não informado; mapa pelo bairro."
+   ],
+   "tabelas": [
+    {
+     "fonte": "New Start Home Construtora (tabela de imóveis 2026)",
+     "contato": "New Start Home",
+     "atualizadoEm": "sem data (arquivo de 29/12/2026)",
+     "arquivo": "9. REVENDAS/2. CASAS/Hanauma Bay - Casas em Cond 2 e 3 dorm (Aviação).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Casa 01",
+     "tipologia": "Casa duplex 2 suítes",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 2,
+     "area": 83.73,
+     "vagas": "1",
+     "valor": 550000,
+     "status": "disponivel",
+     "obs": "Sala, cozinha e sacada no 1º pavimento; 2 suítes.",
+     "fonte": "New Start Home Construtora (tabela de imóveis 2026)",
+     "contato": "New Start Home",
+     "tabela": "sem data (arquivo de 29/12/2026)"
+    },
+    {
+     "unidade": "Casa 02",
+     "tipologia": "Casa duplex 3 suítes",
+     "categoria": "casa",
+     "dorm": 3,
+     "suites": 3,
+     "area": 88.95,
+     "vagas": "1",
+     "valor": 550000,
+     "status": "disponivel",
+     "obs": "Acesso independente; sala, cozinha e sacada; 3 suítes.",
+     "fonte": "New Start Home Construtora (tabela de imóveis 2026)",
+     "contato": "New Start Home",
+     "tabela": "sem data (arquivo de 29/12/2026)"
+    },
+    {
+     "unidade": "Casa 03",
+     "tipologia": "Casa duplex 2 dorms",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 0,
+     "area": 57.6,
+     "vagas": "1",
+     "valor": null,
+     "status": "reservado",
+     "obs": "Reservada na tabela.",
+     "fonte": "New Start Home Construtora (tabela de imóveis 2026)",
+     "contato": "New Start Home",
+     "tabela": "sem data (arquivo de 29/12/2026)"
+    },
+    {
+     "unidade": "Casa 04",
+     "tipologia": "Casa duplex 2 dorms",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 0,
+     "area": 57.6,
+     "vagas": "1",
+     "valor": 475000,
+     "status": "disponivel",
+     "obs": "Acesso independente.",
+     "fonte": "New Start Home Construtora (tabela de imóveis 2026)",
+     "contato": "New Start Home",
+     "tabela": "sem data (arquivo de 29/12/2026)"
+    },
+    {
+     "unidade": "Casa 05",
+     "tipologia": "Casa duplex 2 dorms (corredor privativo)",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 0,
+     "area": 57.6,
+     "vagas": "1",
+     "valor": 495000,
+     "status": "disponivel",
+     "obs": "Acesso independente, com corredor privativo.",
+     "fonte": "New Start Home Construtora (tabela de imóveis 2026)",
+     "contato": "New Start Home",
+     "tabela": "sem data (arquivo de 29/12/2026)"
+    }
+   ]
+  },
+  {
+   "id": "cobertura-talisma-ii-forte",
+   "nome": "Res. Talismã II",
+   "cidade": "Praia Grande",
+   "bairro": "Canto do Forte",
+   "endereco": "Rua Brigadeiro Faria Lima, 71 - Canto do Forte - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "JGMar Imóveis (CRECI 34.645-J)",
+     "contato": "WhatsApp (13) 3034-1648",
+     "atualizadoEm": "sem data (arquivo de 26/12/2026)",
+     "arquivo": "9. REVENDAS/TALISMÃ - Cobertura 4 dorm (Forte).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "161",
+     "andar": 17,
+     "tipologia": "Cobertura duplex 4 dorms (3 suítes)",
+     "dorm": 4,
+     "suites": 3,
+     "area": 320,
+     "vagas": "3 cobertas",
+     "valor": 5450000,
+     "cond": 2480,
+     "iptu": 1120,
+     "status": "disponivel",
+     "obs": "Cobertura duplex no 17º andar, 460 m² de área total, vista panorâmica do mar e do Morro do Itaipu. Piscina privativa, sauna, hidromassagem, home cinema, academia, espaço gourmet com forno de pizza, solarium, sacada gourmet envidraçada. Semimobiliada. Financiamento bancário e permuta. Chave disponível; visita agendada pela JGMar. Comissão 5%.",
+     "fonte": "JGMar Imóveis (CRECI 34.645-J)",
+     "contato": "WhatsApp (13) 3034-1648",
+     "tabela": "sem data (arquivo de 26/12/2026)",
+     "vistaMar": true
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "res-oeiras-ocian",
+   "nome": "Res. Oeiras",
+   "cidade": "Praia Grande",
+   "bairro": "Ocian",
+   "endereco": "Rua Afonso Chaves, 497 - Ocian - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Corten Construtora",
+     "contato": "Elton (13) 99755-2271",
+     "atualizadoEm": "sem data (arquivo de 28/12/2026)",
+     "arquivo": "9. REVENDAS/CORTEN - Apto 3 dorm (Ocian).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "—",
+     "tipologia": "3 dorms",
+     "dorm": 3,
+     "suites": 0,
+     "area": 100,
+     "vagas": "1",
+     "valor": 450000,
+     "cond": 800,
+     "iptu": 420,
+     "status": "disponivel",
+     "obs": "Apartamento vista mar, pronto para morar; 2 banheiros, sala ampla. Prédio com salão de festas e de jogos. À vista ou financiamento bancário.",
+     "fonte": "Corten Construtora",
+     "contato": "Elton (13) 99755-2271",
+     "tabela": "sem data (arquivo de 28/12/2026)",
+     "vistaMar": true
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "casa-geminada-maracana-navegantes",
+   "nome": "Casa geminada reformada - Maracanã (Navegantes)",
+   "cidade": "Praia Grande",
+   "bairro": "Maracanã",
+   "endereco": "Maracanã - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Endereço não informado; mapa pelo bairro."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Navegantes Imóveis",
+     "contato": "Ygor (13) 99758-3854 · Alex (13) 97414-8929",
+     "atualizadoEm": "sem data (arquivo de 23/12/2026)",
+     "arquivo": "9. REVENDAS/2. CASAS/NAVEGANTES - Casa 2 dorm (Maracanã).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Casa",
+     "tipologia": "Casa geminada 2 dorms (1 suíte)",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 1,
+     "vagas": "2",
+     "valor": 430000,
+     "iptu": 237.56,
+     "status": "disponivel",
+     "obs": "Recém-reformada: sala e cozinha integradas, banheiro social, área de serviço, corredor lateral. Documentação ok; aceita financiamento.",
+     "fonte": "Navegantes Imóveis",
+     "contato": "Ygor (13) 99758-3854 · Alex (13) 97414-8929",
+     "tabela": "sem data (arquivo de 23/12/2026)"
+    }
+   ]
+  },
+  {
+   "id": "casa-esquina-imperador-abc",
+   "nome": "Casa geminada de esquina - Imperador (ABC Imóveis)",
+   "cidade": "Praia Grande",
+   "bairro": "Imperador",
+   "endereco": "Jardim Imperador - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Endereço não informado; mapa pelo bairro."
+   ],
+   "tabelas": [
+    {
+     "fonte": "ABC Imóveis Litoral (exclusividades de 12/11/2026)",
+     "contato": "Alex Bruno (13) 99703-9786 · CRECI 170272-F",
+     "atualizadoEm": "12/11/2026",
+     "arquivo": "9. REVENDAS/2. CASAS/ABC - Casa 1 dorm (Imperador).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Casa",
+     "tipologia": "Casa geminada de esquina 1 dorm",
+     "categoria": "casa",
+     "dorm": 1,
+     "suites": 0,
+     "area": 90.35,
+     "vagas": "garagem ampla",
+     "valor": 390000,
+     "status": "disponivel",
+     "obs": "Lado praia, a 400 m da praia. Terreno 125,67 m²; quintal amplo com espaço para piscina, área de serviço com WC, garagem com parte coberta. À vista ou financiamento bancário.",
+     "fonte": "ABC Imóveis Litoral (exclusividades de 12/11/2026)",
+     "contato": "Alex Bruno (13) 99703-9786 · CRECI 170272-F",
+     "tabela": "12/11/2026"
+    }
+   ]
+  },
+  {
+   "id": "torre-imperial-aviacao",
+   "nome": "Res. Torre Imperial",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "endereco": "R. Monte Castelo, 262 - Aviação - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Aires Construtora (tabela de revendas, outubro/2026)",
+     "contato": "(13) 3481-3100 · WhatsApp (11) 2680-6726",
+     "atualizadoEm": "outubro/2026",
+     "arquivo": "9. REVENDAS/AIRES - Apto 3 dorm (Aviação).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "42",
+     "tipologia": "3 dorms",
+     "dorm": 3,
+     "suites": 0,
+     "area": 113,
+     "vagas": "2",
+     "valor": 760000,
+     "cond": 680,
+     "iptu": 618,
+     "status": "disponivel",
+     "obs": "R$ 760 mil à vista, ou entrada de R$ 400 mil + 50 mensais de R$ 7.200 (0,75% a.m. + TR), ou financiamento bancário. Lazer completo: piscina, sauna, jacuzzi, brinquedoteca, academia. Chave na portaria.",
+     "fonte": "Aires Construtora (tabela de revendas, outubro/2026)",
+     "contato": "(13) 3481-3100 · WhatsApp (11) 2680-6726",
+     "tabela": "outubro/2026",
+     "entrada": 400000,
+     "fluxo": {
+      "entrada": 400000,
+      "anualQtd": 0,
+      "anualVal": 0,
+      "parcQtd": 50,
+      "parcVal": 7200
+     }
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "ed-new-york-caicara",
+   "nome": "Ed. New York",
+   "cidade": "Praia Grande",
+   "bairro": "Caiçara",
+   "endereco": "Av. Nossa Senhora de Fátima, 184 - Caiçara - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Litoral Incorporadora (imóveis para venda, tabela de 28/12/2026)",
+     "contato": "Litoral Construtora (13) 3471-4580",
+     "atualizadoEm": "28/12/2026",
+     "arquivo": "9. REVENDAS/LITORAL - Aptos 2 dorm (Guilhermina/Ocian).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "57",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 99.66,
+     "vagas": "2",
+     "valor": 750000,
+     "cond": 835.71,
+     "iptu": 693.46,
+     "status": "disponivel",
+     "obs": "Sala com terraço; 3 elevadores, churrasqueira, piscinas, salões de festas e jogos. Entrada R$ 300 mil + 120 parcelas de R$ 3.750. Chave na construtora.",
+     "fonte": "Litoral Incorporadora (imóveis para venda, tabela de 28/12/2026)",
+     "contato": "Litoral Construtora (13) 3471-4580",
+     "tabela": "28/12/2026",
+     "entrada": 300000,
+     "fluxo": {
+      "entrada": 300000,
+      "anualQtd": 0,
+      "anualVal": 0,
+      "parcQtd": 120,
+      "parcVal": 3750
+     }
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "jocelino-i-tupi",
+   "nome": "Ed. Jocelino dos Santos I",
+   "cidade": "Praia Grande",
+   "bairro": "Tupi",
+   "endereco": "Rua Xavantes, 175 - Vila Tupi - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Revenda da J Santos. Correção mensal: poupança acumulativa + 0,5%. A comissão é dividida entre o corretor e a construtora."
+   ],
+   "tabelas": [
+    {
+     "fonte": "J Santos Construtora (revenda de 28/12/2026)",
+     "contato": "(13) 3494-3976 · WhatsApp (13) 99753-4833",
+     "atualizadoEm": "28/12/2026",
+     "arquivo": "9. REVENDAS/J SANTOS - Aptos 2 dorm (Aviação/Tupi/Mirim/São vicente-SP).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "13",
+     "tipologia": "2 dorms (2 suítes)",
+     "dorm": 2,
+     "suites": 2,
+     "area": 95.02,
+     "vagas": "1 (coletiva)",
+     "valor": 700000,
+     "cond": 624.01,
+     "iptu": 512.33,
+     "status": "disponivel",
+     "obs": "2 suítes, lavabo, terraço gourmet. Sinal de R$ 420 mil + 48 mensais de R$ 5.833,33. Chaves com o zelador.",
+     "fonte": "J Santos Construtora (revenda de 28/12/2026)",
+     "contato": "(13) 3494-3976 · WhatsApp (13) 99753-4833",
+     "tabela": "28/12/2026",
+     "entrada": 420000,
+     "fluxo": {
+      "entrada": 420000,
+      "anualQtd": 0,
+      "anualVal": 0,
+      "parcQtd": 48,
+      "parcVal": 5833.33
+     }
+    },
+    {
+     "unidade": "22",
+     "tipologia": "2 dorms (2 suítes)",
+     "dorm": 2,
+     "suites": 2,
+     "area": 94.99,
+     "vagas": "1 (coletiva)",
+     "valor": 700000,
+     "cond": 624.01,
+     "iptu": 512.2,
+     "status": "disponivel",
+     "obs": "2 suítes, lavabo, terraço gourmet. Sinal de R$ 420 mil + 48 mensais de R$ 5.833,33. Chaves com o zelador.",
+     "fonte": "J Santos Construtora (revenda de 28/12/2026)",
+     "contato": "(13) 3494-3976 · WhatsApp (13) 99753-4833",
+     "tabela": "28/12/2026",
+     "entrada": 420000,
+     "fluxo": {
+      "entrada": 420000,
+      "anualQtd": 0,
+      "anualVal": 0,
+      "parcQtd": 48,
+      "parcVal": 5833.33
+     }
+    },
+    {
+     "unidade": "23",
+     "tipologia": "2 dorms (2 suítes)",
+     "dorm": 2,
+     "suites": 2,
+     "area": 95.02,
+     "vagas": "1 (coletiva)",
+     "valor": 700000,
+     "cond": 624.01,
+     "iptu": 512.33,
+     "status": "disponivel",
+     "obs": "2 suítes, lavabo, terraço gourmet. Sinal de R$ 420 mil + 48 mensais de R$ 5.833,33. Chaves com o zelador.",
+     "fonte": "J Santos Construtora (revenda de 28/12/2026)",
+     "contato": "(13) 3494-3976 · WhatsApp (13) 99753-4833",
+     "tabela": "28/12/2026",
+     "entrada": 420000,
+     "fluxo": {
+      "entrada": 420000,
+      "anualQtd": 0,
+      "anualVal": 0,
+      "parcQtd": 48,
+      "parcVal": 5833.33
+     }
+    }
+   ]
+  },
+  {
+   "id": "jocelino-vii-revenda",
+   "nome": "Jocelino VII",
+   "cidade": "Praia Grande",
+   "bairro": "Mirim",
+   "endereco": "Av. Pres. Castelo Branco, 9500 - Mirim - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "J Santos Construtora (revenda de 28/12/2026)",
+     "contato": "(13) 3494-3976 · WhatsApp (13) 99753-4833",
+     "atualizadoEm": "28/12/2026",
+     "arquivo": "9. REVENDAS/J SANTOS - Aptos 2 dorm (Aviação/Tupi/Mirim/São vicente-SP).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "13",
+     "andar": 1,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 76.45,
+     "vagas": "1 (coletiva)",
+     "valor": 600000,
+     "cond": 849.88,
+     "iptu": 409.59,
+     "status": "disponivel",
+     "obs": "Prédio frente mar (Av. Pres. Castelo Branco). Sinal de R$ 360 mil + 48 mensais de R$ 5.000. A mesma unidade aparece também na lista de locação da J Santos. Chaves com o zelador.",
+     "fonte": "J Santos Construtora (revenda de 28/12/2026)",
+     "contato": "(13) 3494-3976 · WhatsApp (13) 99753-4833",
+     "tabela": "28/12/2026",
+     "vistaMar": true,
+     "entrada": 360000,
+     "fluxo": {
+      "entrada": 360000,
+      "anualQtd": 0,
+      "anualVal": 0,
+      "parcQtd": 48,
+      "parcVal": 5000
+     }
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "ed-natalia-tupi",
+   "nome": "Ed. Natália",
+   "cidade": "Praia Grande",
+   "bairro": "Tupi",
+   "endereco": "R. Carijós, 137 - Vila Tupi - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "J Santos Construtora (revenda de 28/12/2026)",
+     "contato": "(13) 3494-3976 · WhatsApp (13) 99753-4833",
+     "atualizadoEm": "28/12/2026",
+     "arquivo": "9. REVENDAS/J SANTOS - Aptos 2 dorm (Aviação/Tupi/Mirim/São vicente-SP).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "61",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 62.48,
+     "vagas": "1 (coletiva)",
+     "valor": 420000,
+     "cond": 1169.27,
+     "iptu": 359.15,
+     "status": "disponivel",
+     "obs": "Sacada. Entrada e parcelas a combinar. Chaves no escritório da J Santos.",
+     "fonte": "J Santos Construtora (revenda de 28/12/2026)",
+     "contato": "(13) 3494-3976 · WhatsApp (13) 99753-4833",
+     "tabela": "28/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "ed-guariba-ix-aviacao",
+   "nome": "Ed. Guariba IX",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "endereco": "R. Dr. Júlio de Mesquita Filho, 267 - Aviação - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "J Santos Construtora (revenda de 28/12/2026)",
+     "contato": "(13) 3494-3976 · WhatsApp (13) 99753-4833",
+     "atualizadoEm": "28/12/2026",
+     "arquivo": "9. REVENDAS/J SANTOS - Aptos 2 dorm (Aviação/Tupi/Mirim/São vicente-SP).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "41",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 87.35,
+     "vagas": "1 (coletiva)",
+     "valor": 600000,
+     "cond": 666.71,
+     "iptu": 472.16,
+     "status": "disponivel",
+     "obs": "Varanda com churrasqueira. Entrada e parcelas a combinar. Chaves no escritório da J Santos.",
+     "fonte": "J Santos Construtora (revenda de 28/12/2026)",
+     "contato": "(13) 3494-3976 · WhatsApp (13) 99753-4833",
+     "tabela": "28/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "jocelino-ii-tupi",
+   "nome": "Ed. Jocelino dos Santos II",
+   "cidade": "Praia Grande",
+   "bairro": "Tupi",
+   "endereco": "R. José da Silva Machado, 195 - Vila Tupi - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "J Santos Construtora (revenda de 28/12/2026)",
+     "contato": "(13) 3494-3976 · WhatsApp (13) 99753-4833",
+     "atualizadoEm": "28/12/2026",
+     "arquivo": "9. REVENDAS/J SANTOS - Apto 3 dorm (Tupi) + Cobertura 3 dorm (Tupi).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "11",
+     "andar": 1,
+     "tipologia": "3 dorms (3 suítes)",
+     "dorm": 3,
+     "suites": 3,
+     "area": 163.08,
+     "vagas": "2 (coletivas)",
+     "valor": 800000,
+     "cond": 2123.85,
+     "iptu": 875.58,
+     "status": "disponivel",
+     "obs": "3 suítes, lavabo, sacada gourmet. Entrada e parcelas a combinar. Chaves no escritório da J Santos.",
+     "fonte": "J Santos Construtora (revenda de 28/12/2026)",
+     "contato": "(13) 3494-3976 · WhatsApp (13) 99753-4833",
+     "tabela": "28/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "ed-cesar-augusto-tupi",
+   "nome": "Res. César Augusto",
+   "cidade": "Praia Grande",
+   "bairro": "Tupi",
+   "endereco": "Rua Uirapuru, 130 - Vila Tupi - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "J Santos Construtora (revenda de 28/12/2026)",
+     "contato": "(13) 3494-3976 · WhatsApp (13) 99753-4833",
+     "atualizadoEm": "28/12/2026",
+     "arquivo": "9. REVENDAS/J SANTOS - Apto 3 dorm (Tupi) + Cobertura 3 dorm (Tupi).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "1901",
+     "andar": 19,
+     "tipologia": "Cobertura 3 suítes",
+     "dorm": 3,
+     "suites": 3,
+     "area": 621.72,
+     "vagas": "4 privativas",
+     "valor": 5000000,
+     "cond": 5012.42,
+     "iptu": 3007.43,
+     "status": "disponivel",
+     "obs": "Cobertura com piscina, churrasqueira, academia e cinema; lavabo. Entrada e parcelas a combinar. Chaves na portaria (enviar foto do CRECI antes pelo WhatsApp (13) 99753-4833).",
+     "fonte": "J Santos Construtora (revenda de 28/12/2026)",
+     "contato": "(13) 3494-3976 · WhatsApp (13) 99753-4833",
+     "tabela": "28/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "ed-paulo-henrique-tupi",
+   "nome": "Ed. Paulo Henrique",
+   "cidade": "Praia Grande",
+   "bairro": "Tupi",
+   "endereco": "Rua Guaranis, 421 - Vila Tupi - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "J Santos Construtora (revenda de 28/12/2026)",
+     "contato": "(13) 3494-3976 · WhatsApp (13) 99753-4833",
+     "atualizadoEm": "28/12/2026",
+     "arquivo": "9. REVENDAS/J SANTOS - Apto 3 dorm (Tupi) + Cobertura 3 dorm (Tupi).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "112",
+     "tipologia": "Cobertura 3 suítes",
+     "dorm": 3,
+     "suites": 3,
+     "area": 292.34,
+     "vagas": "2 privativas",
+     "valor": 1700000,
+     "cond": 3511.9,
+     "iptu": 1402.76,
+     "status": "disponivel",
+     "obs": "Cobertura com terraço e dependência de empregada. Entrada e parcelas a combinar. Pedir a senha da porta à J Santos.",
+     "fonte": "J Santos Construtora (revenda de 28/12/2026)",
+     "contato": "(13) 3494-3976 · WhatsApp (13) 99753-4833",
+     "tabela": "28/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "res-veneto-vila-sonia",
+   "nome": "Res. Vêneto",
+   "cidade": "Praia Grande",
+   "bairro": "Vila Sônia",
+   "endereco": "Vila Sônia - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Endereço não informado; mapa pelo bairro. Chaves na Mazotti (Rua Oswaldo de Oliveira, 170, sala 12). Comissão 5% no valor da tabela."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Mazotti Construtora e Imobiliária (tabela de vendas)",
+     "contato": "(13) 99786-8234",
+     "atualizadoEm": "sem data (arquivo de 22/12/2026)",
+     "arquivo": "9. REVENDAS/Mazotti Construtora/Haus - Aptos 2 dorm (Aviação) + Vêneto - Casas em Cond 2 e 3 dorm (V. Sônia).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Casa 01",
+     "tipologia": "Casa sobreposta alta 3 dorms (1 suíte)",
+     "categoria": "casa",
+     "dorm": 3,
+     "suites": 1,
+     "area": 78.19,
+     "vagas": "1",
+     "valor": 345000,
+     "cond": 1,
+     "iptu": 205,
+     "status": "disponivel",
+     "obs": "Cisterna automatizada. Laudo R$ 466 mil; financia R$ 372.800 com entrada de R$ 15 mil (parcelas a partir de R$ 3.359,91, sujeito à Caixa). Documentação inclusa.",
+     "fonte": "Mazotti Construtora e Imobiliária (tabela de vendas)",
+     "contato": "(13) 99786-8234",
+     "tabela": "sem data (arquivo de 22/12/2026)"
+    },
+    {
+     "unidade": "Casa 04",
+     "tipologia": "Casa sobreposta alta 2 dorms",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 0,
+     "area": 59.23,
+     "vagas": "1",
+     "valor": 295000,
+     "cond": 1,
+     "iptu": 152,
+     "status": "disponivel",
+     "obs": "Cisterna automatizada. Laudo R$ 385 mil; financia R$ 308 mil com entrada de R$ 15 mil (parcelas a partir de R$ 2.208,75, sujeito à Caixa). Documentação inclusa.",
+     "fonte": "Mazotti Construtora e Imobiliária (tabela de vendas)",
+     "contato": "(13) 99786-8234",
+     "tabela": "sem data (arquivo de 22/12/2026)"
+    }
+   ]
+  },
+  {
+   "id": "res-haus-aviacao",
+   "nome": "Res. Haus",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "endereco": "Aviação - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Endereço não informado; mapa pelo bairro. Lazer: salão de festas, espaço gourmet, academia, deck, brinquedoteca, salão de jogos, cowork. Chaves na Mazotti. Comissão 5%."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Mazotti Construtora e Imobiliária (tabela de vendas)",
+     "contato": "(13) 99786-8234",
+     "atualizadoEm": "sem data (arquivo de 22/12/2026)",
+     "arquivo": "9. REVENDAS/Mazotti Construtora/Haus - Aptos 2 dorm (Aviação) + Vêneto - Casas em Cond 2 e 3 dorm (V. Sônia).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "41",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 75.04,
+     "vagas": "1",
+     "valor": 565000,
+     "status": "disponivel",
+     "obs": "Varanda gourmet. À vista: 50% de entrada e saldo em 5 meses.",
+     "fonte": "Mazotti Construtora e Imobiliária (tabela de vendas)",
+     "contato": "(13) 99786-8234",
+     "tabela": "sem data (arquivo de 22/12/2026)"
+    },
+    {
+     "unidade": "81",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 82.91,
+     "vagas": "1",
+     "valor": 585000,
+     "status": "disponivel",
+     "obs": "Varanda gourmet. À vista: 50% de entrada e saldo em 5 meses.",
+     "fonte": "Mazotti Construtora e Imobiliária (tabela de vendas)",
+     "contato": "(13) 99786-8234",
+     "tabela": "sem data (arquivo de 22/12/2026)"
+    },
+    {
+     "unidade": "84",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 78.26,
+     "vagas": "1",
+     "valor": 620000,
+     "status": "disponivel",
+     "obs": "Varanda gourmet. À vista: 50% de entrada e saldo em 5 meses.",
+     "fonte": "Mazotti Construtora e Imobiliária (tabela de vendas)",
+     "contato": "(13) 99786-8234",
+     "tabela": "sem data (arquivo de 22/12/2026)"
+    }
+   ]
+  },
+  {
+   "id": "maison-rafael-forner-tupi",
+   "nome": "Ed. Maison Rafael Forner",
+   "cidade": "Praia Grande",
+   "bairro": "Tupi",
+   "endereco": "Vila Tupi - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Endereço não informado; mapa pelo bairro."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Mazotti Construtora e Imobiliária (tabela de vendas)",
+     "contato": "(13) 99786-8234",
+     "atualizadoEm": "sem data (arquivo de 22/12/2026)",
+     "arquivo": "9. REVENDAS/Mazotti Construtora/Apto 3 dorm (Tupi) + Locação - Prédio Comercial (Antártica).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "11",
+     "tipologia": "3 dorms (3 suítes)",
+     "dorm": 3,
+     "suites": 3,
+     "vagas": "1",
+     "valor": 630000,
+     "status": "disponivel",
+     "obs": "3 suítes, lavabo; prédio com piscina. Tabela Fifty, comissão 5%.",
+     "fonte": "Mazotti Construtora e Imobiliária (tabela de vendas)",
+     "contato": "(13) 99786-8234",
+     "tabela": "sem data (arquivo de 22/12/2026)"
+    }
+   ]
+  },
+  {
+   "id": "res-safira-japura",
+   "nome": "Res. Safira (M Camargo)",
+   "cidade": "Praia Grande",
+   "bairro": "Ribeirópolis",
+   "endereco": "Av. Clodoardo Amaral, 587 - Jd. Japurá - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Obra finalizada em novembro/2026. Todas aceitam financiamento bancário. A tabela não traz contato."
+   ],
+   "tabelas": [
+    {
+     "fonte": "M Camargo Construtora e Incorporadora (Res. Safira)",
+     "contato": "",
+     "atualizadoEm": "sem data (arquivo de 21/12/2026)",
+     "arquivo": "9. REVENDAS/2. CASAS/Safira - Casas em Cond 2 dorm (Ribeirópolis).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Casa 1",
+     "tipologia": "Casa de frente 3 dorms (1 suíte), semimobiliada",
+     "categoria": "casa",
+     "dorm": 3,
+     "suites": 1,
+     "area": 64.71,
+     "vagas": "1",
+     "valor": 425000,
+     "status": "disponivel",
+     "obs": "Frente, sacada, suíte embaixo. Área total 73,63 m².",
+     "fonte": "M Camargo Construtora e Incorporadora (Res. Safira)",
+     "contato": "",
+     "tabela": "sem data (arquivo de 21/12/2026)"
+    },
+    {
+     "unidade": "Casa 2",
+     "tipologia": "Casa térrea 2 dorms",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 0,
+     "area": 45.66,
+     "vagas": "1",
+     "valor": 325000,
+     "status": "disponivel",
+     "obs": "Área total 51,96 m².",
+     "fonte": "M Camargo Construtora e Incorporadora (Res. Safira)",
+     "contato": "",
+     "tabela": "sem data (arquivo de 21/12/2026)"
+    },
+    {
+     "unidade": "Casa 3",
+     "tipologia": "Casa sobreposta 2 dorms",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 0,
+     "area": 44.32,
+     "vagas": "1",
+     "valor": 285000,
+     "status": "disponivel",
+     "obs": "Casa alta. Área total 49,74 m².",
+     "fonte": "M Camargo Construtora e Incorporadora (Res. Safira)",
+     "contato": "",
+     "tabela": "sem data (arquivo de 21/12/2026)"
+    },
+    {
+     "unidade": "Casa 4",
+     "tipologia": "Casa sobreposta 2 dorms",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 0,
+     "area": 44.32,
+     "vagas": "1",
+     "valor": 285000,
+     "status": "disponivel",
+     "obs": "Casa alta. Área total 49,74 m².",
+     "fonte": "M Camargo Construtora e Incorporadora (Res. Safira)",
+     "contato": "",
+     "tabela": "sem data (arquivo de 21/12/2026)"
+    },
+    {
+     "unidade": "Casa 5",
+     "tipologia": "Casa térrea 2 dorms",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 0,
+     "area": 45.66,
+     "vagas": "1",
+     "valor": 325000,
+     "status": "disponivel",
+     "obs": "Área total 51,82 m².",
+     "fonte": "M Camargo Construtora e Incorporadora (Res. Safira)",
+     "contato": "",
+     "tabela": "sem data (arquivo de 21/12/2026)"
+    },
+    {
+     "unidade": "Casa 6",
+     "tipologia": "Sobrado 2 dorms",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 0,
+     "area": 77.23,
+     "vagas": "1",
+     "valor": 385000,
+     "status": "disponivel",
+     "obs": "Lavabo e quintal. Área total 83,86 m².",
+     "fonte": "M Camargo Construtora e Incorporadora (Res. Safira)",
+     "contato": "",
+     "tabela": "sem data (arquivo de 21/12/2026)"
+    }
+   ]
+  },
+  {
+   "id": "safira-malibu-mirim",
+   "nome": "Ed. Malibu",
+   "cidade": "Praia Grande",
+   "bairro": "Mirim",
+   "endereco": "Mirim - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Endereço não informado; mapa pelo bairro."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Safira Imóveis (tabela de 28/12/2026)",
+     "contato": "Rosana (11) 99568-1385 · Gláucia (11) 95841-4421 · Eduarda (13) 98114-1680 · Adryane (13) 98233-9567",
+     "atualizadoEm": "28/12/2026",
+     "arquivo": "9. REVENDAS/SAFIRA - Sobrado em Cond 2 dorm (Tude Bastos) + Sobrado em Cond 3 dorm (Samambaia).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Kitnet",
+     "tipologia": "Kitnet",
+     "dorm": 0,
+     "suites": 0,
+     "area": 32,
+     "vagas": "",
+     "valor": 250000,
+     "cond": 624.75,
+     "status": "disponivel",
+     "obs": "Mobiliada. Condomínio com churrasqueira, salões de festas e jogos, academia, gás encanado; mais taxas de R$ 123,20 e R$ 110,00. Comissão 6% fifty (a Safira desconta 5% da comissão para marketing).",
+     "fonte": "Safira Imóveis (tabela de 28/12/2026)",
+     "contato": "Rosana (11) 99568-1385 · Gláucia (11) 95841-4421 · Eduarda (13) 98114-1680 · Adryane (13) 98233-9567",
+     "tabela": "28/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "safira-harmonia-aviacao",
+   "nome": "Ed. Harmonia",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "endereco": "Aviação - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Endereço não informado; mapa pelo bairro."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Safira Imóveis (tabela de 28/12/2026)",
+     "contato": "Rosana (11) 99568-1385 · Gláucia (11) 95841-4421 · Eduarda (13) 98114-1680 · Adryane (13) 98233-9567",
+     "atualizadoEm": "28/12/2026",
+     "arquivo": "9. REVENDAS/SAFIRA - Sobrado em Cond 2 dorm (Tude Bastos) + Sobrado em Cond 3 dorm (Samambaia).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "—",
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "suites": 0,
+     "area": 37.56,
+     "vagas": "1",
+     "valor": 225000,
+     "cond": 587,
+     "status": "disponivel",
+     "obs": "Frente para a rua, sol da manhã e da tarde, a cerca de 400 m da praia; bicicletário e churrasqueira. Aceita financiamento bancário. Comissão 6% fifty.",
+     "fonte": "Safira Imóveis (tabela de 28/12/2026)",
+     "contato": "Gláucia (11) 95841-4421 · Safira Imóveis",
+     "tabela": "28/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "safira-veraneio-forte",
+   "nome": "Ed. Veraneio",
+   "cidade": "Praia Grande",
+   "bairro": "Canto do Forte",
+   "endereco": "Canto do Forte - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Endereço não informado; mapa pelo bairro."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Safira Imóveis (tabela de 28/12/2026)",
+     "contato": "Daniela (13) 98121-2553 · Safira Imóveis",
+     "atualizadoEm": "28/12/2026",
+     "arquivo": "9. REVENDAS/SAFIRA - Sobrado em Cond 2 dorm (Tude Bastos) + Sobrado em Cond 3 dorm (Samambaia).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "—",
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "suites": 0,
+     "area": 35,
+     "vagas": "",
+     "valor": 250000,
+     "cond": 355.82,
+     "iptu": 90.15,
+     "status": "disponivel",
+     "obs": "Sala, cozinha e banheiro. Aceita financiamento bancário. Comissão 6% fifty.",
+     "fonte": "Safira Imóveis (tabela de 28/12/2026)",
+     "contato": "Daniela (13) 98121-2553 · Safira Imóveis",
+     "tabela": "28/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "safira-monaco-caicara",
+   "nome": "Res. Mônaco",
+   "cidade": "Praia Grande",
+   "bairro": "Caiçara",
+   "endereco": "Caiçara - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Safira Imóveis (tabela de 28/12/2026)",
+     "contato": "Daniela (13) 98121-2553 · Safira Imóveis",
+     "atualizadoEm": "28/12/2026",
+     "arquivo": "9. REVENDAS/SAFIRA - Sobrado em Cond 2 dorm (Tude Bastos) + Sobrado em Cond 3 dorm (Samambaia).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "—",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 82,
+     "vagas": "",
+     "valor": 650000,
+     "cond": 470.92,
+     "iptu": 461.13,
+     "status": "disponivel",
+     "obs": "A poucos metros da praia. Lazer completo: piscina, spa, sauna, academia, quadra, brinquedoteca, espaço grill. Comissão 5% fifty.",
+     "fonte": "Safira Imóveis (tabela de 28/12/2026)",
+     "contato": "Daniela (13) 98121-2553 · Safira Imóveis",
+     "tabela": "28/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "safira-chiquinha-virga-boqueirao",
+   "nome": "Ed. Chiquinha Virga",
+   "cidade": "Praia Grande",
+   "bairro": "Boqueirão",
+   "endereco": "Boqueirão - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Endereço não informado; mapa pelo bairro."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Safira Imóveis (tabela de 28/12/2026)",
+     "contato": "Daniela (13) 98121-2553 · Safira Imóveis",
+     "atualizadoEm": "28/12/2026",
+     "arquivo": "9. REVENDAS/SAFIRA - Sobrado em Cond 2 dorm (Tude Bastos) + Sobrado em Cond 3 dorm (Samambaia).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "—",
+     "tipologia": "2 dorms",
+     "dorm": 2,
+     "suites": 0,
+     "area": 98,
+     "vagas": "sem vaga",
+     "valor": 350000,
+     "cond": 589,
+     "iptu": 273.37,
+     "status": "disponivel",
+     "obs": "Espaçoso, janelas de frente para o centro do Boqueirão. SEM vaga de garagem. Comissão 6% fifty.",
+     "fonte": "Safira Imóveis (tabela de 28/12/2026)",
+     "contato": "Daniela (13) 98121-2553 · Safira Imóveis",
+     "tabela": "28/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "safira-bruna-coelho-guilhermina",
+   "nome": "Ed. Bruna Coelho",
+   "cidade": "Praia Grande",
+   "bairro": "Guilhermina",
+   "endereco": "Guilhermina - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Endereço não informado; mapa pelo bairro."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Safira Imóveis (tabela de 28/12/2026)",
+     "contato": "Daniela (13) 98121-2553 · Safira Imóveis",
+     "atualizadoEm": "28/12/2026",
+     "arquivo": "9. REVENDAS/SAFIRA - Sobrado em Cond 2 dorm (Tude Bastos) + Sobrado em Cond 3 dorm (Samambaia).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "—",
+     "andar": 3,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 50,
+     "vagas": "1",
+     "valor": 450000,
+     "cond": 568,
+     "iptu": 337.35,
+     "status": "disponivel",
+     "obs": "3º andar, prédio de escadas. Banheiro social. Comissão 6% fifty.",
+     "fonte": "Safira Imóveis (tabela de 28/12/2026)",
+     "contato": "Daniela (13) 98121-2553 · Safira Imóveis",
+     "tabela": "28/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "safira-sobrado-samambaia",
+   "nome": "Sobrado em condomínio - Samambaia (Safira)",
+   "cidade": "Praia Grande",
+   "bairro": "Samambaia",
+   "endereco": "Samambaia - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Endereço não informado; mapa pelo bairro."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Safira Imóveis (tabela de 28/12/2026)",
+     "contato": "Rosana (11) 99568-1385 · Gláucia (11) 95841-4421 · Eduarda (13) 98114-1680 · Adryane (13) 98233-9567",
+     "atualizadoEm": "28/12/2026",
+     "arquivo": "9. REVENDAS/SAFIRA - Sobrado em Cond 2 dorm (Tude Bastos) + Sobrado em Cond 3 dorm (Samambaia).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Sobrado",
+     "tipologia": "Sobrado em condomínio 3 dorms",
+     "categoria": "casa",
+     "dorm": 3,
+     "suites": 0,
+     "area": 56,
+     "vagas": "1",
+     "valor": 279000,
+     "iptu": 164.2,
+     "status": "disponivel",
+     "obs": "Sala integrada à cozinha, lavabo e banheiro social, área de serviço independente. Laudo R$ 260 mil. Estuda proposta à vista; aceita parcelamento direto com o construtor (50% de entrada e saldo em 30 meses). Comissão 5% fifty.",
+     "fonte": "Safira Imóveis (tabela de 28/12/2026)",
+     "contato": "Rosana (11) 99568-1385 · Gláucia (11) 95841-4421 · Eduarda (13) 98114-1680 · Adryane (13) 98233-9567",
+     "tabela": "28/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "res-trianon-vii-aviacao",
+   "nome": "Res. Trianon VII",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "endereco": "Rua Gago Coutinho, 295 - Aviação - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Trianon Construtora (tabela de imóveis para venda, outubro/2026)",
+     "contato": "(13) 3034-4800 · (13) 3034-4900",
+     "atualizadoEm": "outubro/2026",
+     "arquivo": "9. REVENDAS/Trianon - Aptos 1 dorm (Guilhermina) + Aptos 2 dorm (Caiçara) + Aptos 3 dorm (Aviação).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "112",
+     "tipologia": "Duplex 3 dorms",
+     "dorm": 3,
+     "suites": 0,
+     "area": 165.62,
+     "vagas": "2",
+     "valor": 1100000,
+     "status": "disponivel",
+     "obs": "Duplex, 253,74 m² de área total. R$ 1,1 mi à vista ou financiamento bancário (entrada R$ 240 mil). Condição especial: R$ 1,2 mi em 10 parcelas mensais fixas de R$ 120 mil.",
+     "fonte": "Trianon Construtora (tabela de imóveis para venda, outubro/2026)",
+     "contato": "(13) 3034-4800 · (13) 3034-4900",
+     "tabela": "outubro/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "ed-aton-guilhermina",
+   "nome": "Ed. Aton",
+   "cidade": "Praia Grande",
+   "bairro": "Guilhermina",
+   "endereco": "Rua Gávea, 108 - Guilhermina - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Trianon Construtora (tabela de imóveis para venda, outubro/2026)",
+     "contato": "(13) 3034-4800 · (13) 3034-4900",
+     "atualizadoEm": "outubro/2026",
+     "arquivo": "9. REVENDAS/Trianon - Aptos 1 dorm (Guilhermina) + Aptos 2 dorm (Caiçara) + Aptos 3 dorm (Aviação).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "76",
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "suites": 0,
+     "area": 39.65,
+     "vagas": "1",
+     "valor": 330000,
+     "status": "disponivel",
+     "obs": "68,48 m² de área total. R$ 330 mil à vista ou financiamento bancário (entrada R$ 90 mil). Direto com a construtora: R$ 361 mil, entrada de R$ 160 mil + 60 mensais de R$ 3.350.",
+     "fonte": "Trianon Construtora (tabela de imóveis para venda, outubro/2026)",
+     "contato": "(13) 3034-4800 · (13) 3034-4900",
+     "tabela": "outubro/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "res-trianon-vi-caicara",
+   "nome": "Res. Trianon VI",
+   "cidade": "Praia Grande",
+   "bairro": "Caiçara",
+   "endereco": "Rua Fioravanti Zampol, 171 - Caiçara - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Trianon Construtora (tabela de imóveis para venda, outubro/2026)",
+     "contato": "(13) 3034-4800 · (13) 3034-4900",
+     "atualizadoEm": "outubro/2026",
+     "arquivo": "9. REVENDAS/Trianon - Aptos 1 dorm (Guilhermina) + Aptos 2 dorm (Caiçara) + Aptos 3 dorm (Aviação).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "111",
+     "tipologia": "2 dorms",
+     "dorm": 2,
+     "suites": 0,
+     "area": 87.39,
+     "vagas": "1",
+     "valor": 585000,
+     "status": "disponivel",
+     "obs": "126,82 m² de área total. R$ 585 mil à vista ou financiamento bancário (entrada R$ 150 mil). Direto com a construtora: R$ 645 mil, entrada de R$ 250 mil + 100 mensais de R$ 3.950.",
+     "fonte": "Trianon Construtora (tabela de imóveis para venda, outubro/2026)",
+     "contato": "(13) 3034-4800 · (13) 3034-4900",
+     "tabela": "outubro/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "res-cecla-chateaubriand-caicara",
+   "nome": "Res. Cecla Chateaubriand",
+   "cidade": "Praia Grande",
+   "bairro": "Caiçara",
+   "endereco": "Rua Jornalista Assis Chateaubriand, 90 - Caiçara - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Trianon Construtora (tabela de imóveis para venda, outubro/2026)",
+     "contato": "(13) 3034-4800 · (13) 3034-4900",
+     "atualizadoEm": "outubro/2026",
+     "arquivo": "9. REVENDAS/Trianon - Aptos 1 dorm (Guilhermina) + Aptos 2 dorm (Caiçara) + Aptos 3 dorm (Aviação).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "33",
+     "tipologia": "2 dorms",
+     "dorm": 2,
+     "suites": 0,
+     "area": 83.4,
+     "vagas": "1",
+     "valor": 540000,
+     "status": "disponivel",
+     "obs": "131,76 m² de área total. R$ 540 mil à vista ou financiamento bancário (entrada R$ 110 mil). Direto com a construtora: R$ 590 mil, entrada de R$ 236 mil + 100 mensais de R$ 3.540.",
+     "fonte": "Trianon Construtora (tabela de imóveis para venda, outubro/2026)",
+     "contato": "(13) 3034-4800 · (13) 3034-4900",
+     "tabela": "outubro/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "res-ponta-negra-guilhermina",
+   "nome": "Res. Ponta Negra",
+   "cidade": "Praia Grande",
+   "bairro": "Guilhermina",
+   "endereco": "Av. Pres. Castelo Branco, 2808 - Guilhermina - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "JC dos Santos Construtora (revenda, dezembro/2026)",
+     "contato": "Escritório (13) 99619-1963 · (13) 3473-7456 · Neto, gerente de vendas (13) 97420-5589",
+     "atualizadoEm": "dezembro/2026",
+     "arquivo": "9. REVENDAS/JC dos Santos Construtora/REVENDA - Aptos 1 dorm (São Vicente - SP) + Aptos 2 dorm (Forte/Guilhermina/São Vicente - SP) + Aptos 3 dorm (Guilhermina/São Paulo - SP).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "174",
+     "andar": 17,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 82.07,
+     "vagas": "1 (coletiva)",
+     "valor": 750000,
+     "cond": 592.2,
+     "iptu": 494.37,
+     "status": "disponivel",
+     "obs": "Prédio frente mar (Av. Pres. Castelo Branco). 127,23 m² de área total, final 4. Chaves na portaria. Comissão 5%.",
+     "fonte": "JC dos Santos Construtora (revenda, dezembro/2026)",
+     "contato": "Escritório (13) 99619-1963 · (13) 3473-7456 · Neto, gerente de vendas (13) 97420-5589",
+     "tabela": "dezembro/2026",
+     "vistaMar": true
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "ed-hildegard-angel-jc",
+   "nome": "Ed. Hildegard Angel",
+   "cidade": "Praia Grande",
+   "bairro": "Guilhermina",
+   "endereco": "Av. Brasil, 685 - Guilhermina - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "JC dos Santos Construtora (revenda, dezembro/2026)",
+     "contato": "Escritório (13) 99619-1963 · (13) 3473-7456 · Neto, gerente de vendas (13) 97420-5589",
+     "atualizadoEm": "dezembro/2026",
+     "arquivo": "9. REVENDAS/JC dos Santos Construtora/REVENDA - Aptos 1 dorm (São Vicente - SP) + Aptos 2 dorm (Forte/Guilhermina/São Vicente - SP) + Aptos 3 dorm (Guilhermina/São Paulo - SP).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "33",
+     "tipologia": "3 dorms (1 suíte)",
+     "dorm": 3,
+     "suites": 1,
+     "area": 99.26,
+     "vagas": "2 (coletivas)",
+     "valor": 650000,
+     "status": "disponivel",
+     "obs": "Na tabela, o apto 33 aparece logo depois do Ponta Negra, sem o nome do prédio ao lado; pela área e pelos 3 dorms é do Hildegard Angel (cabeçalho da página). Confirmar com o Neto. Chaves com o gerente de vendas. Comissão 5%.",
+     "fonte": "JC dos Santos Construtora (revenda, dezembro/2026)",
+     "contato": "Escritório (13) 99619-1963 · (13) 3473-7456 · Neto, gerente de vendas (13) 97420-5589",
+     "tabela": "dezembro/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "res-vitoria-aviacao-viamar",
+   "nome": "Res. Vitória",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "endereco": "R. Mem de Sá, 190 - Aviação - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Viamar (tabela de revenda de 01/12/2026)",
+     "contato": "Viamar",
+     "atualizadoEm": "01/12/2026",
+     "arquivo": "9. REVENDAS/VIAMAR - Aptos 2 e 3 dorm + Casas (tabela de revenda 01/12/2026).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "56",
+     "tipologia": "2 dorms (2 suítes)",
+     "dorm": 2,
+     "suites": 2,
+     "area": 84.69,
+     "vagas": "2",
+     "valor": 685000,
+     "cond": 648.4,
+     "status": "disponivel",
+     "obs": "2 suítes + lavabo, mobiliado e decorado, lazer completo. À vista. Aceita permuta (+6%).",
+     "fonte": "Viamar (tabela de revenda de 01/12/2026)",
+     "contato": "Viamar",
+     "tabela": "01/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "res-choppin-torre-a-viamar",
+   "nome": "Residencial Choppin",
+   "cidade": "Praia Grande",
+   "bairro": "Boqueirão",
+   "endereco": "Rua Cornélio Procópio, 202 - Boqueirão - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Viamar (tabela de revenda de 01/12/2026)",
+     "contato": "Viamar",
+     "atualizadoEm": "01/12/2026",
+     "arquivo": "9. REVENDAS/VIAMAR - Aptos 2 e 3 dorm + Casas (tabela de revenda 01/12/2026).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "103 Torre A",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 57,
+     "vagas": "1",
+     "valor": 449000,
+     "status": "disponivel",
+     "obs": "Pronto para morar, lazer completo. À vista R$ 449 mil.",
+     "fonte": "Viamar (tabela de revenda de 01/12/2026)",
+     "contato": "Viamar",
+     "tabela": "01/12/2026"
+    },
+    {
+     "unidade": "104 Torre A",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 57,
+     "vagas": "1",
+     "valor": 449000,
+     "status": "disponivel",
+     "obs": "Pronto para morar, lazer completo. À vista R$ 449 mil.",
+     "fonte": "Viamar (tabela de revenda de 01/12/2026)",
+     "contato": "Viamar",
+     "tabela": "01/12/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "praia-imoveis-ap1674",
+   "nome": "Apto 1 dorm - Aviação (Praia Imóveis AP1674)",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "endereco": "Aviação - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Anúncio da Praia Imóveis sem nome do prédio nem endereço; mapa pelo bairro. Comissão 5% no valor da tabela; financiamento só com o correspondente da imobiliária; visitas com agendamento."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "atualizadoEm": "16/12/2026",
+     "arquivo": "9. REVENDAS/PRAIA Imóveis - Aptos, coberturas e casas (tabela de 16/12/2026).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Cód. AP1674",
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "suites": 0,
+     "area": 48,
+     "vagas": "1",
+     "valor": 310000,
+     "cond": 525,
+     "iptu": 199,
+     "status": "disponivel",
+     "obs": "Mobiliado, cozinha com armários; prédio com elevador e salão de jogos; a 150 m da praia. Aceita financiamento.",
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "tabela": "16/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "praia-imoveis-ap2633",
+   "nome": "Apto 1 dorm - Tupi (Praia Imóveis AP2633)",
+   "cidade": "Praia Grande",
+   "bairro": "Tupi",
+   "endereco": "Tupi - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Anúncio da Praia Imóveis sem nome do prédio nem endereço; mapa pelo bairro. Comissão 5% no valor da tabela; financiamento só com o correspondente da imobiliária; visitas com agendamento."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "atualizadoEm": "16/12/2026",
+     "arquivo": "9. REVENDAS/PRAIA Imóveis - Aptos, coberturas e casas (tabela de 16/12/2026).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Cód. AP2633",
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "suites": 0,
+     "area": 42,
+     "vagas": "1",
+     "valor": 250000,
+     "cond": 370,
+     "iptu": 136,
+     "status": "disponivel",
+     "obs": "Frente à praia (a 50 m), segundo a tabela; endereço não informado. Prédio com elevador. Aceita financiamento.",
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "tabela": "16/12/2026",
+     "vistaMar": true
+    }
+   ]
+  },
+  {
+   "id": "praia-imoveis-ap1373",
+   "nome": "Apto 1 dorm - Tupi (Praia Imóveis AP1373)",
+   "cidade": "Praia Grande",
+   "bairro": "Tupi",
+   "endereco": "Tupi - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Anúncio da Praia Imóveis sem nome do prédio nem endereço; mapa pelo bairro. Comissão 5% no valor da tabela; financiamento só com o correspondente da imobiliária; visitas com agendamento."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "atualizadoEm": "16/12/2026",
+     "arquivo": "9. REVENDAS/PRAIA Imóveis - Aptos, coberturas e casas (tabela de 16/12/2026).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Cód. AP1373",
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "suites": 0,
+     "area": 50,
+     "vagas": "1",
+     "valor": 365000,
+     "cond": 497,
+     "iptu": 246,
+     "status": "disponivel",
+     "obs": "Sacada; prédio com elevador, piscina, quadra, academia, salões. A 180 m da praia. Aceita financiamento e permuta.",
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "tabela": "16/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "praia-imoveis-ap2673",
+   "nome": "Apto 1 dorm - Mirim (Praia Imóveis AP2673)",
+   "cidade": "Praia Grande",
+   "bairro": "Mirim",
+   "endereco": "Mirim - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Anúncio da Praia Imóveis sem nome do prédio nem endereço; mapa pelo bairro. Comissão 5% no valor da tabela; financiamento só com o correspondente da imobiliária; visitas com agendamento."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "atualizadoEm": "16/12/2026",
+     "arquivo": "9. REVENDAS/PRAIA Imóveis - Aptos, coberturas e casas (tabela de 16/12/2026).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Cód. AP2673",
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "suites": 0,
+     "area": 47,
+     "vagas": "1",
+     "valor": 355000,
+     "cond": 476,
+     "iptu": 314,
+     "status": "disponivel",
+     "obs": "Sacada com churrasqueira; prédio com elevador, piscina, salões. A 200 m da praia. Aceita financiamento e Airbnb.",
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "tabela": "16/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "praia-imoveis-ap2390",
+   "nome": "Apto 2 dorms - Canto do Forte (Praia Imóveis AP2390)",
+   "cidade": "Praia Grande",
+   "bairro": "Canto do Forte",
+   "endereco": "Canto do Forte - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Anúncio da Praia Imóveis sem nome do prédio nem endereço; mapa pelo bairro. Comissão 5% no valor da tabela; financiamento só com o correspondente da imobiliária; visitas com agendamento."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "atualizadoEm": "16/12/2026",
+     "arquivo": "9. REVENDAS/PRAIA Imóveis - Aptos, coberturas e casas (tabela de 16/12/2026).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Cód. AP2390",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 84,
+     "vagas": "1",
+     "valor": 1350000,
+     "cond": 765,
+     "status": "disponivel",
+     "obs": "Sacada gourmet em L, lazer completo, prédio com elevador. A 380 m da praia. Só à vista.",
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "tabela": "16/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "praia-imoveis-ap2430",
+   "nome": "Apto 2 dorms - Boqueirão (Praia Imóveis AP2430)",
+   "cidade": "Praia Grande",
+   "bairro": "Boqueirão",
+   "endereco": "Boqueirão - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Anúncio da Praia Imóveis sem nome do prédio nem endereço; mapa pelo bairro. Comissão 5% no valor da tabela; financiamento só com o correspondente da imobiliária; visitas com agendamento."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "atualizadoEm": "16/12/2026",
+     "arquivo": "9. REVENDAS/PRAIA Imóveis - Aptos, coberturas e casas (tabela de 16/12/2026).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Cód. AP2430",
+     "tipologia": "2 dorms",
+     "dorm": 2,
+     "suites": 0,
+     "area": 80,
+     "vagas": "1",
+     "valor": 445000,
+     "cond": 692,
+     "iptu": 453,
+     "status": "disponivel",
+     "obs": "Sacada, cozinha com entrada independente, 2 banheiros; prédio com elevador. A 500 m da praia. Aceita financiamento bancário.",
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "tabela": "16/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "praia-imoveis-ap1909",
+   "nome": "Apto 2 dorms - Guilhermina (Praia Imóveis AP1909)",
+   "cidade": "Praia Grande",
+   "bairro": "Guilhermina",
+   "endereco": "Guilhermina - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Anúncio da Praia Imóveis sem nome do prédio nem endereço; mapa pelo bairro. Comissão 5% no valor da tabela; financiamento só com o correspondente da imobiliária; visitas com agendamento."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "atualizadoEm": "16/12/2026",
+     "arquivo": "9. REVENDAS/PRAIA Imóveis - Aptos, coberturas e casas (tabela de 16/12/2026).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Cód. AP1909",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 76,
+     "vagas": "1",
+     "valor": 500000,
+     "cond": 722,
+     "iptu": 370,
+     "status": "disponivel",
+     "obs": "Sacada gourmet; piscina e salões. A 500 m da praia. Parcelamento direto com a construtora.",
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "tabela": "16/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "praia-imoveis-ap2121",
+   "nome": "Apto 2 dorms - Aviação (Praia Imóveis AP2121)",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "endereco": "Aviação - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Anúncio da Praia Imóveis sem nome do prédio nem endereço; mapa pelo bairro. Comissão 5% no valor da tabela; financiamento só com o correspondente da imobiliária; visitas com agendamento."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "atualizadoEm": "16/12/2026",
+     "arquivo": "9. REVENDAS/PRAIA Imóveis - Aptos, coberturas e casas (tabela de 16/12/2026).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Cód. AP2121",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 68,
+     "vagas": "1",
+     "valor": 512000,
+     "cond": 750,
+     "iptu": 370,
+     "status": "disponivel",
+     "obs": "Sacada gourmet, dormitórios com sacada; piscina, salões e academia. A 500 m da praia. Aceita financiamento bancário.",
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "tabela": "16/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "praia-imoveis-ap1691",
+   "nome": "Apto 2 dorms - Aviação (Praia Imóveis AP1691)",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "endereco": "Aviação - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Anúncio da Praia Imóveis sem nome do prédio nem endereço; mapa pelo bairro. Comissão 5% no valor da tabela; financiamento só com o correspondente da imobiliária; visitas com agendamento."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "atualizadoEm": "16/12/2026",
+     "arquivo": "9. REVENDAS/PRAIA Imóveis - Aptos, coberturas e casas (tabela de 16/12/2026).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Cód. AP1691",
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 85,
+     "vagas": "1",
+     "valor": 584000,
+     "cond": 610,
+     "iptu": 425.89,
+     "status": "disponivel",
+     "obs": "Sacada gourmet; piscina, academia, playground, salões. A 350 m da praia. Aceita financiamento bancário.",
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "tabela": "16/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "praia-imoveis-ap2578",
+   "nome": "Apto 3 suítes - Guilhermina (Praia Imóveis AP2578)",
+   "cidade": "Praia Grande",
+   "bairro": "Guilhermina",
+   "endereco": "Guilhermina - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Anúncio da Praia Imóveis sem nome do prédio nem endereço; mapa pelo bairro. Comissão 5% no valor da tabela; financiamento só com o correspondente da imobiliária; visitas com agendamento."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "atualizadoEm": "16/12/2026",
+     "arquivo": "9. REVENDAS/PRAIA Imóveis - Aptos, coberturas e casas (tabela de 16/12/2026).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Cód. AP2578",
+     "tipologia": "3 dorms (3 suítes)",
+     "dorm": 3,
+     "suites": 3,
+     "area": 153,
+     "vagas": "2",
+     "valor": 1372000,
+     "cond": 1050,
+     "iptu": 964,
+     "status": "disponivel",
+     "obs": "Sacada, lavabo, dependência de empregada; piscina e salão de jogos. A 300 m da praia. Financiamento bancário; permuta por imóvel de até R$ 600 mil.",
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "tabela": "16/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "praia-imoveis-ap2709",
+   "nome": "Apto 3 dorms - Guilhermina (Praia Imóveis AP2709)",
+   "cidade": "Praia Grande",
+   "bairro": "Guilhermina",
+   "endereco": "Guilhermina - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Anúncio da Praia Imóveis sem nome do prédio nem endereço; mapa pelo bairro. Comissão 5% no valor da tabela; financiamento só com o correspondente da imobiliária; visitas com agendamento."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "atualizadoEm": "16/12/2026",
+     "arquivo": "9. REVENDAS/PRAIA Imóveis - Aptos, coberturas e casas (tabela de 16/12/2026).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Cód. AP2709",
+     "tipologia": "3 dorms (2 suítes)",
+     "dorm": 3,
+     "suites": 2,
+     "area": 142,
+     "vagas": "2",
+     "valor": 560000,
+     "cond": 1008,
+     "iptu": 573,
+     "status": "disponivel",
+     "obs": "Sacada, depósito externo; academia e salões. A 300 m da praia. Aceita financiamento bancário.",
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "tabela": "16/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "praia-imoveis-ap2579",
+   "nome": "Apto 3 dorms - Guilhermina (Praia Imóveis AP2579)",
+   "cidade": "Praia Grande",
+   "bairro": "Guilhermina",
+   "endereco": "Guilhermina - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Anúncio da Praia Imóveis sem nome do prédio nem endereço; mapa pelo bairro. Comissão 5% no valor da tabela; financiamento só com o correspondente da imobiliária; visitas com agendamento."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "atualizadoEm": "16/12/2026",
+     "arquivo": "9. REVENDAS/PRAIA Imóveis - Aptos, coberturas e casas (tabela de 16/12/2026).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Cód. AP2579",
+     "tipologia": "3 dorms (2 suítes)",
+     "dorm": 3,
+     "suites": 2,
+     "area": 142,
+     "vagas": "2",
+     "valor": 660000,
+     "cond": 1069,
+     "iptu": 568,
+     "status": "disponivel",
+     "obs": "Sacada, depósito externo; academia e salões. A 300 m da praia. Aceita financiamento bancário.",
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "tabela": "16/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "praia-imoveis-ap1001",
+   "nome": "Apto 3 dorms - Guilhermina (Praia Imóveis AP1001)",
+   "cidade": "Praia Grande",
+   "bairro": "Guilhermina",
+   "endereco": "Guilhermina - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Anúncio da Praia Imóveis sem nome do prédio nem endereço; mapa pelo bairro. Comissão 5% no valor da tabela; financiamento só com o correspondente da imobiliária; visitas com agendamento."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "atualizadoEm": "16/12/2026",
+     "arquivo": "9. REVENDAS/PRAIA Imóveis - Aptos, coberturas e casas (tabela de 16/12/2026).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Cód. AP1001",
+     "tipologia": "3 dorms (2 suítes)",
+     "dorm": 3,
+     "suites": 2,
+     "area": 141,
+     "vagas": "2",
+     "valor": 660000,
+     "cond": 950,
+     "iptu": 450,
+     "status": "disponivel",
+     "obs": "Sacada, depósito; academia e salões. A 300 m da praia. Aceita financiamento bancário.",
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "tabela": "16/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "praia-imoveis-ap1693",
+   "nome": "Apto 4 dorms - Aviação (Praia Imóveis AP1693)",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "endereco": "Aviação - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Anúncio da Praia Imóveis sem nome do prédio nem endereço; mapa pelo bairro. Comissão 5% no valor da tabela; financiamento só com o correspondente da imobiliária; visitas com agendamento."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "atualizadoEm": "16/12/2026",
+     "arquivo": "9. REVENDAS/PRAIA Imóveis - Aptos, coberturas e casas (tabela de 16/12/2026).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Cód. AP1693",
+     "tipologia": "4 dorms (2 suítes)",
+     "dorm": 4,
+     "suites": 2,
+     "area": 133,
+     "vagas": "2",
+     "valor": 864000,
+     "cond": 1382,
+     "iptu": 520,
+     "status": "disponivel",
+     "obs": "Sacada gourmet com vista mar, dependência de empregada; piscina, sauna, academia, salões. A 50 m da praia. Aceita financiamento bancário.",
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "tabela": "16/12/2026",
+     "vistaMar": true
+    }
+   ]
+  },
+  {
+   "id": "praia-imoveis-co0085",
+   "nome": "Cobertura 2 dorms - Tupi (Praia Imóveis CO0085)",
+   "cidade": "Praia Grande",
+   "bairro": "Tupi",
+   "endereco": "Tupi - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Anúncio da Praia Imóveis sem nome do prédio nem endereço; mapa pelo bairro. Comissão 5% no valor da tabela; financiamento só com o correspondente da imobiliária; visitas com agendamento."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "atualizadoEm": "16/12/2026",
+     "arquivo": "9. REVENDAS/PRAIA Imóveis - Aptos, coberturas e casas (tabela de 16/12/2026).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Cód. CO0085",
+     "tipologia": "Cobertura 2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 128,
+     "vagas": "1",
+     "valor": 623000,
+     "cond": 779,
+     "iptu": 479,
+     "status": "disponivel",
+     "obs": "Sala ampla com ampla sacada; academia e salões. A 250 m da praia. Aceita financiamento bancário.",
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "tabela": "16/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "praia-imoveis-co0099",
+   "nome": "Cobertura duplex 2 dorms - Tupi (Praia Imóveis CO0099)",
+   "cidade": "Praia Grande",
+   "bairro": "Tupi",
+   "endereco": "Tupi - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Anúncio da Praia Imóveis sem nome do prédio nem endereço; mapa pelo bairro. Comissão 5% no valor da tabela; financiamento só com o correspondente da imobiliária; visitas com agendamento."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "atualizadoEm": "16/12/2026",
+     "arquivo": "9. REVENDAS/PRAIA Imóveis - Aptos, coberturas e casas (tabela de 16/12/2026).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Cód. CO0099",
+     "tipologia": "Cobertura duplex 2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 109,
+     "vagas": "1",
+     "valor": 756000,
+     "cond": 917,
+     "iptu": 376,
+     "status": "disponivel",
+     "obs": "Piscina privativa e área gourmet, escritório, dependência de empregada; sem mobília. A 100 m da praia. Aceita financiamento, veículo e parcelamento direto.",
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "tabela": "16/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "praia-imoveis-ca1017",
+   "nome": "Casa 1 dorm - Aviação (Praia Imóveis CA1017)",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "endereco": "Aviação - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Anúncio da Praia Imóveis sem nome do prédio nem endereço; mapa pelo bairro. Comissão 5% no valor da tabela; financiamento só com o correspondente da imobiliária; visitas com agendamento."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "atualizadoEm": "16/12/2026",
+     "arquivo": "9. REVENDAS/PRAIA Imóveis - Aptos, coberturas e casas (tabela de 16/12/2026).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Cód. CA1017",
+     "tipologia": "Casa em condomínio 1 dorm",
+     "categoria": "casa",
+     "dorm": 1,
+     "suites": 0,
+     "area": 30,
+     "vagas": "1",
+     "valor": 255000,
+     "cond": 170,
+     "iptu": 65.88,
+     "status": "disponivel",
+     "obs": "Quintal privativo com teto retrátil. A 500 m da praia. Aceita financiamento.",
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "tabela": "16/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "praia-imoveis-ca0847",
+   "nome": "Casa 1 dorm - Aviação (Praia Imóveis CA0847)",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "endereco": "Aviação - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Anúncio da Praia Imóveis sem nome do prédio nem endereço; mapa pelo bairro. Comissão 5% no valor da tabela; financiamento só com o correspondente da imobiliária; visitas com agendamento."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "atualizadoEm": "16/12/2026",
+     "arquivo": "9. REVENDAS/PRAIA Imóveis - Aptos, coberturas e casas (tabela de 16/12/2026).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Cód. CA0847",
+     "tipologia": "Casa em condomínio 1 dorm",
+     "categoria": "casa",
+     "dorm": 1,
+     "suites": 0,
+     "area": 30,
+     "vagas": "1",
+     "valor": 240000,
+     "cond": 100,
+     "iptu": 147.34,
+     "status": "disponivel",
+     "obs": "Quintal privativo com entrada externa; condomínio com churrasqueira e portão automático. A 500 m da praia. Somente à vista.",
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "tabela": "16/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "praia-imoveis-ca0607",
+   "nome": "Casa 3 dorms - Mirim (Praia Imóveis CA0607)",
+   "cidade": "Praia Grande",
+   "bairro": "Mirim",
+   "endereco": "Mirim - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Anúncio da Praia Imóveis sem nome do prédio nem endereço; mapa pelo bairro. Comissão 5% no valor da tabela; financiamento só com o correspondente da imobiliária; visitas com agendamento."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "atualizadoEm": "16/12/2026",
+     "arquivo": "9. REVENDAS/PRAIA Imóveis - Aptos, coberturas e casas (tabela de 16/12/2026).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Cód. CA0607",
+     "tipologia": "Casa 3 dorms (1 suíte)",
+     "categoria": "casa",
+     "dorm": 3,
+     "suites": 1,
+     "area": 90,
+     "vagas": "2",
+     "valor": 555000,
+     "iptu": 280,
+     "status": "disponivel",
+     "obs": "Portão eletrônico e câmeras. A 400 m da praia. Aceita financiamento e permuta.",
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "tabela": "16/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "praia-imoveis-ca0892",
+   "nome": "Casa 2 dorms - Imperador (Praia Imóveis CA0892)",
+   "cidade": "Praia Grande",
+   "bairro": "Imperador",
+   "endereco": "Imperador - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Anúncio da Praia Imóveis sem nome do prédio nem endereço; mapa pelo bairro. Comissão 5% no valor da tabela; financiamento só com o correspondente da imobiliária; visitas com agendamento."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "atualizadoEm": "16/12/2026",
+     "arquivo": "9. REVENDAS/PRAIA Imóveis - Aptos, coberturas e casas (tabela de 16/12/2026).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Cód. CA0892",
+     "tipologia": "Casa 2 dorms (1 suíte)",
+     "categoria": "casa",
+     "dorm": 2,
+     "suites": 1,
+     "area": 90,
+     "vagas": "2",
+     "valor": 596000,
+     "status": "disponivel",
+     "obs": "Sala ampla, área gourmet externa com armário. A 250 m da praia. Aceita financiamento bancário.",
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "tabela": "16/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "praia-imoveis-ca0063",
+   "nome": "Casa isolada 4 dorms - Flórida (Praia Imóveis CA0063)",
+   "cidade": "Praia Grande",
+   "bairro": "Flórida",
+   "endereco": "Flórida - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Anúncio da Praia Imóveis sem nome do prédio nem endereço; mapa pelo bairro. Comissão 5% no valor da tabela; financiamento só com o correspondente da imobiliária; visitas com agendamento."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "atualizadoEm": "16/12/2026",
+     "arquivo": "9. REVENDAS/PRAIA Imóveis - Aptos, coberturas e casas (tabela de 16/12/2026).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Cód. CA0063",
+     "tipologia": "Casa isolada 4 dorms (3 suítes)",
+     "categoria": "casa",
+     "dorm": 4,
+     "suites": 3,
+     "area": 223,
+     "vagas": "4",
+     "valor": 1263000,
+     "iptu": 511,
+     "status": "disponivel",
+     "obs": "2 salas, cozinha planejada, área gourmet e piscina. A 200 m da praia. Aceita financiamento; estuda permuta até R$ 500 mil.",
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "tabela": "16/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "praia-imoveis-ca0038",
+   "nome": "Casa 4 dorms - Flórida (Praia Imóveis CA0038)",
+   "cidade": "Praia Grande",
+   "bairro": "Flórida",
+   "endereco": "Flórida - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Anúncio da Praia Imóveis sem nome do prédio nem endereço; mapa pelo bairro. Comissão 5% no valor da tabela; financiamento só com o correspondente da imobiliária; visitas com agendamento."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "atualizadoEm": "16/12/2026",
+     "arquivo": "9. REVENDAS/PRAIA Imóveis - Aptos, coberturas e casas (tabela de 16/12/2026).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Cód. CA0038",
+     "tipologia": "Casa 4 dorms (3 suítes)",
+     "categoria": "casa",
+     "dorm": 4,
+     "suites": 3,
+     "area": 331,
+     "vagas": "5",
+     "valor": 1720000,
+     "iptu": 850,
+     "status": "disponivel",
+     "obs": "Sala dois ambientes, cozinha planejada, lavabo, piscina e área gourmet com churrasqueira. A 150 m da praia. Aceita financiamento bancário.",
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "tabela": "16/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "praia-imoveis-ca0435",
+   "nome": "Casa isolada 3 dorms - Flórida (Praia Imóveis CA0435)",
+   "cidade": "Praia Grande",
+   "bairro": "Flórida",
+   "endereco": "Flórida - Praia Grande/SP",
+   "fase": "pronto",
+   "notas": [
+    "Anúncio da Praia Imóveis sem nome do prédio nem endereço; mapa pelo bairro. Comissão 5% no valor da tabela; financiamento só com o correspondente da imobiliária; visitas com agendamento."
+   ],
+   "tabelas": [
+    {
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "atualizadoEm": "16/12/2026",
+     "arquivo": "9. REVENDAS/PRAIA Imóveis - Aptos, coberturas e casas (tabela de 16/12/2026).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "Cód. CA0435",
+     "tipologia": "Casa isolada alto padrão 3 dorms (1 suíte)",
+     "categoria": "casa",
+     "dorm": 3,
+     "suites": 1,
+     "area": 214,
+     "vagas": "8",
+     "valor": 2350000,
+     "iptu": 1158,
+     "status": "disponivel",
+     "obs": "Área gourmet, piscina, quintal e jardim com pomar, banheiro externo. A 300 m da praia. Aceita financiamento bancário.",
+     "fonte": "Praia Imóveis (tabela de 16/12/2026)",
+     "contato": "(13) 3356-5176 · (13) 97406-3839",
+     "tabela": "16/12/2026"
+    }
+   ]
   }
  ]
 }
