@@ -113,16 +113,6 @@
    ]
   },
   {
-   "id": "dra-maria-lucia-canto-do-forte",
-   "nome": "Ed. Dra. Maria Lucia",
-   "bairro": "Canto do Forte",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Nova Casarão"
-   ]
-  },
-  {
    "id": "elegance-guilhermina",
    "nome": "Ed. Elegance",
    "bairro": "Guilhermina",
@@ -204,16 +194,6 @@
    ]
   },
   {
-   "id": "hugo-strelow-boqueirao",
-   "nome": "Ed. Hugo Strelow",
-   "bairro": "Boqueirão",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Nova Casarão"
-   ]
-  },
-  {
    "id": "iv-centenario-guilhermina",
    "nome": "Ed. IV Centenário",
    "bairro": "Guilhermina",
@@ -221,26 +201,6 @@
    "entrega": "Entregue",
    "fontes": [
     "Imigrantes Imóveis"
-   ]
-  },
-  {
-   "id": "itaici-iii-ocian",
-   "nome": "Ed. Itaici III",
-   "bairro": "Ocian",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Nova Casarão"
-   ]
-  },
-  {
-   "id": "itajai-guilhermina",
-   "nome": "Ed. Itajaí",
-   "bairro": "Guilhermina",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "LEC"
    ]
   },
   {
@@ -327,16 +287,6 @@
    "id": "mourao-xvii-vila-assuncao",
    "nome": "Ed. Mourão XVII",
    "bairro": "Vila Assunção",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "Nova Casarão"
-   ]
-  },
-  {
-   "id": "monica-tupi",
-   "nome": "Ed. Mônica",
-   "bairro": "Tupi",
    "cat": "pronto",
    "entrega": "Entregue",
    "fontes": [
@@ -1379,29 +1329,9 @@
    ]
   },
   {
-   "id": "petros-mello-i-caicara",
-   "nome": "Ed. Petros Mello I",
-   "bairro": "Caiçara",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "LEC"
-   ]
-  },
-  {
    "id": "paris-caicara",
    "nome": "Ed. Paris",
    "bairro": "Caiçara",
-   "cat": "pronto",
-   "entrega": "Entregue",
-   "fontes": [
-    "LEC"
-   ]
-  },
-  {
-   "id": "cambury-tupi",
-   "nome": "Ed. Cambury",
-   "bairro": "Tupi",
    "cat": "pronto",
    "entrega": "Entregue",
    "fontes": [
@@ -1557,7 +1487,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Bol%C3%ADvia%2C+51%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas) | Leon Gurgel (13) 99789-7529",
    "fonte": "LEC, Leon Gurgel (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "sem data (arquivo de 26/12/2026)"
   },
   "marbelle-ii-canto-do-forte": {
    "itens": [
@@ -1625,7 +1555,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Fern%C3%A3o+Dias%2C+33%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Leon Gurgel (13) 99789-7529",
    "fonte": "Leon Gurgel (Comissão 5%)",
-   "atualizadoEm": "27/11/2026"
+   "atualizadoEm": "sem data (arquivo de 26/12/2026)"
   },
   "the-one-guilhermina": {
    "itens": [
@@ -1650,7 +1580,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Fumio+Miyazi%2C+1202%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas) | Leon Gurgel (13) 99789-7529",
    "fonte": "LEC, Leon Gurgel (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "sem data (arquivo de 26/12/2026)"
   },
   "monaco-canto-do-forte": {
    "itens": [
@@ -1675,7 +1605,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Tiradentes%2C+345%2C+Canto+do+Forte+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "21/12/2026"
+   "atualizadoEm": "23/12/2026"
   },
   "florenca-aviacao": {
    "itens": [
@@ -1700,7 +1630,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Luzia+Encarna%C3%A7%C3%A3o+Vidal%2C+316%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "21/12/2026"
+   "atualizadoEm": "23/12/2026"
   },
   "ocean-park-ocian": {
    "itens": [
@@ -1725,7 +1655,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Comendador+Otto+Carlos+Golanda%2C+200%2C+Ocian+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "21/12/2026"
+   "atualizadoEm": "23/12/2026"
   },
   "epic-canto-do-forte": {
    "itens": [
@@ -1750,7 +1680,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+General+Os%C3%B3rio%2C+403%2C+Canto+do+Forte+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "21/12/2026"
+   "atualizadoEm": "23/12/2026"
   },
   "parque-xixova-canto-do-forte": {
    "itens": [
@@ -1775,7 +1705,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Xixov%C3%A1%2C+600%2C+Canto+do+Forte+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "21/12/2026"
+   "atualizadoEm": "23/12/2026"
   },
   "praia-grande-residencial-aviacao": {
    "itens": [
@@ -1800,7 +1730,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+General+Marcondes+Salgado%2C+292%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
    "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "sem data (arquivo de 26/12/2026)"
   },
   "pettra-iv-boqueirao": {
    "itens": [
@@ -1841,32 +1771,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Oswaldo+de+Oliveira%2C+213%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
    "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
-  },
-  "itajai-guilhermina": {
-   "itens": [
-    {
-     "unidade": "31",
-     "tipologia": "2 dorms",
-     "det": "",
-     "area": 55,
-     "valor": 300000,
-     "vfin": null,
-     "cond": 432.93,
-     "iptu": 339.74,
-     "vg": "1",
-     "fonte": "LEC",
-     "status": "disponivel",
-     "obs": "Era R$ 310.000. Será entregue padrão LEC. Piso laminado e vinílico. 400 m da praia, perto do Extra da Guilhermina. Chaves: Nova CPI ou Deck Imóveis. Estuda proposta, banco, permuta e carro.",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Rua Leblon, 531 · Guilhermina",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Leblon%2C+531%2C+Guilhermina+Praia+Grande%2C+SP",
-   "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
-   "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "sem data (arquivo de 26/12/2026)"
   },
   "libera-ocian": {
    "itens": [
@@ -1891,7 +1796,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Gilberto+Amado%2C+251%2C+Ocian+Praia+Grande%2C+SP",
    "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
    "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "sem data (arquivo de 26/12/2026)"
   },
   "mourelos-ii-tupi": {
    "itens": [
@@ -1916,7 +1821,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Doutor+Ernesto+Vergara%2C+63%2C+Tupi+Praia+Grande%2C+SP",
    "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
    "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "sem data (arquivo de 26/12/2026)"
   },
   "terrace-square-tupi": {
    "itens": [
@@ -1941,7 +1846,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Potiguares%2C+175%2C+Tupi+Praia+Grande%2C+SP",
    "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
    "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "sem data (arquivo de 26/12/2026)"
   },
   "primor-canto-do-forte": {
    "itens": [
@@ -1966,7 +1871,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Costa+Machado%2C+440%2C+Canto+do+Forte+Praia+Grande%2C+SP",
    "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
    "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "sem data (arquivo de 26/12/2026)"
   },
   "village-aviacao": {
    "itens": [
@@ -2477,7 +2382,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Duque+de+Caxias%2C+93%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Alexandre (13) 98102-3336 · Maurício (13) 97407-0700 | Corretor indicado em cada imóvel",
    "fonte": "D&S Investimentos, Nova Casarão (Comissão 5%; Comissão paga após 100% do processo concluído)",
-   "atualizadoEm": "03/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "italia-boqueirao": {
    "itens": [
@@ -2692,7 +2597,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Guaranis%2C+205%2C+Tupi+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "camburiu-boqueirao": {
    "itens": [
@@ -2717,7 +2622,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Brasil%2C+758%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "mourao-xvii-vila-assuncao": {
    "itens": [
@@ -2742,7 +2647,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Gon%C3%A7alves+Dias%2C+579%2C+Vila+Assun%C3%A7%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "saint-regis-guilhermina": {
    "itens": [
@@ -2767,7 +2672,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Nicar%C3%A1gua%2C+54%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "santo-expedito-viii-aviacao": {
    "itens": [
@@ -2792,7 +2697,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Henrique+Dias%2C+119%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "pettra-iii-guilhermina": {
    "itens": [
@@ -2834,7 +2739,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Itarar%C3%A9%2C+598%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Alexandre (13) 98102-3336 · Maurício (13) 97407-0700 | Corretor indicado em cada imóvel",
    "fonte": "D&S Investimentos, Nova Casarão (Comissão 5%; Comissão paga após 100% do processo concluído)",
-   "atualizadoEm": "03/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "abc-boqueirao": {
    "itens": [
@@ -2859,32 +2764,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Duque+de+Caxias%2C+92%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
-  },
-  "dra-maria-lucia-canto-do-forte": {
-   "itens": [
-    {
-     "unidade": "93",
-     "tipologia": "1 dorm",
-     "det": "sacada",
-     "area": 61.21,
-     "valor": 385000,
-     "vfin": null,
-     "cond": 570,
-     "iptu": 388,
-     "vg": "1",
-     "fonte": "Nova Casarão",
-     "status": "disponivel",
-     "obs": "REF AP34824. Próximo ao roteiro gastronômico. Chaves com Lucimara Ximenes (13) 99669-4679. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Rua Rui Barbosa, 399 · Canto do Forte",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Rui+Barbosa%2C+399%2C+Canto+do+Forte+Praia+Grande%2C+SP",
-   "contato": "Corretor indicado em cada imóvel",
-   "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "larissa-ocian": {
    "itens": [
@@ -2909,32 +2789,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Gon%C3%A7alves+Dias%2C+544%2C+Ocian+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
-  },
-  "hugo-strelow-boqueirao": {
-   "itens": [
-    {
-     "unidade": "303",
-     "tipologia": "1 dorm",
-     "det": "frente mar",
-     "area": 42.93,
-     "valor": 350000,
-     "vfin": null,
-     "cond": null,
-     "iptu": null,
-     "vg": "1",
-     "fonte": "Nova Casarão",
-     "status": "disponivel",
-     "obs": "REF AP34671. Prédio frente mar, portaria. Chaves com Auricélia (13) 98188-0870. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Rua Londrina, 49 · Boqueirão",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Londrina%2C+49%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
-   "contato": "Corretor indicado em cada imóvel",
-   "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "anna-carolina-guilhermina": {
    "itens": [
@@ -2975,7 +2830,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Ipanema%2C+84%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "suzana-masotti-canto-do-forte": {
    "itens": [
@@ -3000,32 +2855,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Rio+Branco%2C+399%2C+Canto+do+Forte+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
-  },
-  "itaici-iii-ocian": {
-   "itens": [
-    {
-     "unidade": "406",
-     "tipologia": "2 dorms",
-     "det": "",
-     "area": 55,
-     "valor": 335000,
-     "vfin": null,
-     "cond": 551.5,
-     "iptu": 174.39,
-     "vg": "1",
-     "fonte": "Nova Casarão",
-     "status": "disponivel",
-     "obs": "REF AP34273. Salão de festas, elevadores, portaria 24h. Aceita financiamento bancário. Chaves com Solange Borges (11) 99101-1619. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
-     "conf": false,
-     "acesso": "elevador"
-    }
-   ],
-   "endereco": "Rua Dr. Vicente de Carvalho, 473 · Ocian",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Dr.+Vicente+de+Carvalho%2C+473%2C+Ocian+Praia+Grande%2C+SP",
-   "contato": "Corretor indicado em cada imóvel",
-   "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "francisco-de-goya-guilhermina": {
    "itens": [
@@ -3050,7 +2880,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Dr.+Jo%C3%A3o+Sampaio%2C+569%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "francisco-pires-guilhermina": {
    "itens": [
@@ -3075,7 +2905,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+das+Antilhas%2C+1080%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "paysage-tupi": {
    "itens": [
@@ -3100,7 +2930,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Botocudo%2C+155%2C+Tupi+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "chopin-boqueirao": {
    "itens": [
@@ -3125,7 +2955,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Corn%C3%A9lio+Proc%C3%B3pio%2C+202%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "patrick-samuel-tupi": {
    "itens": [
@@ -3150,7 +2980,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Presidente+Sarmiento%2C+38%2C+Tupi+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "antoni-gaudi-canto-do-forte": {
    "itens": [
@@ -3175,7 +3005,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Marechal+Hermes%2C+984%2C+Canto+do+Forte+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "das-sereias-guilhermina": {
    "itens": [
@@ -3200,7 +3030,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+das+Sereias%2C+73%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "maria-hozana-aviacao": {
    "itens": [
@@ -3225,32 +3055,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Pero+Vaz+de+Caminha%2C+200%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
-  },
-  "monica-tupi": {
-   "itens": [
-    {
-     "unidade": "301",
-     "tipologia": "2 dorms",
-     "det": "1 suíte",
-     "area": 95,
-     "valor": 430000,
-     "vfin": null,
-     "cond": 1000,
-     "iptu": 320,
-     "vg": "1",
-     "fonte": "Nova Casarão",
-     "status": "reservado",
-     "obs": "REF AP14776. Tabela marca \"Com Proposta\". Aceita financiamento. Chaves com Marcos Bernardo (11) 99260-9608, WhatsApp (13) 99119143. Confirmar disponibilidade e valores (tabela Nova Casarão 03/12/2026). ",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Rua Caiapós, 1073 · Tupi",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Caiap%C3%B3s%2C+1073%2C+Tupi+Praia+Grande%2C+SP",
-   "contato": "Corretor indicado em cada imóvel",
-   "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "vila-de-arouca-ii-guilhermina": {
    "itens": [
@@ -3275,7 +3080,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Nicar%C3%A1gua%2C+84%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "guarama-guilhermina": {
    "itens": [
@@ -3300,7 +3105,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Ipanema%2C+65%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "estocolmo-boqueirao": {
    "itens": [
@@ -3325,7 +3130,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Londrina%2C+201%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "santo-expedito-v-aviacao": {
    "itens": [
@@ -3350,7 +3155,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Pero+Vaz+de+Caminha%2C+205%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "elegance-guilhermina": {
    "itens": [
@@ -3375,7 +3180,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Alberto+Santos+Dumont%2C+148%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "manaca-aviacao": {
    "itens": [
@@ -3400,7 +3205,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Pres.+Castelo+Branco%2C+4656%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "iv-centenario-guilhermina": {
    "itens": [
@@ -3425,7 +3230,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Bol%C3%ADvia%2C+190%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Imigrantes Imóveis · propostas por WhatsApp com Tonon ou Erick · dúvidas dos imóveis: Camila",
    "fonte": "Imigrantes Imóveis (Comissão 5%)",
-   "atualizadoEm": "11/12/2026"
+   "atualizadoEm": "21/12/2026"
   },
   "maralto-guilhermina": {
    "itens": [
@@ -3450,7 +3255,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Guilhermina%2C+567%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Imigrantes Imóveis · propostas por WhatsApp com Tonon ou Erick · dúvidas dos imóveis: Camila",
    "fonte": "Imigrantes Imóveis (Comissão 5%)",
-   "atualizadoEm": "11/12/2026"
+   "atualizadoEm": "21/12/2026"
   },
   "fratello-caicara": {
    "itens": [
@@ -3475,7 +3280,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Santo+Agostinho%2C+646%2C+Cai%C3%A7ara+Praia+Grande%2C+SP",
    "contato": "Imigrantes Imóveis · propostas por WhatsApp com Tonon ou Erick · dúvidas dos imóveis: Camila",
    "fonte": "Imigrantes Imóveis (Comissão 5%)",
-   "atualizadoEm": "11/12/2026"
+   "atualizadoEm": "21/12/2026"
   },
   "cozumel-tupi": {
    "itens": [
@@ -3500,7 +3305,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Doutor+Freud%2C+540%2C+Tupi+Praia+Grande%2C+SP",
    "contato": "Imigrantes Imóveis · propostas por WhatsApp com Tonon ou Erick · dúvidas dos imóveis: Camila",
    "fonte": "Imigrantes Imóveis (Comissão 5%)",
-   "atualizadoEm": "11/12/2026"
+   "atualizadoEm": "21/12/2026"
   },
   "helena-elaine-boqueirao": {
    "itens": [
@@ -4421,7 +4226,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Marechal+Mallet%2C+407%2C+Canto+do+Forte+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "roma-maracana": {
    "itens": [
@@ -4446,7 +4251,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Pres.+Castelo+Branco%2C+11000%2C+Maracan%C3%A3+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "miraguaia-ocian": {
    "itens": [
@@ -4471,7 +4276,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Jos%C3%A9+de+Alencar%2C+79%2C+Ocian+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "zarzuela-boqueirao": {
    "itens": [
@@ -4496,7 +4301,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+S%C3%A3o+Paulo%2C+100%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "anita-malfatti-guilhermina": {
    "itens": [
@@ -4521,7 +4326,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Nicar%C3%A1gua%2C+719%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "eduardo-macedo-ocian": {
    "itens": [
@@ -4546,7 +4351,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Guimar%C3%A3es+Rosa%2C+205%2C+Ocian+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "sao-luiz-guilhermina": {
    "itens": [
@@ -4571,7 +4376,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+M%C3%A9xico%2C+105%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "evoque-tupi": {
    "itens": [
@@ -4596,7 +4401,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Suias%2C+74%2C+Tupi+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "casa-catarina-bandeira-caicara": {
    "itens": [
@@ -4622,7 +4427,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Catarina+Bandeira%2C+739%2C+Cai%C3%A7ara+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "horus-mirim": {
    "itens": [
@@ -4648,7 +4453,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Michel+Alca%2C+410%2C+Mirim+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "milano-boqueirao": {
    "itens": [
@@ -4674,7 +4479,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Limeira%2C+52%2C+Boqueir%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "casa-caxambu-real": {
    "itens": [
@@ -4700,7 +4505,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Caxambu%2C+544%2C+Real+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "casa-peru-guilhermina": {
    "itens": [
@@ -4726,7 +4531,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Peru%2C+440%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "natalia-canto-do-forte": {
    "itens": [
@@ -4751,7 +4556,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Marechal+Maur%C3%ADcio+Jos%C3%A9+Cardoso%2C+902%2C+Canto+do+Forte+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "cgm-tupi": {
    "itens": [
@@ -4776,7 +4581,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Apinaj%C3%A9s%2C+259%2C+Tupi+Praia+Grande%2C+SP",
    "contato": "Corretor indicado em cada imóvel",
    "fonte": "Nova Casarão (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "17/12/2026"
   },
   "ix-bandeirante-canto-do-forte": {
    "itens": [
@@ -4801,7 +4606,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Ja%C3%BA%2C+558%2C+Canto+do+Forte+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "21/12/2026"
+   "atualizadoEm": "23/12/2026"
   },
   "marcia-ocian": {
    "itens": [
@@ -4826,7 +4631,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Monteiro+Lobato%2C+391%2C+Ocian+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "21/12/2026"
+   "atualizadoEm": "23/12/2026"
   },
   "raquel-aviacao": {
    "itens": [
@@ -4851,7 +4656,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+S%C3%A3o+Pedro%2C+362%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "21/12/2026"
+   "atualizadoEm": "23/12/2026"
   },
   "casa-demar-peres-maracana": {
    "itens": [
@@ -4877,7 +4682,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Jos%C3%A9+Demar+Peres%2C+139%2C+Maracan%C3%A3+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "21/12/2026"
+   "atualizadoEm": "23/12/2026"
   },
   "max-9-caicara": {
    "itens": [
@@ -4902,7 +4707,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Juscelino+Kubitschek+de+Oliveira%2C+715%2C+Cai%C3%A7ara+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "21/12/2026"
+   "atualizadoEm": "23/12/2026"
   },
   "kalyl-xx-tupi": {
    "itens": [
@@ -4996,7 +4801,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Caet%C3%A9s%2C+401%2C+Tupi+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "21/12/2026"
+   "atualizadoEm": "23/12/2026"
   },
   "kalyl-x-vila-mirim": {
    "itens": [
@@ -5022,7 +4827,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Martiniano+Jos%C3%A9+das+Neves%2C+165%2C+Vila+Mirim+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "21/12/2026"
+   "atualizadoEm": "23/12/2026"
   },
   "enseada-tude-bastos": {
    "itens": [
@@ -5048,7 +4853,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Dep.+Em%C3%ADlio+Justo%2C+64%2C+Tude+Bastos+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "21/12/2026"
+   "atualizadoEm": "23/12/2026"
   },
   "grygor-guilhermina": {
    "itens": [
@@ -5073,7 +4878,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Peru%2C+240%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "21/12/2026"
+   "atualizadoEm": "23/12/2026"
   },
   "casa-venezuela-guilhermina": {
    "itens": [
@@ -5099,7 +4904,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Venezuela%2C+417%2C+Guilhermina+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "21/12/2026"
+   "atualizadoEm": "23/12/2026"
   },
   "monaco-castelo-branco-caicara": {
    "itens": [
@@ -5124,7 +4929,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Pres.+Castelo+Branco%2C+14450%2C+Cai%C3%A7ara+Praia+Grande%2C+SP",
    "contato": "Kalyl Imóveis (13) 98850-1016 · Francisco (13) 98207-3688 · Roberto (13) 99711-1983",
    "fonte": "Kalyl Imóveis (Comissão 5%)",
-   "atualizadoEm": "21/12/2026"
+   "atualizadoEm": "23/12/2026"
   },
   "santiago-aviacao": {
    "itens": [
@@ -5149,7 +4954,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Dona+Ophelia+Caccetari+Reis%2C+197%2C+Avia%C3%A7%C3%A3o+Praia+Grande%2C+SP",
    "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
    "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "sem data (arquivo de 26/12/2026)"
   },
   "eloy-mendes-tude-bastos": {
    "itens": [
@@ -5175,32 +4980,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Dona+Olga+Villanova%2C+27%2C+Tude+Bastos+Praia+Grande%2C+SP",
    "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
    "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
-  },
-  "petros-mello-i-caicara": {
-   "itens": [
-    {
-     "unidade": "101",
-     "tipologia": "1 dorm",
-     "det": "reservado",
-     "area": 56,
-     "valor": null,
-     "vfin": null,
-     "cond": 345.55,
-     "iptu": 261.26,
-     "vg": "1",
-     "fonte": "LEC",
-     "status": "reservado",
-     "obs": "1º andar, sala 2 ambientes com sacada. 200 m da praia. Reservado na tabela LEC de 10/12/2026; o valor não ficou legível na leitura da tabela.",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Rua João Piedade Gomes, 344 · Caiçara",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Jo%C3%A3o+Piedade+Gomes%2C+344%2C+Cai%C3%A7ara+Praia+Grande%2C+SP",
-   "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
-   "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "sem data (arquivo de 26/12/2026)"
   },
   "paris-caicara": {
    "itens": [
@@ -5225,32 +5005,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Pres.+Castelo+Branco%2C+11790%2C+Cai%C3%A7ara+Praia+Grande%2C+SP",
    "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
    "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
-  },
-  "cambury-tupi": {
-   "itens": [
-    {
-     "unidade": "114",
-     "tipologia": "1 dorm",
-     "det": "vista mar, reservado",
-     "area": 54,
-     "valor": null,
-     "vfin": null,
-     "cond": 465.26,
-     "iptu": 238.62,
-     "vg": "1",
-     "fonte": "LEC",
-     "status": "reservado",
-     "obs": "50 m da praia. Não permite locação. Reservado na tabela LEC de 10/12/2026; o valor não ficou legível na leitura da tabela.",
-     "conf": false,
-     "acesso": ""
-    }
-   ],
-   "endereco": "Rua Martins Fontes, 150 · Tupi",
-   "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Martins+Fontes%2C+150%2C+Tupi+Praia+Grande%2C+SP",
-   "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
-   "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "sem data (arquivo de 26/12/2026)"
   },
   "oceanic-house-maracana": {
    "itens": [
@@ -5275,7 +5030,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Av.+Pres.+Castelo+Branco%2C+11322%2C+Maracan%C3%A3+Praia+Grande%2C+SP",
    "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
    "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "sem data (arquivo de 26/12/2026)"
   },
   "sao-bruno-tupi": {
    "itens": [
@@ -5300,7 +5055,7 @@
    "mapa": "https://www.google.com/maps/search/?api=1&query=Rua+Caiap%C3%B3s%2C+410%2C+Tupi+Praia+Grande%2C+SP",
    "contato": "Letícia (13) 99647-9966 (fotos, autorização) · Luccas (13) 99756-9051 (propostas)",
    "fonte": "LEC (Comissão 5%)",
-   "atualizadoEm": "12/12/2026"
+   "atualizadoEm": "sem data (arquivo de 26/12/2026)"
   }
  }
 }

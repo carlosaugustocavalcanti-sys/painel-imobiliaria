@@ -2073,45 +2073,6 @@
    ]
   },
   {
-   "id": "coliseum-ap4203",
-   "nome": "Prédio frente mar · AP4203",
-   "bairro": "Vila Assunção",
-   "endereco": null,
-   "fase": "pronto",
-   "unidades": [
-    {
-     "unidade": "AP4203",
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "status": "disponivel",
-     "area": 62,
-     "vagas": "1",
-     "valor": 480000,
-     "iptu": 324,
-     "cond": 600,
-     "det": "sacada, mobiliado; elevador e salão de jogos",
-     "obs": "À vista; aceita financiamento bancário. Chaves: agendar. Comissão fifty 6%.",
-     "fonte": "Coliseum Imóveis (tabela de 08/12/2026)",
-     "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "tabela": "08/12/2026",
-     "vistaMar": true,
-     "vista": "Frente mar",
-     "fase": "pronto"
-    }
-   ],
-   "cidade": "Praia Grande",
-   "notas": [],
-   "tabelas": [
-    {
-     "fonte": "Coliseum Imóveis (tabela de 08/12/2026)",
-     "contato": "Fátima (11) 9859-65221 · Ana Paula (13) 98196-0049",
-     "atualizadoEm": "08/12/2026",
-     "arquivo": "COLISEUM - Aptos 2 dorm (V.Assunção-Flórida) + Aptos 3 dorm (Solemar-Vilamar).pdf"
-    }
-   ]
-  },
-  {
    "id": "coliseum-ap4204",
    "nome": "Prédio frente mar · AP4204",
    "bairro": "Vila Assunção",

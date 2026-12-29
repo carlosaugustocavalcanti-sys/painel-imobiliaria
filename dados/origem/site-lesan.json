@@ -1,8 +1,59 @@
 {
  "arquivo": "https://www.lesanimoveis.com.br/imoveis/a-venda",
- "lidoEm": "2026-12-23",
+ "lidoEm": "2026-12-29",
  "sobre": "Imóveis à venda no site da Lesan Imóveis.",
  "predios": [
+  {
+   "id": "lesan-site-351",
+   "nome": "Rua Tiradentes, 699",
+   "cidade": "Praia Grande",
+   "bairro": "Canto do Forte",
+   "fase": "pronto",
+   "endereco": "Rua Tiradentes, 699 - Canto do Forte - Praia Grande/SP",
+   "lazer": [
+    "Academia",
+    "Aceita Pet",
+    "Espaço Fitness",
+    "Espaço Gourmet",
+    "Piscina",
+    "Piscina Infantil",
+    "Piscina para Adulto",
+    "Salão de Festas",
+    "Salão de Jogos",
+    "Sauna",
+    "Área de Lazer"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 351)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "atualizadoEm": "23/12/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "92",
+     "andar": 9,
+     "tipologia": "2 dorms (2 suítes)",
+     "dorm": 2,
+     "suites": 2,
+     "area": 88,
+     "vagas": "2",
+     "valor": 1150000,
+     "cond": 843,
+     "iptu": 585,
+     "acesso": "elevador",
+     "vista": "Vista para o mar",
+     "status": "disponivel",
+     "obs": "Apartamento à venda no Canto do Forte com vista para o mar e 2 suítes. Área total 158 m². Ambientes Integrados, Ar condicionado, Armário Embutido, Armário de Cozinha, Armário no Banheiro, Box Blindex, Cozinha Americana, Cozinha Gourmet, Cozinha Grande, Fechadura Digital, Janela Panorâmica, Lavabo, Lavanderia, Móveis Planejados, Sacada, Sacada Fechada com Vidro, Sala Grande, Sala de jantar, Semimobiliado, Varanda Fechada com Vidro, Vista Panorâmica, Vista para o Mar",
+     "fonte": "Site Lesan Imóveis (cód. 351)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "tabela": "23/12/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-canto-do-forte-praia-grande-sp-88m2-id-351"
+    }
+   ]
+  },
   {
    "id": "lesan-site-129",
    "nome": "Rua Alberto Santos Dumont, 148",
@@ -953,6 +1004,51 @@
      "contato": "Daniel Soares (CRECI 178404-F) · Lesan (13) 99786-4368",
      "tabela": "18/11/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/kitnet-a-venda-1-quarto-vila-tupi-praia-grande-sp-34m2-id-320"
+    }
+   ]
+  },
+  {
+   "id": "lesan-site-349",
+   "nome": "Rua Venezuela, 108",
+   "cidade": "Praia Grande",
+   "bairro": "Guilhermina",
+   "fase": "pronto",
+   "endereco": "Rua Venezuela, 108 - Guilhermina - Praia Grande/SP",
+   "lazer": [
+    "Academia",
+    "Aceita Pet",
+    "Espaço Fitness",
+    "Espaço Gourmet",
+    "Salão de Festas"
+   ],
+   "tabelas": [
+    {
+     "fonte": "Site Lesan Imóveis (cód. 349)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "atualizadoEm": "23/12/2026"
+    }
+   ],
+   "notas": [],
+   "unidades": [
+    {
+     "unidade": "13",
+     "andar": 1,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 83.64,
+     "vagas": "1",
+     "valor": 420000,
+     "cond": 804,
+     "iptu": 409,
+     "acesso": "elevador",
+     "vista": "Vista para o mar",
+     "status": "disponivel",
+     "obs": "Apartamento à venda na Guilhermina com vista para o mar. Box Blindex, Cozinha Grande, Lavanderia, Sacada, Sala Grande, Sala de jantar, Vista para o Mar",
+     "fonte": "Site Lesan Imóveis (cód. 349)",
+     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
+     "tabela": "23/12/2026",
+     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-guilhermina-praia-grande-sp-83m2-id-349"
     }
    ]
   },
@@ -9918,102 +10014,6 @@
      "contato": "Leonardo Andrade (CRECI 314824) · Lesan (13) 99786-4368",
      "tabela": "29/10/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-canto-do-forte-praia-grande-sp-75m2-id-14"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-351",
-   "nome": "Rua Tiradentes, 699",
-   "cidade": "Praia Grande",
-   "bairro": "Canto do Forte",
-   "fase": "pronto",
-   "endereco": "Rua Tiradentes, 699 - Canto do Forte - Praia Grande/SP",
-   "lazer": [
-    "Academia",
-    "Aceita Pet",
-    "Espaço Fitness",
-    "Espaço Gourmet",
-    "Piscina",
-    "Piscina Infantil",
-    "Piscina para Adulto",
-    "Salão de Festas",
-    "Salão de Jogos",
-    "Sauna",
-    "Área de Lazer"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 351)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "atualizadoEm": "23/12/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "92",
-     "andar": 9,
-     "tipologia": "2 dorms (2 suítes)",
-     "dorm": 2,
-     "suites": 2,
-     "area": 88,
-     "vagas": "2",
-     "valor": 1150000,
-     "cond": 843,
-     "iptu": 585,
-     "acesso": "elevador",
-     "vista": "Vista para o mar",
-     "status": "disponivel",
-     "obs": "Apartamento à venda no Canto do Forte com vista para o mar e 2 suítes. Área total 158 m². Ambientes Integrados, Ar condicionado, Armário Embutido, Armário de Cozinha, Armário no Banheiro, Box Blindex, Cozinha Americana, Cozinha Gourmet, Cozinha Grande, Fechadura Digital, Janela Panorâmica, Lavabo, Lavanderia, Móveis Planejados, Sacada, Sacada Fechada com Vidro, Sala Grande, Sala de jantar, Semimobiliado, Varanda Fechada com Vidro, Vista Panorâmica, Vista para o Mar",
-     "fonte": "Site Lesan Imóveis (cód. 351)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "tabela": "23/12/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-canto-do-forte-praia-grande-sp-88m2-id-351"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-349",
-   "nome": "Rua Venezuela, 108",
-   "cidade": "Praia Grande",
-   "bairro": "Guilhermina",
-   "fase": "pronto",
-   "endereco": "Rua Venezuela, 108 - Guilhermina - Praia Grande/SP",
-   "lazer": [
-    "Academia",
-    "Aceita Pet",
-    "Espaço Fitness",
-    "Espaço Gourmet",
-    "Salão de Festas"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 349)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "atualizadoEm": "23/12/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "13",
-     "andar": 1,
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 83.64,
-     "vagas": "1",
-     "valor": 420000,
-     "cond": 804,
-     "iptu": 409,
-     "acesso": "elevador",
-     "vista": "Vista para o mar",
-     "status": "disponivel",
-     "obs": "Apartamento à venda na Guilhermina com vista para o mar. Box Blindex, Cozinha Grande, Lavanderia, Sacada, Sala Grande, Sala de jantar, Vista para o Mar",
-     "fonte": "Site Lesan Imóveis (cód. 349)",
-     "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
-     "tabela": "23/12/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-guilhermina-praia-grande-sp-83m2-id-349"
     }
    ]
   }
