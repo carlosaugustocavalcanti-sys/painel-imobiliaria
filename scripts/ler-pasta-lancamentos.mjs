@@ -397,7 +397,7 @@ const NOME_ARQ_ECTUAL = 'ECTUAL - Apto 3 dorm (Flórida_).pdf';
 const GERAL_ECTUAL =
   'Condição geral da tabela Ectual (vale onde não houver forma de pagamento própria): financiamento direto com entrada a partir de 40% e saldo em até 100x, corrigido pela poupança + 0,5% ao mês acumulativo; à vista com desconto a partir de 10%.';
 // Reservado/vendido por carimbo na imagem: "unidade na tabela" → status. Vendidas ficam fora do painel.
-const STATUS_ECTUAL = { 'parque-dos-coqueiros|85 O': 'reservado', 'torres|138 A': 'reservado', 'ocean-park|175 A': 'vendido', 'ocean-park|167 B': 'vendido' };
+const STATUS_ECTUAL = { 'parque-dos-coqueiros|85 O': 'reservado', 'costa-do-mar|137': 'vendido', 'ocean-park|146 B': 'vendido' };
 // Links "FOTOS" da tabela
 const FOTOS_ECTUAL = {
   'casa-rua-puri-59|59': 'https://drive.google.com/drive/folders/1Nuf3DLiW1IeetFcg55XK0L6H-gkzfPHU',
@@ -414,8 +414,8 @@ const PAGINAS_ECTUAL = {
     ['65', 'bellagio'],
   ],
   3: [
-    ...['143.', '163', '174.', '175.'].map((r) => [r, 'ocean-park', { torre: 'A' }]),
-    ...['141.', '143.', '146.', '153', '161', '167'].map((r) => [r, 'ocean-park', { torre: 'B' }]),
+    ...['143.', '163', '174.'].map((r) => [r, 'ocean-park', { torre: 'A' }]),
+    ...['141.', '143.', '146.', '153', '161'].map((r) => [r, 'ocean-park', { torre: 'B' }]),
     ['59', 'casa-rua-puri-59', { casa: true }],
     ['26', 'casa-jose-agapito-cardoso-26', { casa: true }],
     ['191', 'raimundo-gomes'],

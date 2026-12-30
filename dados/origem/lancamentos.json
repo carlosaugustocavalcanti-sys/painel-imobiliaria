@@ -351,9 +351,7 @@
     "Finais 1 e 2 com suíte",
     "1 vaga de garagem"
    ],
-   "pendencias": [
-    "tabela sem data"
-   ],
+   "pendencias": [],
    "confirmar": true,
    "notas": "Tabela (imagem) traz só valor e metragem; entrada/parcelas não informadas • Tabela não informa entrega, data, construtora do empreendimento (logo Ramos & Santos no rodapé) nem registro de incorporação; 'Entregue' assumido por padrão • Tabela diz 'Unidades disponíveis'; vendidas não listadas",
    "site": false,
@@ -1400,7 +1398,7 @@
     "tabela sem data"
    ],
    "confirmar": true,
-   "notas": "Tabela não informa data, entrega nem registro: assumido Entregue • Unidades 41, 81 e 84 aparecem como RESERVADO nas colunas de entrada/anuais/mensais; valor total mantido • Apenas 14 e 65 trazem entrada/anuais/mensais; demais só valor total",
+   "notas": "Tabela não informa data, entrega nem registro: assumido Entregue • Apenas 14 e 65 trazem entrada/anuais/mensais; demais só valor total",
    "site": false,
    "cat": "pronto"
   },
@@ -1414,9 +1412,7 @@
    "status": "a_gravar",
    "ordem": 92,
    "diferenciais": [],
-   "pendencias": [
-    "tabela sem data"
-   ],
+   "pendencias": [],
    "confirmar": true,
    "notas": "entrega não consta na tabela (empreendimento estava na pasta \"Entregues\") • Tabela não informa data, entrega nem modalidade de pagamento • Inconsistência na própria tabela: texto diz 'Todos Apto. com 2 Dorms.' mas nota diz 'Finais 3&4 - 1 Dorm. com 1 Vaga de Garagem'; tipologia das unidades 104, 113 e 114 (finais 3/4) deixada null • Tipologia da unidade 95 assumida conforme 'Todos Apto. com 2 Dorms.'; metragem 81,51 m² (maior que as demais) sem explicação • Coluna 'FINAIS' traz números de unidade (95, 104, 113, 114); andar deduzido do número",
    "site": false,
@@ -1776,7 +1772,7 @@
     "Condomínio Primor Square Garden (duas torres: A - Alice e B - Antonela)"
    ],
    "pendencias": [
-    "tabela desatualizada (07/03/2026)"
+    "a tabela de 18/12/2026 só traz o final 01; finais 02, 03 e 04 são da tabela de 22/10/2026: confirmar disponibilidade"
    ],
    "confirmar": true,
    "notas": "Finais 01 e 02 incluem dependência (3 suítes + dependência, 3 vagas) • Status lido pela cor da linha; campo entrada = valor do ato (parcelas de 30 e 60 dias estão em obs)",
@@ -1795,9 +1791,7 @@
    "diferenciais": [
     "Condomínio Primor Square Garden (duas torres: A - Alice e B - Antonela)"
    ],
-   "pendencias": [
-    "tabela desatualizada (07/03/2026)"
-   ],
+   "pendencias": [],
    "confirmar": true,
    "notas": "Nome da torre grafado \"Antonela\" na tabela e \"Antonella\" no nome do arquivo • Status lido pela cor da linha; campo entrada = valor do ato (parcelas de 30 e 60 dias estão em obs)",
    "site": false,
@@ -3486,13 +3480,13 @@
      "andar": 22,
      "tipologia": "Cobertura",
      "area": 144.93,
-     "valor": 2898600.0,
-     "entrada": 579720.0,
+     "valor": 2898600,
+     "entrada": 579720,
      "status": "disponivel",
      "obs": "3 vagas · cobertura do final 2",
      "fluxo": {
-      "entrada": 579720.0,
-      "chaves": 579720.0,
+      "entrada": 579720,
+      "chaves": 579720,
       "anualQtd": 10,
       "anualVal": 40319.53,
       "parcQtd": 120,
@@ -3505,7 +3499,7 @@
      "andar": 19,
      "tipologia": "2 dorms (1 suíte)",
      "area": 144.79,
-     "valor": 1433421.0,
+     "valor": 1433421,
      "entrada": 286684.2,
      "status": "disponivel",
      "obs": "2 vagas",
@@ -3562,13 +3556,13 @@
      "andar": 22,
      "tipologia": "Cobertura duplex · 3 dorms (3 suítes)",
      "area": 179.23,
-     "valor": 3584600.0,
-     "entrada": 716920.0,
+     "valor": 3584600,
+     "entrada": 716920,
      "status": "disponivel",
      "obs": "3 vagas privativas · área na linha da tabela 179,23 m² (cabeçalho: 198,90 m²)",
      "fluxo": {
-      "entrada": 716920.0,
-      "chaves": 716920.0,
+      "entrada": 716920,
+      "chaves": 716920,
       "anualQtd": 10,
       "anualVal": 51797.47,
       "parcQtd": 120,
@@ -5987,13 +5981,13 @@
      "tipologia": "2 dorms (1 suíte)",
      "area": 62.8,
      "valor": 537355.05,
-     "entrada": 29990.0,
+     "entrada": 29990,
      "financ": 397733.1,
      "status": "reservado",
      "obs": "1 vaga",
      "chaves": 48361.95,
      "fluxo": {
-      "entrada": 29990.0,
+      "entrada": 29990,
       "chaves": 48361.95,
       "anualQtd": 1,
       "anualVal": 18808,
@@ -6056,10 +6050,10 @@
      "financ": 420559.3,
      "status": "disponivel",
      "obs": "1 vaga",
-     "chaves": 51219.0,
+     "chaves": 51219,
      "fluxo": {
       "entrada": 32438.7,
-      "chaves": 51219.0,
+      "chaves": 51219,
       "anualQtd": 1,
       "anualVal": 19919,
       "parcQtd": 18,
@@ -6996,7 +6990,7 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "sem data (arquivo de 25/11/2026)",
+   "atualizadoEm": "novembro/2026",
    "modalidade": "direto",
    "entrega": "Entregue",
    "endereco": "R. Tiradentes, 735 - Canto do Forte - Praia Grande/SP",
@@ -12912,7 +12906,7 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "15/09/2026",
+   "atualizadoEm": "21/10/2026",
    "modalidade": "direto",
    "entrega": "Entregue",
    "endereco": "Rua Santa Luzia, 365 - Caiçara (Zona 1), Praia Grande/SP",
@@ -16690,26 +16684,6 @@
   "versalhes-residence": {
    "itens": [
     {
-     "unidade": "41",
-     "andar": 4,
-     "final": 1,
-     "tipologia": "2 dormitórios (2 suítes)",
-     "area": 87.1,
-     "valor": 759800,
-     "status": "reservado",
-     "obs": "1 individual nº 19, subsolo · Fluxo reservado na tabela (colunas entrada/anuais/mensais = RESERVADO)"
-    },
-    {
-     "unidade": "81",
-     "andar": 8,
-     "final": 1,
-     "tipologia": "2 dormitórios (2 suítes)",
-     "area": 87.1,
-     "valor": 849800,
-     "status": "reservado",
-     "obs": "2 (dupla nº 37, G1) · Fluxo reservado na tabela (colunas entrada/anuais/mensais = RESERVADO)"
-    },
-    {
      "unidade": "43",
      "andar": 4,
      "final": 3,
@@ -16759,16 +16733,6 @@
      "obs": "2 (dupla nº 50, G2)"
     },
     {
-     "unidade": "84",
-     "andar": 8,
-     "final": 4,
-     "tipologia": "2 dormitórios (2 suítes)",
-     "area": 86.24,
-     "valor": 893117,
-     "status": "reservado",
-     "obs": "2 (dupla nº 39, G1) · Fluxo reservado na tabela (colunas entrada/anuais/mensais = RESERVADO)"
-    },
-    {
      "unidade": "45",
      "andar": 4,
      "final": 5,
@@ -16809,7 +16773,7 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "sem data",
+   "atualizadoEm": "sem data (arquivo de 03/11/2026)",
    "modalidade": "direto",
    "entrega": "Entregue",
    "endereco": "Rua Mário Tamashiro, nº 361 - Canto do Forte - Praia Grande/SP",
@@ -16879,7 +16843,7 @@
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor)",
-   "atualizadoEm": "sem data (arquivo de 25/11/2026)",
+   "atualizadoEm": "novembro/2026",
    "modalidade": "ambos",
    "entrega": "Entregue",
    "endereco": "R. Guilherme de Almeida, 04 - Ocian - Praia Grande",
@@ -22863,6 +22827,25 @@
      }
     },
     {
+     "unidade": "201",
+     "andar": 2,
+     "final": 1,
+     "tipologia": "3 suítes",
+     "area": 191.87,
+     "valor": 2038724.51,
+     "entrada": 150865.61,
+     "status": "disponivel",
+     "obs": "3 · Torre A (Alice). final 01; ato + 30 + 60 dias: 3x R$ 150.865,61 · tabela de 18/12/2026",
+     "fluxo": {
+      "entrada": 150865.61,
+      "chaves": 313963.57,
+      "anualQtd": 8,
+      "anualVal": 18858.2,
+      "parcQtd": 100,
+      "parcVal": 11212.98
+     }
+    },
+    {
      "unidade": "102",
      "andar": 1,
      "final": 2,
@@ -23825,29 +23808,10 @@
       "parcQtd": 100,
       "parcVal": 5047.69
      }
-    },
-    {
-     "unidade": "510",
-     "andar": 5,
-     "final": 10,
-     "tipologia": "2 suítes",
-     "area": 85.58,
-     "valor": 921181.94,
-     "entrada": 68167.46,
-     "status": "disponivel",
-     "obs": "2 · Torre B (Antonela). final 10; ato + 30 + 60 dias: 3x R$ 68.167,46",
-     "fluxo": {
-      "entrada": 68167.46,
-      "chaves": 141862.02,
-      "anualQtd": 8,
-      "anualVal": 8520.93,
-      "parcQtd": 100,
-      "parcVal": 5066.5
-     }
     }
    ],
    "fonte": "Tabela de vendas da construtora (Google Drive do corretor, pasta 2026)",
-   "atualizadoEm": "22/10/2026",
+   "atualizadoEm": "18/12/2026",
    "modalidade": "direto",
    "entrega": "Dez/2026",
    "endereco": "Av. Costa Machado x Marechal Rondon - Canto do Forte, Praia Grande/SP",

@@ -8727,6 +8727,150 @@
      "tabela": "16/12/2026"
     }
    ]
+  },
+  {
+   "id": "raimundo-gomes-gomes-ferreira",
+   "nome": "Raimundo Gomes",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "endereco": "Rua Alberto Santos Dumont, 91 - Aviação - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Gomes e Ferreira (tabela de revendas de novembro/2026)",
+     "contato": "(13) 99149-9526 · Reinaldo (13) 99183-0576",
+     "atualizadoEm": "11/2026",
+     "arquivo": "5. FRENTE MAR/GOMES E FERREIRA - Aptos 2 dorm (Caiçara).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "141",
+     "andar": 14,
+     "tipologia": "3 dorms (1 suíte)",
+     "dorm": 3,
+     "suites": 1,
+     "area": 115.78,
+     "vagas": "3",
+     "valor": 926000,
+     "status": "disponivel",
+     "obs": "Lazer completo, sacada gourmet. Desconto de 10% à vista.",
+     "fonte": "Gomes e Ferreira (tabela de revendas de novembro/2026)",
+     "contato": "(13) 99149-9526 · Reinaldo (13) 99183-0576",
+     "tabela": "11/2026"
+    },
+    {
+     "unidade": "142",
+     "andar": 14,
+     "tipologia": "3 dorms (3 suítes)",
+     "dorm": 3,
+     "suites": 3,
+     "area": 121.45,
+     "vagas": "3",
+     "valor": 971000,
+     "status": "disponivel",
+     "obs": "Lazer completo, sacada gourmet. Desconto de 10% à vista.",
+     "fonte": "Gomes e Ferreira (tabela de revendas de novembro/2026)",
+     "contato": "(13) 99149-9526 · Reinaldo (13) 99183-0576",
+     "tabela": "11/2026"
+    },
+    {
+     "unidade": "143",
+     "andar": 14,
+     "tipologia": "2 dorms (2 suítes)",
+     "dorm": 2,
+     "suites": 2,
+     "area": 93.28,
+     "vagas": "2",
+     "valor": 746000,
+     "status": "disponivel",
+     "obs": "Lazer completo, sacada gourmet. Desconto de 10% à vista.",
+     "fonte": "Gomes e Ferreira (tabela de revendas de novembro/2026)",
+     "contato": "(13) 99149-9526 · Reinaldo (13) 99183-0576",
+     "tabela": "11/2026"
+    },
+    {
+     "unidade": "144",
+     "andar": 14,
+     "tipologia": "2 dorms (1 suíte)",
+     "dorm": 2,
+     "suites": 1,
+     "area": 76.75,
+     "vagas": "2",
+     "valor": 615000,
+     "status": "disponivel",
+     "obs": "Lazer completo, sacada gourmet. Desconto de 10% à vista.",
+     "fonte": "Gomes e Ferreira (tabela de revendas de novembro/2026)",
+     "contato": "(13) 99149-9526 · Reinaldo (13) 99183-0576",
+     "tabela": "11/2026"
+    },
+    {
+     "unidade": "146",
+     "andar": 14,
+     "tipologia": "3 dorms (3 suítes)",
+     "dorm": 3,
+     "suites": 3,
+     "area": 119.04,
+     "vagas": "3",
+     "valor": 952000,
+     "status": "disponivel",
+     "obs": "Lazer completo, sacada gourmet. Desconto de 10% à vista.",
+     "fonte": "Gomes e Ferreira (tabela de revendas de novembro/2026)",
+     "contato": "(13) 99149-9526 · Reinaldo (13) 99183-0576",
+     "tabela": "11/2026"
+    },
+    {
+     "unidade": "147",
+     "andar": 14,
+     "tipologia": "3 dorms (1 suíte)",
+     "dorm": 3,
+     "suites": 1,
+     "area": 115.43,
+     "vagas": "3",
+     "valor": 923000,
+     "status": "disponivel",
+     "obs": "Lazer completo, sacada gourmet. Desconto de 10% à vista.",
+     "fonte": "Gomes e Ferreira (tabela de revendas de novembro/2026)",
+     "contato": "(13) 99149-9526 · Reinaldo (13) 99183-0576",
+     "tabela": "11/2026"
+    }
+   ],
+   "notas": []
+  },
+  {
+   "id": "res-maria-hozana-aviacao",
+   "nome": "Maria Hozana",
+   "cidade": "Praia Grande",
+   "bairro": "Aviação",
+   "endereco": "Rua Pero Vaz de Caminha, 206 - Aviação - Praia Grande/SP",
+   "fase": "pronto",
+   "tabelas": [
+    {
+     "fonte": "Gomes e Ferreira (tabela de revendas de novembro/2026)",
+     "contato": "(13) 99149-9526 · Reinaldo (13) 99183-0576",
+     "atualizadoEm": "11/2026",
+     "arquivo": "5. FRENTE MAR/GOMES E FERREIRA - Aptos 2 dorm (Caiçara).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "61",
+     "andar": 6,
+     "tipologia": "3 dorms (3 suítes)",
+     "dorm": 3,
+     "suites": 3,
+     "area": 135.18,
+     "vagas": "2 demarcadas",
+     "valor": 1100000,
+     "cond": 919.43,
+     "status": "disponivel",
+     "obs": "Lavabo, churrasqueira a carvão, lazer completo. Desconto de 10% à vista.",
+     "fonte": "Gomes e Ferreira (tabela de revendas de novembro/2026)",
+     "contato": "(13) 99149-9526 · Reinaldo (13) 99183-0576",
+     "tabela": "11/2026"
+    }
+   ],
+   "notas": []
   }
  ]
 }

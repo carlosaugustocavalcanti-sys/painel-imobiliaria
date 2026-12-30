@@ -1,6 +1,6 @@
 {
  "arquivo": "Google Drive/7. LANÇAMENTOS",
- "lidoEm": "2026-12-23",
+ "lidoEm": "2026-12-30",
  "sobre": "Empreendimentos da pasta 7. LANÇAMENTOS (2027, 2028, 2029 e Entregues) do Google Drive que ainda não estavam no painel.",
  "predios": [
   {
@@ -1636,7 +1636,7 @@
      "tipologia": "2 dorms (1 suíte)",
      "dorm": 2,
      "suites": 1,
-     "area": 77.0,
+     "area": 77,
      "vagas": "1",
      "valor": 634665.42,
      "entrada": 60000,
@@ -6876,7 +6876,7 @@
      "suites": 1,
      "area": 70,
      "vagas": "2",
-     "valor": 731038.0,
+     "valor": 731038,
      "entrada": 95034.94,
      "chaves": 73103.8,
      "fluxo": {
@@ -6980,12 +6980,12 @@
      "suites": 1,
      "area": 145.16,
      "vagas": "1",
-     "valor": 798380.0,
+     "valor": 798380,
      "entrada": 103789.4,
-     "chaves": 79838.0,
+     "chaves": 79838,
      "fluxo": {
       "entrada": 103789.4,
-      "chaves": 79838.0,
+      "chaves": 79838,
       "anualQtd": 0,
       "parcQtd": 32,
       "parcVal": 3243.42,
@@ -7032,7 +7032,7 @@
      "suites": 1,
      "area": 115.52,
      "vagas": "1",
-     "valor": 698896.0,
+     "valor": 698896,
      "entrada": 90856.48,
      "chaves": 69889.6,
      "fluxo": {
@@ -20096,7 +20096,7 @@
     "Entrada em 3 parcelas (6,7% no ato, 30 e 60 dias), 10% nas chaves, 59% em 100 mensais e 10,9% em 8 anuais.",
     "Parcelas reajustadas pelo INCC; após as chaves, poupança + 0,5% ao mês. Parcelas financiadas após a entrega acrescidas do seguro de vida do financiamento.",
     "Tabela pode ser alterada sem aviso prévio.",
-    "Vendidas marcadas em amarelo na tabela, conferidas em 23/12/2026: não entram."
+    "Vendidas marcadas em amarelo na tabela, conferidas na imagem em 30/12/2026: não entram."
    ],
    "lanc": {
     "gravacao": "a_gravar",
@@ -20105,8 +20105,8 @@
    },
    "tabelas": [
     {
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "atualizadoEm": "14/11/2026",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "atualizadoEm": "18/12/2026",
      "arquivo": "7. LANÇAMENTOS/2028/Jd Real/Cravina - Aptos 1 e 2 dorm (Jd.Real)"
     }
    ],
@@ -20132,8 +20132,8 @@
      },
      "status": "disponivel",
      "obs": "Final 1. Vaga coletiva. Entrada = 3 x R$ 46536,53 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
      "vistaMar": false
     },
     {
@@ -20157,8 +20157,8 @@
      },
      "status": "disponivel",
      "obs": "Final 2. Vaga coletiva. Entrada = 3 x R$ 46536,53 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
      "vistaMar": false
     },
     {
@@ -20182,8 +20182,8 @@
      },
      "status": "disponivel",
      "obs": "Final 4. Vaga coletiva. Entrada = 3 x R$ 37380,46 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
      "vistaMar": false
     },
     {
@@ -20207,8 +20207,8 @@
      },
      "status": "disponivel",
      "obs": "Final 2. Vaga coletiva. Entrada = 3 x R$ 46769,21 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
      "vistaMar": false
     },
     {
@@ -20232,8 +20232,8 @@
      },
      "status": "disponivel",
      "obs": "Final 4. Vaga coletiva. Entrada = 3 x R$ 37624,78 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
      "vistaMar": false
     },
     {
@@ -20257,8 +20257,8 @@
      },
      "status": "disponivel",
      "obs": "Final 5. Vaga coletiva. Entrada = 3 x R$ 37624,78 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
      "vistaMar": false
     },
     {
@@ -20282,8 +20282,8 @@
      },
      "status": "disponivel",
      "obs": "Final 1. 2 vagas demarcadas. Entrada = 3 x R$ 50026,76 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
      "vistaMar": false
     },
     {
@@ -20307,8 +20307,8 @@
      },
      "status": "disponivel",
      "obs": "Final 2. Vaga coletiva. Entrada = 3 x R$ 47001,89 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
      "vistaMar": false
     },
     {
@@ -20332,8 +20332,8 @@
      },
      "status": "disponivel",
      "obs": "Final 4. Vaga coletiva. Entrada = 3 x R$ 37869,10 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
      "vistaMar": false
     },
     {
@@ -20357,8 +20357,8 @@
      },
      "status": "disponivel",
      "obs": "Final 1. 2 vagas demarcadas. Entrada = 3 x R$ 50259,45 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
      "vistaMar": false
     },
     {
@@ -20382,8 +20382,8 @@
      },
      "status": "disponivel",
      "obs": "Final 2. 2 vagas demarcadas. Entrada = 3 x R$ 50259,45 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
      "vistaMar": false
     },
     {
@@ -20407,8 +20407,8 @@
      },
      "status": "disponivel",
      "obs": "Final 4. Vaga coletiva. Entrada = 3 x R$ 38113,41 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
      "vistaMar": false
     },
     {
@@ -20432,8 +20432,8 @@
      },
      "status": "disponivel",
      "obs": "Final 1. 2 vagas demarcadas. Entrada = 3 x R$ 50492,13 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
      "vistaMar": false
     },
     {
@@ -20457,8 +20457,8 @@
      },
      "status": "disponivel",
      "obs": "Final 2. 2 vagas demarcadas. Entrada = 3 x R$ 50492,13 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
      "vistaMar": false
     },
     {
@@ -20482,8 +20482,8 @@
      },
      "status": "disponivel",
      "obs": "Final 1. 2 vagas demarcadas. Entrada = 3 x R$ 50724,81 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
      "vistaMar": false
     },
     {
@@ -20507,83 +20507,8 @@
      },
      "status": "disponivel",
      "obs": "Final 2. 2 vagas demarcadas. Entrada = 3 x R$ 50724,81 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
-     "vistaMar": false
-    },
-    {
-     "unidade": "121",
-     "andar": 12,
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 73.98,
-     "vagas": "2",
-     "valor": 777924,
-     "entrada": 156362.73,
-     "chaves": 77792.4,
-     "fluxo": {
-      "entrada": 156362.73,
-      "chaves": 77792.4,
-      "anualQtd": 8,
-      "anualVal": 10599.21,
-      "parcQtd": 100,
-      "parcVal": 4589.75
-     },
-     "status": "disponivel",
-     "obs": "Final 1. 2 vagas demarcadas. Entrada = 3 x R$ 52120,91 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
-     "vistaMar": false
-    },
-    {
-     "unidade": "124",
-     "andar": 12,
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 69.48,
-     "vagas": "1",
-     "valor": 598029.08,
-     "entrada": 120203.85,
-     "chaves": 59802.91,
-     "fluxo": {
-      "entrada": 120203.85,
-      "chaves": 59802.91,
-      "anualQtd": 8,
-      "anualVal": 8148.15,
-      "parcQtd": 100,
-      "parcVal": 3528.37
-     },
-     "status": "disponivel",
-     "obs": "Final 4. Vaga coletiva. Entrada = 3 x R$ 40067,95 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
-     "vistaMar": false
-    },
-    {
-     "unidade": "125",
-     "andar": 12,
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 69.48,
-     "vagas": "1",
-     "valor": 598029.08,
-     "entrada": 120203.85,
-     "chaves": 59802.91,
-     "fluxo": {
-      "entrada": 120203.85,
-      "chaves": 59802.91,
-      "anualQtd": 8,
-      "anualVal": 8148.15,
-      "parcQtd": 100,
-      "parcVal": 3528.37
-     },
-     "status": "disponivel",
-     "obs": "Final 5. Vaga coletiva. Entrada = 3 x R$ 40067,95 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
      "vistaMar": false
     },
     {
@@ -20607,8 +20532,8 @@
      },
      "status": "disponivel",
      "obs": "Final 1. 2 vagas demarcadas. Entrada = 3 x R$ 52353,59 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
      "vistaMar": false
     },
     {
@@ -20632,8 +20557,8 @@
      },
      "status": "disponivel",
      "obs": "Final 2. 2 vagas demarcadas. Entrada = 3 x R$ 52353,59 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
      "vistaMar": false
     },
     {
@@ -20657,8 +20582,8 @@
      },
      "status": "disponivel",
      "obs": "Final 4. Vaga coletiva. Entrada = 3 x R$ 40312,27 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
      "vistaMar": false
     },
     {
@@ -20682,8 +20607,8 @@
      },
      "status": "disponivel",
      "obs": "Final 5. Vaga coletiva. Entrada = 3 x R$ 40312,27 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
      "vistaMar": false
     },
     {
@@ -20707,8 +20632,8 @@
      },
      "status": "disponivel",
      "obs": "Final 1. 2 vagas demarcadas. Entrada = 3 x R$ 53129,20 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
      "vistaMar": false
     },
     {
@@ -20732,8 +20657,8 @@
      },
      "status": "disponivel",
      "obs": "Final 4. Vaga coletiva. Entrada = 3 x R$ 41126,65 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
      "vistaMar": false
     },
     {
@@ -20757,8 +20682,8 @@
      },
      "status": "disponivel",
      "obs": "Final 5. Vaga coletiva. Entrada = 3 x R$ 41126,65 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
      "vistaMar": false
     },
     {
@@ -20782,8 +20707,8 @@
      },
      "status": "disponivel",
      "obs": "Final 4. Vaga coletiva. Entrada = 3 x R$ 41615,29 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
      "vistaMar": false
     },
     {
@@ -20807,8 +20732,8 @@
      },
      "status": "disponivel",
      "obs": "Final 5. Vaga coletiva. Entrada = 3 x R$ 41615,29 (ato, 30 e 60 dias, 6,7% cada). Chaves 10%.",
-     "fonte": "Tabela Cravina (tabela de 14/11/2026)",
-     "tabela": "14/11/2026",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
      "vistaMar": false
     }
    ]
@@ -28604,7 +28529,7 @@
    ],
    "notas": [
     "Início das obras 05/2024; previsão de término 30/12/2028.",
-    "Parcelamento da entrada em 25 meses direto com a construtora, com atualização financeira de 0,99% ao mês.",
+    "Parcelamento da entrada em 24 meses direto com a construtora, com atualização financeira de 0,99% ao mês.",
     "Vaga de garagem coletiva ou demarcada, 1 por apartamento.",
     "Devido à alta rotatividade de reservas, confirmar a unidade pretendida. Tabela sujeita a alteração sem aviso."
    ],
@@ -28615,9 +28540,9 @@
    },
    "tabelas": [
     {
-     "fonte": "Construtora (tabela de 21/12/2026)",
+     "fonte": "Construtora (tabela de 28/12/2026)",
      "contato": "",
-     "atualizadoEm": "21/12/2026",
+     "atualizadoEm": "28/12/2026",
      "arquivo": "Forte/Manoel Augusto Novais - Aptos 2 dorm (Forte).pdf"
     }
    ],
@@ -28633,8 +28558,8 @@
      "valor": 505800,
      "status": "disponivel",
      "obs": "Área total 91.67 m²; valor avaliado (CEF) R$ 539000. Vaga: 1 (coletiva ou demarcada; a tabela não diz qual).",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -28648,8 +28573,8 @@
      "valor": 532600,
      "status": "disponivel",
      "obs": "Área total 91.67 m²; valor avaliado (CEF) R$ 539000. Vaga: 1 (coletiva ou demarcada; a tabela não diz qual).",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -28663,8 +28588,8 @@
      "valor": 511000,
      "status": "disponivel",
      "obs": "Área total 91.67 m²; valor avaliado (CEF) R$ 539000. Vaga: 1 (coletiva ou demarcada; a tabela não diz qual).",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -28678,8 +28603,8 @@
      "valor": 511000,
      "status": "disponivel",
      "obs": "Área total 92.9 m²; valor avaliado (CEF) R$ 538000. Vaga: 1 (coletiva ou demarcada; a tabela não diz qual).",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -28693,8 +28618,8 @@
      "valor": 515700,
      "status": "disponivel",
      "obs": "Área total 92.9 m²; valor avaliado (CEF) R$ 538000. Vaga: 1 (coletiva ou demarcada; a tabela não diz qual).",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -28708,8 +28633,8 @@
      "valor": 517500,
      "status": "disponivel",
      "obs": "Área total 92.9 m²; valor avaliado (CEF) R$ 538000. Vaga: 1 (coletiva ou demarcada; a tabela não diz qual).",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -28723,8 +28648,8 @@
      "valor": 534900,
      "status": "disponivel",
      "obs": "Área total 91.67 m²; valor avaliado (CEF) R$ 539000. Vaga: 1 (coletiva ou demarcada; a tabela não diz qual). Nova na tabela de 30/11/2026.",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -28738,8 +28663,8 @@
      "valor": 540700,
      "status": "disponivel",
      "obs": "Área total 91.67 m²; valor avaliado (CEF) R$ 539000. Vaga: 1 (coletiva ou demarcada; a tabela não diz qual).",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -28753,8 +28678,8 @@
      "valor": 523200,
      "status": "disponivel",
      "obs": "Área total 92.9 m²; valor avaliado (CEF) R$ 538000. Vaga: 1 (coletiva ou demarcada; a tabela não diz qual).",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -28768,8 +28693,8 @@
      "valor": 531700,
      "status": "disponivel",
      "obs": "Área total 91.67 m²; valor avaliado (CEF) R$ 539000. Vaga: 1 (coletiva ou demarcada; a tabela não diz qual).",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -28783,8 +28708,8 @@
      "valor": 546100,
      "status": "disponivel",
      "obs": "Área total 91.67 m²; valor avaliado (CEF) R$ 539000. Vaga: 1 (coletiva ou demarcada; a tabela não diz qual).",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -28798,8 +28723,8 @@
      "valor": 555100,
      "status": "disponivel",
      "obs": "Área total 106.15 m²; valor avaliado (CEF) R$ 554000. Vaga: 1 (coletiva ou demarcada; a tabela não diz qual).",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -28813,8 +28738,8 @@
      "valor": 579000,
      "status": "disponivel",
      "obs": "Área total 104.93 m²; valor avaliado (CEF) R$ 547000. Vaga: 1 (coletiva ou demarcada; a tabela não diz qual).",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -28828,8 +28753,8 @@
      "valor": 560500,
      "status": "disponivel",
      "obs": "Área total 106.15 m²; valor avaliado (CEF) R$ 554000. Vaga: 1 (coletiva ou demarcada; a tabela não diz qual).",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -28843,8 +28768,8 @@
      "valor": 560500,
      "status": "disponivel",
      "obs": "Área total 106.15 m²; valor avaliado (CEF) R$ 554000. Vaga: 1 (coletiva ou demarcada; a tabela não diz qual).",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -28858,8 +28783,8 @@
      "valor": 576300,
      "status": "disponivel",
      "obs": "Área total 106.15 m²; valor avaliado (CEF) R$ 554000. Vaga: 1 (coletiva ou demarcada; a tabela não diz qual).",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -28873,8 +28798,8 @@
      "valor": 576300,
      "status": "disponivel",
      "obs": "Área total 106.15 m²; valor avaliado (CEF) R$ 554000. Vaga: 1 (coletiva ou demarcada; a tabela não diz qual).",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -28888,8 +28813,8 @@
      "valor": 582100,
      "status": "disponivel",
      "obs": "Área total 106.15 m²; valor avaliado (CEF) R$ 554000. Vaga: 1 (coletiva ou demarcada; a tabela não diz qual).",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -28903,8 +28828,8 @@
      "valor": 582100,
      "status": "disponivel",
      "obs": "Área total 106.15 m²; valor avaliado (CEF) R$ 554000. Vaga: 1 (coletiva ou demarcada; a tabela não diz qual).",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -28918,8 +28843,8 @@
      "valor": 591100,
      "status": "disponivel",
      "obs": "Área total 104.93 m²; valor avaliado (CEF) R$ 547000. Vaga: 1 (coletiva ou demarcada; a tabela não diz qual).",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -28933,8 +28858,8 @@
      "valor": 591100,
      "status": "disponivel",
      "obs": "Área total 106.15 m²; valor avaliado (CEF) R$ 554000. Vaga: 1 (coletiva ou demarcada; a tabela não diz qual).",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -28948,8 +28873,8 @@
      "valor": 633600,
      "status": "disponivel",
      "obs": "Área total 133.59 m²; valor avaliado (CEF) R$ 570000. Vaga: 1 (coletiva ou demarcada; a tabela não diz qual).",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -28963,8 +28888,8 @@
      "valor": 587700,
      "status": "disponivel",
      "obs": "Área total 106.15 m²; valor avaliado (CEF) R$ 554000. Vaga: 1 (coletiva ou demarcada; a tabela não diz qual).",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -28978,8 +28903,8 @@
      "valor": 587700,
      "status": "disponivel",
      "obs": "Área total 106.15 m²; valor avaliado (CEF) R$ 563000. Vaga: 1 (coletiva ou demarcada; a tabela não diz qual).",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     },
     {
@@ -28993,8 +28918,8 @@
      "valor": 596700,
      "status": "disponivel",
      "obs": "Área total 104.93 m²; valor avaliado (CEF) R$ 547000. Vaga: 1 (coletiva ou demarcada; a tabela não diz qual).",
-     "fonte": "Construtora (tabela de 21/12/2026)",
-     "tabela": "21/12/2026",
+     "fonte": "Construtora (tabela de 28/12/2026)",
+     "tabela": "28/12/2026",
      "vistaMar": false
     }
    ]
@@ -39389,7 +39314,7 @@
    "notas": [
     "CDC Construtora & Incorporadora. Previsão de entrega da obra: 12/2028.",
     "Anual fixa única em 20/12/2027. Saldos para financiamento bancário e conclusão de obras corrigidos a 0,7% a.m.",
-    "Tabela do Drive de 11/12/2026: 23, 24 e 44 disponíveis; 12, 74 e 84 reservados; as demais vendidas.",
+    "Tabela do Drive de 29/12/2026: 23, 24 e 44 disponíveis; 12 e 84 reservados; as demais vendidas.",
     "Site da Murray Lançamentos (conferido em 04/12/2026): 80 m do mar, incorporação R.01/249.688, entrega prevista Dez/2028, valores da ficha de 05/11/2026. O site informa Rua Affonso Chaves, 122; a tabela diz 110."
    ],
    "lanc": {
@@ -39401,7 +39326,7 @@
     {
      "fonte": "CDC Construtora (tabela Villaggio Di Fiore)",
      "contato": "",
-     "atualizadoEm": "sem data (arquivo de 11/12/2026)",
+     "atualizadoEm": "sem data (arquivo de 29/12/2026)",
      "arquivo": "Ocian/Villaggio Di Fiore - Aptos 2 e 3 dorm (Ocian).pdf"
     }
    ],
@@ -39428,9 +39353,9 @@
      },
      "modalidade": "direto",
      "status": "reservado",
-     "obs": "Entrada + 29 mensais fixas + 2 anuais fixas (20/12/2026 e 20/12/2027) + conclusão de obras + saldo para financiamento bancário (conclusão e saldo corrigidos a 0,7% a.m.). Reservado sem valores na tabela de 11/12/2026; valor e fluxo são os da tabela anterior.",
+     "obs": "Entrada + 29 mensais fixas + 2 anuais fixas (20/12/2026 e 20/12/2027) + conclusão de obras + saldo para financiamento bancário (conclusão e saldo corrigidos a 0,7% a.m.). Reservado, sem valores na tabela de 29/12/2026: valor e fluxo são os da tabela anterior.",
      "fonte": "CDC Construtora (tabela Villaggio Di Fiore)",
-     "tabela": "sem data (arquivo de 11/12/2026)",
+     "tabela": "sem data (arquivo de 29/12/2026)",
      "vistaMar": false
     },
     {
@@ -39449,15 +39374,15 @@
       "chaves": 52000,
       "anualQtd": 1,
       "anualVal": 25500,
-      "parcQtd": 25,
+      "parcQtd": 24,
       "parcVal": 3200,
-      "financiamento": 572370
+      "financiamento": 575570
      },
      "modalidade": "direto",
      "status": "disponivel",
-     "obs": "Entrada + 25 mensais fixas + 1 anual fixa (20/12/2027) + conclusão de obras + saldo para financiamento bancário (conclusão e saldo corrigidos a 0,7% a.m.).",
+     "obs": "Entrada + 24 mensais fixas + 1 anual fixa (20/12/2027) + conclusão de obras + saldo para financiamento bancário (conclusão e saldo corrigidos a 0,7% a.m.).",
      "fonte": "CDC Construtora (tabela Villaggio Di Fiore)",
-     "tabela": "sem data (arquivo de 11/12/2026)",
+     "tabela": "sem data (arquivo de 29/12/2026)",
      "vistaMar": false
     },
     {
@@ -39476,15 +39401,15 @@
       "chaves": 49000,
       "anualQtd": 1,
       "anualVal": 22500,
-      "parcQtd": 25,
+      "parcQtd": 24,
       "parcVal": 2900,
-      "financiamento": 565748
+      "financiamento": 568648
      },
      "modalidade": "direto",
      "status": "disponivel",
-     "obs": "Entrada + 25 mensais fixas + 1 anual fixa (20/12/2027) + conclusão de obras + saldo para financiamento bancário (conclusão e saldo corrigidos a 0,7% a.m.).",
+     "obs": "Entrada + 24 mensais fixas + 1 anual fixa (20/12/2027) + conclusão de obras + saldo para financiamento bancário (conclusão e saldo corrigidos a 0,7% a.m.).",
      "fonte": "CDC Construtora (tabela Villaggio Di Fiore)",
-     "tabela": "sem data (arquivo de 11/12/2026)",
+     "tabela": "sem data (arquivo de 29/12/2026)",
      "vistaMar": false
     },
     {
@@ -39503,42 +39428,15 @@
       "chaves": 40000,
       "anualQtd": 1,
       "anualVal": 18000,
-      "parcQtd": 25,
+      "parcQtd": 24,
       "parcVal": 2300,
-      "financiamento": 418944
+      "financiamento": 421244
      },
      "modalidade": "direto",
      "status": "disponivel",
-     "obs": "Entrada + 25 mensais fixas + 1 anual fixa (20/12/2027) + conclusão de obras + saldo para financiamento bancário (conclusão e saldo corrigidos a 0,7% a.m.).",
+     "obs": "Entrada + 24 mensais fixas + 1 anual fixa (20/12/2027) + conclusão de obras + saldo para financiamento bancário (conclusão e saldo corrigidos a 0,7% a.m.).",
      "fonte": "CDC Construtora (tabela Villaggio Di Fiore)",
-     "tabela": "sem data (arquivo de 11/12/2026)",
-     "vistaMar": false
-    },
-    {
-     "unidade": "74",
-     "andar": 7,
-     "tipologia": "2 dorms",
-     "dorm": 2,
-     "suites": null,
-     "area": 75.94,
-     "vagas": "2",
-     "valor": 592144,
-     "entrada": 42000,
-     "chaves": 42000,
-     "fluxo": {
-      "entrada": 42000,
-      "chaves": 42000,
-      "anualQtd": 2,
-      "anualVal": 12000,
-      "parcQtd": 29,
-      "parcVal": 2500,
-      "financiamento": 411644
-     },
-     "modalidade": "direto",
-     "status": "reservado",
-     "obs": "Entrada + 29 mensais fixas + 2 anuais fixas (20/12/2026 e 20/12/2027) + conclusão de obras + saldo para financiamento bancário (conclusão e saldo corrigidos a 0,7% a.m.). Reservado sem valores na tabela de 11/12/2026; valor e fluxo são os da tabela anterior.",
-     "fonte": "CDC Construtora (tabela Villaggio Di Fiore)",
-     "tabela": "sem data (arquivo de 11/12/2026)",
+     "tabela": "sem data (arquivo de 29/12/2026)",
      "vistaMar": false
     },
     {
@@ -39563,9 +39461,9 @@
      },
      "modalidade": "direto",
      "status": "reservado",
-     "obs": "Entrada + 25 mensais fixas + 1 anual fixa (20/12/2027) + conclusão de obras + saldo para financiamento bancário (conclusão e saldo corrigidos a 0,7% a.m.). Valor total não impresso (unidade reservada): calculado pela soma das parcelas impressas.",
+     "obs": "Entrada + 25 mensais fixas + 1 anual fixa (20/12/2027) + conclusão de obras + saldo para financiamento bancário (conclusão e saldo corrigidos a 0,7% a.m.). Reservado, sem valores na tabela de 29/12/2026: valor e fluxo são os da tabela anterior.",
      "fonte": "CDC Construtora (tabela Villaggio Di Fiore)",
-     "tabela": "sem data (arquivo de 11/12/2026)",
+     "tabela": "sem data (arquivo de 29/12/2026)",
      "vistaMar": false
     }
    ]
@@ -42704,32 +42602,6 @@
      "fonte": "Tabela de vendas Torre B (Drive 2028 Caiçara)",
      "tabela": "21/10/2026",
      "vistaMar": false
-    },
-    {
-     "unidade": "85 B",
-     "andar": 8,
-     "tipologia": "2 dorms",
-     "dorm": 2,
-     "suites": null,
-     "area": 85.63,
-     "det": "Torre B",
-     "vagas": "1",
-     "valor": 876590.03,
-     "entrada": 262977.01,
-     "chaves": 87659,
-     "fluxo": {
-      "entrada": 262977.01,
-      "chaves": 87659,
-      "anualQtd": 8,
-      "anualVal": 10957.38,
-      "parcQtd": 100,
-      "parcVal": 4382.95
-     },
-     "status": "disponivel",
-     "obs": "Final 5. Ato, 100 mensais, 8 anuais e parcela única nas chaves.",
-     "fonte": "Tabela de vendas Torre B (Drive 2028 Caiçara)",
-     "tabela": "21/10/2026",
-     "vistaMar": false
     }
    ]
   },
@@ -44466,7 +44338,7 @@
      "suites": 2,
      "area": 78.99,
      "vagas": "1 vaga privativa (SS)",
-     "valor": 768331.0,
+     "valor": 768331,
      "entrada": 61466.48,
      "chaves": 30733.24,
      "fluxo": {
@@ -44520,7 +44392,7 @@
      "suites": 2,
      "area": 78.99,
      "vagas": "1 vaga privativa (G3)",
-     "valor": 687213.0,
+     "valor": 687213,
      "entrada": 54977.04,
      "chaves": 27488.52,
      "fluxo": {
@@ -44547,7 +44419,7 @@
      "suites": 2,
      "area": 78.99,
      "vagas": "1 vaga privativa (G1)",
-     "valor": 695112.0,
+     "valor": 695112,
      "entrada": 55608.96,
      "chaves": 27804.48,
      "fluxo": {
@@ -44556,7 +44428,7 @@
       "anualQtd": 3,
       "anualVal": 8341.34,
       "parcQtd": 32,
-      "parcVal": 3128.0,
+      "parcVal": 3128,
       "financiamento": 486578.4
      },
      "status": "disponivel",
@@ -44574,7 +44446,7 @@
      "suites": 2,
      "area": 80.17,
      "vagas": "1 vaga privativa (SS)",
-     "valor": 689462.0,
+     "valor": 689462,
      "entrada": 55156.96,
      "chaves": 27578.48,
      "fluxo": {
@@ -44601,7 +44473,7 @@
      "suites": 2,
      "area": 80.17,
      "vagas": "1 vaga privativa (G3)",
-     "valor": 697479.0,
+     "valor": 697479,
      "entrada": 55798.32,
      "chaves": 27899.16,
      "fluxo": {
@@ -44629,10 +44501,10 @@
      "area": 80.17,
      "vagas": "1 vaga privativa (T)",
      "valor": 701487.5,
-     "entrada": 56119.0,
+     "entrada": 56119,
      "chaves": 28059.5,
      "fluxo": {
-      "entrada": 56119.0,
+      "entrada": 56119,
       "chaves": 28059.5,
       "anualQtd": 3,
       "anualVal": 8417.85,
@@ -44655,7 +44527,7 @@
      "suites": 2,
      "area": 80.17,
      "vagas": "1 vaga privativa (T)",
-     "valor": 705496.0,
+     "valor": 705496,
      "entrada": 56439.68,
      "chaves": 28219.84,
      "fluxo": {
@@ -44709,7 +44581,7 @@
      "suites": 2,
      "area": 80.17,
      "vagas": "2 vagas privativas (G1)",
-     "valor": 753598.0,
+     "valor": 753598,
      "entrada": 60287.84,
      "chaves": 30143.92,
      "fluxo": {
@@ -44736,14 +44608,14 @@
      "suites": 2,
      "area": 73.17,
      "vagas": "1 vaga privativa (SS)",
-     "valor": 664083.0,
+     "valor": 664083,
      "entrada": 53126.64,
      "chaves": 26563.32,
      "fluxo": {
       "entrada": 53126.64,
       "chaves": 26563.32,
       "anualQtd": 3,
-      "anualVal": 7969.0,
+      "anualVal": 7969,
       "parcQtd": 32,
       "parcVal": 2988.37,
       "financiamento": 464858.1
@@ -44763,7 +44635,7 @@
      "suites": 2,
      "area": 73.17,
      "vagas": "1 vaga privativa (G3)",
-     "valor": 629262.0,
+     "valor": 629262,
      "entrada": 50340.96,
      "chaves": 25170.48,
      "fluxo": {
@@ -44817,7 +44689,7 @@
      "suites": 2,
      "area": 73.17,
      "vagas": "1 vaga privativa (G3)",
-     "valor": 636579.0,
+     "valor": 636579,
      "entrada": 50926.32,
      "chaves": 25463.16,
      "fluxo": {
@@ -44845,10 +44717,10 @@
      "area": 73.17,
      "vagas": "1 vaga privativa (G3)",
      "valor": 640237.5,
-     "entrada": 51219.0,
+     "entrada": 51219,
      "chaves": 25609.5,
      "fluxo": {
-      "entrada": 51219.0,
+      "entrada": 51219,
       "chaves": 25609.5,
       "anualQtd": 3,
       "anualVal": 7682.85,
@@ -44871,7 +44743,7 @@
      "suites": 2,
      "area": 73.17,
      "vagas": "2 vagas privativas (G1)",
-     "valor": 673164.0,
+     "valor": 673164,
      "entrada": 53853.12,
      "chaves": 26926.56,
      "fluxo": {
@@ -44898,7 +44770,7 @@
      "suites": 2,
      "area": 73.17,
      "vagas": "2 vagas privativas (SS)",
-     "valor": 680481.0,
+     "valor": 680481,
      "entrada": 54438.48,
      "chaves": 27219.24,
      "fluxo": {
@@ -44952,7 +44824,7 @@
      "suites": 1,
      "area": 71.12,
      "vagas": "1 vaga privativa (G1)",
-     "valor": 600964.0,
+     "valor": 600964,
      "entrada": 36057.84,
      "chaves": 24038.56,
      "fluxo": {
@@ -44979,7 +44851,7 @@
      "suites": 1,
      "area": 71.12,
      "vagas": "1 vaga privativa (G2)",
-     "valor": 611632.0,
+     "valor": 611632,
      "entrada": 36697.92,
      "chaves": 24465.28,
      "fluxo": {
@@ -45006,7 +44878,7 @@
      "suites": 1,
      "area": 71.12,
      "vagas": "1 vaga privativa (G3)",
-     "valor": 615188.0,
+     "valor": 615188,
      "entrada": 36911.28,
      "chaves": 24607.52,
      "fluxo": {
@@ -45033,7 +44905,7 @@
      "suites": 1,
      "area": 71.12,
      "vagas": "1 vaga privativa (G3)",
-     "valor": 618744.0,
+     "valor": 618744,
      "entrada": 37124.64,
      "chaves": 24749.76,
      "fluxo": {
@@ -45060,7 +44932,7 @@
      "suites": 2,
      "area": 75.38,
      "vagas": "1 vaga privativa (G2)",
-     "valor": 757126.0,
+     "valor": 757126,
      "entrada": 45427.56,
      "chaves": 30285.04,
      "fluxo": {
@@ -45087,7 +44959,7 @@
      "suites": 2,
      "area": 75.38,
      "vagas": "1 vaga privativa (SS)",
-     "valor": 644499.0,
+     "valor": 644499,
      "entrada": 38669.94,
      "chaves": 25779.96,
      "fluxo": {
@@ -45114,7 +44986,7 @@
      "suites": 2,
      "area": 75.38,
      "vagas": "1 vaga privativa (G2)",
-     "valor": 655806.0,
+     "valor": 655806,
      "entrada": 39348.36,
      "chaves": 26232.24,
      "fluxo": {
@@ -45141,7 +45013,7 @@
      "suites": 2,
      "area": 75.38,
      "vagas": "2 vagas privativas (G3)",
-     "valor": 693496.0,
+     "valor": 693496,
      "entrada": 41609.76,
      "chaves": 27739.84,
      "fluxo": {
@@ -45168,7 +45040,7 @@
      "suites": 2,
      "area": 75.38,
      "vagas": "2 vagas privativas (T)",
-     "valor": 697265.0,
+     "valor": 697265,
      "entrada": 41835.9,
      "chaves": 27890.6,
      "fluxo": {
@@ -45195,7 +45067,7 @@
      "suites": 2,
      "area": 75.38,
      "vagas": "2 vagas privativas (SS)",
-     "valor": 701034.0,
+     "valor": 701034,
      "entrada": 42062.04,
      "chaves": 28041.36,
      "fluxo": {
@@ -45222,7 +45094,7 @@
      "suites": 2,
      "area": 75.38,
      "vagas": "2 vagas privativas (G1)",
-     "valor": 704803.0,
+     "valor": 704803,
      "entrada": 42288.18,
      "chaves": 28192.12,
      "fluxo": {
@@ -45287,7 +45159,7 @@
       "parcQtd": 36,
       "parcVal": 1840.78,
       "chaves": 47334.38,
-      "financiamento": 757350.0
+      "financiamento": 757350
      },
      "status": "disponivel",
      "obs": "Garden (3º pavimento). À vista R$ 889.886,25, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
@@ -45302,7 +45174,7 @@
      "dorm": 2,
      "suites": 1,
      "area": 158.61,
-     "valor": 1261230.0,
+     "valor": 1261230,
      "entrada": 63061.5,
      "chaves": 63061.5,
      "fluxo": {
@@ -45312,7 +45184,7 @@
       "parcQtd": 36,
       "parcVal": 2452.39,
       "chaves": 63061.5,
-      "financiamento": 1008984.0
+      "financiamento": 1008984
      },
      "status": "disponivel",
      "obs": "Garden (3º pavimento). À vista R$ 1.185.556,20, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
@@ -45327,17 +45199,17 @@
      "dorm": 2,
      "suites": 1,
      "area": 95.18,
-     "valor": 761440.0,
-     "entrada": 38072.0,
-     "chaves": 38072.0,
+     "valor": 761440,
+     "entrada": 38072,
+     "chaves": 38072,
      "fluxo": {
-      "entrada": 38072.0,
+      "entrada": 38072,
       "anualQtd": 3,
       "anualVal": 7614.4,
       "parcQtd": 36,
       "parcVal": 1480.58,
-      "chaves": 38072.0,
-      "financiamento": 609152.0
+      "chaves": 38072,
+      "financiamento": 609152
      },
      "status": "disponivel",
      "obs": "Garden (3º pavimento). À vista R$ 715.753,60, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
@@ -45352,7 +45224,7 @@
      "dorm": 2,
      "suites": 1,
      "area": 74.25,
-     "valor": 631125.0,
+     "valor": 631125,
      "entrada": 31556.25,
      "chaves": 31556.25,
      "fluxo": {
@@ -45362,7 +45234,7 @@
       "parcQtd": 36,
       "parcVal": 1227.19,
       "chaves": 31556.25,
-      "financiamento": 504900.0
+      "financiamento": 504900
      },
      "status": "disponivel",
      "obs": "Final 1. À vista R$ 593.257,50, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
@@ -45508,17 +45380,17 @@
      "dorm": 3,
      "suites": 1,
      "area": 98.92,
-     "valor": 840820.0,
-     "entrada": 42041.0,
-     "chaves": 42041.0,
+     "valor": 840820,
+     "entrada": 42041,
+     "chaves": 42041,
      "fluxo": {
-      "entrada": 42041.0,
+      "entrada": 42041,
       "anualQtd": 3,
       "anualVal": 8408.2,
       "parcQtd": 36,
       "parcVal": 1634.93,
-      "chaves": 42041.0,
-      "financiamento": 672656.0
+      "chaves": 42041,
+      "financiamento": 672656
      },
      "status": "disponivel",
      "obs": "Final 2. À vista R$ 790.370,80, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
@@ -45742,17 +45614,17 @@
      "dorm": 2,
      "suites": 1,
      "area": 66.46,
-     "valor": 531680.0,
-     "entrada": 26584.0,
-     "chaves": 26584.0,
+     "valor": 531680,
+     "entrada": 26584,
+     "chaves": 26584,
      "fluxo": {
-      "entrada": 26584.0,
+      "entrada": 26584,
       "anualQtd": 3,
       "anualVal": 5316.8,
       "parcQtd": 36,
       "parcVal": 1033.82,
-      "chaves": 26584.0,
-      "financiamento": 425344.0
+      "chaves": 26584,
+      "financiamento": 425344
      },
      "status": "disponivel",
      "obs": "Final 3. À vista R$ 499.779,20, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
@@ -45976,17 +45848,17 @@
      "dorm": 2,
      "suites": 1,
      "area": 73.61,
-     "valor": 588880.0,
-     "entrada": 29444.0,
-     "chaves": 29444.0,
+     "valor": 588880,
+     "entrada": 29444,
+     "chaves": 29444,
      "fluxo": {
-      "entrada": 29444.0,
+      "entrada": 29444,
       "anualQtd": 3,
       "anualVal": 5888.8,
       "parcQtd": 36,
       "parcVal": 1145.04,
-      "chaves": 29444.0,
-      "financiamento": 471104.0
+      "chaves": 29444,
+      "financiamento": 471104
      },
      "status": "disponivel",
      "obs": "Final 4. À vista R$ 553.547,20, Tabela bancária: entrada 5% + 3 anuais (3%) + 36 mensais (7%) + chaves 5% + financiamento 80%. Tabela direta: entrada 7% + 3 anuais (7%) + 36 mensais (20%) + 120 parcelas pós-chaves (66%).",
@@ -52620,7 +52492,7 @@
     "Infra de ar-condicionado com cobre"
    ],
    "notas": [
-    "Tabela da Pettra sem data nem previsão de entrega (arquivo de 14/12/2026). Visitas só com agendamento."
+    "Tabela da Pettra sem data nem previsão de entrega (arquivo de 22/12/2026). Visitas só com agendamento."
    ],
    "lanc": {
     "gravacao": "a_gravar",
@@ -52629,9 +52501,9 @@
    },
    "tabelas": [
     {
-     "fonte": "Pettra (tabela do Drive, arquivo de 14/12/2026)",
+     "fonte": "Pettra (tabela do Drive, arquivo de 22/12/2026)",
      "contato": "(13) 98814-1001",
-     "atualizadoEm": "sem data (arquivo de 14/12/2026)",
+     "atualizadoEm": "sem data (arquivo de 22/12/2026)",
      "arquivo": "7. LANÇAMENTOS/Guilhermina/Solange Brant - Aptos 1 e 2 dorm (Guilhermina).pdf"
     }
    ],
@@ -52655,14 +52527,14 @@
       "anualQtd": 8,
       "anualVal": 15250,
       "parcQtd": 100,
-      "parcVal": 3710
+      "parcVal": 3980
      },
      "modalidade": "direto",
      "status": "disponivel",
-     "obs": "Ato, 30 e 60 dias de R$ 50.000 + 8 anuais + chaves + 100 mensais. Correção de 1% ao mês, acumulada, sobre mensais, anuais e chaves. A soma do fluxo impresso dá R$ 738.000: confirmar.",
-     "fonte": "Pettra (tabela do Drive, arquivo de 14/12/2026)",
+     "obs": "Ato, 30 e 60 dias de R$ 50.000 + 8 anuais + chaves + 100 mensais. Correção de 1% ao mês, acumulada, sobre mensais, anuais e chaves.",
+     "fonte": "Pettra (tabela do Drive, arquivo de 22/12/2026)",
      "contato": "(13) 98814-1001",
-     "tabela": "sem data (arquivo de 14/12/2026)",
+     "tabela": "sem data (arquivo de 22/12/2026)",
      "vistaMar": false
     },
     {
@@ -52684,14 +52556,14 @@
       "anualQtd": 8,
       "anualVal": 15250,
       "parcQtd": 100,
-      "parcVal": 3710
+      "parcVal": 3980
      },
      "modalidade": "direto",
      "status": "disponivel",
-     "obs": "Ato, 30 e 60 dias de R$ 50.000 + 8 anuais + chaves + 100 mensais. Correção de 1% ao mês, acumulada, sobre mensais, anuais e chaves. A soma do fluxo impresso dá R$ 738.000: confirmar.",
-     "fonte": "Pettra (tabela do Drive, arquivo de 14/12/2026)",
+     "obs": "Ato, 30 e 60 dias de R$ 50.000 + 8 anuais + chaves + 100 mensais. Correção de 1% ao mês, acumulada, sobre mensais, anuais e chaves.",
+     "fonte": "Pettra (tabela do Drive, arquivo de 22/12/2026)",
      "contato": "(13) 98814-1001",
-     "tabela": "sem data (arquivo de 14/12/2026)",
+     "tabela": "sem data (arquivo de 22/12/2026)",
      "vistaMar": false
     },
     {
@@ -52718,9 +52590,9 @@
      "modalidade": "direto",
      "status": "disponivel",
      "obs": "Ato, 30 e 60 dias de R$ 30.000 + 8 anuais + chaves + 100 mensais. Correção de 1% ao mês, acumulada, sobre mensais, anuais e chaves.",
-     "fonte": "Pettra (tabela do Drive, arquivo de 14/12/2026)",
+     "fonte": "Pettra (tabela do Drive, arquivo de 22/12/2026)",
      "contato": "(13) 98814-1001",
-     "tabela": "sem data (arquivo de 14/12/2026)",
+     "tabela": "sem data (arquivo de 22/12/2026)",
      "vistaMar": false
     },
     {
@@ -52747,9 +52619,9 @@
      "modalidade": "direto",
      "status": "disponivel",
      "obs": "Ato, 30 e 60 dias de R$ 30.000 + 8 anuais + chaves + 100 mensais. Correção de 1% ao mês, acumulada, sobre mensais, anuais e chaves.",
-     "fonte": "Pettra (tabela do Drive, arquivo de 14/12/2026)",
+     "fonte": "Pettra (tabela do Drive, arquivo de 22/12/2026)",
      "contato": "(13) 98814-1001",
-     "tabela": "sem data (arquivo de 14/12/2026)",
+     "tabela": "sem data (arquivo de 22/12/2026)",
      "vistaMar": false
     },
     {
@@ -52776,9 +52648,9 @@
      "modalidade": "direto",
      "status": "disponivel",
      "obs": "Ato, 30 e 60 dias de R$ 30.000 + 8 anuais + chaves + 100 mensais. Correção de 1% ao mês, acumulada, sobre mensais, anuais e chaves.",
-     "fonte": "Pettra (tabela do Drive, arquivo de 14/12/2026)",
+     "fonte": "Pettra (tabela do Drive, arquivo de 22/12/2026)",
      "contato": "(13) 98814-1001",
-     "tabela": "sem data (arquivo de 14/12/2026)",
+     "tabela": "sem data (arquivo de 22/12/2026)",
      "vistaMar": false
     },
     {
@@ -52805,9 +52677,9 @@
      "modalidade": "direto",
      "status": "disponivel",
      "obs": "Ato, 30 e 60 dias de R$ 30.000 + 8 anuais + chaves + 100 mensais. Correção de 1% ao mês, acumulada, sobre mensais, anuais e chaves.",
-     "fonte": "Pettra (tabela do Drive, arquivo de 14/12/2026)",
+     "fonte": "Pettra (tabela do Drive, arquivo de 22/12/2026)",
      "contato": "(13) 98814-1001",
-     "tabela": "sem data (arquivo de 14/12/2026)",
+     "tabela": "sem data (arquivo de 22/12/2026)",
      "vistaMar": false
     },
     {
@@ -52834,9 +52706,9 @@
      "modalidade": "direto",
      "status": "disponivel",
      "obs": "Ato, 30 e 60 dias de R$ 30.000 + 8 anuais + chaves + 100 mensais. Correção de 1% ao mês, acumulada, sobre mensais, anuais e chaves.",
-     "fonte": "Pettra (tabela do Drive, arquivo de 14/12/2026)",
+     "fonte": "Pettra (tabela do Drive, arquivo de 22/12/2026)",
      "contato": "(13) 98814-1001",
-     "tabela": "sem data (arquivo de 14/12/2026)",
+     "tabela": "sem data (arquivo de 22/12/2026)",
      "vistaMar": false
     },
     {
@@ -52863,9 +52735,9 @@
      "modalidade": "direto",
      "status": "disponivel",
      "obs": "Ato, 30 e 60 dias de R$ 30.000 + 8 anuais + chaves + 100 mensais. Correção de 1% ao mês, acumulada, sobre mensais, anuais e chaves.",
-     "fonte": "Pettra (tabela do Drive, arquivo de 14/12/2026)",
+     "fonte": "Pettra (tabela do Drive, arquivo de 22/12/2026)",
      "contato": "(13) 98814-1001",
-     "tabela": "sem data (arquivo de 14/12/2026)",
+     "tabela": "sem data (arquivo de 22/12/2026)",
      "vistaMar": false
     },
     {
@@ -52892,9 +52764,9 @@
      "modalidade": "direto",
      "status": "disponivel",
      "obs": "Ato, 30 e 60 dias de R$ 28.000 + 8 anuais + chaves + 100 mensais. Correção de 1% ao mês, acumulada, sobre mensais, anuais e chaves.",
-     "fonte": "Pettra (tabela do Drive, arquivo de 14/12/2026)",
+     "fonte": "Pettra (tabela do Drive, arquivo de 22/12/2026)",
      "contato": "(13) 98814-1001",
-     "tabela": "sem data (arquivo de 14/12/2026)",
+     "tabela": "sem data (arquivo de 22/12/2026)",
      "vistaMar": false
     },
     {
@@ -52921,9 +52793,9 @@
      "modalidade": "direto",
      "status": "disponivel",
      "obs": "Ato, 30 e 60 dias de R$ 28.000 + 8 anuais + chaves + 100 mensais. Correção de 1% ao mês, acumulada, sobre mensais, anuais e chaves.",
-     "fonte": "Pettra (tabela do Drive, arquivo de 14/12/2026)",
+     "fonte": "Pettra (tabela do Drive, arquivo de 22/12/2026)",
      "contato": "(13) 98814-1001",
-     "tabela": "sem data (arquivo de 14/12/2026)",
+     "tabela": "sem data (arquivo de 22/12/2026)",
      "vistaMar": false
     },
     {
@@ -52950,9 +52822,9 @@
      "modalidade": "direto",
      "status": "disponivel",
      "obs": "Ato, 30 e 60 dias de R$ 28.000 + 8 anuais + chaves + 100 mensais. Correção de 1% ao mês, acumulada, sobre mensais, anuais e chaves.",
-     "fonte": "Pettra (tabela do Drive, arquivo de 14/12/2026)",
+     "fonte": "Pettra (tabela do Drive, arquivo de 22/12/2026)",
      "contato": "(13) 98814-1001",
-     "tabela": "sem data (arquivo de 14/12/2026)",
+     "tabela": "sem data (arquivo de 22/12/2026)",
      "vistaMar": false
     },
     {
@@ -52979,9 +52851,9 @@
      "modalidade": "direto",
      "status": "disponivel",
      "obs": "Ato, 30 e 60 dias de R$ 28.000 + 8 anuais + chaves + 100 mensais. Correção de 1% ao mês, acumulada, sobre mensais, anuais e chaves.",
-     "fonte": "Pettra (tabela do Drive, arquivo de 14/12/2026)",
+     "fonte": "Pettra (tabela do Drive, arquivo de 22/12/2026)",
      "contato": "(13) 98814-1001",
-     "tabela": "sem data (arquivo de 14/12/2026)",
+     "tabela": "sem data (arquivo de 22/12/2026)",
      "vistaMar": false
     },
     {
@@ -53008,9 +52880,9 @@
      "modalidade": "direto",
      "status": "disponivel",
      "obs": "Ato, 30 e 60 dias de R$ 40.000 + 8 anuais + chaves + 100 mensais. Correção de 1% ao mês, acumulada, sobre mensais, anuais e chaves.",
-     "fonte": "Pettra (tabela do Drive, arquivo de 14/12/2026)",
+     "fonte": "Pettra (tabela do Drive, arquivo de 22/12/2026)",
      "contato": "(13) 98814-1001",
-     "tabela": "sem data (arquivo de 14/12/2026)",
+     "tabela": "sem data (arquivo de 22/12/2026)",
      "vistaMar": false
     }
    ]
@@ -53563,6 +53435,299 @@
      "obs": "Térrea. Entrada de 20% + financiamento bancário.",
      "fonte": "RX Santos Construtora (tabela de 19/12/2026)",
      "tabela": "19/12/2026",
+     "vistaMar": false
+    }
+   ]
+  },
+  {
+   "id": "housi-icone",
+   "nome": "Housi Ícone",
+   "cidade": "Praia Grande",
+   "bairro": "Canto do Forte",
+   "endereco": "Rua General Otelo Rodrigues Franco - Canto do Forte - Praia Grande/SP (número não informado na tabela)",
+   "fase": "obra",
+   "entrega": "Jun/2027",
+   "diferenciais": [
+    "Apartamentos de 1 dormitório com 1 vaga de garagem"
+   ],
+   "notas": [
+    "Tabela da MGQ de 18/12/2026, com entrega em junho/2027. A tabela traz andar e final; o número do apto (andar + final) foi montado a partir deles.",
+    "INCC até as chaves; depois, poupança + 0,5% ao mês. Parcelas financiadas após a entrega acrescidas do seguro de vida do financiamento.",
+    "Vendidas marcadas em amarelo, conferidas na imagem: não entram."
+   ],
+   "lanc": {
+    "gravacao": "a_gravar",
+    "modalidade": "direto",
+    "tabelaRecebida": true
+   },
+   "tabelas": [
+    {
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "contato": "",
+     "atualizadoEm": "18/12/2026",
+     "arquivo": "7. LANÇAMENTOS/Forte/House Icone - Aptos 1 dorm (Forte).pdf"
+    }
+   ],
+   "unidades": [
+    {
+     "unidade": "91",
+     "andar": 9,
+     "final": 1,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "suites": null,
+     "area": 54.48,
+     "vagas": "1",
+     "valor": 500000,
+     "entrada": 120000,
+     "chaves": 50000,
+     "fluxo": {
+      "entrada": 120000,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 50000,
+      "anualQtd": 7,
+      "anualVal": 4285.71,
+      "parcQtd": 84,
+      "parcVal": 3571.43
+     },
+     "modalidade": "direto",
+     "status": "disponivel",
+     "obs": "Entrada em 3 x R$ 40.000 (ato, 30 e 60 dias) + 84 mensais + 7 anuais + chaves, direto com a construtora.",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
+     "vistaMar": false
+    },
+    {
+     "unidade": "121",
+     "andar": 12,
+     "final": 1,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "suites": null,
+     "area": 54.48,
+     "vagas": "1",
+     "valor": 510000,
+     "entrada": 122400,
+     "chaves": 51000,
+     "fluxo": {
+      "entrada": 122400,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 51000,
+      "anualQtd": 7,
+      "anualVal": 4371.43,
+      "parcQtd": 84,
+      "parcVal": 3642.86
+     },
+     "modalidade": "direto",
+     "status": "disponivel",
+     "obs": "Entrada em 3 x R$ 40.800 (ato, 30 e 60 dias) + 84 mensais + 7 anuais + chaves, direto com a construtora.",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
+     "vistaMar": false
+    },
+    {
+     "unidade": "201",
+     "andar": 20,
+     "final": 1,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "suites": null,
+     "area": 54.48,
+     "vagas": "1",
+     "valor": 540000,
+     "entrada": 129600,
+     "chaves": 54000,
+     "fluxo": {
+      "entrada": 129600,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 54000,
+      "anualQtd": 7,
+      "anualVal": 4628.57,
+      "parcQtd": 84,
+      "parcVal": 3857.14
+     },
+     "modalidade": "direto",
+     "status": "disponivel",
+     "obs": "Entrada em 3 x R$ 43.200 (ato, 30 e 60 dias) + 84 mensais + 7 anuais + chaves, direto com a construtora.",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
+     "vistaMar": false
+    },
+    {
+     "unidade": "84",
+     "andar": 8,
+     "final": 4,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "suites": null,
+     "area": 40.91,
+     "vagas": "1",
+     "valor": 440000,
+     "entrada": 105600,
+     "chaves": 44000,
+     "fluxo": {
+      "entrada": 105600,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 44000,
+      "anualQtd": 7,
+      "anualVal": 3771.43,
+      "parcQtd": 84,
+      "parcVal": 3142.86
+     },
+     "modalidade": "direto",
+     "status": "disponivel",
+     "obs": "Entrada em 3 x R$ 35.200 (ato, 30 e 60 dias) + 84 mensais + 7 anuais + chaves, direto com a construtora.",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
+     "vistaMar": false
+    },
+    {
+     "unidade": "94",
+     "andar": 9,
+     "final": 4,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "suites": null,
+     "area": 40.91,
+     "vagas": "1",
+     "valor": 443000,
+     "entrada": 106320,
+     "chaves": 44300,
+     "fluxo": {
+      "entrada": 106320,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 44300,
+      "anualQtd": 7,
+      "anualVal": 3797.14,
+      "parcQtd": 84,
+      "parcVal": 3164.29
+     },
+     "modalidade": "direto",
+     "status": "disponivel",
+     "obs": "Entrada em 3 x R$ 35.440 (ato, 30 e 60 dias) + 84 mensais + 7 anuais + chaves, direto com a construtora.",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
+     "vistaMar": false
+    },
+    {
+     "unidade": "124",
+     "andar": 12,
+     "final": 4,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "suites": null,
+     "area": 40.91,
+     "vagas": "1",
+     "valor": 450000,
+     "entrada": 108000,
+     "chaves": 45000,
+     "fluxo": {
+      "entrada": 108000,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 45000,
+      "anualQtd": 7,
+      "anualVal": 3857.14,
+      "parcQtd": 84,
+      "parcVal": 3214.29
+     },
+     "modalidade": "direto",
+     "status": "disponivel",
+     "obs": "Entrada em 3 x R$ 36.000 (ato, 30 e 60 dias) + 84 mensais + 7 anuais + chaves, direto com a construtora.",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
+     "vistaMar": false
+    },
+    {
+     "unidade": "95",
+     "andar": 9,
+     "final": 5,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "suites": null,
+     "area": 47.19,
+     "vagas": "1",
+     "valor": 460000,
+     "entrada": 110400,
+     "chaves": 46000,
+     "fluxo": {
+      "entrada": 110400,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 46000,
+      "anualQtd": 7,
+      "anualVal": 3942.86,
+      "parcQtd": 84,
+      "parcVal": 3285.71
+     },
+     "modalidade": "direto",
+     "status": "disponivel",
+     "obs": "Entrada em 3 x R$ 36.800 (ato, 30 e 60 dias) + 84 mensais + 7 anuais + chaves, direto com a construtora.",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
+     "vistaMar": false
+    },
+    {
+     "unidade": "125",
+     "andar": 12,
+     "final": 5,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "suites": null,
+     "area": 47.19,
+     "vagas": "1",
+     "valor": 470000,
+     "entrada": 112800,
+     "chaves": 47000,
+     "fluxo": {
+      "entrada": 112800,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 47000,
+      "anualQtd": 7,
+      "anualVal": 4028.57,
+      "parcQtd": 84,
+      "parcVal": 3357.14
+     },
+     "modalidade": "direto",
+     "status": "disponivel",
+     "obs": "Entrada em 3 x R$ 37.600 (ato, 30 e 60 dias) + 84 mensais + 7 anuais + chaves, direto com a construtora.",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
+     "vistaMar": false
+    },
+    {
+     "unidade": "195",
+     "andar": 19,
+     "final": 5,
+     "tipologia": "1 dorm",
+     "dorm": 1,
+     "suites": null,
+     "area": 47.19,
+     "vagas": "1",
+     "valor": 495000,
+     "entrada": 118800,
+     "chaves": 49500,
+     "fluxo": {
+      "entrada": 118800,
+      "entradaQtd": 3,
+      "entradaPrazos": "ato, 30 e 60 dias",
+      "chaves": 49500,
+      "anualQtd": 7,
+      "anualVal": 4242.86,
+      "parcQtd": 84,
+      "parcVal": 3535.71
+     },
+     "modalidade": "direto",
+     "status": "disponivel",
+     "obs": "Entrada em 3 x R$ 39.600 (ato, 30 e 60 dias) + 84 mensais + 7 anuais + chaves, direto com a construtora.",
+     "fonte": "MGQ (tabela de 18/12/2026)",
+     "tabela": "18/12/2026",
      "vistaMar": false
     }
    ]

@@ -1,6 +1,6 @@
 {
  "sobre": "Estado da sincronização com o Google Drive. A rotina diária lê só os PDFs modificados depois de ultimaVarredura, dentro da pasta do mês vigente. Ver dados/SINCRONIZACAO.md.",
- "ultimaVarredura": "2026-12-23T10:05:00Z",
+ "ultimaVarredura": "2026-12-30T10:02:00Z",
  "pastaDoMes": {
   "padraoDoNome": "<Mês por extenso> - Tabelas (ex.: \"Outubro - Tabelas\", \"Novembro - Tabelas\")",
   "idConhecido": "1OEsQ3PXPmAd18fbatoAqfIhNetObWtZr",
@@ -1282,6 +1282,61 @@
     "Casas Res. Romeu 1, 4 e 5 e Hanauma Bay casa 03: sem valor na tabela.",
     "Fora de Praia Grande, não lançados: São Vicente (Benedito Calixto, San Vitor), Santos (Paranapuã), São Paulo (Golden Palace), Cambury e Serra Negra (Viamar), Construmoura (Mongaguá/Itanhaém)."
    ]
+  },
+  {
+   "data": "2026-12-30",
+   "arquivosLidos": [
+    "7. LANÇAMENTOS: Apolo",
+    "Valparaíso",
+    "Evoque",
+    "Parque das Amoreiras",
+    "The One",
+    "Infinity One (GMV e Alex Ranciaro)",
+    "Bela Ipanema",
+    "Allure",
+    "Miosotis",
+    "Costa del Mare",
+    "Ascot",
+    "Villaggio Di Fiore (29/12)",
+    "Vita Nostra",
+    "Praia do Sancho",
+    "Parque dos Coqueiros",
+    "Solange Brant (22/12)",
+    "Essência",
+    "Primor Alice e Antonela (18/12)",
+    "Housi Ícone (18/12)",
+    "Cravina (18/12)",
+    "14 Bis",
+    "Manoel Augusto Novais (28/12)",
+    "Portugal A e B",
+    "Évora A e B",
+    "Jardim do Forte",
+    "Villa Verano (Direto e Bancário)",
+    "Platinus",
+    "Life",
+    "Azure (direto e bancário)",
+    "Costa Atlântica",
+    "Costa Viva",
+    "Uruitá",
+    "Viareggio",
+    "Merlot",
+    "5. FRENTE MAR: Gomes e Ferreira",
+    "Leandro Cabelo",
+    "Ectual (dez/2026)",
+    "Pendentes: Versalhes",
+    "Papito I",
+    "Casa Grande"
+   ],
+   "resumo": "Varredura do Drive de 23/12 a 30/12 nas pastas 7 e 5. Saem: Primor Antonela 510 e Cravina 121, 124 e 125 (vendidas por cor, conferido na imagem); Ocean Park 146 B e Costa do Mar 137 (carimbo VENDIDO da Ectual); Villaggio Di Fiore 74 (VENDIDO); Portugal 85 B e Versalhes 41, 81 e 84 (fora da tabela). Entram: Housi Ícone (MGQ, Canto do Forte, 1 dorm, 9 aptos de R$ 440 mil a R$ 540 mil), Primor Alice 201 (R$ 2.038.724,51), Raimundo Gomes 141, 142, 143, 144, 146 e 147 e Maria Hozana 61 (Gomes e Ferreira). Torres 138 A volta a disponível. Fluxo: Solange Brant 21 e 51 com 100 mensais de R$ 3.980 (era R$ 3.710); Villaggio 23, 24 e 44 com 24 mensais. Datas novas: Manoel Novais 28/12, Cravina e Primor Antonela 18/12, Solange Brant 22/12, Papito I 21/10, Costa Atlântica e Viareggio novembro. As demais conferidas sem mudança. Os outros PDFs das duas pastas alterados desde 23/12 já tinham sido lidos em 29/12, menos os que estão nas pendências.",
+   "pendencias": [
+    "Primor Alice: o PDF de 18/12 só traz a página do final 01; os finais 02, 03 e 04 (13 aptos) ficaram com a tabela de 22/10. Confirmar com a MGQ.",
+    "Infinity One do Alex Ranciaro: os aptos 82 e 84 têm os mesmos valores que a GMV dá para o 112 e o 114; mantida a tabela da GMV.",
+    "Housi Ícone: a tabela traz andar e final; o número do apto foi montado a partir deles.",
+    "Casa Grande: tabela de 08/09/2026 com Monte Cristo e Casa Grande III, não lançada por ser antiga.",
+    "Seguem sem leitura pelo tamanho ou por só terem imagem: KF, Kamila Amancio, William Buongiovanni (quais têm carimbo VENDIDO), Maresias Beach, Pettra Itararé e Rafaela.",
+    "Pendentes retirados porque o arquivo não existe mais no Drive: Harmony, Innovare II, Raimundo Gomes, Safira e GMV (arquivos antigos).",
+    "As outras subpastas (revendas, casas, investidores) não têm origem mapeada: PDFs alterados na noite de 29/12 não foram lidos (Youssef, Ápice Mar, Sara Kali, Beto Jhones, A&S, GMV revenda, Arjonas revenda, entre outros)."
+   ]
   }
  ],
  "pendentes": {
@@ -1333,7 +1388,7 @@
     "id": "137sYNR1MyOqhOTuNn-MWQgeSmtLnhet8",
     "titulo": "CASA GRANDE - Aptos 1, 2 e 3 dorm (Caiçara)",
     "pasta": "9. REVENDAS",
-    "motivo": "comparar"
+    "motivo": "lida em 30/12/2026: tabela de 08/09/2026, com Monte Cristo e Casa Grande III (fora do painel); preços antigos, não lançada até o Carlos confirmar"
    },
    {
     "id": "1smO8QfODTWhWo4pGtei7M3txklgKrrGK",
@@ -1360,12 +1415,6 @@
     "motivo": "comparar (painel 20/10)"
    },
    {
-    "id": "17o51dVKaqmbZxts0bwKAB6uNwpn9vy2k",
-    "titulo": "GMV - Aptos 2 e 3 dorm",
-    "pasta": "9. REVENDAS",
-    "motivo": "comparar"
-   },
-   {
     "id": "1WQBnhmpSKehOlcx9jV0d-tF3AjLV7FdH",
     "titulo": "SMA - Apto 2 dorm (São Vicente-SP)",
     "pasta": "9. REVENDAS",
@@ -1378,64 +1427,16 @@
     "motivo": "21 MB, comparar"
    },
    {
-    "id": "1C21rMiTXjumzyvCuuqGBmNJgHANpDrPy",
-    "titulo": "Évora A - Aptos 2 e 3 dorm (Flórida)",
-    "pasta": "7. LANÇAMENTOS",
-    "motivo": "alterado em 28/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-   },
-   {
-    "id": "1GjAZPVL8mmwadf80ug8Vq-5boc6JbuK5",
-    "titulo": "Évora B - Aptos 2 e 3 dorm (Flórida)",
-    "pasta": "7. LANÇAMENTOS",
-    "motivo": "alterado em 28/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-   },
-   {
-    "id": "1K88J419H9agGvpr-cIxvbYOYSynjl1XN",
-    "titulo": "Harmony - Aptos 2 e 3 dorm (Aviação)",
-    "pasta": "7. LANÇAMENTOS",
-    "motivo": "alterado em 03/11; ficou na fila da varredura de 04/11/2026 (não lido)"
-   },
-   {
-    "id": "1faVHLAV1ZI7m7Io9EgCYynZ69ln6TfAH",
-    "titulo": "Innovare II - Apto 2 dorm (Mirim)",
-    "pasta": "7. LANÇAMENTOS",
-    "motivo": "alterado em 29/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-   },
-   {
     "id": "1rGW6bT8QawsUUe6HkvJrkXAp-8SeY0Ek",
     "titulo": "Maresias Beach - Aptos 2 e 3 dorm (Guilhermina)",
     "pasta": "7. LANÇAMENTOS",
     "motivo": "alterado em 03/11; ficou na fila da varredura de 04/11/2026 (não lido)"
    },
    {
-    "id": "1jsxSx2Kd0IEDmdJ4T8W9FSSOnlNRtWl_",
-    "titulo": "Papito I - Aptos 2 dorm (Caiçara)",
-    "pasta": "7. LANÇAMENTOS",
-    "motivo": "alterado em 29/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-   },
-   {
     "id": "1YA0o7BLTzPg2CLjaa4p1yejxH-jJTWhm",
     "titulo": "Plácido Carvalho - Aptos 2 e 3 dorm (Aviação)",
     "pasta": "7. LANÇAMENTOS",
     "motivo": "alterado em 28/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-   },
-   {
-    "id": "1C94AS8JCHPbAu7HEdtkuHg4JuuV508m5",
-    "titulo": "Raimundo Gomes - Apto 2 dorm (Aviação)",
-    "pasta": "7. LANÇAMENTOS",
-    "motivo": "alterado em 03/11; ficou na fila da varredura de 04/11/2026 (não lido)"
-   },
-   {
-    "id": "1XwTOfRFu9w3__N5JHLFXKbHHtZOUlpjh",
-    "titulo": "Safira - Aptos 2 e 3 dorm (Guilhermina)",
-    "pasta": "7. LANÇAMENTOS",
-    "motivo": "alterado em 30/10; ficou na fila da varredura de 04/11/2026 (não lido)"
-   },
-   {
-    "id": "18prgPXlTbLk1U51Xj1COBixdRRyZ0tKs",
-    "titulo": "Versalhes - Aptos 2 e 3 dorm (Forte)",
-    "pasta": "7. LANÇAMENTOS",
-    "motivo": "alterado em 03/11; ficou na fila da varredura de 04/11/2026 (não lido)"
    },
    {
     "id": "1vRxqF5yhkAPsAU6zXNWjLc5WuPdatF2A",

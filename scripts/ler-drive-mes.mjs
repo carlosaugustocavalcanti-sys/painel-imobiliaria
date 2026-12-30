@@ -59,6 +59,8 @@ const BL = { fonte: 'Bom Lugar Imóveis (tabela de 02/12/2026)', contato: 'Edmil
 const TW = { fonte: 'Tio William Imóveis (tabela atualizada em 10/09/2026)', contato: 'William e Thais (agendar chaves)', data: '10/09/2026' };
 const IMIG = { fonte: 'Imigrantes Imóveis (tabela atualizada em 24/10/2026)', contato: 'Tonon ou Erick (13) 99721-5859', data: '24/10/2026' };
 const IMOP = { fonte: 'Imoplanos (tabela de agosto/2026)', contato: 'João (13) 97405-0002 · (13) 97418-8080', data: 'agosto/2026' };
+const GEF = { fonte: 'Gomes e Ferreira (tabela de revendas de novembro/2026)', contato: '(13) 99149-9526 · Reinaldo (13) 99183-0576', data: '11/2026' };
+const GEF_ARQ = '5. FRENTE MAR/GOMES E FERREIRA - Aptos 2 dorm (Caiçara).pdf';
 const FAZIO = { fonte: 'Fazio Empreendimentos (tabela atualizada até 22/09/2026)', contato: 'Silvio (11) 99985-0421', data: '22/09/2026' };
 const LATORRACA = { fonte: 'La Torraca Imóveis (carteira exclusiva, atualização 15/09/2026)', contato: 'Thiago (13) 97411-4622', data: '15/09/2026' };
 const MORAIS = { fonte: 'Morais Investimento (tabela de dezembro/2026)', contato: 'Manccini (13) 97410-5109 · Morais (15) 98106-0706', data: 'dezembro/2026' };
@@ -2213,6 +2215,33 @@ const predios = [
   praiaIm('CA0038', 'Casa 4 dorms', 'Flórida', { categoria: 'casa', tipologia: 'Casa 4 dorms (3 suítes)', dorm: 4, suites: 3, area: 331, vagas: '5', valor: 1720000, iptu: 850, obs: 'Sala dois ambientes, cozinha planejada, lavabo, piscina e área gourmet com churrasqueira. A 150 m da praia. Aceita financiamento bancário.' }),
   praiaIm('CA0435', 'Casa isolada 3 dorms', 'Flórida', { categoria: 'casa', tipologia: 'Casa isolada alto padrão 3 dorms (1 suíte)', dorm: 3, suites: 1, area: 214, vagas: '8', valor: 2350000, iptu: 1158, obs: 'Área gourmet, piscina, quintal e jardim com pomar, banheiro externo. A 300 m da praia. Aceita financiamento bancário.' }),
 
+  {
+    id: 'raimundo-gomes-gomes-ferreira',
+    nome: 'Raimundo Gomes',
+    cidade: 'Praia Grande',
+    bairro: 'Aviação',
+    endereco: 'Rua Alberto Santos Dumont, 91 - Aviação - Praia Grande/SP',
+    fase: 'pronto',
+    tabelas: tab(GEF, GEF_ARQ),
+    unidades: [
+      rv(GEF, { un: '141', andar: 14, dorm: 3, suites: 1, area: 115.78, vagas: '3', valor: 926000, obs: 'Lazer completo, sacada gourmet. Desconto de 10% à vista.' }),
+      rv(GEF, { un: '142', andar: 14, dorm: 3, suites: 3, area: 121.45, vagas: '3', valor: 971000, obs: 'Lazer completo, sacada gourmet. Desconto de 10% à vista.' }),
+      rv(GEF, { un: '143', andar: 14, dorm: 2, suites: 2, area: 93.28, vagas: '2', valor: 746000, obs: 'Lazer completo, sacada gourmet. Desconto de 10% à vista.' }),
+      rv(GEF, { un: '144', andar: 14, dorm: 2, suites: 1, area: 76.75, vagas: '2', valor: 615000, obs: 'Lazer completo, sacada gourmet. Desconto de 10% à vista.' }),
+      rv(GEF, { un: '146', andar: 14, dorm: 3, suites: 3, area: 119.04, vagas: '3', valor: 952000, obs: 'Lazer completo, sacada gourmet. Desconto de 10% à vista.' }),
+      rv(GEF, { un: '147', andar: 14, dorm: 3, suites: 1, area: 115.43, vagas: '3', valor: 923000, obs: 'Lazer completo, sacada gourmet. Desconto de 10% à vista.' }),
+    ],
+  },
+  {
+    id: 'res-maria-hozana-aviacao',
+    nome: 'Maria Hozana',
+    cidade: 'Praia Grande',
+    bairro: 'Aviação',
+    endereco: 'Rua Pero Vaz de Caminha, 206 - Aviação - Praia Grande/SP',
+    fase: 'pronto',
+    tabelas: tab(GEF, GEF_ARQ),
+    unidades: [rv(GEF, { un: '61', andar: 6, dorm: 3, suites: 3, area: 135.18, vagas: '2 demarcadas', valor: 1100000, cond: 919.43, obs: 'Lavabo, churrasqueira a carvão, lazer completo. Desconto de 10% à vista.' })],
+  },
 ];
 
 // Mesmo prédio citado por mais de um corretor: um só registro, com todas as tabelas e unidades.

@@ -871,7 +871,7 @@
       "anualQtd": 1,
       "anualVal": 77350,
       "parcQtd": 31,
-      "parcVal": 2550.0
+      "parcVal": 2550
      },
      "status": "disponivel",
      "obs": "Anual em março/2028. 31 mensais. Financiamento bancário Caixa.",
@@ -899,7 +899,7 @@
       "anualQtd": 1,
       "anualVal": 77350,
       "parcQtd": 31,
-      "parcVal": 2550.0
+      "parcVal": 2550
      },
      "status": "disponivel",
      "obs": "Anual em março/2028. 31 mensais. Financiamento bancário Caixa.",
@@ -927,7 +927,7 @@
       "anualQtd": 1,
       "anualVal": 77350,
       "parcQtd": 31,
-      "parcVal": 2550.0
+      "parcVal": 2550
      },
      "status": "disponivel",
      "obs": "Anual em março/2028. 31 mensais. Financiamento bancário Caixa.",
@@ -4615,23 +4615,6 @@
      "vistaMar": false
     },
     {
-     "unidade": "146 B",
-     "andar": 14,
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 82,
-     "det": "Torre B",
-     "vagas": "1",
-     "valor": 533000,
-     "cond": 498,
-     "status": "disponivel",
-     "fonte": "Ectual Imóveis (tabela de dezembro/2026)",
-     "contato": "André (13) 98112-7028 · CRECI 028.493-J",
-     "tabela": "12/2026",
-     "vistaMar": false
-    },
-    {
      "unidade": "153 B",
      "andar": 15,
      "tipologia": "3 dorms (1 suíte)",
@@ -4820,22 +4803,6 @@
    ],
    "unidades": [
     {
-     "unidade": "137",
-     "andar": 13,
-     "tipologia": "2 dorms (2 suítes)",
-     "dorm": 2,
-     "suites": 2,
-     "area": 86.2,
-     "vagas": "2",
-     "valor": 795000,
-     "cond": 657,
-     "status": "disponivel",
-     "fonte": "Ectual Imóveis (tabela de dezembro/2026)",
-     "contato": "André (13) 98112-7028 · CRECI 028.493-J",
-     "tabela": "12/2026",
-     "vistaMar": false
-    },
-    {
      "unidade": "147",
      "andar": 14,
      "tipologia": "2 dorms (2 suítes)",
@@ -4882,7 +4849,7 @@
      "area": 79,
      "vagas": "1",
      "valor": 550000,
-     "status": "reservado",
+     "status": "disponivel",
      "fonte": "Ectual Imóveis (tabela de dezembro/2026)",
      "contato": "André (13) 98112-7028 · CRECI 028.493-J",
      "tabela": "12/2026",
