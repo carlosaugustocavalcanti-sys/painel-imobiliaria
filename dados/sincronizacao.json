@@ -1337,6 +1337,16 @@
     "Pendentes retirados porque o arquivo não existe mais no Drive: Harmony, Innovare II, Raimundo Gomes, Safira e GMV (arquivos antigos).",
     "As outras subpastas (revendas, casas, investidores) não têm origem mapeada: PDFs alterados na noite de 29/12 não foram lidos (Youssef, Ápice Mar, Sara Kali, Beto Jhones, A&S, GMV revenda, Arjonas revenda, entre outros)."
    ]
+  },
+  {
+   "data": "2026-12-30",
+   "arquivosLidos": [
+    "Site da Lesan (www.lesanimoveis.com.br) + cadastro Praedium"
+   ],
+   "resumo": "Site da Lesan: 0 novos, 2 retirados (cód. 90 Rua Monteiro Lobato 647 apto 410, Ocian, R$ 470.000; cód. 70 Res. Varandas do Forte apto 13, Canto do Forte, R$ 359.000), 0 com valor alterado. O site tem 265 anúncios, igual aos anunciados na Praedium; 261 ficam no painel (4 já marcados como vendidos não entram). Nenhum anúncio do painel está entre os 73 inativos.",
+   "pendencias": [
+    "Cód. 70 (Res. Varandas do Forte 13): saiu do site, mas continua ativo na Praedium, marcado como não anunciado: confirmar com a Lesan se foi vendido ou se volta ao site."
+   ]
   }
  ],
  "pendentes": {

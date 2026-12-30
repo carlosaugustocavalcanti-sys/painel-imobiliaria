@@ -1,6 +1,6 @@
 {
  "arquivo": "https://www.lesanimoveis.com.br/imoveis/a-venda",
- "lidoEm": "2026-12-29",
+ "lidoEm": "2026-12-30",
  "sobre": "Imóveis à venda no site da Lesan Imóveis.",
  "predios": [
   {
@@ -9012,57 +9012,6 @@
    ]
   },
   {
-   "id": "lesan-site-90",
-   "nome": "Rua Monteiro Lobato, 647",
-   "cidade": "Praia Grande",
-   "bairro": "Cidade Ocian",
-   "fase": "pronto",
-   "endereco": "Rua Monteiro Lobato, 647 - Cidade Ocian - Praia Grande/SP",
-   "lazer": [
-    "Academia",
-    "Aceita Pet",
-    "Brinquedoteca",
-    "Churrasqueira à Carvão",
-    "Minimercado",
-    "Piscina",
-    "Quadra de Futebol",
-    "Salão de Festas",
-    "Salão de Jogos",
-    "Sauna",
-    "Área de Lazer",
-    "Espaço Gourmet",
-    "Playground"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 90)",
-     "contato": "Vitor Matheus Rodrigues Silva (CRECI 300851) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "410",
-     "tipologia": "2 dorms (1 suíte)",
-     "dorm": 2,
-     "suites": 1,
-     "area": 71,
-     "vagas": "1",
-     "valor": 470000,
-     "cond": 660,
-     "iptu": 370,
-     "acesso": "elevador",
-     "status": "disponivel",
-     "obs": "2 Dormitórios sendo 1 Suite, churrasqueira, Porteira fechada - Lazer completo. Mobiliado, Móveis Planejados, Sacada, Sacada Fechada com Vidro, Vista Panorâmica",
-     "fonte": "Site Lesan Imóveis (cód. 90)",
-     "contato": "Vitor Matheus Rodrigues Silva (CRECI 300851) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-2-quartos-cidade-ocian-praia-grande-sp-71m2-id-90"
-    }
-   ]
-  },
-  {
    "id": "lesan-site-74",
    "nome": "Ed. Antônio Rohn",
    "cidade": "Praia Grande",
@@ -9288,50 +9237,6 @@
      "contato": "Carlos Cavalcanti (CRECI 331032) · Lesan (13) 99786-4368",
      "tabela": "29/10/2026",
      "anuncio": "https://www.lesanimoveis.com.br/imovel/sobreposta-a-venda-2-quartos-jardim-imperador-praia-grande-sp-id-73"
-    }
-   ]
-  },
-  {
-   "id": "lesan-site-70",
-   "nome": "Res. Varandas do Forte",
-   "cidade": "Praia Grande",
-   "bairro": "Canto do Forte",
-   "fase": "pronto",
-   "endereco": "Rua Rui Barbosa, 713 - Canto do Forte - Praia Grande/SP",
-   "lazer": [
-    "Academia",
-    "Espaço Gourmet",
-    "Piscina Infantil",
-    "Piscina para Adulto",
-    "Salão de Festas",
-    "Salão de Jogos"
-   ],
-   "tabelas": [
-    {
-     "fonte": "Site Lesan Imóveis (cód. 70)",
-     "contato": "Vitor Matheus Rodrigues Silva (CRECI 300851) · Lesan (13) 99786-4368",
-     "atualizadoEm": "29/10/2026"
-    }
-   ],
-   "notas": [],
-   "unidades": [
-    {
-     "unidade": "13",
-     "andar": 1,
-     "tipologia": "1 dorm",
-     "dorm": 1,
-     "area": 42,
-     "vagas": "1",
-     "valor": 359000,
-     "cond": 570,
-     "iptu": 305,
-     "acesso": "elevador",
-     "status": "disponivel",
-     "obs": "Apartamento 1 Dormitório Porteira Fechada no Canto do Forte Próximo à Praia. Ar condicionado, Armário de Cozinha, Armário no Banheiro, Box Blindex, Mobiliado, Móveis Planejados, Sacada Fechada com Vidro",
-     "fonte": "Site Lesan Imóveis (cód. 70)",
-     "contato": "Vitor Matheus Rodrigues Silva (CRECI 300851) · Lesan (13) 99786-4368",
-     "tabela": "29/10/2026",
-     "anuncio": "https://www.lesanimoveis.com.br/imovel/apartamento-a-venda-1-quarto-canto-do-forte-praia-grande-sp-42m2-id-70"
     }
    ]
   },
