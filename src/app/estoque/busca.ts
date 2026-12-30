@@ -78,6 +78,8 @@ export interface Linha {
   frenteMar: boolean;
   /** Vista para o mar: a tabela diz, ou a posição na planta da construtora (frente mar ou lateral). */
   vistaMar: boolean;
+  /** Apartamento de cobertura, como a tabela descreve. */
+  cobertura: boolean;
   /** Comissão que a tabela informa: 5% sobre o valor da tabela, ou fifty (metade com o parceiro). Vazio = a tabela não diz. */
   comissoes: Comissao[];
   /** Vagas de garagem lidas do texto da tabela ("2 privativas" = 2, "coletiva" = 1, "sem vaga" = 0). null = a tabela não diz. */
@@ -170,6 +172,20 @@ export function rotuloMar(u: Unidade, p: Predio): string {
   if (FRENTE_MAR.test(t)) return vista;
   if (!t || CASTELO_BRANCO.test(t) || /^vista (para o )?mar$/.test(t)) return 'Frente mar';
   return `Frente mar · ${vista}`;
+}
+
+/** Na observação só conta quando a frase começa em "Cobertura" ("Cobertura duplex com piscina privativa") ou a tabela diz
+ *  "toda a cobertura"; "lazer na cobertura" fala do prédio. */
+const COBERTURA_OBS = /(^|[.·|;]\s*)cobertura\b(?! com (lazer|area de lazer))|toda a cobertura/;
+
+/** Cobertura: o nome da unidade ou a tipologia diz, ou a observação a descreve assim. Duplex em andar comum não conta. */
+export function ehCobertura(u: Unidade): boolean {
+  if (u.categoria && u.categoria !== 'apartamento') return false;
+  return [u, ...(u.outras ?? [])].some(
+    (r) =>
+      /\bcob(ertura)?\b/.test(normalizar([r.unidade, r.tipologia].join(' '))) ||
+      [r.obs, r.det, r.vista, r.promo].some((t) => COBERTURA_OBS.test(normalizar(t).trim())),
+  );
 }
 
 export type Comissao = 'cinco' | 'fifty';
@@ -303,6 +319,7 @@ export function montarLinhas(predios: Predio[]): Linha[] {
         pagamentos: pagamentosDe(u, p),
         frenteMar: ehFrenteMar(u, p),
         vistaMar: ehVistaMar(u),
+        cobertura: ehCobertura(u),
         comissoes: comissoesDe(u, p),
         vagas: vagasDe(u),
         lazer: lazer.itens,
@@ -323,14 +340,15 @@ export function montarLinhas(predios: Predio[]): Linha[] {
 
 export type Tipo = '' | 'usados' | 'lancamentos';
 export type Acesso = '' | 'elevador' | 'escada' | 'nd';
-export type FiltroCategoria = '' | Categoria;
-export const CATEGORIA_ROTULO: Record<Categoria, string> = { apartamento: 'Apartamentos', casa: 'Casas e sobrados', comercial: 'Comerciais' };
+/** Cobertura é um recorte dos apartamentos: continua contando em "Apartamentos". */
+export type FiltroCategoria = '' | Categoria | 'cobertura';
+export const CATEGORIA_ROTULO: Record<Exclude<FiltroCategoria, ''>, string> = { apartamento: 'Apartamentos', cobertura: 'Coberturas', casa: 'Casas e sobrados', comercial: 'Comerciais' };
 
 export interface Filtros {
   q: string;
   /** Usados (revenda das imobiliárias) ou Lançamentos (tabela da construtora). */
   tipo: Tipo;
-  /** Apartamentos, casas/sobrados ou comerciais (vazio = todos). */
+  /** Apartamentos, coberturas, casas/sobrados ou comerciais (vazio = todos). */
   categoria: FiltroCategoria;
   vista: boolean;
   /** Só frente mar (texto da tabela ou Av. Castelo Branco). */
@@ -420,7 +438,7 @@ export function passa(l: Linha, f: Filtros, ignorar?: ChaveFiltro): boolean {
   const usa = (k: ChaveFiltro) => k !== ignorar;
   if (usa('todas') && !f.todas && u.status !== 'disponivel') return false;
   if (usa('tipo') && f.tipo && !l.mercados.includes(f.tipo === 'usados' ? 'revenda' : 'construtora')) return false;
-  if (usa('categoria') && f.categoria && (u.categoria ?? 'apartamento') !== f.categoria) return false;
+  if (usa('categoria') && f.categoria && !(f.categoria === 'cobertura' ? l.cobertura : (u.categoria ?? 'apartamento') === f.categoria)) return false;
   if (usa('vista') && f.vista && !l.vistaMar) return false;
   if (usa('frente') && f.frente && !l.frenteMar) return false;
   if (usa('comissao') && f.comissao && !l.comissoes.includes(f.comissao)) return false;

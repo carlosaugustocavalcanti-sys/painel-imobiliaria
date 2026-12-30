@@ -1,4 +1,4 @@
-import { FILTROS_VAZIOS, Filtros, anoEntrega, comissoesDeTexto, lazerDeTexto, mobiliaDeTexto, vagasDeTexto, entregaPrevista, lugarDe, montarLinhas, ordenar, passa, pagamentosDeTexto, rotuloMar } from './busca';
+import { FILTROS_VAZIOS, Filtros, anoEntrega, ehCobertura, comissoesDeTexto, lazerDeTexto, mobiliaDeTexto, vagasDeTexto, entregaPrevista, lugarDe, montarLinhas, ordenar, passa, pagamentosDeTexto, rotuloMar } from './busca';
 import { Predio, Unidade } from './modelo';
 
 const predio = (p: Partial<Predio>): Predio => ({
@@ -40,6 +40,20 @@ describe('busca', () => {
     expect(L.filter((l) => passa(l, F({ vista: true }))).length).toBe(1);
     expect(L.filter((l) => passa(l, F({ dm: '3' }))).map((l) => l.u.unidade)).toEqual(['125']);
     expect(L.filter((l) => passa(l, F({ vmax: 400000 }))).map((l) => l.u.unidade)).toEqual(['14']);
+  });
+
+  it('cobertura: vale a unidade, não o lazer na cobertura do prédio', () => {
+    const u = (x: Partial<Unidade>): Unidade => ({ ref: 'c:0', origem: 'lancamentos', origens: ['lancamentos'], mercado: 'construtora', fase: 'obra', status: 'disponivel', ...x });
+    expect(ehCobertura(u({ unidade: 'COB. 185' }))).toBe(true);
+    expect(ehCobertura(u({ tipologia: '4 dorms (cobertura)' }))).toBe(true);
+    expect(ehCobertura(u({ obs: '4 vagas em espaço privativo · Cobertura duplex com piscina privativa' }))).toBe(true);
+    expect(ehCobertura(u({ vista: 'Vista mar (toda a cobertura)' }))).toBe(true);
+    expect(ehCobertura(u({ obs: '150 m da praia; lazer na cobertura. Visitas' }))).toBe(false);
+    expect(ehCobertura(u({ tipologia: 'Duplex', andar: 7 }))).toBe(false);
+    expect(ehCobertura(u({ categoria: 'casa', tipologia: 'Casa com cobertura' }))).toBe(false);
+    const ls = montarLinhas([predio({ unidades: [u({ unidade: '222', tipologia: 'Cobertura' }), u({ ref: 'c:1', unidade: '61' })] })]);
+    expect(ls.filter((l) => passa(l, F({ categoria: 'cobertura' }))).map((l) => l.u.unidade)).toEqual(['222']);
+    expect(ls.filter((l) => passa(l, F({ categoria: 'apartamento' }))).length).toBe(2);
   });
 
   it('construtora: filtra pelo prédio, prédio sem construtora sai, e a busca por texto acha o nome', () => {

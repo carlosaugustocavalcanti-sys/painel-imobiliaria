@@ -3,6 +3,7 @@ import {
   AREA_STEPS,
   ENT_STEPS,
   CATEGORIA_ROTULO,
+  FiltroCategoria,
   DORM_ROTULO,
   FASE_ROTULO,
   FILTROS_VAZIOS,
@@ -31,7 +32,7 @@ import {
 } from './estoque/busca';
 import { EstoqueService } from './estoque/estoque.service';
 import { brl, brlK, faixa, m2, num, plural, vagasTexto } from './estoque/formato';
-import { Categoria, Dorm, Predio, Unidade } from './estoque/modelo';
+import { Dorm, Predio, Unidade } from './estoque/modelo';
 import { Aba, escreverUrl, lerUrl } from './estoque/url';
 import { Orla, TrechoOrla } from './orla/orla';
 import { PredioDetalhe } from './predio/predio-detalhe';
@@ -82,7 +83,7 @@ export class App {
   protected readonly FASE_ROTULO = FASE_ROTULO;
   protected readonly STATUS_ROTULO = STATUS_ROTULO;
   protected readonly ORIGEM_ROTULO = ORIGEM_ROTULO;
-  protected readonly CATEGORIAS: ['' | Categoria, string][] = [['', 'Todos'], ...(Object.entries(CATEGORIA_ROTULO) as [Categoria, string][])];
+  protected readonly CATEGORIAS: [FiltroCategoria, string][] = [['', 'Todos'], ...(Object.entries(CATEGORIA_ROTULO) as [FiltroCategoria, string][])];
   // Ordem do menor para o maior: Kitnet antes de 1 dorm (Object.entries poria a chave 'k' no fim).
   protected readonly DORMS: ['' | Dorm, string][] = [['', 'Qualquer'], ...(['k', '1', '2', '3', '4'] as Dorm[]).map((d): [Dorm, string] => [d, DORM_ROTULO[d]])];
   protected readonly LAZER: ['algum' | Lazer, string][] = [['algum', 'Qualquer lazer'], ...(Object.entries(LAZER_ROTULO) as [Lazer, string][])];
